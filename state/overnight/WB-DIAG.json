@@ -1,7 +1,8 @@
 {
   "covered": [
     "boot_and_startup",
-    "credential_and_credit_lock"
+    "credential_and_credit_lock",
+    "model_routing_and_fallback"
   ],
   "findings": [
     {
@@ -34,9 +35,18 @@
       "forbidden_wb_process_touched": false,
       "credit_or_auth_modified": false,
       "at": "2026-12-27T16:19:52+00:00"
+    },
+    {
+      "dim": "model_routing_and_fallback",
+      "wb_skill_count": 0,
+      "related_skills": [],
+      "readonly": true,
+      "forbidden_wb_process_touched": false,
+      "credit_or_auth_modified": false,
+      "at": "2026-12-27T20:51:33+00:00"
     }
   ],
   "exhausted": false,
   "status": "diagnosing",
-  "last_at": "2026-12-27T16:19:52+00:00"
+  "last_at": "2026-12-27T20:51:33+00:00"
 }
