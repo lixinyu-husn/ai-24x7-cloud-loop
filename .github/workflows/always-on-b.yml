@@ -1,0 +1,52 @@
+name: AI 24x7 Cloud Loop B
+
+on:
+  schedule:
+    # 双活 B 路：与 A 路交错，A 停摆时 B 顶上；水位线保证补跑不丢槽
+    - cron: '53 1,5,9,13,17,21 * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'external-scheduler'
+      slot:
+        description: '目标UTC小时槽(可选)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-24x7-loop
+  cancel-in-progress: false
+
+jobs:
+  work:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run autonomous info loop
+        env:
+          LOOP_REASON: ${{ github.event_name == 'schedule' && 'schedule-b' || inputs.reason }}
+          LOOP_SLOT: ${{ inputs.slot }}
+        run: python loop_agent.py
+      - name: Commit results and watermark
+        run: |
+          git config user.name "ai-24x7-loop-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No new results"
+          else
+            git commit -m "24x7 loop B $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
