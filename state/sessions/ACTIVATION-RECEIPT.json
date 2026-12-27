@@ -1,0 +1,72 @@
+{
+  "status": "ok",
+  "new_session_id": "WB-RESCUE-003",
+  "at": "2026-12-27T15:33:27+00:00",
+  "requested": [
+    "S-FAIL-01",
+    "S-FAIL-02"
+  ],
+  "activated_sessions": [
+    {
+      "session_id": "S-FAIL-01",
+      "reason": "tool timeout crash",
+      "task_ids": [
+        "ENDLESS-40A5F31317"
+      ],
+      "source": "local",
+      "activated_by": "WB-RESCUE-003",
+      "at": "2026-12-27T15:33:26+00:00"
+    },
+    {
+      "session_id": "S-FAIL-02",
+      "reason": "cloud runner hung",
+      "task_ids": [
+        "ENDLESS-FE9F6A0D2B"
+      ],
+      "source": "local",
+      "activated_by": "WB-RESCUE-003",
+      "at": "2026-12-27T15:33:26+00:00"
+    }
+  ],
+  "unknown_sessions": [],
+  "touched_tasks": [
+    "ENDLESS-40A5F31317",
+    "ENDLESS-FE9F6A0D2B"
+  ],
+  "run_after_activation": {
+    "status": "ok",
+    "engine": "endless-task-engine-v1",
+    "source": "local",
+    "at": "2026-12-27T15:33:27+00:00",
+    "elapsed_sec": 0.252,
+    "active_tasks": 2,
+    "ran": [
+      {
+        "task_id": "ENDLESS-40A5F31317",
+        "round": 6,
+        "svg_bytes": 6530,
+        "artifact_dir": "C:\\Users\\mzy\\AI-Hub\\cloud-fleet\\nodes\\ai-24x7-cloud-loop\\state\\endless\\local\\rounds\\ENDLESS-40A5F31317\\round-00006",
+        "delivered_to_user": false
+      },
+      {
+        "task_id": "ENDLESS-FE9F6A0D2B",
+        "round": 3,
+        "svg_bytes": 6121,
+        "artifact_dir": "C:\\Users\\mzy\\AI-Hub\\cloud-fleet\\nodes\\ai-24x7-cloud-loop\\state\\endless\\local\\rounds\\ENDLESS-FE9F6A0D2B\\round-00003",
+        "delivered_to_user": false
+      }
+    ],
+    "errors": [],
+    "interrupted_detected": [],
+    "pending_interrupted": {},
+    "max_rounds": 0,
+    "never_deliver_direct": true,
+    "wb_credit_touched": false,
+    "paid_model_touched": false,
+    "session_id": "WB-RESCUE-003"
+  },
+  "remaining_interrupted": {},
+  "wb_credit_touched": false,
+  "paid_model_touched": false,
+  "cloud_result_auto_restored": false
+}

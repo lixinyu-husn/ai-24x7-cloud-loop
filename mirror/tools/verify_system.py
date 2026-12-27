@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import mirror_core as mc
 
 MIRROR = mc.MIRROR_ROOT
+NODE = mc.NODE
 STATE = mc.STATE_DIR
 
 
@@ -122,10 +123,55 @@ def main():
                                      "startup_cmd": (startup / "Z-Mirror-BootReconnect.cmd").exists(),
                                      "task": install.get("scheduled_task"),
                                      "hkcu_run": install.get("hkcu_run_fallback")},
-        "boot_reconnect_run": {"ok": boot.get("status") == "ok",
-                               "restored": boot.get("file_stats", {}).get("restored"),
-                               "vault_restored": boot.get("vault", {}).get("restored"),
-                               "cloud_receipt_count": boot.get("cloud_results", {}).get("cloud_receipt_count")},
+        "boot_check_only_no_autorestore": {"ok": boot.get("status") == "boot_check_only"
+                                           and boot.get("restored_files") == 0,
+                                           "status": boot.get("status"),
+                                           "restored_files": boot.get("restored_files"),
+                                           "gate_ok": boot.get("safety_gate", {}).get("ok"),
+                                           "cloud_receipt_count": boot.get("cloud_results", {}).get("cloud_receipt_count")},
+        "local_to_cloud_realtime": {"ok": (NODE / "mirror/tools/local_to_cloud_sync.py").exists()
+                                    and (NODE / "_state/INSTALL-LOCAL-TO-CLOUD.json").exists(),
+                                    "install": load_json(NODE / "_state/INSTALL-LOCAL-TO-CLOUD.json", {}),
+                                    "last_sync": load_json(NODE / "_state/LOCAL-TO-CLOUD-SYNC.json", {})},
+        "immortal_guard": {"ok": (NODE / "mirror/tools/immortal_guard.py").exists()
+                           and (NODE / "_state/INSTALL-IMMORTAL-GUARD.json").exists(),
+                           "install": load_json(NODE / "_state/INSTALL-IMMORTAL-GUARD.json", {}),
+                           "last_run": load_state("IMMORTAL-GUARD-RECEIPT.json")},
+        "free_model_only": {"ok": (NODE / "state/FREE-MODEL-AUDIT.json").exists()
+                            and load_json(NODE / "state/FREE-MODEL-AUDIT.json", {}).get("wb_credit_touched") is False
+                            and load_json(NODE / "state/FREE-MODEL-AUDIT.json", {}).get("paid_model_touched") is False,
+                            "audit": load_json(NODE / "state/FREE-MODEL-AUDIT.json", {})},
+        "cloud_healer_v3": {"ok": any(w["name"] == "AI 24x7 Immortal Cloud Healer (15m)" for w in workflows),
+                            "workflows": [w["name"] for w in workflows],
+                            "heal_chain_exists": (NODE / "state/heal_chain.jsonl").exists()},
+        "endless_never_ending_engine": {"ok": (NODE / "endless_task_engine.py").exists()
+                                        and all(load_json(NODE / f"state/endless/TASKS-{s}.json", {}).get("tasks")
+                                                for s in ("local", "cloud"))
+                                        and all(t.get("max_rounds") == 0 and t.get("deliver_direct") is False
+                                                and t.get("free_only") is True
+                                                for s in ("local", "cloud")
+                                                for t in load_json(NODE / f"state/endless/TASKS-{s}.json", {}).get("tasks", {}).values()),
+                                        "tasks": {s: len(load_json(NODE / f"state/endless/TASKS-{s}.json", {}).get("tasks", {}))
+                                                  for s in ("local", "cloud")},
+                                        "max_rounds": 0, "deliver_direct": False, "free_only": True},
+        "endless_local_continuous": {"ok": load_json(NODE / "_state/endless/LAST-RUN-local.json", {}).get("status") == "ok"
+                                     and any(r.get("round", 0) >= 3 for r in
+                                             load_json(NODE / "state/endless/TASKS-local.json", {}).get("tasks", {}).values())
+                                     and (NODE / "_state/INSTALL-ENDLESS-LOOP.json").exists(),
+                                     "last_run": load_json(NODE / "_state/endless/LAST-RUN-local.json", {}).get("status"),
+                                     "install": load_json(NODE / "_state/INSTALL-ENDLESS-LOOP.json", {}).get("scheduled_task")},
+        "endless_cloud_workflow": {"ok": any("Endless Paint" in w["name"] for w in workflows),
+                                   "workflow": [w["name"] for w in workflows if "Endless" in w["name"]],
+                                   "cloud_runs": [{"id": r["id"], "conclusion": r.get("conclusion")}
+                                                  for r in run_list[:5]]},
+        "cross_session_activation": {"ok": (NODE / "cross_session_activate.py").exists()
+                                     and len(load_json(NODE / "state/sessions/ACTIVATION-RECEIPT.json", {})
+                                             .get("activated_sessions", [])) >= 2
+                                     and not load_json(NODE / "state/sessions/ACTIVATION-RECEIPT.json", {})
+                                     .get("remaining_interrupted"),
+                                     "receipt": {k: load_json(NODE / "state/sessions/ACTIVATION-RECEIPT.json", {}).get(k)
+                                                 for k in ("status", "new_session_id", "touched_tasks")},
+                                     "pack_exists": (NODE / "state/sessions/ACTIVATION-PACK.md").exists()},
     }
     overall = all(v["ok"] for v in checks.values())
     out = {"status": "PASS" if overall else "PARTIAL",
