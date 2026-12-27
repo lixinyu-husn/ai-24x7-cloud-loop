@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-27T16:18:57+00:00",
+  "source": "local",
+  "session_id": "OVERNIGHT-LOCAL-KEEPALIVE",
+  "window": {
+    "start_utc": "2026-12-27T16:16:00+00:00",
+    "end_utc": "2026-12-27T23:30:00+00:00",
+    "now_utc": "2026-12-27T16:18:55.530682+00:00",
+    "active": true,
+    "remaining_sec": 25864,
+    "must_run_until_morning": true
+  },
+  "resources": {
+    "source": "local",
+    "at": "2026-12-27T16:18:55+00:00",
+    "resource_map": true,
+    "skill_routes": true,
+    "skill_dir": true,
+    "gh_radar": true,
+    "z_outputs": true,
+    "repo_docs": [],
+    "free_guard": {
+      "checked_at": "2026-12-27T16:18:55.585646+00:00",
+      "mode": "deterministic",
+      "provider": "none",
+      "model": "deterministic",
+      "wb_credit_touched": false,
+      "paid_model_touched": false,
+      "vault_plaintext_read": false,
+      "vault_guard": true,
+      "reasons": [
+        "no_endpoint:deterministic_only"
+      ],
+      "allowlist": [
+        "127.0.0.1",
+        "::1",
+        "api.groq.com",
+        "generativelanguage.googleapis.com",
+        "localhost",
+        "pollinations.ai",
+        "text.pollinations.ai"
+      ]
+    },
+    "wb_credit_touched": false,
+    "paid_model_touched": false,
+    "local_free_gateway_8788": "unavailable",
+    "local_free_gateway_3001": "unavailable"
+  },
+  "goals": {
+    "OMNI-ITERATE": {
+      "round": 1,
+      "status": "iterating",
+      "last_run_at": "2026-12-27T16:18:57+00:00"
+    },
+    "MUSE-REVENUE": {
+      "round": 1,
+      "status": "mapping_and_verifying",
+      "last_run_at": "2026-12-27T16:18:57+00:00"
+    },
+    "WB-DEEP-DIAG": {
+      "round": 1,
+      "status": "diagnosing",
+      "last_run_at": "2026-12-27T16:18:57+00:00"
+    },
+    "RELAY-FREE-LLM": {
+      "round": 1,
+      "status": "optimizing",
+      "last_run_at": "2026-12-27T16:18:57+00:00"
+    },
+    "ARCH-EVOLVE": {
+      "round": 1,
+      "status": "evolving",
+      "last_run_at": "2026-12-27T16:18:57+00:00"
+    }
+  }
+}

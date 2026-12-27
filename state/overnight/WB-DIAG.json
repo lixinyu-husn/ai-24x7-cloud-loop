@@ -1,0 +1,32 @@
+{
+  "covered": [
+    "boot_and_startup"
+  ],
+  "findings": [
+    {
+      "dim": "boot_and_startup",
+      "wb_skill_count": 12,
+      "related_skills": [
+        "wb-account-console",
+        "wb-brain-sla-unified",
+        "wb-brain-speed",
+        "wb-credit-lock",
+        "wb-credit-pool",
+        "wb-model-fallback-diag",
+        "wb-model-lock",
+        "wb-send-rootfix",
+        "wb-session-400-rootfix",
+        "wb-session-monitor",
+        "wb-speed-boost",
+        "wb-token-cloud-keeper"
+      ],
+      "readonly": true,
+      "forbidden_wb_process_touched": false,
+      "credit_or_auth_modified": false,
+      "at": "2026-12-27T16:18:57+00:00"
+    }
+  ],
+  "exhausted": false,
+  "status": "diagnosing",
+  "last_at": "2026-12-27T16:18:57+00:00"
+}
