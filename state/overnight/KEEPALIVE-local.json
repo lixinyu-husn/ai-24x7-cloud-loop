@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-27T16:18:57+00:00",
+  "at": "2026-12-27T20:53:52+00:00",
   "source": "local",
-  "session_id": "OVERNIGHT-LOCAL-KEEPALIVE",
+  "session_id": "CROSS-REVIVE-BY-CLOUD",
   "window": {
     "start_utc": "2026-12-27T16:16:00+00:00",
     "end_utc": "2026-12-27T23:30:00+00:00",
-    "now_utc": "2026-12-27T16:18:55.530682+00:00",
+    "now_utc": "2026-12-27T20:53:52.259750+00:00",
     "active": true,
-    "remaining_sec": 25864,
+    "remaining_sec": 9367,
     "must_run_until_morning": true
   },
   "resources": {
     "source": "local",
-    "at": "2026-12-27T16:18:55+00:00",
-    "resource_map": true,
-    "skill_routes": true,
-    "skill_dir": true,
-    "gh_radar": true,
-    "z_outputs": true,
+    "at": "2026-12-27T20:53:52+00:00",
+    "resource_map": false,
+    "skill_routes": false,
+    "skill_dir": false,
+    "gh_radar": false,
+    "z_outputs": false,
     "repo_docs": [],
     "free_guard": {
-      "checked_at": "2026-12-27T16:18:55.585646+00:00",
+      "checked_at": "2026-12-27T20:53:52.259941+00:00",
       "mode": "deterministic",
       "provider": "none",
       "model": "deterministic",
@@ -48,29 +48,29 @@
   },
   "goals": {
     "OMNI-ITERATE": {
-      "round": 1,
+      "round": 4,
       "status": "iterating",
-      "last_run_at": "2026-12-27T16:18:57+00:00"
+      "last_run_at": "2026-12-27T20:53:52+00:00"
     },
     "MUSE-REVENUE": {
-      "round": 1,
+      "round": 4,
       "status": "mapping_and_verifying",
-      "last_run_at": "2026-12-27T16:18:57+00:00"
+      "last_run_at": "2026-12-27T20:53:52+00:00"
     },
     "WB-DEEP-DIAG": {
-      "round": 1,
+      "round": 4,
       "status": "diagnosing",
-      "last_run_at": "2026-12-27T16:18:57+00:00"
+      "last_run_at": "2026-12-27T20:53:52+00:00"
     },
     "RELAY-FREE-LLM": {
-      "round": 1,
+      "round": 4,
       "status": "optimizing",
-      "last_run_at": "2026-12-27T16:18:57+00:00"
+      "last_run_at": "2026-12-27T20:53:52+00:00"
     },
     "ARCH-EVOLVE": {
-      "round": 1,
+      "round": 4,
       "status": "evolving",
-      "last_run_at": "2026-12-27T16:18:57+00:00"
+      "last_run_at": "2026-12-27T20:53:52+00:00"
     }
   }
 }

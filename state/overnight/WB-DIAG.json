@@ -1,6 +1,7 @@
 {
   "covered": [
     "boot_and_startup",
+    "context_and_memory",
     "credential_and_credit_lock",
     "model_routing_and_fallback"
   ],
@@ -44,9 +45,18 @@
       "forbidden_wb_process_touched": false,
       "credit_or_auth_modified": false,
       "at": "2026-12-27T20:51:33+00:00"
+    },
+    {
+      "dim": "context_and_memory",
+      "wb_skill_count": 0,
+      "related_skills": [],
+      "readonly": true,
+      "forbidden_wb_process_touched": false,
+      "credit_or_auth_modified": false,
+      "at": "2026-12-27T20:53:52+00:00"
     }
   ],
   "exhausted": false,
   "status": "diagnosing",
-  "last_at": "2026-12-27T20:51:33+00:00"
+  "last_at": "2026-12-27T20:53:52+00:00"
 }

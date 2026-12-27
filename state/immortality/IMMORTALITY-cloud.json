@@ -1,14 +1,14 @@
 {
   "status": "immortal",
   "source": "cloud",
-  "at": "2026-12-27T16:25:37+00:00",
-  "elapsed_sec": 0.131,
+  "at": "2026-12-27T20:53:52+00:00",
+  "elapsed_sec": 0.325,
   "window": {
     "start_utc": "2026-12-27T16:16:00+00:00",
     "end_utc": "2026-12-27T23:30:00+00:00",
-    "now_utc": "2026-12-27T16:25:37.866929+00:00",
+    "now_utc": "2026-12-27T20:53:52.259464+00:00",
     "active": true,
-    "remaining_sec": 25462,
+    "remaining_sec": 9367,
     "must_run_until_morning": true
   },
   "layers": {
@@ -22,9 +22,12 @@
     "L3_cross_source_revive": {
       "ok": true,
       "peer": "local",
-      "peer_heartbeat_age_sec": 399,
-      "stale": false,
-      "revived": null,
+      "peer_heartbeat_age_sec": 16494,
+      "stale": true,
+      "revived": {
+        "ok": true,
+        "local_tick_revived": true
+      },
       "window_active": true
     },
     "L4_cloud_workflows": {
@@ -37,7 +40,7 @@
       "ok": true
     },
     "L1_self_heartbeat": {
-      "age_sec": 345,
+      "age_sec": 139,
       "revived": false,
       "window_active": true,
       "ok": true
