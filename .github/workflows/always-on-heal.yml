@@ -1,0 +1,49 @@
+name: AI 24x7 Immortal Cloud Healer (15m)
+
+on:
+  schedule:
+    - cron: '3,18,33,48 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'manual-heal'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-24x7-heal
+  cancel-in-progress: false
+
+jobs:
+  heal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      # 免费模型红线：云端不注入任何 WB 积分或付费站点模型 key
+      FREE_AI_ENDPOINT: ''
+      FREE_AI_KEY: ''
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Immortal self-healing audit + repair
+        run: python heal_agent.py
+      - name: Commit heal receipts
+        if: always()
+        run: |
+          git config user.name "ai-24x7-heal-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No heal changes"
+          else
+            git commit -m "24x7 immortal heal $(date -u +%Y-%m-%dT%H%M%SZ)"
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+            git push
+          fi

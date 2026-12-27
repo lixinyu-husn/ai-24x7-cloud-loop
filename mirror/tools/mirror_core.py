@@ -28,7 +28,8 @@ DELIVERY = Path("Z:/Outputs/2026-12-27/云上1比1电脑与开机对接")
 NODE = Path("C:/Users/mzy/AI-Hub/cloud-fleet/nodes/ai-24x7-cloud-loop")
 MIRROR_ROOT = NODE / "mirror"
 BACKUP_DIR = DELIVERY / "backup"
-STATE_DIR = DELIVERY / "state"
+LOCAL_STATE = NODE / "_state"
+STATE_DIR = DELIVERY / "state" if DELIVERY.exists() else LOCAL_STATE
 
 # 全量资产根：本地高速目录 + Z 盘当日成果（Z 盘为 VFS，全盘递归极慢，按日+顶层清单穷举）
 ASSET_ROOTS = [
@@ -116,20 +117,40 @@ def sha256_bytes(data: bytes) -> str:
 
 
 def atomic_write(path: Path, data: bytes):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_name(path.name + f".tmp.{os.getpid()}.{int(time.time()*1000)}")
-    try:
-        with open(tmp, "wb") as f:
-            f.write(data)
-            f.flush()
-            os.fsync(f.fileno())
-        os.replace(tmp, path)
-    finally:
-        if tmp.exists():
+    """原子写；Z 盘抖动/未挂载时自动兜底写本机 NODE/_state，开机永不中断。"""
+    targets = [path]
+    if path.drive.upper() == "Z:":
+        targets.append(LOCAL_STATE / path.name)
+    last_err = None
+    for dst in targets:
+        try:
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            tmp = dst.with_name(dst.name + f".tmp.{os.getpid()}.{int(time.time()*1000)}")
             try:
-                os.unlink(tmp)
-            except Exception:
-                pass
+                with open(tmp, "wb") as f:
+                    f.write(data)
+                    f.flush()
+                    os.fsync(f.fileno())
+                os.replace(tmp, dst)
+                if dst == path and path.drive.upper() == "Z:":
+                    try:
+                        mirror = LOCAL_STATE / path.name
+                        mirror.parent.mkdir(parents=True, exist_ok=True)
+                        tmp2 = mirror.with_name(mirror.name + f".tmp.{os.getpid()}")
+                        tmp2.write_bytes(data)
+                        os.replace(tmp2, mirror)
+                    except Exception:
+                        pass
+                return
+            finally:
+                if tmp.exists():
+                    try:
+                        os.unlink(tmp)
+                    except Exception:
+                        pass
+        except Exception as e:
+            last_err = e
+    raise last_err
 
 
 def atomic_write_text(path: Path, text: str, encoding="utf-8"):

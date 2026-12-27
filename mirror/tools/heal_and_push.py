@@ -34,7 +34,8 @@ def main():
     out = {"started": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     # 1) 字节级 1:1：禁止 git 换行转换
     subprocess.run(["git", "-C", str(NODE), "config", "core.autocrlf", "false"], check=True)
-    mc.atomic_write_text(NODE / ".gitattributes", "* -text -diff\n")
+    mc.atomic_write_text(NODE / ".gitattributes",
+                         "* -text -diff\n*.ps1 binary\n*.cmd binary\n*.bat binary\n*.vbs binary\n*.sh -text\n")
 
     # 2) 自愈 mirror/files 中与 MANIFEST 哈希不符的文件（从本机原文件按 manifest 校验重写）
     man = json.loads((MIRROR / "MANIFEST.json").read_text(encoding="utf-8"))
@@ -86,8 +87,8 @@ def main():
     # 5) 触发真实云端 run
     tok = subprocess.check_output(["gh", "auth", "token"], text=True, timeout=15).strip()
     req = urllib.request.Request(
-        f"https://api.github.com/repos/{REPO}/actions/workflows/always-on-c.yml/dispatches",
-        data=json.dumps({"ref": "main", "inputs": {"reason": "v2-mirror-e2e-verify"}}).encode(),
+        f"https://api.github.com/repos/{REPO}/actions/workflows/always-on-heal.yml/dispatches",
+        data=json.dumps({"ref": "main", "inputs": {"reason": "v3-immortal-heal-verify"}}).encode(),
         headers={"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json",
                  "Content-Type": "application/json", "User-Agent": "ai-24x7-heal"},
         method="POST")

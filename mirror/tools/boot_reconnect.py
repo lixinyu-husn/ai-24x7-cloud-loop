@@ -29,7 +29,7 @@ NODE = mc.NODE
 MIRROR = mc.MIRROR_ROOT
 DELIVERY = mc.DELIVERY
 STATE = mc.STATE_DIR
-LOCK = STATE / ".boot_reconnect.lock"
+LOCK = mc.LOCAL_STATE / ".boot_reconnect.lock"
 RECEIPT = STATE / "BOOT-RECONNECT-RECEIPT.json"
 REPORT = STATE / "BOOT-RECONNECT-REPORT.md"
 SENSITIVE_ENV = mc.HOME / ".dsh" / ".mirror_restored_env.json"
@@ -156,7 +156,7 @@ def collect_cloud_results():
             "failed_receipts": [r for r in receipts if r.get("status") not in (None, "ok", "success")][-20:]}
 
 
-def run(dry_run=False, skip_pull=False):
+def run(dry_run=False, skip_pull=False, approve_sync=False):
     STATE.mkdir(parents=True, exist_ok=True)
     # OS 级单实例锁（不删锁文件，safe-delete shim 兼容）
     import msvcrt
@@ -169,7 +169,54 @@ def run(dry_run=False, skip_pull=False):
 
     try:
         started = dt.datetime.now(dt.timezone.utc)
+        import cloud_safety_gate as gate
+        local_before = gate.local_health_snapshot() if hasattr(gate, "local_health_snapshot") else {}
         pull = {"ok": True, "reason": "skip_pull"} if skip_pull else git_pull_cloud()
+        # 老大 2026-12-27 23:19 新规：开机绝不把云端成果直接同步回本机；
+        # 必须由老大新开会话查验成果后显式调用 sync_approved.py（approve_sync=True）
+        if not approve_sync:
+            safety = gate.audit()
+            cloud = collect_cloud_results()
+            chk = {
+                "status": "boot_check_only",
+                "job_id": "boot-check-" + started.strftime("%Y%m%dT%H%M%SZ"),
+                "finished_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
+                "pull": pull,
+                "safety_gate": safety,
+                "local_health": local_before,
+                "cloud_results": cloud,
+                "restored_files": 0,
+                "vault_restored": 0,
+                "approval_required": "新开会话查验云端成果后运行 sync_approved.py 方可同步回本机",
+            }
+            mc.atomic_write(RECEIPT, json.dumps(chk, ensure_ascii=False, indent=2).encode("utf-8"))
+            mc.atomic_write(REPORT, ("# 开机自检 · 未同步云端成果\n\n"
+                                     f"- 时间 UTC：`{chk['finished_utc']}`\n"
+                                     f"- 云端安全审计：`{'ok' if safety['ok'] else 'BLOCKED: ' + safety['reason']}`\n"
+                                     f"- 云端待查验成果：云池回执 {cloud['cloud_receipt_count']} / 成果文档 {cloud['cloud_result_docs']} / 24x7 运行 {cloud['loop_24x7_runs']} 轮\n"
+                                     "- **本机 0 文件还原、0 凭据解密、0 启动项改动**\n"
+                                     "- 同步需老大新开会话查验后显式执行 `sync_approved.py`\n").encode("utf-8"))
+            print(json.dumps({"status": "boot_check_only", "restored_files": 0,
+                              "gate_ok": safety["ok"]}, ensure_ascii=False))
+            return chk
+        # 熔断闸门：云端异常/卡死态绝不同步到本机
+        safety = gate.audit()
+        if not safety["ok"]:
+            br = {"status": "circuit_broken", "reason": safety["reason"],
+                  "job_id": "boot-breaker-" + started.strftime("%Y%m%dT%H%M%SZ"),
+                  "finished_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
+                  "pull": pull, "safety_gate": safety, "local_health_before": local_before,
+                  "restored_files": 0, "vault_restored": 0}
+            mc.atomic_write(RECEIPT, json.dumps(br, ensure_ascii=False, indent=2).encode("utf-8"))
+            mc.atomic_write(mc.LOCAL_STATE / "CIRCUIT-BREAKER.json",
+                            json.dumps(br, ensure_ascii=False, indent=2).encode("utf-8"))
+            mc.atomic_write(REPORT, ("# 开机成果对接 · 熔断保护已触发\n\n"
+                                     f"- 时间 UTC：`{br['finished_utc']}`\n"
+                                     f"- 熔断原因：`{safety['reason']}`\n"
+                                     "- 动作：**未还原任何云端文件、未解密凭据、本机状态保持原样**，"
+                                     "云端异常未传染本机。\n").encode("utf-8"))
+            print(json.dumps(br, ensure_ascii=False))
+            return br
         manifest_path = MIRROR / "MANIFEST.json"
         if not manifest_path.exists():
             return {"status": "no_manifest", "pull": pull}
@@ -193,6 +240,9 @@ def run(dry_run=False, skip_pull=False):
             "finished_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
             "dry_run": dry_run,
             "pull": pull,
+            "safety_gate": safety,
+            "local_health_before": local_before,
+            "local_health_after": gate.local_health_snapshot() if hasattr(gate, "local_health_snapshot") else {},
             "manifest_generated_at": manifest.get("generated_at"),
             "file_count": len(files),
             "file_stats": stats,
@@ -231,5 +281,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--skip-pull", action="store_true")
+    ap.add_argument("--approve-sync", action="store_true",
+                    help="仅在新会话查验云端成果后由老大显式调用")
     a = ap.parse_args()
-    run(dry_run=a.dry_run, skip_pull=a.skip_pull)
+    run(dry_run=a.dry_run, skip_pull=a.skip_pull, approve_sync=a.approve_sync)

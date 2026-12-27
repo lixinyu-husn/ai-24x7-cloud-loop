@@ -81,8 +81,10 @@ def main():
         pass
 
     startup = mc.HOME / "AppData" / "Roaming" / "Microsoft" / "Windows" / "Start Menu" / "Programs" / "Startup"
-    boot = load_json(STATE / "BOOT-RECONNECT-RECEIPT.json", {})
-    install = load_json(STATE / "INSTALL-BOOT-RECONNECT.json", {})
+    def load_state(name):
+        return load_json(STATE / name) or load_json(mc.LOCAL_STATE / name) or {}
+    boot = load_state("BOOT-RECONNECT-RECEIPT.json")
+    install = load_state("INSTALL-BOOT-RECONNECT.json")
     cloud_audit = load_json(MIRROR / "CLOUD_AUDIT.json", {})
 
     checks = {

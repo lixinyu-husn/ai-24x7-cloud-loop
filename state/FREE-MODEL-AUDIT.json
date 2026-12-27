@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-27T15:13:44.520524+00:00",
+  "mode": "deterministic",
+  "provider": "none",
+  "model": "deterministic",
+  "wb_credit_touched": false,
+  "paid_model_touched": false,
+  "vault_plaintext_read": false,
+  "vault_guard": true,
+  "reasons": [
+    "no_endpoint:deterministic_only"
+  ],
+  "allowlist": [
+    "127.0.0.1",
+    "::1",
+    "api.groq.com",
+    "generativelanguage.googleapis.com",
+    "localhost",
+    "pollinations.ai",
+    "text.pollinations.ai"
+  ]
+}

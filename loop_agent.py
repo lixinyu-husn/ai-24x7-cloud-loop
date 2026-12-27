@@ -151,12 +151,17 @@ def save_watermark(slot, run_id, count):
 
 
 def ai_digest(items, now):
-    endpoint = os.environ.get("AI_ENDPOINT", "").strip()
-    key = os.environ.get("AI_API_KEY", "").strip()
+    import free_model_guard as fmg
+    guard = fmg.assert_free_mode()
+    if guard["mode"] != "free_endpoint":
+        return {"mode": "deterministic", "model": None, "summary": None,
+                "free_guard": guard["reasons"]}
+    endpoint = (os.environ.get("FREE_AI_ENDPOINT") or os.environ.get("AI_ENDPOINT") or "").strip()
+    key = (os.environ.get("FREE_AI_KEY") or os.environ.get("AI_API_KEY") or "").strip()
     if not (endpoint and key):
         return {"mode": "deterministic", "model": None, "summary": None}
     payload = {
-        "model": os.environ.get("AI_MODEL", "gpt-4o-mini"),
+        "model": guard["model"] or os.environ.get("FREE_AI_MODEL", "free"),
         "messages": [{
             "role": "user",
             "content": "用简体中文把以下 24 小时 AI 相关情报归纳为 5 条可执行结论：\n"
