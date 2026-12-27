@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-27T16:19:52+00:00",
+  "source": "cloud",
+  "session_id": "OVERNIGHT-CLOUD-KEEPALIVE",
+  "window": {
+    "start_utc": "2026-12-27T16:16:00+00:00",
+    "end_utc": "2026-12-27T23:30:00+00:00",
+    "now_utc": "2026-12-27T16:19:52.107060+00:00",
+    "active": true,
+    "remaining_sec": 25807,
+    "must_run_until_morning": true
+  },
+  "resources": {
+    "source": "cloud",
+    "at": "2026-12-27T16:19:52+00:00",
+    "resource_map": false,
+    "skill_routes": false,
+    "skill_dir": false,
+    "gh_radar": false,
+    "z_outputs": false,
+    "repo_docs": [],
+    "free_guard": {
+      "checked_at": "2026-12-27T16:19:52.107379+00:00",
+      "mode": "deterministic",
+      "provider": "none",
+      "model": "deterministic",
+      "wb_credit_touched": false,
+      "paid_model_touched": false,
+      "vault_plaintext_read": false,
+      "vault_guard": true,
+      "reasons": [
+        "no_endpoint:deterministic_only"
+      ],
+      "allowlist": [
+        "127.0.0.1",
+        "::1",
+        "api.groq.com",
+        "generativelanguage.googleapis.com",
+        "localhost",
+        "pollinations.ai",
+        "text.pollinations.ai"
+      ]
+    },
+    "wb_credit_touched": false,
+    "paid_model_touched": false,
+    "local_free_gateway_8788": "unavailable",
+    "local_free_gateway_3001": "unavailable"
+  },
+  "goals": {
+    "OMNI-ITERATE": {
+      "round": 2,
+      "status": "iterating",
+      "last_run_at": "2026-12-27T16:19:52+00:00"
+    },
+    "MUSE-REVENUE": {
+      "round": 2,
+      "status": "mapping_and_verifying",
+      "last_run_at": "2026-12-27T16:19:52+00:00"
+    },
+    "WB-DEEP-DIAG": {
+      "round": 2,
+      "status": "diagnosing",
+      "last_run_at": "2026-12-27T16:19:52+00:00"
+    },
+    "RELAY-FREE-LLM": {
+      "round": 2,
+      "status": "optimizing",
+      "last_run_at": "2026-12-27T16:19:52+00:00"
+    },
+    "ARCH-EVOLVE": {
+      "round": 2,
+      "status": "evolving",
+      "last_run_at": "2026-12-27T16:19:52+00:00"
+    }
+  }
+}

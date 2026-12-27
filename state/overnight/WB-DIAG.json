@@ -1,6 +1,7 @@
 {
   "covered": [
-    "boot_and_startup"
+    "boot_and_startup",
+    "credential_and_credit_lock"
   ],
   "findings": [
     {
@@ -24,9 +25,18 @@
       "forbidden_wb_process_touched": false,
       "credit_or_auth_modified": false,
       "at": "2026-12-27T16:18:57+00:00"
+    },
+    {
+      "dim": "credential_and_credit_lock",
+      "wb_skill_count": 0,
+      "related_skills": [],
+      "readonly": true,
+      "forbidden_wb_process_touched": false,
+      "credit_or_auth_modified": false,
+      "at": "2026-12-27T16:19:52+00:00"
     }
   ],
   "exhausted": false,
   "status": "diagnosing",
-  "last_at": "2026-12-27T16:18:57+00:00"
+  "last_at": "2026-12-27T16:19:52+00:00"
 }
