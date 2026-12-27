@@ -1,0 +1,72 @@
+{
+  "status": "degraded",
+  "source": "local",
+  "at": "2026-12-27T16:25:01+00:00",
+  "elapsed_sec": 1.151,
+  "window": {
+    "start_utc": "2026-12-27T16:16:00+00:00",
+    "end_utc": "2026-12-27T23:30:00+00:00",
+    "now_utc": "2026-12-27T16:25:00.337614+00:00",
+    "active": true,
+    "remaining_sec": 25499,
+    "must_run_until_morning": true
+  },
+  "layers": {
+    "L5_immutable_cold_backup": {
+      "ok": true,
+      "critical_checked": 7,
+      "missing_before": [],
+      "restored_from_git_head": [],
+      "local_mirror_backup": true
+    },
+    "L3_cross_source_revive": {
+      "ok": true,
+      "peer": "cloud",
+      "peer_heartbeat_age_sec": null,
+      "stale": false,
+      "revived": null,
+      "window_active": true
+    },
+    "L4_win_schedules": {
+      "ok": true,
+      "existing": [
+        "Hub-EndlessPaintLoop",
+        "Hub-ImmortalLocalGuard",
+        "Hub-OvernightWatchdog",
+        "Hub-LocalToCloudSync",
+        "Hub-ImmortalityMetaWatchdog"
+      ],
+      "repaired": [],
+      "failed": [],
+      "forbidden_wb_process_touched": false
+    },
+    "L4_cloud_workflows": {
+      "ok": false,
+      "active": 6,
+      "missing_or_inactive": [
+        "immortality-umbrella.yml"
+      ]
+    },
+    "L1_L2_v4_activation": {
+      "interrupted_tasks": {},
+      "ok": true
+    },
+    "L1_self_heartbeat": {
+      "age_sec": 363,
+      "revived": false,
+      "window_active": true,
+      "ok": true
+    }
+  },
+  "no_death_guarantee": {
+    "redundancy_layers": 5,
+    "local_schedules": 5,
+    "cloud_workflows": 7,
+    "cross_source_watchdog": true,
+    "immutable_git_head_recovery": true,
+    "forbidden_wb_process_touched": false,
+    "cloud_result_auto_restored": false,
+    "wb_credit_touched": false,
+    "paid_model_touched": false
+  }
+}

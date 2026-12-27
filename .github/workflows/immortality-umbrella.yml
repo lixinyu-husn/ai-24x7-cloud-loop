@@ -1,0 +1,51 @@
+name: AI 24x7 Immortality Umbrella (5m)
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'immortality-dispatch'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ai-24x7-immortality
+  cancel-in-progress: false
+
+jobs:
+  umbrella:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run five-layer immortality guard (cloud)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AI_ENDPOINT: ''
+          AI_API_KEY: ''
+          FREE_AI_ENDPOINT: ''
+          FREE_AI_KEY: ''
+        run: python immortality_fabric.py --guard --source cloud
+      - name: Commit immortality audit
+        run: |
+          git config user.name "ai-24x7-immortality-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No new immortality audit"
+          else
+            git commit -m "24x7 immortality umbrella $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git -c rebase.autosquash=false pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+            git push
+          fi
