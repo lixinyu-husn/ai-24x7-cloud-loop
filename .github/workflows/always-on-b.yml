@@ -47,6 +47,6 @@ jobs:
             echo "No new results"
           else
             git commit -m "24x7 loop B $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git -c rebase.autosquash=false pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
             git push
           fi

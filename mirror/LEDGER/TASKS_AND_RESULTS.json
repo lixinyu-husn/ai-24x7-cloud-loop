@@ -1,0 +1,3977 @@
+{
+  "tasks": [
+    {
+      "id": "ACCOUNT-VAULT-QUANZHI-20261227",
+      "title": "全知系统搜索账号管家一切信息并优化升级",
+      "next": "日常只跑 wb_omniscient_health.py --quiet（期望22/22 PASS）；异常加 --rep",
+      "updated": "2026-12-27 15:02:01"
+    },
+    {
+      "id": "AGENT-COUNCIL-001",
+      "title": "Agent会议项目（每会话独立会议+主导裁决+督导执行臂）",
+      "next": "只攻openkodo.ai单旗舰站(55模型含Claude Opus5.6+GPT6.3 Astra, 注册端点存在无盾",
+      "updated": "2026-12-25 16:07:05"
+    },
+    {
+      "id": "AI-24X7-CLOUDLOOP-20261227",
+      "title": "全知找24小时AI运行与关机也能跑方案并落地云端闭环",
+      "next": "按需在Actions配AI_ENDPOINT/AI_API_KEY启用云端归纳;要准点可切外部调度调workflow_d",
+      "updated": "2026-12-27 15:57:46"
+    },
+    {
+      "id": "AI-EFFICIENCY-20261227",
+      "title": "全知找提升AI效率信息并改造运用",
+      "next": "按需跑efficiency_router.py --compare与verify_hook_size.py复测;rsi_",
+      "updated": "2026-12-27 13:29:16"
+    },
+    {
+      "id": "AI-OMNISCIENT-20261227",
+      "title": "全知系统获取所有有关AI的信息并学习",
+      "next": "按需增量刷新rsi_ai.py/collect_online_ai.py/enrich_qa_answers.py/bu",
+      "updated": "2026-12-27 13:18:58"
+    },
+    {
+      "id": "ASTRA-001",
+      "title": "用上GPT-6.3-Astra",
+      "next": "通道真身与扣费已证实无需重复;仅在老大需要网页端额度/专属倍率明细时于自动化浏览器登录apipaths与ai-pixel",
+      "updated": "2026-12-27 18:45:44"
+    },
+    {
+      "id": "BATCH-REG-ALL-001",
+      "title": "全量批量注册56个中转站获取大模型",
+      "next": "后续用734新候选与169活站政策库，优先攻Turnstile/滑块求解器与new-api明文key隐藏；Z盘入口Z:/",
+      "updated": "2026-12-27 12:53:58"
+    },
+    {
+      "id": "BILI-FREEZE-20261225",
+      "title": "B站卡死根治：弹窗守护误隐藏Electron消息窗+CPU争抢",
+      "next": "观察autoheal.log是否0次PRIORITY_RESTORE/0次ACTION;若仍卡安装Z:/Download",
+      "updated": "2026-12-27 18:40:11"
+    },
+    {
+      "id": "BRAIN-AUDIT-20261226",
+      "title": "大脑GPT-6.3-Astra真实连通与降智验真",
+      "next": "跨高低峰复跑Z:/Outputs/2026-12-26/brain-model-audit/audit_brain.py",
+      "updated": "2026-12-26 19:05:39"
+    },
+    {
+      "id": "BRAIN-LINK-STATUS-20261227",
+      "title": "大脑链接状态与金额未消耗诊断",
+      "next": "保持本地热路径v3与hook_fast.py不动，按需看 C:/Users/mzy/.workbuddy/zhudong",
+      "updated": "2026-12-27 19:57:45"
+    },
+    {
+      "id": "BRAIN-OWNER-ISOLATION-20261227",
+      "title": "大脑Pixel专供对话·自动化分流",
+      "next": "（待填：一句话下一步，可直接执行）",
+      "updated": "2026-12-27 12:08:23"
+    },
+    {
+      "id": "CLOUD-OFFLOAD-001",
+      "title": "本机卡顿减负：免费云端多路分流与成果自动回传本机",
+      "next": "代码层无未完成项；容量边界持续观察：D:92.6%本机存储、Actions免费额度与冷启动最慢139.9s逼近150s",
+      "updated": "2026-12-27 15:04:21"
+    },
+    {
+      "id": "CONTEXT-RELAY-001",
+      "title": "上下文133K压缩碎片根治(context-relay)",
+      "next": "下一轮真实hook触发后核对last_hook.json中的真实transcript_path与JSONL字段，精调_o",
+      "updated": "2026-12-23 18:59:56"
+    },
+    {
+      "id": "CREDIT-SPEED-20261224",
+      "title": "WorkBuddy积分消耗变快根因诊断与降本",
+      "next": "新会话resume：核验elevated_result.json并验收Defender排除；按永久模式盯Astra大脑思",
+      "updated": "2026-12-27 16:09:32"
+    },
+    {
+      "id": "DBA25685-BACKFLIP",
+      "title": "8秒灭霸三段后空翻复刻提示词",
+      "next": "交接包已生成,新会话由HANDOFF.md恢复;复刻以v3极简剧情版为准",
+      "updated": "2026-12-24 12:33:08"
+    },
+    {
+      "id": "DISK-EXPAND-20261223",
+      "title": "C/D盘无损扩容：迁移到D盘+目录联接+秒搜+云外置空间",
+      "next": "按需加挂第二云盘消除云盘单点；装大件前先清 Z: 旧归档或扩容",
+      "updated": "2026-12-24 17:07:08"
+    },
+    {
+      "id": "DY-EXAM-RACCOON-REPLICA",
+      "title": "8秒考试→爆炸→灭霸打碟→小浣熊跳舞复刻提示词",
+      "next": "全部提示词交付一律纯中文、零角色名、零英文段落、不附核对表",
+      "updated": "2026-12-24 23:37:46"
+    },
+    {
+      "id": "DY-HORROR-5000",
+      "title": "抖音灭霸猎奇恐怖5000条提示词库",
+      "next": "猎奇系列当前规格=直接元素开局+神圣×猎奇冲突+一镜到底+万物持续动态变化;继续按此模板约600字无台词",
+      "updated": "2026-12-22 22:16:48"
+    },
+    {
+      "id": "DY-LEARN-100K",
+      "title": "抖音视频制作教程后台深度学习10万条+10万分享",
+      "next": "后台引擎PID12164持续学习至10万教程+10万分享;DY-Learn-Keeper每15分钟自愈;status.p",
+      "updated": "2026-12-23 21:58:30"
+    },
+    {
+      "id": "F1038536-REPLICA",
+      "title": "17秒夜间舞蹈全动作面部复刻提示词",
+      "next": "复刻交付以全动作+全面部版为准;面部动作须按0.5s全脸特写逐节点核对",
+      "updated": "2026-12-23 14:17:17"
+    },
+    {
+      "id": "FUNNY-VIDEO",
+      "title": "搞笑剧情流二创视频提示词库",
+      "next": "复刻用逻辑修正版A/B整块提示词;如需换段按逐段溯源表替换ID1243/2451/6296命中单元",
+      "updated": "2026-12-22 23:33:02"
+    },
+    {
+      "id": "GMAIL-BATCH-001",
+      "title": "批量注册谷歌邮箱与别名池",
+      "next": "新会话核验gmail_phone_run.log的CREATED；若超时持续则用freephonenum.com/rec",
+      "updated": "2026-12-24 17:11:01"
+    },
+    {
+      "id": "HOOK-FAST-20261224",
+      "title": "新会话首条消息15秒延迟根治(hook_fast单进程)",
+      "next": "下轮真实新会话首条消息观察是否零卡顿;若仍慢再查10个MCP与1351技能冷启动(勿擅自禁能力)",
+      "updated": "2026-12-27 17:35:23"
+    },
+    {
+      "id": "HULK-APPEARANCE-DESC",
+      "title": "绿巨人外形一比一描述+去版权安全版(替换抖音复刻视频2.75-5.25s灭霸段)",
+      "next": "后续描述类回复一律几句话,不展开表格与核对表",
+      "updated": "2026-12-24 22:45:29"
+    },
+    {
+      "id": "ISOLATED-CHANNEL-001",
+      "title": "国外住宅IP隔离流量通道+下载ClaudeCode/Codex+注册反重力",
+      "next": "新会话先跑task_ledger.py resume；①核查python 20956/harvest.py是否存活，Z:",
+      "updated": "2026-12-25 14:10:31"
+    },
+    {
+      "id": "JOKER-VIDEO",
+      "title": "小丑天使视频复刻提示词",
+      "next": "复刻直接用v3精简版中文主提示词;字数上限约600字,特效词不可删",
+      "updated": "2026-12-22 20:33:40"
+    },
+    {
+      "id": "LAG-FIX-20261223",
+      "title": "电脑卡顿根治(CPU/磁盘IO/内存/看门狗重启风暴)",
+      "next": "新会话resume LAG-FIX-20261223：授权后清理24404下旧MCP实例并从配置侧止住product-c",
+      "updated": "2026-12-27 21:31:25"
+    },
+    {
+      "id": "LG5OPEN",
+      "title": "灵光APP五开：本体+系统分身+3个原生多用户分身，install-existing零覆盖落地",
+      "next": "老大确认后可在vivo隐私空间666手动装灵光或多用户11/12继续做账号隔离登录",
+      "updated": "2026-12-22 12:44:02"
+    },
+    {
+      "id": "LINUX-LEARN-001",
+      "title": "Linux-24计技群文件整合+U盘大模型防错学习",
+      "next": "现在可直接拔U盘;重插自动恢复盘符;如需设备管理器条目也消失则重启后自动清除",
+      "updated": "2026-12-26 00:09:42"
+    },
+    {
+      "id": "MEM-BRAIN-001",
+      "title": "全量记忆唤醒引擎(会话开局带全部记忆+联想)",
+      "next": "备选:拼音联想层/分片轮转注入全量原文(需老大明确要字面全量才做)",
+      "updated": "2026-12-21 13:15:23"
+    },
+    {
+      "id": "MOBILE-ARMOR-001",
+      "title": "手机WorkBuddy破甲工具箱(六类工具融合)",
+      "next": "固定AVD独立端口5557解决adb长稳或换MuMu免费版，完成零成本静默GUI端到端",
+      "updated": "2026-12-27 21:23:06"
+    },
+    {
+      "id": "MODEL-LOCK-20261224",
+      "title": "WorkBuddy单模型锁定仅留hy4.1-flash-paid x0.03",
+      "next": "观察后续WorkBuddy更新下发新快照后guard是否保持内置全禁+外部41个可用;老大新增外部程序模型时核对new_",
+      "updated": "2026-12-24 18:13:19"
+    },
+    {
+      "id": "MUSE-MASTERY-TRAINING-20261227",
+      "title": "全知系统学习Muse精通、能力边界与培训体系",
+      "next": "watch_invite_use.py --watch 60监测use_count;每24小时按不同出口重投全量19池+",
+      "updated": "2026-12-27 21:13:03"
+    },
+    {
+      "id": "MUSE-MONEY-QUANZHI-20261227",
+      "title": "全知系统搜索Muse赚钱一切信息",
+      "next": "按FIRST_CASH_PLAYBOOK第0步开钱包/收款码,用Muse60物料发3个低价样品接单拿第一笔真现金并cas",
+      "updated": "2026-12-27 19:57:36"
+    },
+    {
+      "id": "MUSE-REG-001",
+      "title": "Muse注册站封号机制与多号注册",
+      "next": "被动等免费池兑换；主动3/3需独享号或真人实名，Gmail OTP当日0封未投递",
+      "updated": "2026-12-27 18:07:17"
+    },
+    {
+      "id": "NOTEPAD-POPUP-20261226",
+      "title": "记事本每分钟弹出+选取应用弹窗根治",
+      "next": "完成200秒高频窗口验收确认零NEWWIN/零FG跳转；复发时一键跑Z:/Outputs/2026-12-26/note",
+      "updated": "2026-12-26 18:35:37"
+    },
+    {
+      "id": "OMNI-BLINDSPOT-20261226",
+      "title": "电子虚拟全渠道盲区宇宙穷举(559条/20大类+40线程探活+深网探针)",
+      "next": "271条本机不可达海外/需Key源批量派发云端出口；抖音刷新登录态补评论；QQ群公告字段级解码",
+      "updated": "2026-12-26 19:13:14"
+    },
+    {
+      "id": "OMNI-HARVEST-20261226",
+      "title": "全渠道信息获取作战体系(视频/评论/QQ消息公告文件/国内国外网站/叠层与外链)",
+      "next": "按Z:/Outputs/2026-12-26/电子虚拟全渠道盲区地图/穷举字典与blindspot_scan.py执行全",
+      "updated": "2026-12-26 19:13:14"
+    },
+    {
+      "id": "OMNI-INFINITE-20261226",
+      "title": "信息原点扩展无限四层自扩张RSI(衍生/系统自优化/途径自发现/方向分裂)",
+      "next": "启动每轮权重塌缩自动断言；换探针Successive Omniscience/信息第一性开分支；10条有效通道模板反哺c",
+      "updated": "2026-12-26 21:06:31"
+    },
+    {
+      "id": "OMNI-INTEL-001",
+      "title": "全虚拟世界信息穷举与云端压缩归档",
+      "next": "全渠道细粒度采集按Z:/Outputs/2026-12-26/全渠道信息获取体系/作战手册与intel_harvest.",
+      "updated": "2026-12-26 20:22:39"
+    },
+    {
+      "id": "OMNI-RSI-20261226",
+      "title": "信息RSI递归迭代引擎(全知探针/两重递归/19源/严格血缘)",
+      "next": "跨会话热加载frontier与权重继续迭代；换探针跑Successive Omniscience/Total Infor",
+      "updated": "2026-12-26 20:08:28"
+    },
+    {
+      "id": "OMNI-TRUTH-20261226",
+      "title": "假迭代/假成果独立审计与真迭代v7修复(五道闸门)",
+      "next": "把RULE-277五道闸门做成引擎内每轮硬断言；从108条探针相关条目抽DOI/引用/外链做叠层真扩展；v6脱钩噪声作回",
+      "updated": "2026-12-26 21:25:27"
+    },
+    {
+      "id": "OMNI-TRUTH-V10-20261226",
+      "title": "继续新一轮·v10独立审计F22~F27与严格真迭代",
+      "next": "用audit_v10.py审v10自身抓F28+,接入出口恢复后的Wikipedia/Wikidata/OpenAlex",
+      "updated": "2026-12-26 22:31:08"
+    },
+    {
+      "id": "OMNI-TRUTH-V8-20261226",
+      "title": "再迭代再找缺陷·v8独立审计F8~F14与L2叠层真扩展",
+      "next": "用audit_v8.py审v8自身；L2队列扩外链递归与Crossref引用链；出口恢复后补Semantic Schol",
+      "updated": "2026-12-26 21:25:26"
+    },
+    {
+      "id": "ONE-SECOND-SLA-CONTINUOUS",
+      "title": "一秒验收常驻1秒探测与即时自愈守护",
+      "next": "下轮核对连续 DEEP_PASS 与 tick_p95 走势；若 Z: 云盘再挂起，优先查本地心跳与三路队列积压",
+      "updated": "2026-12-26 13:46:41"
+    },
+    {
+      "id": "PDF-PRINT-SAVER-20261224",
+      "title": "软件工程复习题PDF省纸双面重排",
+      "next": "复印设置：A4双面长边翻转、100%实际大小、黑白；Z盘恢复后需同步一份到Z:/Outputs/2026-12-24/软",
+      "updated": "2026-12-24 21:27:19"
+    },
+    {
+      "id": "PIXEL-KEY-AUDIT-20261227",
+      "title": "Pixel API密钥泄露核查",
+      "next": "待老大确认是否暂停夜间自动化Hub任务或给大脑18900加夜间静默时段",
+      "updated": "2026-12-27 12:08:23"
+    },
+    {
+      "id": "PIXELCACHE-001",
+      "title": "Pixel API room-94 缓存命中率0%告警根治",
+      "next": "若哨兵ZDCacheSentinel-10min告警<80%，先看logs/cache_sentinel_alert.j",
+      "updated": "2026-12-26 13:39:32"
+    },
+    {
+      "id": "QQ-REPAIR-20261227",
+      "title": "QQ批量加群后遗症诊断与修复",
+      "next": "修复闭环完成；仅余Defender CFA加白与官方9.9.38覆盖安装两项需管理员权限，未擅自弹UAC",
+      "updated": "2026-12-27 14:59:02"
+    },
+    {
+      "id": "QQBATCH-20261226",
+      "title": "QQ批量加群任务找回与续做(指定搜索词/数量/答题/后台静默)",
+      "next": "新会话彻底清QQ残留进程/隔离缓存后单实例冷启动，探针collect_rows(muse)>0再跑 muse500_ru",
+      "updated": "2026-12-26 17:39:39"
+    },
+    {
+      "id": "QQGRP-LEARN-001",
+      "title": "28个现成加群项目思路蒸馏与学习资产",
+      "next": "若老大要真跑通加群，仅在隔离云端部署yunqiao-qq或web-qq并由本人专用小号扫码授权；本机保持零外挂、零可执行",
+      "updated": "2026-12-26 11:04:50"
+    },
+    {
+      "id": "QQPRICE-20261226",
+      "title": "QQ批量加群全网公开报价调研与最低价比对",
+      "next": "A路需老大提供QQ6.6-7.0离线包+专用测试小号才继续；B路老大给关键词+确认后直接用新版QQNT自写引擎qq_ba",
+      "updated": "2026-12-26 18:33:20"
+    },
+    {
+      "id": "QR-GROK-BOT-001",
+      "title": "识别Grok Bot活动现场二维码用途",
+      "next": "活动页已永久暂停除非站长恢复;大模型直接用 C:/Python315/python.exe C:/Users/mzy/A",
+      "updated": "2026-12-23 17:49:44"
+    },
+    {
+      "id": "QUANZHI-EVOLVE-20261226",
+      "title": "全知·信息系统正式命名与自指进化v11",
+      "next": "用audit_v11.py审v11自身抓F34+,让noise_terms与升级阈值真实触发,接入出口恢复后的Wikip",
+      "updated": "2026-12-26 22:31:08"
+    },
+    {
+      "id": "QUANZHI-V12-20261226",
+      "title": "全知·向真正的全知信息方向进化v12",
+      "next": "接入出口恢复后的Wikipedia/Wikidata/OpenAlex/SemanticScholar/CDX;把qa_",
+      "updated": "2026-12-26 22:51:11"
+    },
+    {
+      "id": "QUANZHI-V13-20261226",
+      "title": "全知·质变交付：可回源核验事实与答案图谱v13",
+      "next": "出口恢复后接入Wikipedia/Wikidata/OpenAlex/SemanticScholar结构化三元组与中文原",
+      "updated": "2026-12-26 23:06:44"
+    },
+    {
+      "id": "QUANZHI-V14-20261226",
+      "title": "全知·逼近全知：全领域结构化知识基线与覆盖距离",
+      "next": "P2按65026个QID与Wikipedia链接对齐离线dump补中文原生定义;P3 OA全文答案层;P4关系图与多跳推",
+      "updated": "2026-12-27 00:21:18"
+    },
+    {
+      "id": "QUANZHI-V15-20261226",
+      "title": "全知·v15概念与出版商层100%覆盖:官方S3快照+Range并行突破",
+      "next": "P6按权威分母分层拉OpenAlex works(464,765,468)与authors(101,066,310);收",
+      "updated": "2026-12-27 03:40:15"
+    },
+    {
+      "id": "QUANZHI-V16-20261226",
+      "title": "全知·v16中文原生层:官方QID映射+中文百科中英桥梁",
+      "next": "补简繁/重定向/消歧义以收敛21,660个中文名缺口与50,072个定义缺口",
+      "updated": "2026-12-27 03:10:55"
+    },
+    {
+      "id": "QUANZHI-V17-20261226",
+      "title": "全知·v17中文答案全文层:FTS5 trigram六分库",
+      "next": "接P4跨语言关系图并接入来源/机构层",
+      "updated": "2026-12-27 03:10:56"
+    },
+    {
+      "id": "QUANZHI-V18-20261226",
+      "title": "全知·v18关系图与多跳推理+来源机构100%覆盖",
+      "next": "P6 works/authors权威层与中文缺口收敛",
+      "updated": "2026-12-27 03:40:16"
+    },
+    {
+      "id": "QUANZHI-V19-20261227",
+      "title": "全知·v19官方API直采重建与中文原生层跃迁",
+      "next": "新会话开session自动恢复HANDOFF.md续跑:扩展OpenLibrary/Semantic Scholar/W",
+      "updated": "2026-12-27 21:12:20"
+    },
+    {
+      "id": "QWEN-USB-001",
+      "title": "U盘本地大模型换电脑打不开根治",
+      "next": "已全部完成并常驻；后续若守护更新覆盖白名单，核对realtime_resource_guard.py的HARD_BLOC",
+      "updated": "2026-12-25 00:03:03"
+    },
+    {
+      "id": "RACCOON-VIDEO",
+      "title": "浣熊侠客雪山视频复刻提示词",
+      "next": "复刻直接用图片驱动版;人物/首帧靠参考图不写文字;台词两句1秒间隔",
+      "updated": "2026-12-22 21:33:42"
+    },
+    {
+      "id": "SESSION-JANITOR-20261224",
+      "title": "每次会话自动清扫本次创建的垃圾进程",
+      "next": "下轮新会话核对janitor日志新增且killed合理;必要时加--strict-session与skipped_pro",
+      "updated": "2026-12-24 23:51:13"
+    },
+    {
+      "id": "SESSION-MONITOR-20261226",
+      "title": "持续监测在工作的会话并根治发现问题",
+      "next": "继续每3分钟零积分监测；大脑判据按RULE-269六层取证；check项修后验rc=0且耗时小于6s；残余dnscryp",
+      "updated": "2026-12-26 15:32:27"
+    },
+    {
+      "id": "SPIDER-CROWN-REPLICA",
+      "title": "绿焰王冠蜘蛛侠血海复刻提示词",
+      "next": "复刻交付以v3为准;身材体格+动态冲击+闪电列为必查主元素,全文短句词组化",
+      "updated": "2026-12-23 00:00:13"
+    },
+    {
+      "id": "STELLAISLE-ASTRA-004",
+      "title": "用5元赠金配置GPT6.3Astra与密钥管理",
+      "next": "老大用复制-Astra密钥.pyw取密钥接入客户端；赠金用完或想极限省钱可切cg_177 0.052x，或充值蹲001活",
+      "updated": "2026-12-24 13:34:48"
+    },
+    {
+      "id": "STELLAISLE-ASTRA-COOP-005",
+      "title": "与GPT-6.3-Astra互换大脑与全架构大整改",
+      "next": "待老大确认规则库51组冲突编号的唯一正式定义后再重编号；如需再操作飓星控制台需老大先自行登录(当前窗口已关闭)",
+      "updated": "2026-12-24 13:56:56"
+    },
+    {
+      "id": "STELLAISLE-GUIDE-001",
+      "title": "飓星API站点使用与倍率速查",
+      "next": "（待填：一句话下一步，可直接执行）",
+      "updated": "2026-12-24 12:07:25"
+    },
+    {
+      "id": "STELLAISLE-PLAN-002",
+      "title": "飓星API模型选用方案与QQ群",
+      "next": "待老大决定是否按钱包门槛充值领001活动券，或直接用常开0.052x~0.125x分组",
+      "updated": "2026-12-24 12:27:03"
+    },
+    {
+      "id": "TASK-003",
+      "title": "Muse风景视频生成",
+      "next": "查 run 50228966589 状态与产物（repo 里 3 段 mp4 或新 m2a_gen_fail.json）",
+      "updated": "2026-12-18 13:30:00"
+    },
+    {
+      "id": "TASK-017",
+      "title": "2048小游戏答辩速记手册",
+      "next": "精简答辩版已交付;若还要更薄可再删源码只留60条口径,或补第二部分同规格",
+      "updated": "2026-12-25 23:04:10"
+    },
+    {
+      "id": "TASK-018",
+      "title": "坚持仙蛊压缩成8秒提示词版(声音暗示漫威原声)",
+      "next": "已交付8秒提示词版;若老大要换片段组合或加/减台词,改提示词三镜头即可",
+      "updated": "2026-12-21 00:02:15"
+    },
+    {
+      "id": "TASK-020",
+      "title": "拼接三段视频并存桌面",
+      "next": "（待填：一句话下一步，可直接执行）",
+      "updated": "2026-12-21 00:04:57"
+    },
+    {
+      "id": "TASK-021",
+      "title": "抖音搜六七宇宙灭霸视频教程+采集提示词库",
+      "next": "抖音登录态通道已打通并记永久;若老大要更多提示词原文,视频画面里的提示词需OCR(本机无),可在Edge里搜更精准词或让",
+      "updated": "2026-12-21 12:52:34"
+    },
+    {
+      "id": "TASK-022",
+      "title": "归纳六七宇宙灭霸视频最爆款类型与剧情套路",
+      "next": "若老大要某类型深挖(如灭建国系列剧情全整理)或要每条视频画面字幕里的详细剧情,可点进视频逐条看;或用即梦/LibTV按这",
+      "updated": "2026-12-21 12:59:13"
+    },
+    {
+      "id": "TASK-023",
+      "title": "钢铁侠便装情感独白16秒两段8秒提示词(含踢飞小浣熊反转)",
+      "next": "（待填：一句话下一步，可直接执行）",
+      "updated": "2026-12-21 13:27:02"
+    },
+    {
+      "id": "THANOS-SELF-CARE",
+      "title": "灭霸起床小宝贝8秒治愈反差剧本提示词",
+      "next": "16秒成片已交付;如需放桌面或二次去水印按住号另办",
+      "updated": "2026-12-24 13:45:19"
+    },
+    {
+      "id": "TODAY-REPLAY-20261227",
+      "title": "Astra大脑全量重跑今日事项与记忆历史找回",
+      "next": "老大按第二遍报告第五节大脑标出的需补做/未闭环清单点选具体项，用Astra思考+WB做事逐项落地",
+      "updated": "2026-12-27 15:48:54"
+    },
+    {
+      "id": "TTCLOUD-LOGIN-001",
+      "title": "TTCLOUD登录超时后台根治",
+      "next": "老大本人点一次登录按钮即可(不代点以免抢鼠标);若仍超时说明客户端绕过内核直连,再查Dart层DNS",
+      "updated": "2026-12-23 18:34:29"
+    },
+    {
+      "id": "UNCENSOR-FREE-001",
+      "title": "免费无审查模型检索与直连",
+      "next": "待老大下令执行P0-P3:apply写入models.json两条+改wb_brain_lock判据为1大脑+N unc",
+      "updated": "2026-12-27 18:53:07"
+    },
+    {
+      "id": "VOICE-CLONE-001",
+      "title": "GitHub配音一键克隆项目下载部署并融合进SA",
+      "next": "配音已交付;如需调整台词/换声线重跑voice-clone脚本即可;可选:灭霸31s独白按句号切段适配短片",
+      "updated": "2026-12-20 12:55:03"
+    },
+    {
+      "id": "WATERMARK-REMOVE",
+      "title": "c9453ba4左下角水印去除",
+      "next": "复刻或换片去水印时复用video-watermark-remove技能;先抽9帧定位水印坐标再建掩膜",
+      "updated": "2026-12-23 14:02:47"
+    },
+    {
+      "id": "WB-ACCOUNT-SWITCH-READY",
+      "title": "WB账号管家切换前体检与双落点假成功根治",
+      "next": "下次换号后复核 guard-state/heartbeat.json 新鲜度与双目录 account.type，确保无S",
+      "updated": "2026-12-27 14:33:26"
+    },
+    {
+      "id": "WB-BRAIN-SPEED-10000X",
+      "title": "WB与大脑协同极速层v1：确定性路径破万倍",
+      "next": "新会话SessionStart自动恢复HANDOFF.md后续做；观察云盘配额507并待扩容后C4转绿",
+      "updated": "2026-12-27 12:56:52"
+    },
+    {
+      "id": "WBSEND-001",
+      "title": "WorkBuddy新开会话消息发不出去根治：DNS预热守护+hook内联预热",
+      "next": "管理员权限执行已修复的Z:/Outputs/2026-12-26/wb-send-fix/wb_send_fix_adm",
+      "updated": "2026-12-26 13:39:32"
+    },
+    {
+      "id": "Z-PROPFIND-ROOTFIX",
+      "title": "Z盘图片显示已删除移动损坏跨会话根治",
+      "next": "老大确认后清理Z盘/Offload可再生pip缓存或旧归档释放配额,或加挂第二云盘消除单点",
+      "updated": "2026-12-24 22:07:21"
+    },
+    {
+      "id": "ZERO-COST-GPT-CLAUDE-20261227",
+      "title": "全知系统找到白嫖GPT与Claude办法并实行",
+      "next": "新会话resume：真Claude200只差一次GitHub OAuth；老大打开 https://ps.air-out",
+      "updated": "2026-12-27 16:15:10"
+    },
+    {
+      "id": "ZGUARD-001",
+      "title": "又出现了：Z盘云挂载抖动致DNS守护/大脑18900/缓存日志断链根治",
+      "next": "观察Z:/Outputs/2026-12-26/core-guard/logs/core_guard_heartbeat",
+      "updated": "2026-12-26 13:39:31"
+    },
+    {
+      "id": "ZMOUNT-20261226",
+      "title": "Z盘挂载复发根治：webdav trust_env超时+watch多实例互杀+hook Z超时",
+      "next": "若再出现发不出消息：先看 Z:/ 是否可读、cloud_mount.log 尾行、watch 进程数是否=1；dnscr",
+      "updated": "2026-12-26 14:53:04"
+    },
+    {
+      "id": "CHECK-DOUNAI-4919",
+      "title": "completed",
+      "next": "4919尾号豆奶wb账号签到真身核查",
+      "updated": "2026-12-20 11:29:03"
+    },
+    {
+      "id": "DESKTOP-BLACKSCREEN-FIX",
+      "title": "completed",
+      "next": "桌面黑屏修复与Shell自愈守护",
+      "updated": "2026-12-23 18:09:55"
+    },
+    {
+      "id": "FREEFALL-DEPLOY-001",
+      "title": "completed",
+      "next": "部署freefall到本机并接免费网关",
+      "updated": "2026-12-23 22:01:35"
+    },
+    {
+      "id": "LOCAL-VIDEO-H3-001",
+      "title": "completed",
+      "next": "本地部署视频生成与MiniMax-H3可行性落地",
+      "updated": "2026-12-23 20:05:01"
+    },
+    {
+      "id": "POPUP-ROOT-20261223",
+      "title": "completed",
+      "next": "弹窗从底层代码根治：keeper v17.0 + sitecustomize v4 源头零弹窗",
+      "updated": "2026-12-23 22:39:25"
+    },
+    {
+      "id": "SKYDIVE-ALT-001",
+      "title": "completed",
+      "next": "语音实时虚拟鼠标操作电脑/手机开源项目检索",
+      "updated": "2026-12-21 22:06:29"
+    },
+    {
+      "id": "TASK-001",
+      "title": "done",
+      "next": "校园网portal全自动认证",
+      "updated": "2026-12-18 13:57:14"
+    },
+    {
+      "id": "TASK-002",
+      "title": "completed",
+      "next": "wk账号云端永登保活",
+      "updated": "2026-12-26 13:46:40"
+    },
+    {
+      "id": "TASK-004",
+      "title": "completed",
+      "next": "诊断并修复WorkBuddy对话400中断",
+      "updated": "2026-12-19 21:22:28"
+    },
+    {
+      "id": "TASK-005",
+      "title": "completed",
+      "next": "AI绘画效率猎手循环并发任务",
+      "updated": "2026-12-18 22:37:12"
+    },
+    {
+      "id": "TASK-006",
+      "title": "completed",
+      "next": "沉睡项目复活(skydive会话21:55诉求)",
+      "updated": "2026-12-18 22:34:00"
+    },
+    {
+      "id": "TASK-007",
+      "title": "completed",
+      "next": "新号79673627云端永登与额度池三源对齐",
+      "updated": "2026-12-26 20:10:31"
+    },
+    {
+      "id": "TASK-008",
+      "title": "completed",
+      "next": "弹窗抢焦点根治v15.4+循环并发修复蜂",
+      "updated": "2026-12-19 10:54:19"
+    },
+    {
+      "id": "TASK-009",
+      "title": "completed",
+      "next": "循环并发64项实际产出核验",
+      "updated": "2026-12-19 11:04:16"
+    },
+    {
+      "id": "TASK-010",
+      "title": "completed",
+      "next": "QQ自启+推荐加群零焦点+任务产出核验",
+      "updated": "2026-12-26 14:57:32"
+    },
+    {
+      "id": "TASK-011",
+      "title": "done",
+      "next": "开源大模型全家族备份到阿里云盘",
+      "updated": "2026-12-20 16:57:49"
+    },
+    {
+      "id": "TASK-012",
+      "title": "completed",
+      "next": "零积分写实AI视频出片(火箭浣熊草原告白)",
+      "updated": "2026-12-19 21:02:37"
+    },
+    {
+      "id": "TASK-013",
+      "title": "completed",
+      "next": "浣熊提示词改竖屏爆款版",
+      "updated": "2026-12-19 22:31:10"
+    },
+    {
+      "id": "TASK-014",
+      "title": "completed",
+      "next": "基于万条视频学习记录写火箭浣熊提示词",
+      "updated": "2026-12-20 14:59:05"
+    },
+    {
+      "id": "TASK-015",
+      "title": "completed",
+      "next": "生成浣熊竖屏首尾帧图(零积分)",
+      "updated": "2026-12-19 22:54:02"
+    },
+    {
+      "id": "TASK-016",
+      "title": "completed",
+      "next": "去全家福帧+换小浣熊音频",
+      "updated": "2026-12-20 22:57:01"
+    },
+    {
+      "id": "THANOS-NEWYEAR-LOCAL-001",
+      "title": "completed",
+      "next": "本地零积分Vulkan生成15秒灭霸拜年视频",
+      "updated": "2026-12-24 21:54:54"
+    },
+    {
+      "id": "VIDEO-SWAP-001",
+      "title": "completed",
+      "next": "一比一复刻视频换人物(鸡→小丑)",
+      "updated": "2026-12-21 23:51:59"
+    },
+    {
+      "id": "WBINTL-001",
+      "title": "completed",
+      "next": "WorkBuddy国际版独立双开",
+      "updated": "2026-12-19 10:46:35"
+    }
+  ],
+  "cloud_receipts": [
+    {
+      "path": "20261223T123416Z-python/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "20261223T125246Z-fetch/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "20261223T142826Z-fetch/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "auto-trending-20261223/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "auto-trending-20261223T133208Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "auto-trending-20261223T185348Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "auto-trending-20261224T022923Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "auto-trending-20261225T133457Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "auto-trending-20261227T012622Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "auto-trending-20261227T084239Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "cloud-brain/snap-20261223T133926Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-brain/snap-20261223T135329Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-brain/snap-20261223T143759Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-brain/snap-20261223T154250Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-brain/snap-20261224T031314Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-brain/snap-20261225T042543Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-brain/snap-20261225T130813Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-brain/snap-20261225T162813Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-brain/snap-20261226T044813Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-brain/snap-20261226T103847Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-brain/snap-20261226T160814Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-brain/snap-20261227T043813Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "cloud-brain"
+    },
+    {
+      "path": "cloud-intel/20261223T125246Z-fetch/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-intel/fleet-parallel-1/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-intel/fleet-parallel-2/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-intel/guard-upgrade_verify-20261227T145228-257a65/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-intel/v28-pm-avatar-10-194038/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-intel/v29-leap-avatar-36-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-intel/v29-leap-avatar-39-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-intel/v30-flood-038-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-media/fleet-parallel-1/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-media/guard-upgrade_verify-20261227T145027-28da91/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-media/v28-pm-avatar-15-194038/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-media/v29-leap-avatar-37-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-media/v29-leap-avatar-40-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-media/v30-flood-039-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/20261223T123416Z-python/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/20261223T142826Z-fetch/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/auto-trending-20261223/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "cloud-offload/auto-trending-20261223T133208Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "cloud-offload/auto-trending-20261223T185348Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "cloud-offload/auto-trending-20261224T022923Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "cloud-offload/auto-trending-20261225T133457Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "cloud-offload/auto-trending-20261227T012622Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "cloud-offload/auto-trending-20261227T084239Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions-schedule"
+    },
+    {
+      "path": "cloud-offload/e2e-cloud-offload/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/fleet-parallel-1/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/fleet-parallel-2/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/fleet-parallel-3/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/gh-trending-20261223T125106Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/gh-trending-20261223T125539Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/gh-trending-20261223T125741Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/guard-realtime-20261227T145257-14f310/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/tts-2048-part23/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-offload/v28-pm-avatar-09-194529/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-ops/mig-hub-intel-feeds-20261224T170146/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-ops/ops-heal-171522/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-ops/v2-heal-173412/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-ops/v29-leap-avatar-48-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-ops/v29-leap-avatar-48-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-ops/v30-flood-045-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-render-e2e-222917/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "cloud-render-e2e-223729/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "e2e-cloud-offload/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "eff-20261224T164101-2/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "eff-20261224T164317-3/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "eff-20261224T164653-1/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "eff-20261224T164653-2/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "eff-20261224T164653-3/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "eff-20261224T165455-1/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "eff-20261224T165455-2/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "eff-20261224T165455-3/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "eff-20261224T170854-1/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "eff-20261224T170854-2/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "eff-20261224T170854-3/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "fleet-node01-e2e/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "fleet-parallel-1/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "fleet-parallel-2/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "fleet-parallel-3/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "gh-trending-20261223T125106Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "gh-trending-20261223T125539Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "gh-trending-20261223T125741Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "guard-realtime-20261227T145257-14f310/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "guard-upgrade_verify-20261227T145027-28da91/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "guard-upgrade_verify-20261227T145228-257a65/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "guard-upgrade_verify-20261227T145559-7b0a1f/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "mig-hub-intel-feeds-20261224T170146/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "mig-hub-intel-feeds-20261224T171042/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "mig-hub-intel-feeds-20261224T171241/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-archive_books_cloud-20261224/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-osm_cloud-20261224/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-public_apis_cloud-20261224/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-reddit_cloud-20261224/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-tranco_1m_cloud-20261223T163738Z/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-tranco_1m_cloud-20261224/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-tranco_1m_cloud-20261224T005134Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-wikidata_cloud-20261224/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-wiki_cloud-20261224/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-wiki_titles_cloud-20261223T163752Z/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-wiki_titles_cloud-20261224/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-wiki_titles_en_cloud-20261224T005219Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-wiki_titles_en_cloud-20261224T005601Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-wiki_titles_zh_cloud-20261224T005200Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-wiki_titles_zh_cloud-20261224T005531Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "omni-world_open_data_cloud-20261224/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "ops-heal-171522/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "perf-e2e-20261225-1/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "perf-e2e-20261225-2/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "perf-e2e-20261225-3/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "probe-170505/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "probe-170753/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "public-node-10-proof-20261223T1535Z/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "public-node-10-proof-20261223T1543Z/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqgrp-api-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqgrp-closed-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqgrp-closed2-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqgrp-closed3-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqgrp-closed4-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqgrp-oss-A-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqgrp-oss-B-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqgrp-oss-C-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqlearn-deep-closed-docs-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqlearn-deep-oss-core-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqlearn-deep-oss-rest-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "qqlearn-deep-protocol-20261226/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "quanzhi-relay-discover-20261227/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "rg-disk-scan/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "rg-strategy/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "rt-guard-29968581/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "rt-guard-29968582/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "rt-guard-29968583/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "rt-guard-29968584/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "rt-guard-29968753/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "rt-guard-29968755/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "rt-guard-29968757/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "selftest-live-173218-7bcc/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "selftest-live-173523-a7cc/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "selftest-live-173638-ae62/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "selftest-live-174126-9e4c/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "selftest-live-174247-06e1/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "selftest-live-174516-b61a/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "tts-2048-part23/_receipt.json",
+      "job_id": null,
+      "status": "failed",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v2-heal-173412/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v27-avatar-01-192522/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v27-avatar-02-192522/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v27-avatar-03-192522/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v27-avatar-05-192522/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-01-194038/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-02-194038/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-03-194038/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-05-194038/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-08-194529/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-09-194529/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-10-194038/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-10-194529/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-11-194529/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-12-194529/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-13-194038/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-13-194529/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-14-194038/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v28-pm-avatar-15-194038/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-01-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-01-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-01-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-02-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-02-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-02-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-03-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-03-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-03-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-04-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-04-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-04-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-26-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-28-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-36-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-37-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-37-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-38-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-38-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-39-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-39-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-40-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-41-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-41-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-41-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-42-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-42-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-42-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-43-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-43-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-43-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-44-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-44-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-44-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-45-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-45-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-45-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-46-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-46-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-46-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-47-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-47-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-47-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-48-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-48-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-49-200628/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-49-200836/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v29-leap-avatar-49-201300/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-002-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-004-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-006-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-038-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-039-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-040-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-041-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-042-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-043-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-044-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-045-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-047-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-048-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    },
+    {
+      "path": "v30-flood-049-202243/_receipt.json",
+      "job_id": null,
+      "status": "ok",
+      "created_at": null,
+      "runner": "github-actions"
+    }
+  ],
+  "loop_runs": [],
+  "z_outputs": [
+    {
+      "rel": "Outputs/2026-12-27/elevate_defender.ps1",
+      "size": 911,
+      "mtime": 1798354491
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/collect_local_ai.py",
+      "size": 4695,
+      "mtime": 1798348473
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/knowledge-ai/AI全知信息学习报告.md",
+      "size": 4473,
+      "mtime": 1798350126
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/knowledge-ai/coverage.json",
+      "size": 2107,
+      "mtime": 1798350121
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/knowledge-ai/entities.json",
+      "size": 2174167,
+      "mtime": 1798350119
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/knowledge-ai/facts.jsonl",
+      "size": 1274878,
+      "mtime": 1798350106
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/knowledge-ai/qa.jsonl",
+      "size": 758779,
+      "mtime": 1798350115
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/knowledge-ai/unknown_frontier.jsonl",
+      "size": 25565,
+      "mtime": 1798350118
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/local/panel_ai_items.jsonl",
+      "size": 150653,
+      "mtime": 1798348761
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/local/qq_ai_all.jsonl",
+      "size": 763847,
+      "mtime": 1798348479
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/local/qq_ai_recent4000.jsonl",
+      "size": 763847,
+      "mtime": 1798348481
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/local/qq_keywords.json",
+      "size": 836,
+      "mtime": 1798348481
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/local/summary.json",
+      "size": 90,
+      "mtime": 1798348482
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/runtime-rsi/runtime/rounds/round_01.jsonl",
+      "size": 42337,
+      "mtime": 1798348472
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/runtime-rsi/runtime/rounds/round_02.jsonl",
+      "size": 50083,
+      "mtime": 1798348477
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/runtime-rsi/runtime/rounds/round_05.jsonl",
+      "size": 31204,
+      "mtime": 1798348545
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/runtime-rsi/runtime/rounds/round_06.jsonl",
+      "size": 38991,
+      "mtime": 1798348545
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/runtime-rsi/runtime/rounds/round_07.jsonl",
+      "size": 31482,
+      "mtime": 1798348549
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/runtime-rsi/runtime/rounds/round_08.jsonl",
+      "size": 45519,
+      "mtime": 1798348556
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/runtime-rsi/runtime/rounds/round_10.jsonl",
+      "size": 38764,
+      "mtime": 1798348594
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI全知信息学习/runtime-rsi/runtime/rounds/round_11.jsonl",
+      "size": 34898,
+      "mtime": 1798348600
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI效率改造/build_efficiency_report.py",
+      "size": 8663,
+      "mtime": 1798350116
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI效率改造/efficiency_knowledge/coverage.json",
+      "size": 783,
+      "mtime": 1798350125
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI效率改造/efficiency_knowledge/facts.jsonl",
+      "size": 77501,
+      "mtime": 1798350124
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI效率改造/efficiency_knowledge/frontier.json",
+      "size": 24081,
+      "mtime": 1798350122
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI效率改造/efficiency_knowledge/方案矩阵.json",
+      "size": 3452,
+      "mtime": 1798350123
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI效率改造/runtime-rsi/runtime/rounds/round_09.jsonl",
+      "size": 33528,
+      "mtime": 1798349455
+    },
+    {
+      "rel": "Outputs/2026-12-27/AI赚钱与AI薅羊毛全知检索/local_wool_panel_272.jsonl",
+      "size": 61397,
+      "mtime": 1798350120
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse10-AI赚钱军团/Muse10-AI赚钱军团指挥报告.md",
+      "size": 10445,
+      "mtime": 1798349455
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse10-AI赚钱军团/fleet_registry.json",
+      "size": 20402,
+      "mtime": 1798348728
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse10-AI赚钱军团/landing/code/8A3EMC.html",
+      "size": 1670,
+      "mtime": 1798348877
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse10-AI赚钱军团/landing/code/FVLNC7.html",
+      "size": 1722,
+      "mtime": 1798348437
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse10-AI赚钱军团/landing/code/QBNAG9.html",
+      "size": 1678,
+      "mtime": 1798348887
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse10-AI赚钱军团/materials/07_推特_X_海外 referral.md",
+      "size": 664,
+      "mtime": 1798349297
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse10-AI赚钱军团/materials/11_CPS分销_阿里云万小智.md",
+      "size": 755,
+      "mtime": 1798349329
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse10-AI赚钱军团/playbooks/Muse01_团长.md",
+      "size": 1569,
+      "mtime": 1798348729
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse10-AI赚钱军团/playbooks/Muse02_闲鱼_二手挂单员.md",
+      "size": 1556,
+      "mtime": 1798348730
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse10-AI赚钱军团/snapshots/dispatch_stdout.json",
+      "size": 3347,
+      "mtime": 1798348435
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse10-AI赚钱军团/snapshots/materials_index.json",
+      "size": 3019,
+      "mtime": 1798348864
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse50-AI赚钱军团/build_report.py",
+      "size": 7443,
+      "mtime": 1798350114
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse50-AI赚钱军团/mask_logs.py",
+      "size": 1570,
+      "mtime": 1798350162
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse50-AI赚钱军团/credentials/raw_muse50_invite_codes.json",
+      "size": 194375,
+      "mtime": 1798350167
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse50-AI赚钱军团/credentials/raw_muse50_login_results.json",
+      "size": 105173,
+      "mtime": 1798350166
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse50-AI赚钱军团/data/muse50_login_results.json",
+      "size": 94815,
+      "mtime": 1798350166
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse50-AI赚钱军团/data/muse_state_16.json",
+      "size": 5655,
+      "mtime": 1798349298
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse50-AI赚钱军团/data/muse_state_20.json",
+      "size": 4588,
+      "mtime": 1798349331
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse50-AI赚钱军团/data/muse_state_45.json",
+      "size": 4576,
+      "mtime": 1798349456
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse50-AI赚钱军团/data/muse_state_47.json",
+      "size": 4358,
+      "mtime": 1798350108
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/FIRST_CASH_PLAYBOOK.md",
+      "size": 4135,
+      "mtime": 1798354591
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/Muse60-现金闭环-20261227.zip",
+      "size": 88300,
+      "mtime": 1798354607
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/Muse60-现金闭环交付报告.md",
+      "size": 7278,
+      "mtime": 1798354617
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/build_muse60.py",
+      "size": 20144,
+      "mtime": 1798355069
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/cash_ledger.py",
+      "size": 1981,
+      "mtime": 1798355187
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/cash_received.json",
+      "size": 245,
+      "mtime": 1798355301
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/pool_submit.py",
+      "size": 3485,
+      "mtime": 1798354622
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/data/fleet60_registry.json",
+      "size": 21405,
+      "mtime": 1798355303
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/data/pool_status.json",
+      "size": 27207,
+      "mtime": 1798354598
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/data/pool_submit_last.json",
+      "size": 206,
+      "mtime": 1798354704
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/data/revenue_ledger.jsonl",
+      "size": 1438,
+      "mtime": 1798355309
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/index.md",
+      "size": 3572,
+      "mtime": 1798353650
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/0F1Z5Z.html",
+      "size": 1290,
+      "mtime": 1798355864
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/3HCFR3.html",
+      "size": 1285,
+      "mtime": 1798353647
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/3O22FC.html",
+      "size": 1293,
+      "mtime": 1798356475
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/47MJDT.html",
+      "size": 1294,
+      "mtime": 1798356465
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/6NKMPY.html",
+      "size": 1286,
+      "mtime": 1798354493
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/8ICAP1.html",
+      "size": 1285,
+      "mtime": 1798354495
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/9G7AYD.html",
+      "size": 1296,
+      "mtime": 1798356007
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/CAJ8BK.html",
+      "size": 1297,
+      "mtime": 1798355967
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/DAIARR.html",
+      "size": 1296,
+      "mtime": 1798353650
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/DQEQ4S.html",
+      "size": 1304,
+      "mtime": 1798358418
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/F9HXAJ.html",
+      "size": 1295,
+      "mtime": 1798354496
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/FVLNC7.html",
+      "size": 1300,
+      "mtime": 1798355552
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/FZFR1L.html",
+      "size": 1294,
+      "mtime": 1798356012
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/GBCYQ7.html",
+      "size": 1293,
+      "mtime": 1798356074
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/HV2ITG.html",
+      "size": 1304,
+      "mtime": 1798353298
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/JVT5XQ.html",
+      "size": 1304,
+      "mtime": 1798356467
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/LU6I98.html",
+      "size": 1293,
+      "mtime": 1798356511
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/MF52SU.html",
+      "size": 1296,
+      "mtime": 1798354497
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/OVOKSK.html",
+      "size": 1290,
+      "mtime": 1798356281
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/QBNAG9.html",
+      "size": 1289,
+      "mtime": 1798355559
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/QMV1S2.html",
+      "size": 1285,
+      "mtime": 1798356004
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/RIBL30.html",
+      "size": 1295,
+      "mtime": 1798353648
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/RNJ2QV.html",
+      "size": 1286,
+      "mtime": 1798355599
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/SBUPOP.html",
+      "size": 1286,
+      "mtime": 1798356479
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/SBYNOL.html",
+      "size": 1296,
+      "mtime": 1798356457
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/TC0VLM.html",
+      "size": 1294,
+      "mtime": 1798356277
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/U0YUGI.html",
+      "size": 1290,
+      "mtime": 1798358450
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/V2WDSX.html",
+      "size": 1293,
+      "mtime": 1798355935
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/V7Q60H.html",
+      "size": 1297,
+      "mtime": 1798354494
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/V8SWFO.html",
+      "size": 1290,
+      "mtime": 1798353366
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/VLACSE.html",
+      "size": 1294,
+      "mtime": 1798356484
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/WAMYEV.html",
+      "size": 1297,
+      "mtime": 1798353645
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/WE2PBC.html",
+      "size": 1290,
+      "mtime": 1798353645
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/XFBHTT.html",
+      "size": 1290,
+      "mtime": 1798353646
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/XFW7DO.html",
+      "size": 1295,
+      "mtime": 1798354529
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/Y6XTR6.html",
+      "size": 1296,
+      "mtime": 1798356013
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/landing/code/YSYR73.html",
+      "size": 1290,
+      "mtime": 1798354492
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/materials/01_闲鱼_10亿成品号50个批量.md",
+      "size": 953,
+      "mtime": 1798355324
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/materials/02_闲鱼_Muse助力30次整包.md",
+      "size": 904,
+      "mtime": 1798355344
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/materials/03_QQ群_三次助力包.md",
+      "size": 786,
+      "mtime": 1798355373
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/materials/04_QQ群_招代理分销.md",
+      "size": 848,
+      "mtime": 1798355391
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/materials/05_小红书_AI 免费额度教程.md",
+      "size": 892,
+      "mtime": 1798355417
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/materials/07_推特_X_海外 referral.md",
+      "size": 820,
+      "mtime": 1798353333
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/materials/08_推特_X_Muse 码池扩散.md",
+      "size": 810,
+      "mtime": 1798353333
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/materials/09_知乎_B站_AI 自动化代理.md",
+      "size": 889,
+      "mtime": 1798353334
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/materials/11_CPS分销_阿里云万小智.md",
+      "size": 941,
+      "mtime": 1798355531
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse60-现金闭环/materials/12_CPS分销_任推邦千问办公.md",
+      "size": 914,
+      "mtime": 1798355538
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/DEMAND-LOCK自检清单.md",
+      "size": 3489,
+      "mtime": 1798357010
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/Muse全知精通学习报告.md",
+      "size": 15199,
+      "mtime": 1798356514
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/facts_mastery.jsonl",
+      "size": 105800,
+      "mtime": 1798356405
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/kb_stats.json",
+      "size": 514,
+      "mtime": 1798356407
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/muse_mastery_query.py",
+      "size": 7199,
+      "mtime": 1798357088
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/qa_mastery.jsonl",
+      "size": 9384,
+      "mtime": 1798356406
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi_muse_mastery.py",
+      "size": 3810,
+      "mtime": 1798354566
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/all_items.jsonl",
+      "size": 341845,
+      "mtime": 1798354618
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/frontier.json",
+      "size": 24673,
+      "mtime": 1798354615
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/graph.json",
+      "size": 661787,
+      "mtime": 1798354623
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/metrics.json",
+      "size": 25869,
+      "mtime": 1798354614
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/probe_hits.jsonl",
+      "size": 23237,
+      "mtime": 1798354613
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/rounds/round_01.jsonl",
+      "size": 31626,
+      "mtime": 1798354587
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/rounds/round_02.jsonl",
+      "size": 26579,
+      "mtime": 1798354487
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/rounds/round_03.jsonl",
+      "size": 24585,
+      "mtime": 1798354492
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/rounds/round_04.jsonl",
+      "size": 29622,
+      "mtime": 1798354618
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/rounds/round_05.jsonl",
+      "size": 32416,
+      "mtime": 1798354632
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/rounds/round_06.jsonl",
+      "size": 33094,
+      "mtime": 1798356497
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/rounds/round_07.jsonl",
+      "size": 43404,
+      "mtime": 1798354569
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/rounds/round_08.jsonl",
+      "size": 43716,
+      "mtime": 1798354489
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/rounds/round_09.jsonl",
+      "size": 36149,
+      "mtime": 1798354596
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse全知精通与培训/rsi/runtime/rounds/round_10.jsonl",
+      "size": 40654,
+      "mtime": 1798354611
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse现成注册站多号政策全知核查/Muse现成注册站-多号可行性与风控封号全量核查.md",
+      "size": 11414,
+      "mtime": 1798357248
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse现成注册站多号政策全知核查/live_probe.json",
+      "size": 17435,
+      "mtime": 1798357207
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse现成注册站多号政策全知核查/live_probe.py",
+      "size": 1901,
+      "mtime": 1798357185
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse现成注册站多号政策全知核查/多路并发注册决策书.md",
+      "size": 4264,
+      "mtime": 1798357425
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse现成注册站多号政策全知核查/最终决策与合规最大产出清单.md",
+      "size": 1892,
+      "mtime": 1798357565
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse真用上手/muse_chat_live.py",
+      "size": 5938,
+      "mtime": 1798357405
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse真用上手/培训体系实跑_stats.txt",
+      "size": 963,
+      "mtime": 1798357414
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse真用上手/培训体系实跑_试卷L2.txt",
+      "size": 931,
+      "mtime": 1798357415
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse真用上手/培训体系实跑_路由.txt",
+      "size": 1281,
+      "mtime": 1798357415
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/Muse交接与邀请拉满-续做交付.md",
+      "size": 4207,
+      "mtime": 1798362103
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/_probe.json",
+      "size": 21742,
+      "mtime": 1798359023
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/_probe.txt",
+      "size": 5,
+      "mtime": 1798359050
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/muse_handoff_bus.py",
+      "size": 14456,
+      "mtime": 1798360217
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/HANDOFF_FIRST_READ.md",
+      "size": 1645,
+      "mtime": 1798363217
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/MUSE-HANDOFF-20261227.zip",
+      "size": 500229,
+      "mtime": 1798360747
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/manifest.json",
+      "size": 19806,
+      "mtime": 1798360747
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/AI赚钱与AI薅羊毛全知检索/local_wool_panel_272.jsonl",
+      "size": 61397,
+      "mtime": 1798359354
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse10-AI赚钱军团/Muse10-AI赚钱军团指挥报告.md",
+      "size": 10445,
+      "mtime": 1798359266
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse10-AI赚钱军团/fleet_registry.json",
+      "size": 20402,
+      "mtime": 1798359268
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse10-AI赚钱军团/landing/code/8A3EMC.html",
+      "size": 1670,
+      "mtime": 1798359272
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse10-AI赚钱军团/landing/code/FVLNC7.html",
+      "size": 1722,
+      "mtime": 1798359274
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse10-AI赚钱军团/landing/code/QBNAG9.html",
+      "size": 1678,
+      "mtime": 1798359395
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse10-AI赚钱军团/materials/07_推特_X_海外 referral.md",
+      "size": 664,
+      "mtime": 1798359279
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse10-AI赚钱军团/materials/11_CPS分销_阿里云万小智.md",
+      "size": 755,
+      "mtime": 1798359282
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse10-AI赚钱军团/playbooks/Muse01_团长.md",
+      "size": 1569,
+      "mtime": 1798359442
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse10-AI赚钱军团/playbooks/Muse02_闲鱼_二手挂单员.md",
+      "size": 1556,
+      "mtime": 1798360156
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse10-AI赚钱军团/snapshots/dispatch_stdout.json",
+      "size": 3347,
+      "mtime": 1798359289
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse10-AI赚钱军团/snapshots/materials_index.json",
+      "size": 3019,
+      "mtime": 1798359291
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse50-AI赚钱军团/build_report.py",
+      "size": 7443,
+      "mtime": 1798359248
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse50-AI赚钱军团/mask_logs.py",
+      "size": 1570,
+      "mtime": 1798359251
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse50-AI赚钱军团/credentials/raw_muse50_invite_codes.json",
+      "size": 194375,
+      "mtime": 1798359258
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse50-AI赚钱军团/credentials/raw_muse50_login_results.json",
+      "size": 105173,
+      "mtime": 1798359264
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse50-AI赚钱军团/data/muse50_login_results.json",
+      "size": 94815,
+      "mtime": 1798359269
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse50-AI赚钱军团/data/muse_state_16.json",
+      "size": 5655,
+      "mtime": 1798359441
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse50-AI赚钱军团/data/muse_state_20.json",
+      "size": 4588,
+      "mtime": 1798359446
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse50-AI赚钱军团/data/muse_state_45.json",
+      "size": 4576,
+      "mtime": 1798359258
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse50-AI赚钱军团/data/muse_state_47.json",
+      "size": 4358,
+      "mtime": 1798359260
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/FIRST_CASH_PLAYBOOK.md",
+      "size": 4135,
+      "mtime": 1798359108
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/Muse60-现金闭环-20261227.zip",
+      "size": 88300,
+      "mtime": 1798359107
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/Muse60-现金闭环交付报告.md",
+      "size": 7278,
+      "mtime": 1798359108
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/build_muse60.py",
+      "size": 20144,
+      "mtime": 1798359110
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/cash_ledger.py",
+      "size": 1981,
+      "mtime": 1798359111
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/cash_received.json",
+      "size": 245,
+      "mtime": 1798359113
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/pool_submit.py",
+      "size": 3485,
+      "mtime": 1798359114
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/data/fleet60_registry.json",
+      "size": 21405,
+      "mtime": 1798359116
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/data/pool_status.json",
+      "size": 27207,
+      "mtime": 1798359140
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/data/pool_submit_last.json",
+      "size": 206,
+      "mtime": 1798359120
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/data/revenue_ledger.jsonl",
+      "size": 1438,
+      "mtime": 1798359144
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/index.md",
+      "size": 3572,
+      "mtime": 1798359127
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/0F1Z5Z.html",
+      "size": 1290,
+      "mtime": 1798359139
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/3HCFR3.html",
+      "size": 1285,
+      "mtime": 1798359140
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/3O22FC.html",
+      "size": 1293,
+      "mtime": 1798359141
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/47MJDT.html",
+      "size": 1294,
+      "mtime": 1798359142
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/6NKMPY.html",
+      "size": 1286,
+      "mtime": 1798359143
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/8ICAP1.html",
+      "size": 1285,
+      "mtime": 1798359181
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/9G7AYD.html",
+      "size": 1296,
+      "mtime": 1798359182
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/CAJ8BK.html",
+      "size": 1297,
+      "mtime": 1798359184
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/DAIARR.html",
+      "size": 1296,
+      "mtime": 1798359229
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/DQEQ4S.html",
+      "size": 1304,
+      "mtime": 1798359230
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/F9HXAJ.html",
+      "size": 1295,
+      "mtime": 1798359233
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/FVLNC7.html",
+      "size": 1300,
+      "mtime": 1798359235
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/FZFR1L.html",
+      "size": 1294,
+      "mtime": 1798359175
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/GBCYQ7.html",
+      "size": 1293,
+      "mtime": 1798359176
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/HV2ITG.html",
+      "size": 1304,
+      "mtime": 1798359179
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/JVT5XQ.html",
+      "size": 1304,
+      "mtime": 1798359180
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/LU6I98.html",
+      "size": 1293,
+      "mtime": 1798359183
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/MF52SU.html",
+      "size": 1296,
+      "mtime": 1798359185
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/OVOKSK.html",
+      "size": 1290,
+      "mtime": 1798359175
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/QBNAG9.html",
+      "size": 1289,
+      "mtime": 1798359178
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/QMV1S2.html",
+      "size": 1285,
+      "mtime": 1798359180
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/RIBL30.html",
+      "size": 1295,
+      "mtime": 1798359183
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/RNJ2QV.html",
+      "size": 1286,
+      "mtime": 1798359186
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/SBUPOP.html",
+      "size": 1286,
+      "mtime": 1798359224
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/SBYNOL.html",
+      "size": 1296,
+      "mtime": 1798359225
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/TC0VLM.html",
+      "size": 1294,
+      "mtime": 1798359227
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/U0YUGI.html",
+      "size": 1290,
+      "mtime": 1798359230
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/V2WDSX.html",
+      "size": 1293,
+      "mtime": 1798359232
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/V7Q60H.html",
+      "size": 1297,
+      "mtime": 1798359240
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/V8SWFO.html",
+      "size": 1290,
+      "mtime": 1798359218
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/VLACSE.html",
+      "size": 1294,
+      "mtime": 1798359221
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/WAMYEV.html",
+      "size": 1297,
+      "mtime": 1798359223
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/WE2PBC.html",
+      "size": 1290,
+      "mtime": 1798359226
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/XFBHTT.html",
+      "size": 1290,
+      "mtime": 1798359217
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/XFW7DO.html",
+      "size": 1295,
+      "mtime": 1798359219
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/Y6XTR6.html",
+      "size": 1296,
+      "mtime": 1798359220
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/landing/code/YSYR73.html",
+      "size": 1290,
+      "mtime": 1798359223
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/materials/01_闲鱼_10亿成品号50个批量.md",
+      "size": 953,
+      "mtime": 1798359222
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/materials/02_闲鱼_Muse助力30次整包.md",
+      "size": 904,
+      "mtime": 1798359223
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/materials/03_QQ群_三次助力包.md",
+      "size": 786,
+      "mtime": 1798359225
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/materials/04_QQ群_招代理分销.md",
+      "size": 848,
+      "mtime": 1798359227
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/materials/05_小红书_AI 免费额度教程.md",
+      "size": 892,
+      "mtime": 1798359229
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/materials/07_推特_X_海外 referral.md",
+      "size": 820,
+      "mtime": 1798359230
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/materials/08_推特_X_Muse 码池扩散.md",
+      "size": 810,
+      "mtime": 1798359232
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/materials/09_知乎_B站_AI 自动化代理.md",
+      "size": 889,
+      "mtime": 1798359234
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/materials/11_CPS分销_阿里云万小智.md",
+      "size": 941,
+      "mtime": 1798359236
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse60-现金闭环/materials/12_CPS分销_任推邦千问办公.md",
+      "size": 914,
+      "mtime": 1798359237
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/DEMAND-LOCK自检清单.md",
+      "size": 3489,
+      "mtime": 1798359293
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/Muse全知精通学习报告.md",
+      "size": 15199,
+      "mtime": 1798359295
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/facts_mastery.jsonl",
+      "size": 105800,
+      "mtime": 1798359297
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/kb_stats.json",
+      "size": 514,
+      "mtime": 1798359299
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/muse_mastery_query.py",
+      "size": 7199,
+      "mtime": 1798359301
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/qa_mastery.jsonl",
+      "size": 9384,
+      "mtime": 1798359302
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi_muse_mastery.py",
+      "size": 3810,
+      "mtime": 1798359304
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/all_items.jsonl",
+      "size": 341845,
+      "mtime": 1798359311
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/frontier.json",
+      "size": 24673,
+      "mtime": 1798359313
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/graph.json",
+      "size": 661787,
+      "mtime": 1798359322
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/metrics.json",
+      "size": 25869,
+      "mtime": 1798359324
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/probe_hits.jsonl",
+      "size": 23237,
+      "mtime": 1798359326
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/rounds/round_01.jsonl",
+      "size": 31626,
+      "mtime": 1798359329
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/rounds/round_02.jsonl",
+      "size": 26579,
+      "mtime": 1798359331
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/rounds/round_03.jsonl",
+      "size": 24585,
+      "mtime": 1798359333
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/rounds/round_04.jsonl",
+      "size": 29622,
+      "mtime": 1798359335
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/rounds/round_05.jsonl",
+      "size": 32416,
+      "mtime": 1798359436
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/rounds/round_06.jsonl",
+      "size": 33094,
+      "mtime": 1798359439
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/rounds/round_07.jsonl",
+      "size": 43404,
+      "mtime": 1798359444
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/rounds/round_08.jsonl",
+      "size": 43716,
+      "mtime": 1798359344
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/rounds/round_09.jsonl",
+      "size": 36149,
+      "mtime": 1798359347
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/Muse全知精通与培训/rsi/runtime/rounds/round_10.jsonl",
+      "size": 40654,
+      "mtime": 1798359349
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/batch_takeover_results.json",
+      "size": 21742,
+      "mtime": 1798359364
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/fetch_ssh_client.py",
+      "size": 3519,
+      "mtime": 1798359366
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/QQ/after.png",
+      "size": 949125,
+      "mtime": 1798359390
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/QQ/ui.json",
+      "size": 1548,
+      "mtime": 1798359393
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/云闪付TSM/after.png",
+      "size": 981267,
+      "mtime": 1798359409
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/云闪付TSM/ui.json",
+      "size": 11858,
+      "mtime": 1798359410
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/京东/ui.json",
+      "size": 19775,
+      "mtime": 1798359412
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/哔哩哔哩/after.png",
+      "size": 1255929,
+      "mtime": 1798359426
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/哔哩哔哩/ui.json",
+      "size": 12502,
+      "mtime": 1798359428
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/小红书/after.png",
+      "size": 2362181,
+      "mtime": 1798359454
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/小红书/ui.json",
+      "size": 1436,
+      "mtime": 1798375829
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/工商银行/after.png",
+      "size": 984006,
+      "mtime": 1798359468
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/工商银行/ui.json",
+      "size": 11846,
+      "mtime": 1798359470
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/平安银行/after.png",
+      "size": 614440,
+      "mtime": 1798359488
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/平安银行/ui.json",
+      "size": 1545,
+      "mtime": 1798359491
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/建设银行/after.png",
+      "size": 496679,
+      "mtime": 1798359507
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/建设银行/ui.json",
+      "size": 1524,
+      "mtime": 1798359510
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/微信/after.png",
+      "size": 625775,
+      "mtime": 1798359528
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/微信/ui.json",
+      "size": 258,
+      "mtime": 1798359529
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/快手/after.png",
+      "size": 73828,
+      "mtime": 1798359532
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机全软件接管/evidence/快手/ui.json",
+      "size": 5730,
+      "mtime": 1798359534
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机号全渠道钱包核实/手机号专属钱包开户与Muse首单收款执行包.md",
+      "size": 10306,
+      "mtime": 1798359358
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bundles/MUSE-HANDOFF-20261227/payload/手机号全渠道钱包核实/手机号全渠道钱包-权威核实与落地方案.md",
+      "size": 11294,
+      "mtime": 1798359360
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bus/messages.jsonl",
+      "size": 212,
+      "mtime": 1798360787
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bus/nodes.json",
+      "size": 220,
+      "mtime": 1798360798
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/bus/state.json",
+      "size": 239,
+      "mtime": 1798360797
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/imported/Muse-next/MUSE-HANDOFF-20261227.zip",
+      "size": 500229,
+      "mtime": 1798360793
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/imported/Muse-next/TAKEOVER_RECEIPT.json",
+      "size": 189,
+      "mtime": 1798360798
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/imported/Muse-next/Muse60-现金闭环/FIRST_CASH_PLAYBOOK.md",
+      "size": 4135,
+      "mtime": 1798360796
+    },
+    {
+      "rel": "Outputs/2026-12-27/Muse账号交接与互通/imported/Muse-next/Muse60-现金闭环/cash_received.json",
+      "size": 245,
+      "mtime": 1798360795
+    }
+  ],
+  "generated_at": "2026-12-27T13:41:50.990481+00:00",
+  "checkpoints": [
+    "ACCOUNT-VAULT-QUANZHI-20261227.md",
+    "AGENT-COUNCIL-001.md",
+    "AI-24X7-CLOUDLOOP-20261227.md",
+    "AI-EFFICIENCY-20261227.md",
+    "AI-OMNISCIENT-20261227.md",
+    "ASTRA-001.md",
+    "BATCH-REG-ALL-001.md",
+    "BILI-FREEZE-20261225.md",
+    "BRAIN-AUDIT-20261226.md",
+    "BRAIN-LINK-STATUS-20261227.md",
+    "BRAIN-OWNER-ISOLATION-20261227.md",
+    "CHECK-DOUNAI-4919.md",
+    "CLOUD-OFFLOAD-001.md",
+    "CONTEXT-RELAY-001.md",
+    "CREDIT-SPEED-20261224.md",
+    "DBA25685-BACKFLIP.md",
+    "DESKTOP-BLACKSCREEN-FIX.md",
+    "DISK-EXPAND-20261223.md",
+    "DY-EXAM-RACCOON-REPLICA.md",
+    "DY-HORROR-5000.md",
+    "DY-LEARN-100K.md",
+    "F1038536-REPLICA.md",
+    "FREEFALL-DEPLOY-001.md",
+    "FUNNY-VIDEO.md",
+    "GMAIL-BATCH-001.md",
+    "HOOK-FAST-20261224.md",
+    "HULK-APPEARANCE-DESC.md",
+    "ISOLATED-CHANNEL-001.md",
+    "JOKER-VIDEO.md",
+    "LAG-FIX-20261223.md",
+    "LG5OPEN.md",
+    "LINUX-LEARN-001.md",
+    "LOCAL-VIDEO-H3-001.md",
+    "MEM-BRAIN-001.md",
+    "MOBILE-ARMOR-001.md",
+    "MODEL-LOCK-20261224.md",
+    "MUSE-MASTERY-TRAINING-20261227.md",
+    "MUSE-MONEY-QUANZHI-20261227.md",
+    "MUSE-REG-001.md",
+    "NOTEPAD-POPUP-20261226.md",
+    "OMNI-BLINDSPOT-20261226.md",
+    "OMNI-HARVEST-20261226.md",
+    "OMNI-INFINITE-20261226.md",
+    "OMNI-INTEL-001.md",
+    "OMNI-RSI-20261226.md",
+    "OMNI-TRUTH-20261226.md",
+    "OMNI-TRUTH-V10-20261226.md",
+    "OMNI-TRUTH-V8-20261226.md",
+    "ONE-SECOND-SLA-CONTINUOUS.md",
+    "PDF-PRINT-SAVER-20261224.md",
+    "PIXEL-KEY-AUDIT-20261227.md",
+    "PIXELCACHE-001.md",
+    "POPUP-ROOT-20261223.md",
+    "QQ-REPAIR-20261227.md",
+    "QQBATCH-20261226.md",
+    "QQGRP-LEARN-001.md",
+    "QQPRICE-20261226.md",
+    "QR-GROK-BOT-001.md",
+    "QUANZHI-EVOLVE-20261226.md",
+    "QUANZHI-V12-20261226.md",
+    "QUANZHI-V13-20261226.md",
+    "QUANZHI-V14-20261226.md",
+    "QUANZHI-V15-20261226.md",
+    "QUANZHI-V16-20261226.md",
+    "QUANZHI-V17-20261226.md",
+    "QUANZHI-V18-20261226.md",
+    "QUANZHI-V19-20261227.md",
+    "QWEN-USB-001.md",
+    "RACCOON-VIDEO.md",
+    "SESSION-JANITOR-20261224.md",
+    "SESSION-MONITOR-20261226.md",
+    "SKYDIVE-ALT-001.md",
+    "SPIDER-CROWN-REPLICA.md",
+    "STELLAISLE-ASTRA-004.md",
+    "STELLAISLE-ASTRA-COOP-005.md",
+    "STELLAISLE-GUIDE-001.md",
+    "STELLAISLE-PLAN-002.md",
+    "TASK-001.md",
+    "TASK-002.md",
+    "TASK-003.md",
+    "TASK-004.md",
+    "TASK-005.md",
+    "TASK-006.md",
+    "TASK-007.md",
+    "TASK-008.md",
+    "TASK-009.md",
+    "TASK-010.md",
+    "TASK-011.md",
+    "TASK-012.md",
+    "TASK-013.md",
+    "TASK-014.md",
+    "TASK-015.md",
+    "TASK-016.md",
+    "TASK-017.md",
+    "TASK-018.md",
+    "TASK-020.md",
+    "TASK-021.md",
+    "TASK-022.md",
+    "TASK-023.md",
+    "THANOS-NEWYEAR-LOCAL-001.md",
+    "THANOS-SELF-CARE.md",
+    "TODAY-REPLAY-20261227.md",
+    "TTCLOUD-LOGIN-001.md",
+    "UNCENSOR-FREE-001.md",
+    "VIDEO-SWAP-001.md",
+    "VOICE-CLONE-001.md",
+    "WATERMARK-REMOVE.md",
+    "WB-ACCOUNT-SWITCH-READY.md",
+    "WB-BRAIN-SPEED-10000X.md",
+    "WBINTL-001.md",
+    "WBSEND-001.md",
+    "Z-PROPFIND-ROOTFIX.md",
+    "ZERO-COST-GPT-CLAUDE-20261227.md",
+    "ZGUARD-001.md",
+    "ZMOUNT-20261226.md",
+    "弹窗守护双实例根治.md",
+    "弹窗源头根治+守护复活.md",
+    "弹窗闪现到最上层根治.md"
+  ],
+  "changelogs": [
+    "2026-12-18.md",
+    "2026-12-19.md",
+    "2026-12-20.md",
+    "2026-12-21.md",
+    "2026-12-22.md",
+    "2026-12-23.md",
+    "2026-12-24.md",
+    "2026-12-25.md",
+    "2026-12-26.md",
+    "2026-12-27.md"
+  ],
+  "result_docs": [
+    "20261223T123416Z-python/RESULT.md",
+    "20261223T125246Z-fetch/RESULT.md",
+    "20261223T142826Z-fetch/RESULT.md",
+    "cloud-intel/20261223T125246Z-fetch/RESULT.md",
+    "cloud-intel/fleet-parallel-1/RESULT.md",
+    "cloud-intel/fleet-parallel-2/RESULT.md",
+    "cloud-intel/guard-upgrade_verify-20261227T145228-257a65/RESULT.md",
+    "cloud-intel/v28-pm-avatar-10-194038/RESULT.md",
+    "cloud-intel/v29-leap-avatar-36-200628/RESULT.md",
+    "cloud-intel/v29-leap-avatar-39-201300/RESULT.md",
+    "cloud-intel/v30-flood-038-202243/RESULT.md",
+    "cloud-media/fleet-parallel-1/RESULT.md",
+    "cloud-media/guard-upgrade_verify-20261227T145027-28da91/RESULT.md",
+    "cloud-media/v28-pm-avatar-15-194038/RESULT.md",
+    "cloud-media/v29-leap-avatar-37-200628/RESULT.md",
+    "cloud-media/v29-leap-avatar-40-201300/RESULT.md",
+    "cloud-media/v30-flood-039-202243/RESULT.md",
+    "cloud-offload/20261223T123416Z-python/RESULT.md",
+    "cloud-offload/20261223T142826Z-fetch/RESULT.md",
+    "cloud-offload/e2e-cloud-offload/RESULT.md",
+    "cloud-offload/fleet-parallel-1/RESULT.md",
+    "cloud-offload/fleet-parallel-2/RESULT.md",
+    "cloud-offload/fleet-parallel-3/RESULT.md",
+    "cloud-offload/gh-trending-20261223T125106Z/RESULT.md",
+    "cloud-offload/gh-trending-20261223T125539Z/RESULT.md",
+    "cloud-offload/gh-trending-20261223T125741Z/RESULT.md",
+    "cloud-offload/guard-realtime-20261227T145257-14f310/RESULT.md",
+    "cloud-offload/tts-2048-part23/RESULT.md",
+    "cloud-offload/v28-pm-avatar-09-194529/RESULT.md",
+    "cloud-ops/mig-hub-intel-feeds-20261224T170146/RESULT.md",
+    "cloud-ops/ops-heal-171522/RESULT.md",
+    "cloud-ops/v2-heal-173412/RESULT.md",
+    "cloud-ops/v29-leap-avatar-48-200628/RESULT.md",
+    "cloud-ops/v29-leap-avatar-48-201300/RESULT.md",
+    "cloud-ops/v30-flood-045-202243/RESULT.md",
+    "cloud-render-e2e-222917/RESULT.md",
+    "cloud-render-e2e-223729/RESULT.md",
+    "e2e-cloud-offload/RESULT.md",
+    "eff-20261224T164101-2/RESULT.md",
+    "eff-20261224T164317-3/RESULT.md",
+    "eff-20261224T164653-1/RESULT.md",
+    "eff-20261224T164653-2/RESULT.md",
+    "eff-20261224T164653-3/RESULT.md",
+    "eff-20261224T165455-1/RESULT.md",
+    "eff-20261224T165455-2/RESULT.md",
+    "eff-20261224T165455-3/RESULT.md",
+    "eff-20261224T170854-1/RESULT.md",
+    "eff-20261224T170854-2/RESULT.md",
+    "eff-20261224T170854-3/RESULT.md",
+    "fleet-node01-e2e/RESULT.md",
+    "fleet-parallel-1/RESULT.md",
+    "fleet-parallel-2/RESULT.md",
+    "fleet-parallel-3/RESULT.md",
+    "gh-trending-20261223T125106Z/RESULT.md",
+    "gh-trending-20261223T125539Z/RESULT.md",
+    "gh-trending-20261223T125741Z/RESULT.md",
+    "guard-realtime-20261227T145257-14f310/RESULT.md",
+    "guard-upgrade_verify-20261227T145027-28da91/RESULT.md",
+    "guard-upgrade_verify-20261227T145228-257a65/RESULT.md",
+    "guard-upgrade_verify-20261227T145559-7b0a1f/RESULT.md",
+    "mig-hub-intel-feeds-20261224T170146/RESULT.md",
+    "mig-hub-intel-feeds-20261224T171042/RESULT.md",
+    "mig-hub-intel-feeds-20261224T171241/RESULT.md",
+    "omni-archive_books_cloud-20261224/RESULT.md",
+    "omni-osm_cloud-20261224/RESULT.md",
+    "omni-public_apis_cloud-20261224/RESULT.md",
+    "omni-reddit_cloud-20261224/RESULT.md",
+    "omni-tranco_1m_cloud-20261223T163738Z/RESULT.md",
+    "omni-tranco_1m_cloud-20261224/RESULT.md",
+    "omni-tranco_1m_cloud-20261224T005134Z/RESULT.md",
+    "omni-wikidata_cloud-20261224/RESULT.md",
+    "omni-wiki_cloud-20261224/RESULT.md",
+    "omni-wiki_titles_cloud-20261223T163752Z/RESULT.md",
+    "omni-wiki_titles_cloud-20261224/RESULT.md",
+    "omni-wiki_titles_en_cloud-20261224T005219Z/RESULT.md",
+    "omni-wiki_titles_en_cloud-20261224T005601Z/RESULT.md",
+    "omni-wiki_titles_zh_cloud-20261224T005200Z/RESULT.md",
+    "omni-wiki_titles_zh_cloud-20261224T005531Z/RESULT.md",
+    "omni-world_open_data_cloud-20261224/RESULT.md",
+    "ops-heal-171522/RESULT.md",
+    "perf-e2e-20261225-1/RESULT.md",
+    "perf-e2e-20261225-2/RESULT.md",
+    "perf-e2e-20261225-3/RESULT.md",
+    "probe-170505/RESULT.md",
+    "probe-170753/RESULT.md",
+    "public-node-10-proof-20261223T1535Z/RESULT.md",
+    "public-node-10-proof-20261223T1543Z/RESULT.md",
+    "qqgrp-api-20261226/RESULT.md",
+    "qqgrp-closed-20261226/RESULT.md",
+    "qqgrp-closed2-20261226/RESULT.md",
+    "qqgrp-closed3-20261226/RESULT.md",
+    "qqgrp-closed4-20261226/RESULT.md",
+    "qqgrp-oss-A-20261226/RESULT.md",
+    "qqgrp-oss-B-20261226/RESULT.md",
+    "qqgrp-oss-C-20261226/RESULT.md",
+    "qqlearn-deep-closed-docs-20261226/RESULT.md",
+    "qqlearn-deep-oss-core-20261226/RESULT.md",
+    "qqlearn-deep-oss-rest-20261226/RESULT.md",
+    "qqlearn-deep-protocol-20261226/RESULT.md",
+    "quanzhi-relay-discover-20261227/RESULT.md",
+    "rg-disk-scan/RESULT.md",
+    "rg-strategy/RESULT.md",
+    "rt-guard-29968581/RESULT.md",
+    "rt-guard-29968582/RESULT.md",
+    "rt-guard-29968583/RESULT.md",
+    "rt-guard-29968584/RESULT.md",
+    "rt-guard-29968753/RESULT.md",
+    "rt-guard-29968755/RESULT.md",
+    "rt-guard-29968757/RESULT.md",
+    "selftest-live-173218-7bcc/RESULT.md",
+    "selftest-live-173523-a7cc/RESULT.md",
+    "selftest-live-173638-ae62/RESULT.md",
+    "selftest-live-174126-9e4c/RESULT.md",
+    "selftest-live-174247-06e1/RESULT.md",
+    "selftest-live-174516-b61a/RESULT.md",
+    "tts-2048-part23/RESULT.md",
+    "v2-heal-173412/RESULT.md",
+    "v27-avatar-01-192522/RESULT.md",
+    "v27-avatar-02-192522/RESULT.md",
+    "v27-avatar-03-192522/RESULT.md",
+    "v27-avatar-05-192522/RESULT.md",
+    "v28-pm-avatar-01-194038/RESULT.md",
+    "v28-pm-avatar-02-194038/RESULT.md",
+    "v28-pm-avatar-03-194038/RESULT.md",
+    "v28-pm-avatar-05-194038/RESULT.md",
+    "v28-pm-avatar-08-194529/RESULT.md",
+    "v28-pm-avatar-09-194529/RESULT.md",
+    "v28-pm-avatar-10-194038/RESULT.md",
+    "v28-pm-avatar-10-194529/RESULT.md",
+    "v28-pm-avatar-11-194529/RESULT.md",
+    "v28-pm-avatar-12-194529/RESULT.md",
+    "v28-pm-avatar-13-194038/RESULT.md",
+    "v28-pm-avatar-13-194529/RESULT.md",
+    "v28-pm-avatar-14-194038/RESULT.md",
+    "v28-pm-avatar-15-194038/RESULT.md",
+    "v29-leap-avatar-01-200628/RESULT.md",
+    "v29-leap-avatar-01-200836/RESULT.md",
+    "v29-leap-avatar-01-201300/RESULT.md",
+    "v29-leap-avatar-02-200628/RESULT.md",
+    "v29-leap-avatar-02-200836/RESULT.md",
+    "v29-leap-avatar-02-201300/RESULT.md",
+    "v29-leap-avatar-03-200628/RESULT.md",
+    "v29-leap-avatar-03-200836/RESULT.md",
+    "v29-leap-avatar-03-201300/RESULT.md",
+    "v29-leap-avatar-04-200628/RESULT.md",
+    "v29-leap-avatar-04-200836/RESULT.md",
+    "v29-leap-avatar-04-201300/RESULT.md",
+    "v29-leap-avatar-26-201300/RESULT.md",
+    "v29-leap-avatar-28-200836/RESULT.md",
+    "v29-leap-avatar-36-200628/RESULT.md",
+    "v29-leap-avatar-37-200628/RESULT.md",
+    "v29-leap-avatar-37-200836/RESULT.md",
+    "v29-leap-avatar-38-200628/RESULT.md",
+    "v29-leap-avatar-38-201300/RESULT.md",
+    "v29-leap-avatar-39-200628/RESULT.md",
+    "v29-leap-avatar-39-201300/RESULT.md",
+    "v29-leap-avatar-40-201300/RESULT.md",
+    "v29-leap-avatar-41-200628/RESULT.md",
+    "v29-leap-avatar-41-200836/RESULT.md",
+    "v29-leap-avatar-41-201300/RESULT.md",
+    "v29-leap-avatar-42-200628/RESULT.md",
+    "v29-leap-avatar-42-200836/RESULT.md",
+    "v29-leap-avatar-42-201300/RESULT.md",
+    "v29-leap-avatar-43-200628/RESULT.md",
+    "v29-leap-avatar-43-200836/RESULT.md",
+    "v29-leap-avatar-43-201300/RESULT.md",
+    "v29-leap-avatar-44-200628/RESULT.md",
+    "v29-leap-avatar-44-200836/RESULT.md",
+    "v29-leap-avatar-44-201300/RESULT.md",
+    "v29-leap-avatar-45-200628/RESULT.md",
+    "v29-leap-avatar-45-200836/RESULT.md",
+    "v29-leap-avatar-45-201300/RESULT.md",
+    "v29-leap-avatar-46-200628/RESULT.md",
+    "v29-leap-avatar-46-200836/RESULT.md",
+    "v29-leap-avatar-46-201300/RESULT.md",
+    "v29-leap-avatar-47-200628/RESULT.md",
+    "v29-leap-avatar-47-200836/RESULT.md",
+    "v29-leap-avatar-47-201300/RESULT.md",
+    "v29-leap-avatar-48-200628/RESULT.md",
+    "v29-leap-avatar-48-201300/RESULT.md",
+    "v29-leap-avatar-49-200628/RESULT.md",
+    "v29-leap-avatar-49-200836/RESULT.md",
+    "v29-leap-avatar-49-201300/RESULT.md",
+    "v30-flood-002-202243/RESULT.md",
+    "v30-flood-004-202243/RESULT.md",
+    "v30-flood-006-202243/RESULT.md",
+    "v30-flood-038-202243/RESULT.md",
+    "v30-flood-039-202243/RESULT.md",
+    "v30-flood-040-202243/RESULT.md",
+    "v30-flood-041-202243/RESULT.md",
+    "v30-flood-042-202243/RESULT.md",
+    "v30-flood-043-202243/RESULT.md",
+    "v30-flood-044-202243/RESULT.md",
+    "v30-flood-045-202243/RESULT.md",
+    "v30-flood-047-202243/RESULT.md",
+    "v30-flood-048-202243/RESULT.md",
+    "v30-flood-049-202243/RESULT.md"
+  ]
+}

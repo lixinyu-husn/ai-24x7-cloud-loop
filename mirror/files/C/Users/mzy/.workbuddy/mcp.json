@@ -1,0 +1,103 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\mzy\\.workbuddy\\binaries\\node\\versions\\22.23.4-6\\node_modules\\@playwright\\mcp\\cli.js",
+        "--browser",
+        "msedge"
+      ],
+      "disabled": true
+    },
+    "windows-mcp": {
+      "command": "C:\\Users\\mzy\\.workbuddy\\binaries\\python\\envs\\default\\Scripts\\windows-mcp.exe",
+      "args": [
+        "serve"
+      ],
+      "disabled": true
+    },
+    "agent-desktop": {
+      "command": "C:/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/node_modules/agent-desktop/bin/agent-desktop-win32-x64.exe",
+      "args": [
+        "mcp"
+      ],
+      "disabled": true
+    },
+    "cua-driver": {
+      "type": "stdio",
+      "command": "C:/Users/mzy/AppData/Local/Programs/Cua/cua-driver/bin/cua-driver.exe",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "CUA_DRIVER_PERMISSION_MODE": "standard"
+      },
+      "disabled": true
+    },
+    "ecc-memory": {
+      "command": "node",
+      "args": [
+        "C:/Users/mzy/ECC/scripts/memory-mcp.mjs"
+      ],
+      "env": {
+        "ECC_MEMORY_HARNESS": "workbuddy",
+        "ECC_MEMORY_ALLOW_USER_SCOPE": "1"
+      },
+      "disabled": true
+    },
+    "ai-memory": {
+      "command": "C:\\Users\\mzy\\Apps\\node-v24.22.1\\node-v24.22.1-win-x64\\node.exe",
+      "args": [
+        "C:\\Users\\mzy\\Apps\\ai-memory-hub\\node_modules\\ai-memory-hub\\dist\\cli.js",
+        "serve"
+      ],
+      "env": {
+        "AIMH_BRIEF": "1"
+      }
+    },
+    "dsh-baton": {
+      "type": "stdio",
+      "command": "D:\\deepseek\\DeepSeek Harness.exe",
+      "args": [
+        "C:\\Users\\mzy\\.dsh-baton\\app\\src\\server.mjs"
+      ],
+      "env": {
+        "ELECTRON_RUN_AS_NODE": "1"
+      },
+      "disabled": true
+    },
+    "open-computer-use": {
+      "command": "C:\\Users\\mzy\\.workbuddy\\binaries\\node\\versions\\22.23.4-6\\node.exe",
+      "args": [
+        "C:\\Users\\mzy\\.workbuddy\\binaries\\node\\versions\\22.23.4-6\\node_modules\\@opensymph\\open-computer-use\\bin\\open-computer-use",
+        "mcp"
+      ],
+      "disabled": true
+    },
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ],
+      "disabled": true
+    },
+    "memory-graph": {
+      "type": "stdio",
+      "command": "C:/Users/mzy/Apps/node-v24.22.1/node-v24.22.1-win-x64/node.exe",
+      "args": [
+        "C:/Users/mzy/.workbuddy/node_modules/memory-lean/server/memory-lean.mjs"
+      ],
+      "env": {
+        "MEMORY_FILE_PATH": "C:/Users/mzy/.workbuddy/brain/knowledge.json"
+      }
+    },
+    "zd-zero-image": {
+      "command": "C:/Python315/python.exe",
+      "args": [
+        "Z:/Apps/zero-image-gateway/mcp_server.py"
+      ]
+    }
+  }
+}

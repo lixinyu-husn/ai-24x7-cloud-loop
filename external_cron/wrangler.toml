@@ -1,0 +1,12 @@
+name = "ai-24x7-external-cron"
+main = "worker.js"
+compatibility_date = "2026-12-27"
+
+# Cloudflare Workers Free：10万请求/天，5 个 Cron/账号，中位准点 ~0.5s
+[triggers]
+crons = ["7 * * * *", "27 * * * *", "47 * * * *"]
+
+# 部署：
+#   npx wrangler login
+#   npx wrangler secret put GH_PAT   # 仅存 Cloudflare Secret，绝不入仓库
+#   npx wrangler deploy
