@@ -1,10 +1,11 @@
 {
- "cloud_ts": "2026-12-28T02:47:37Z",
- "sig": "dns_warm,v3_relief|spin=157|dns=True|z=False|age=829",
+ "cloud_ts": "2026-12-28T03:47:07.097721+00:00",
+ "sig": "dc3df987bab6e09e",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "dns_warm",
-  "v3_relief"
+  "noop"
  ],
  "catalog_hits": [
   {
@@ -116,7 +117,10 @@
    "next_action": ""
   }
  ],
- "heartbeat_age_sec": 829,
- "reason": "deterministic historical-catalog match",
- "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table"
+ "catalog_total": 248,
+ "catalog_coverage_pct": 100.0,
+ "heartbeat_age_sec": 13,
+ "reason": "deterministic-rule",
+ "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
 }
