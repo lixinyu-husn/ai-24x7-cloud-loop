@@ -1,12 +1,11 @@
 {
- "cloud_ts": "2026-12-28T22:58:14.421925+00:00",
- "sig": "5c33cd2973add0d7",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-28T22:58:29.813717+00:00",
+ "sig": "ea5b76e9ef8a7765",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "noop"
  ],
  "catalog_hits": [
   {
@@ -156,17 +155,10 @@
  ],
  "repair_recipes": [
   {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
-  },
-  {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
   }
  ],
