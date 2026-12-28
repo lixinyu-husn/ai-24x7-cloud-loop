@@ -1,20 +1,22 @@
 {
   "status": "immortal",
   "source": "cloud",
-  "at": "2026-12-27T20:53:52+00:00",
-  "elapsed_sec": 0.325,
+  "at": "2026-12-28T17:58:24+00:00",
+  "elapsed_sec": 3.514,
   "window": {
     "start_utc": "2026-12-27T16:16:00+00:00",
-    "end_utc": "2026-12-27T23:30:00+00:00",
-    "now_utc": "2026-12-27T20:53:52.259464+00:00",
+    "end_utc": "2099-12-31T23:59:59+00:00",
+    "now_utc": "2026-12-28T17:58:20.897681+00:00",
     "active": true,
-    "remaining_sec": 9367,
-    "must_run_until_morning": true
+    "remaining_sec": 2303964098,
+    "must_run_until_morning": true,
+    "permanent_24x7_until_user_delete": true,
+    "termination_condition": "仅老大明确下令删除持续任务时终止"
   },
   "layers": {
     "L5_immutable_cold_backup": {
       "ok": true,
-      "critical_checked": 7,
+      "critical_checked": 10,
       "missing_before": [],
       "restored_from_git_head": [],
       "local_mirror_backup": true
@@ -22,7 +24,7 @@
     "L3_cross_source_revive": {
       "ok": true,
       "peer": "local",
-      "peer_heartbeat_age_sec": 16494,
+      "peer_heartbeat_age_sec": 75868,
       "stale": true,
       "revived": {
         "ok": true,
@@ -32,16 +34,42 @@
     },
     "L4_cloud_workflows": {
       "ok": true,
-      "active": 7,
-      "missing_or_inactive": []
+      "active": 16,
+      "required": 16,
+      "missing_or_inactive": [],
+      "revived": []
+    },
+    "L3.5_billion_heartbeat": {
+      "ok": true,
+      "source": "github_api",
+      "age_sec": 6320,
+      "status": "alive",
+      "revived": true,
+      "dispatch": {
+        "ok": true,
+        "status": 204,
+        "workflow": "omni-swarm-1e8.yml"
+      }
+    },
+    "L3.6_hourly_coupling": {
+      "ok": true,
+      "source": "github_api",
+      "age_sec": 8822,
+      "status": "alive",
+      "revived": true,
+      "dispatch": {
+        "ok": true,
+        "status": 204,
+        "workflow": "omni-hourly-coupling.yml"
+      }
     },
     "L1_L2_v4_activation": {
       "interrupted_tasks": {},
       "ok": true
     },
     "L1_self_heartbeat": {
-      "age_sec": 139,
-      "revived": false,
+      "age_sec": 16729,
+      "revived": true,
       "window_active": true,
       "ok": true
     }
@@ -49,7 +77,7 @@
   "no_death_guarantee": {
     "redundancy_layers": 5,
     "local_schedules": 5,
-    "cloud_workflows": 7,
+    "cloud_workflows": 16,
     "cross_source_watchdog": true,
     "immutable_git_head_recovery": true,
     "forbidden_wb_process_touched": false,
