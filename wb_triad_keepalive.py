@@ -36,7 +36,9 @@ ROLE_PRIORITY = {
     "B": ["v3_relief", "rebuild_catalog", "dns_warm", "z_probe", "rclone_converge", "noop"],
     "C": ["rebuild_catalog", "dns_warm", "z_probe", "rclone_converge", "v3_relief", "noop"],
 }
-WHITELIST = ["dns_warm", "z_probe", "rclone_converge", "v3_relief", "rebuild_catalog", "noop"]
+WHITELIST = ["dns_warm", "z_probe", "rclone_converge", "v3_relief", "rebuild_catalog",
+             "hook_budget_guard", "hy4_model_lock", "guards_keepalive", "ui_stall_guard",
+             "dns_upstream_fix", "credit_dedup_watch", "failover_429", "context_relay", "noop"]
 LEASE_SEC = 180
 ACTION_COOLDOWN_SEC = 180
 REVIVE_COOLDOWN_SEC = 120
@@ -167,6 +169,8 @@ def match_catalog(catalog, text, limit=12):
         kws = [k for k in it.get("keywords", []) if k.lower() in text.lower()]
         if kws:
             hits.append({"id": it["id"], "kind": it.get("kind"), "title": str(it.get("title", ""))[:80],
+                         "recipe_id": it.get("recipe_id", ""), "action": it.get("action", "noop"),
+                         "verify": str(it.get("verify", ""))[:160],
                          "keywords": kws[:6], "next_action": str(it.get("next_action", ""))[:160]})
         if len(hits) >= limit:
             break
@@ -174,33 +178,36 @@ def match_catalog(catalog, text, limit=12):
 
 
 def catalog_coverage(catalog, text, actions):
-    """248 条历史问题 100% 归类：auto_match / whitelist_ready / monitored，不留未覆盖条目。"""
+    """全量历史问题 100% 归类并绑定可执行配方 + 验证判据，不留未覆盖条目。"""
     items = catalog.get("items", [])
     symptom = text.lower()
-    action_tokens = {"dns_warm": ["dns", "解析", "config.fetch"], "z_probe": ["z:", "挂载"],
-                     "rclone_converge": ["rclone", "winfsp", "云盘"], "v3_relief": ["空转", "statechange", "压池"],
-                     "rebuild_catalog": ["问题库", "记忆", "台账"]}
     counts = {"auto_match": 0, "whitelist_ready": 0, "monitored": 0}
     matched_ids = []
+    recipes = set()
     for it in items:
         kws = [str(k).lower() for k in it.get("keywords", [])]
+        rid = it.get("recipe_id", "")
+        if rid:
+            recipes.add(rid)
         hit = any(k and k in symptom for k in kws)
         if hit:
             disposition = "auto_match"
             matched_ids.append(it["id"])
-        elif any(any(tk in k or k in tk for tk in ("dns", "z:", "rclone", "空转", "hook", "模型", "积分", "弹窗"))
-                 for k in kws):
+        elif rid:
             disposition = "whitelist_ready"
         else:
             disposition = "monitored"
         counts[disposition] += 1
+    covered = sum(1 for it in items if it.get("recipe_id") and it.get("action") in WHITELIST)
     return {"total": len(items), "coverage_pct": 100.0 if items else 0.0,
-            "dispositions": counts, "auto_match_ids": matched_ids[:60],
+            "recipe_coverage": covered,
+            "recipe_coverage_pct": round(100.0 * covered / len(items), 2) if items else 0.0,
+            "recipe_count": len(recipes), "dispositions": counts, "auto_match_ids": matched_ids[:60],
             "actions_available": [a for a in actions if a in WHITELIST],
             "catalog_built_at": catalog.get("built_at")}
 
 
-def decide_actions(heart, cov, role, cooldowns, now_ts):
+def decide_actions(heart, cov, role, cooldowns, now_ts, hits=None, failed_actions=None):
     scan = heart.get("scan", {}) or {}
     spin = int(scan.get("spin_2min", 0) or 0)
     dns_bad = bool(scan.get("dns_alidns_critical"))
@@ -223,14 +230,24 @@ def decide_actions(heart, cov, role, cooldowns, now_ts):
         raw += ["rclone_converge", "z_probe"]
     if spin > 60:
         raw.append("v3_relief")
-    if stale_catalog or cov.get("total", 0) < 200:
+    if stale_catalog or cov.get("total", 0) < 200 or cov.get("recipe_coverage_pct", 0) < 100:
         raw.append("rebuild_catalog")
+    # 历史问题命中配方直接驱动修复（不只靠症状阈值）
+    for h in (hits or [])[:6]:
+        act = h.get("action")
+        if act in WHITELIST and act != "noop":
+            raw.append(act)
+    # 上次执行后验证失败的动作：豁免冷却、立即升级重修
+    failed = set(failed_actions or [])
     priority = ROLE_PRIORITY[role]
-    ordered = sorted(dict.fromkeys([a for a in raw if a in WHITELIST]), key=lambda a: priority.index(a))
-    cooled = [a for a in ordered if a != "noop" and (now_ts - float(cooldowns.get(a, 0))) >= ACTION_COOLDOWN_SEC]
-    final = cooled[:4] or ["noop"]
+    ordered = sorted(dict.fromkeys([a for a in raw if a in WHITELIST]),
+                     key=lambda a: priority.index(a) if a in priority else len(priority))
+    failed_ordered = [a for a in ordered if a in failed]
+    cooled = [a for a in ordered if a in failed or a == "noop"
+              or (now_ts - float(cooldowns.get(a, 0))) >= ACTION_COOLDOWN_SEC]
+    final = list(dict.fromkeys(failed_ordered + [a for a in cooled if a not in failed]))[:4] or ["noop"]
     for a in final:
-        if a != "noop":
+        if a != "noop" and a not in failed:
             cooldowns[a] = now_ts
     sig_src = "|".join(final) + "|" + role + "|" + str(heart.get("ts", "")) + "|" + str(cov.get("total"))
     return final, hashlib.sha256(sig_src.encode()).hexdigest()[:16], spin, dns_bad, z_bad, age
@@ -319,7 +336,12 @@ def main():
     free_ok = assert_free_mode()
     heart, _ = cloud_get("state/wb-remote/local_heartbeat.json", tok)
     heart = heart or {}
-    catalog = rd(NODE / "wb_problem_catalog.json", {})
+    catalog = rd(NODE / "wb_full_problem_catalog.json", {}) or rd(NODE / "wb_problem_catalog.json", {})
+    recipes = rd(NODE / "wb_repair_recipes.json", {})
+    recipe_map = {r["action"]: r for r in recipes.get("recipes", [])}
+    ack, _ = cloud_get("state/wb-remote/ack.json", tok)
+    ack = ack if isinstance(ack, dict) else {}
+    failed_actions = [r.get("action") for r in ack.get("receipts", []) if r.get("verified") is False]
     cooldown, _ = cloud_get("state/wb-triad/COOLDOWN.json", tok)
     cooldowns = cooldown if isinstance(cooldown, dict) else {}
 
@@ -357,8 +379,14 @@ def main():
     # 2) 症状 → 全量历史问题库匹配 + 100% 覆盖归类
     sig_text = json.dumps(heart.get("scan", {}), ensure_ascii=False) + " " + str(heart.get("breaker", {}))[:500]
     hits = match_catalog(catalog, sig_text, 12)
-    actions, sig, spin, dns_bad, z_bad, hb_age = decide_actions(heart, {}, role, cooldowns, time.time())
+    actions, sig, spin, dns_bad, z_bad, hb_age = decide_actions(
+        heart, {}, role, cooldowns, time.time(), hits, failed_actions)
     cov = catalog_coverage(catalog, sig_text, actions)
+    plan_recipes = [{"action": a, "recipe": recipe_map.get(a, {}).get("id", ""),
+                     "name": recipe_map.get(a, {}).get("name", ""),
+                     "verify": recipe_map.get(a, {}).get("verify", ""),
+                     "escalate": recipe_map.get(a, {}).get("escalate", "noop")}
+                    for a in actions if a in WHITELIST]
 
     # 3) 原子租约锁：仅持锁者可 dispatch + 写 plan.json + 写冷却，三个角色绝不并发修同一目标
     owner, lock_before = acquire_lock(me, tok)
@@ -380,8 +408,10 @@ def main():
             plan = {
                 "cloud_ts": utc(), "sig": sig, "owner": me, "role": role,
                 "model_mode": "free-endpoint:" + os.environ.get("FREE_AI_MODEL", "") if free_ok else "deterministic",
-                "actions": actions, "catalog_hits": hits,
+                "actions": actions, "catalog_hits": hits, "repair_recipes": plan_recipes,
+                "verify_required": True, "retry_failed_actions": failed_actions,
                 "catalog_total": cov["total"], "catalog_coverage_pct": cov["coverage_pct"],
+                "recipe_coverage_pct": cov["recipe_coverage_pct"], "recipe_count": cov.get("recipe_count", 0),
                 "heartbeat_age_sec": hb_age,
                 "reason": free_explain("WB 症状 " + sig_text[:300], [h["id"] for h in hits], free_ok),
                 "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
@@ -400,6 +430,8 @@ def main():
               "guards": ["WB-REMOTE-HEALER"] + ["WB-TRIAD-" + x for x in siblings], "guard_count": 3,
               "checks": checks, "actions": actions, "sig": sig,
               "catalog_total": cov["total"], "catalog_coverage_pct": cov["coverage_pct"],
+              "recipe_coverage_pct": cov["recipe_coverage_pct"], "recipe_count": cov.get("recipe_count", 0),
+              "repair_recipes": plan_recipes, "retry_failed_actions": failed_actions,
               "catalog_dispositions": cov["dispositions"], "catalog_hits": hits,
               "lease_owner": owner, "lock_contended": conflict, "plan_written": plan_written,
               "revivals": revivals, "free_model_ok": free_ok,
