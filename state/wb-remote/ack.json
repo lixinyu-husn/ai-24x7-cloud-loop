@@ -1,7 +1,7 @@
 {
  "sig": "ba331b0d75e53610",
  "cloud_ts": "2026-12-28T12:44:57.810005+00:00",
- "at": "2026-12-28T13:48:07.557236+00:00",
+ "at": "2026-12-28T13:48:33.854418+00:00",
  "owner": "WB-TRIAD-C",
  "actions": [
   "rebuild_catalog",
@@ -10,6 +10,20 @@
   "v3_relief"
  ],
  "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 144,
+   "spin_working_2min": 142,
+   "working_sessions": 12,
+   "active_automation_runs": 1,
+   "monitor_hot_age_sec": 6.8,
+   "monitor_z_age_sec": 6.2,
+   "breaker_age_sec": 0.4,
+   "spool_files": 2115,
+   "spool_bytes": 941528299,
+   "local_spin_active": true
+  },
   "rebuild_catalog": {
    "ok": true,
    "items": 248,
@@ -43,17 +57,17 @@
     },
     {
      "host": "registry.npmjs.org",
-     "ms": 81,
+     "ms": 0,
      "addr": "104.16.6.34"
     },
     {
      "host": "huggingface.co",
-     "ms": 48,
+     "ms": 0,
      "addr": "199.59.149.206"
     },
     {
      "host": "zzz.wbzai.cn",
-     "ms": 132,
+     "ms": 0,
      "addr": "103.24.218.184"
     }
    ]
