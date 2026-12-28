@@ -1,0 +1,52 @@
+{
+  "role": "TRIAD-A",
+  "status": "alive",
+  "source": "cloud",
+  "at": "2026-12-28T02:57:01.948337+00:00",
+  "guards": [
+    "WATCH_TARGET",
+    "TRIAD-B",
+    "TRIAD-C"
+  ],
+  "guard_count": 3,
+  "actions": [
+    {
+      "target": "WATCH_TARGET:通宵五任务与24x7主循环",
+      "kind": "specified_project",
+      "heartbeat_ages_sec": {
+        "state/overnight/LAST-TICK-cloud.json": 77,
+        "state/overnight/KEEPALIVE-cloud.json": 77
+      },
+      "stale": false,
+      "inactive": [],
+      "missing": [],
+      "result": "ok"
+    },
+    {
+      "target": "TRIAD-B",
+      "kind": "sibling_keepalive",
+      "heartbeat_ages_sec": {
+        "state/triad/TRIAD-B.json": 76
+      },
+      "stale": false,
+      "inactive": [],
+      "missing": [],
+      "result": "ok"
+    },
+    {
+      "target": "TRIAD-C",
+      "kind": "sibling_keepalive",
+      "heartbeat_ages_sec": {
+        "state/triad/TRIAD-C.json": 93
+      },
+      "stale": false,
+      "inactive": [],
+      "missing": [],
+      "result": "ok"
+    }
+  ],
+  "forbidden_wb_process_touched": false,
+  "wb_credit_touched": false,
+  "paid_model_touched": false,
+  "cloud_result_auto_restored": false
+}
