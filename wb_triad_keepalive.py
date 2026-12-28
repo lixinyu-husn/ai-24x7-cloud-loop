@@ -33,11 +33,11 @@ API = "https://api.github.com/repos/" + REPO
 ROLES = {"A": "wb-triad-a.yml", "B": "wb-triad-b.yml", "C": "wb-triad-c.yml"}
 CRONS = {"A": "*/5 * * * *", "B": "*/7 * * * *", "C": "*/11 * * * *"}
 ROLE_PRIORITY = {
-    "A": ["dns_warm", "z_probe", "rclone_converge", "v3_relief", "rebuild_catalog", "noop"],
-    "B": ["v3_relief", "rebuild_catalog", "dns_warm", "z_probe", "rclone_converge", "noop"],
-    "C": ["rebuild_catalog", "dns_warm", "z_probe", "rclone_converge", "v3_relief", "noop"],
+    "A": ["concurrency_gate", "spin_telemetry", "dns_warm", "z_probe", "rclone_converge", "v3_relief", "rebuild_catalog", "noop"],
+    "B": ["concurrency_gate", "spin_telemetry", "v3_relief", "rebuild_catalog", "dns_warm", "z_probe", "rclone_converge", "noop"],
+    "C": ["concurrency_gate", "spin_telemetry", "rebuild_catalog", "dns_warm", "z_probe", "rclone_converge", "v3_relief", "noop"],
 }
-WHITELIST = ["dns_warm", "z_probe", "rclone_converge", "v3_relief", "rebuild_catalog",
+WHITELIST = ["concurrency_gate", "spin_telemetry", "dns_warm", "z_probe", "rclone_converge", "v3_relief", "rebuild_catalog",
              "hook_budget_guard", "hy4_model_lock", "guards_keepalive", "ui_stall_guard",
              "dns_upstream_fix", "credit_dedup_watch", "failover_429", "context_relay", "noop"]
 LEASE_SEC = 180
@@ -232,6 +232,10 @@ def decide_actions(heart, cov, role, cooldowns, now_ts, hits=None, failed_action
         except Exception:
             stale_catalog = False
     raw = []
+    storm = bool(scan.get("concurrency_storm"))
+    # 多会话并发空转：云端必须下发真实的错峰减压动作，不能只做只读诊断
+    if spin >= 30 or storm:
+        raw += ["concurrency_gate", "spin_telemetry"]
     if age > 600:
         raw += ["dns_warm", "z_probe"]
     if dns_bad or spin >= 20:
