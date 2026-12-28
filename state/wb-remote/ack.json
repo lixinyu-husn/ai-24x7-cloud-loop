@@ -1,1 +1,59 @@
-{"ts": "2026-12-28 13:14:26", "cloud_ts": "2026-12-28T04:11:34.172391+00:00", "sig": "9c9b0d8466db7c93", "triad_owner": "WB-TRIAD-A", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": true, "receipts": [{"at": "2026-12-28 13:14:09", "action": "dns_warm", "ok": true, "verified": true, "evidence": "warm=4 bad=[]", "error": "", "wb_pids": [2952, 12920, 18300, 19884, 21284, 21820, 22108, 22672, 27060], "wb_untouched": true}, {"at": "2026-12-28 13:14:09", "action": "z_probe", "ok": true, "verified": true, "evidence": "Z:/Outputs visible=True", "error": "", "wb_pids": [2952, 12920, 18300, 19884, 21284, 21820, 22108, 22672, 27060], "wb_untouched": true}, {"at": "2026-12-28 13:14:10", "action": "v3_relief", "ok": true, "verified": true, "evidence": "relief={'clamped': 92, 'empty_ws': 92, 'mcp_killed': [], 'focus_restored': 1, 'spool_replayed': []} spin_2min=262 breaker=True applied=True", "error": "", "wb_pids": [2952, 12920, 18300, 19884, 21284, 21820, 22108, 22672, 27060], "wb_untouched": true}, {"at": "2026-12-28 13:14:26", "action": "rebuild_catalog", "ok": true, "verified": true, "evidence": "count=340 coverage=100.0 CATALOG 251 KEYWORDS 27 | FULL_CATALOG 340 RECIPES 24 COVERAGE 100.0", "error": "", "wb_pids": [2952, 12920, 18300, 19884, 21284, 21820, 22108, 22672, 27060], "wb_untouched": true}], "actions": ["dns_warm", "z_probe", "v3_relief", "rebuild_catalog"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [2952, 12920, 18300, 19884, 21284, 21820, 22108, 22672, 27060]}
+{
+ "sig": "dns_warm,v3_relief|spin=276|dns=False|z=False|age=1161",
+ "cloud_ts": "2026-12-28T10:06:36Z",
+ "at": "2026-12-28T10:41:49.770849+00:00",
+ "owner": "",
+ "actions": [
+  "dns_warm",
+  "v3_relief"
+ ],
+ "results": {
+  "dns_warm": {
+   "ok": true,
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 0,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 35,
+     "addr": "185.199.109.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 29,
+     "addr": "151.101.128.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 203,
+     "addr": "104.16.4.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 102,
+     "addr": "157.240.21.9"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 99,
+     "addr": "103.24.218.184"
+    }
+   ]
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "9"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
