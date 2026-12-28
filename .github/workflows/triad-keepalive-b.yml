@@ -46,3 +46,4 @@ jobs:
             git commit -m "24x7 triad-b $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             git -c rebase.autosquash=false pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
             git push
+          fi

@@ -34,7 +34,7 @@ def api(method, path, payload=None, tok=""):
     req = urllib.request.Request(API + "/" + path, data=data, method=method,
         headers={"Authorization": "Bearer " + t, "Accept": "application/vnd.github+json",
                  "User-Agent": "triad-keepalive/1.0", "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=(6, 20)) as r:
+    with urllib.request.urlopen(req, timeout=20) as r:
         return json.loads(r.read().decode("utf-8"))
 
 def dispatch(wf, reason, tok=""):
@@ -104,6 +104,7 @@ jobs:
             git commit -m "24x7 triad-{role.lower()} $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             git -c rebase.autosquash=false pull --rebase -X theirs origin "${{GITHUB_REF_NAME}}"
             git push
+          fi
 """
         (NODE / ".github/workflows" / wf).write_text(txt, encoding="utf-8")
     cfg = {
