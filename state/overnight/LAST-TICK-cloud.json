@@ -1,13 +1,13 @@
 {
   "status": "alive",
   "source": "cloud",
-  "at": "2026-12-28T02:55:16+00:00",
+  "at": "2026-12-28T02:55:44+00:00",
   "session_id": "OVERNIGHT-CLOUD-KEEPALIVE",
-  "elapsed_sec": 0.025,
+  "elapsed_sec": 0.02,
   "window": {
     "start_utc": "2026-12-27T16:16:00+00:00",
     "end_utc": "2026-12-27T23:30:00+00:00",
-    "now_utc": "2026-12-28T02:55:16.357834+00:00",
+    "now_utc": "2026-12-28T02:55:44.015144+00:00",
     "active": false,
     "remaining_sec": 0,
     "must_run_until_morning": true
@@ -16,7 +16,7 @@
     {
       "id": "OMNI-ITERATE",
       "status": "iterating",
-      "iteration": 6,
+      "iteration": 7,
       "info_sources": 1,
       "skills_indexed": 0,
       "new_kb_entry": true,
@@ -35,12 +35,7 @@
     {
       "id": "WB-DEEP-DIAG",
       "status": "completed_exhausted",
-      "dimension": "skills_and_hooks",
-      "covered": 6,
-      "total": 6,
-      "exhausted": true,
-      "forbidden_wb_process_touched": false,
-      "detail": "WB 只读六维诊断，破无可破即止，不碰进程与授权链路"
+      "skipped": true
     },
     {
       "id": "RELAY-FREE-LLM",
@@ -84,7 +79,7 @@
     "skill_dir": false,
     "z_outputs": false,
     "free_guard": {
-      "checked_at": "2026-12-28T02:55:16.358053+00:00",
+      "checked_at": "2026-12-28T02:55:44.015409+00:00",
       "mode": "deterministic",
       "provider": "none",
       "model": "deterministic",
