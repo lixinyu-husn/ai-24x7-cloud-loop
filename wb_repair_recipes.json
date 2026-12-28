@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "built_at": "2026-12-28 11:55:00",
+  "principle": "本机历史上所有 WB/电脑问题 → 白名单确定性动作 → 执行后强制验证（verify_pass）→ 失败升级重修；云端三角保活 7x24 不死调度，免费模型仅作解释",
+  "redline": ["never kill/restart WorkBuddy-app.exe", "never write sessions table", "never switch model away from hy4.1-flash-paid", "free model only"],
+  "actions": [
+    "dns_warm", "z_probe", "rclone_converge", "v3_relief", "rebuild_catalog",
+    "hook_budget_guard", "hy4_model_lock", "guards_keepalive", "ui_stall_guard",
+    "dns_upstream_fix", "credit_dedup_watch", "failover_429", "context_relay", "noop"
+  ],
+  "recipes": [
+    {"id": "R01-dns-upstream", "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s", "keywords": ["alidns", "dnscrypt", "DNS", "解析", "config.fetch", "32s", "证书"], "action": "dns_upstream_fix", "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve", "escalate": "dns_warm"},
+    {"id": "R02-dns-warm", "name": "新会话消息发不出去 / DNS 冷缓存", "keywords": ["发不出去", "DNS", "预热", "新会话", "解析失败"], "action": "dns_warm", "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve", "escalate": "dns_upstream_fix"},
+    {"id": "R03-z-mount-lost", "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败", "keywords": ["Z:", "Z盘", "挂载", "rclone", "WinFsp", "Z-FIRST"], "action": "z_probe", "verify": "Z:/Outputs visible", "escalate": "rclone_converge"},
+    {"id": "R04-rclone-multi", "name": "rclone mount 多实例冲突", "keywords": ["rclone", "多实例", "挂载冲突", "云盘抖动"], "action": "rclone_converge", "verify": "<=1 rclone mount process and Z visible", "escalate": "z_probe"},
+    {"id": "R05-spin-computeruse", "name": "思考空转 / ComputerUse stateChange 喂入 / 会话卡死", "keywords": ["空转", "stateChange", "ComputerUse", "压池", "卡死", "spin"], "action": "v3_relief", "verify": "spin_2min <= 30 and breaker alive", "escalate": "guards_keepalive"},
+    {"id": "R06-hook-timeout-15s", "name": "UserPromptSubmit hook timed out after 15000ms / 消息被阻断", "keywords": ["Hook timed out", "15000ms", "hook_fast", "UserPromptSubmit", "operation blocked by hook"], "action": "hook_budget_guard", "verify": "_HOOK_DEADLINE=9.0 and _bounded and TOTAL_BUDGET=6.2 and timeout=20", "escalate": "guards_keepalive"},
+    {"id": "R07-hook-z-stall", "name": "hook Z 盘硬超时 / import 9s / 落盘 64s 拖垮发送", "keywords": ["_fast_zfile", "0.25", "hook", "import 9s", "落盘 64s"], "action": "hook_budget_guard", "verify": "_fast_zfile 0.25 hard timeout present", "escalate": "guards_keepalive"},
+    {"id": "R08-model-double-default", "name": "请切换模型 / 产品缓存双 isDefault:true", "keywords": ["请切换模型", "isDefault", "双默认", "产品缓存", "默认模型"], "action": "hy4_model_lock", "verify": "all caches unique default hy4.1-flash-paid and lock guard alive", "escalate": "guards_keepalive"},
+    {"id": "R09-model-forbidden-switch", "name": "被切 DeepSeek/Kimi/其它模型 / 永久 HY4.1 Flash 铁律", "keywords": ["DeepSeek", "Kimi", "切模型", "hy4.1-flash-paid", "永久模型", "429绕开"], "action": "hy4_model_lock", "verify": "0 deepseek sessions, 0 forbidden defaults, HY4 lock guard alive", "escalate": "guards_keepalive"},
+    {"id": "R10-quota-429", "name": "429 quota_token_limit / 11134 供应商暂不可用", "keywords": ["429", "quota_token_limit", "11134", "频率限制", "供应商暂不可用", "重置"], "action": "failover_429", "verify": "failover guard alive and deterministic mode active without model switch", "escalate": "guards_keepalive"},
+    {"id": "R11-ui-stall-result", "name": "弹窗卡住已完成但结果未输出 / 前端界面未刷新", "keywords": ["弹窗", "卡住", "结果没输出", "已完成", "response_done", "completed", "焦点"], "action": "ui_stall_guard", "verify": "ui_stall_guard alive and renderer stall watch active", "escalate": "guards_keepalive"},
+    {"id": "R12-credit-duplicate", "name": "点使用积分继续后卡住 / 连点多条重复提交", "keywords": ["使用积分", "消耗积分", "rootRequestId", "重复提交", "积分", "重复扣"], "action": "credit_dedup_watch", "verify": "ui_stall_guard + send_guard alive, duplicate events logged", "escalate": "ui_stall_guard"},
+    {"id": "R13-popup-guard", "name": "弹窗守护误隐 / 非标准控件 / 置顶弹窗", "keywords": ["弹窗守护", "popup-guard", "误隐", "置顶", "SW_HIDE"], "action": "guards_keepalive", "verify": "popup/shell/core guards alive", "escalate": "ui_stall_guard"},
+    {"id": "R14-send-guard", "name": "消息发送被吞 / 发送链路超时 / spool 积压", "keywords": ["发不出去", "消息被吞", "发送", "spool", "SENTINEL", "gate-all"], "action": "guards_keepalive", "verify": "send_guard + hook budget + dns warm ready", "escalate": "hook_budget_guard"},
+    {"id": "R15-guard-dead", "name": "守护进程掉线 / 心跳停滞 / 一键修复不重启失效", "keywords": ["守护", "心跳", "heartbeat", "进程", "掉线", "一键修复"], "action": "guards_keepalive", "verify": "all 8 local guards alive and heartbeat fresh", "escalate": "noop"},
+    {"id": "R16-cloud-bridge", "name": "云端保活回执断流 / 本地薄桥停摆", "keywords": ["云桥", "云端", "回执", "bridge", "24x7", "三角保活"], "action": "guards_keepalive", "verify": "wb_cloud_bridge alive and cloud ack fresh", "escalate": "noop"},
+    {"id": "R17-context-critical", "name": "上下文 100K/155K 滚雪球 / transcript 400 断链风险", "keywords": ["155K", "100K", "prompt_tokens", "transcript", "断链", "交接包", "HANDOFF"], "action": "context_relay", "verify": "ledger touched and HANDOFF present", "escalate": "noop"},
+    {"id": "R18-cloud-loop", "name": "GitHub Actions 云端保活失效 / workflow disabled", "keywords": ["GitHub Actions", "workflow", "云端不死", "保活", "triad"], "action": "guards_keepalive", "verify": "triad A/B/C workflows active", "escalate": "noop"},
+    {"id": "R19-catalog-stale", "name": "历史问题库过期 / 记忆未沉淀 / 新故障未入库", "keywords": ["问题库", "记忆", "台账", "catalog", "沉淀", "历史"], "action": "rebuild_catalog", "verify": "catalog built within 24h and >=248 items with 100% recipe coverage", "escalate": "noop"},
+    {"id": "R20-memory-disk", "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容", "keywords": ["C盘", "D盘", "磁盘", "扩容", "空间不足", "Z-FIRST"], "action": "rebuild_catalog", "verify": "Z writable and outputs on Z", "escalate": "z_probe"},
+    {"id": "R21-lock-screen", "name": "黑屏 / 桌面壳崩溃 / 屏幕锁定", "keywords": ["黑屏", "桌面", "explorer", "shell", "锁屏"], "action": "guards_keepalive", "verify": "desktop-shell-guard alive", "escalate": "noop"},
+    {"id": "R22-speed-memory", "name": "整机卡顿 / 内存占用高 / CPU 僵死进程", "keywords": ["卡顿", "慢", "内存", "CPU", "僵死", "提速"], "action": "v3_relief", "verify": "spin_2min <= 30 and no runaway WB-helper processes", "escalate": "guards_keepalive"},
+    {"id": "R23-free-model", "name": "云上模型必须用免费 / 禁止付费 key", "keywords": ["免费模型", "FREE_AI", "积分", "付费", "零积分"], "action": "noop", "verify": "no PAID_ENV and FREE_AI_* only", "escalate": "noop"},
+    {"id": "R24-wb-restart-ban", "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护", "keywords": ["重启WB", "别关", "WorkBuddy-app.exe", "红线", "进程完好"], "action": "guards_keepalive", "verify": "WB pids snapshot unchanged by repair", "escalate": "noop"}
+  ]
+}
