@@ -1,19 +1,17 @@
 {
- "sig": "e073516695082ed3",
- "cloud_ts": "2026-12-28T13:58:53.896103+00:00",
- "at": "2026-12-28T13:59:02.433526+00:00",
- "owner": "WB-TRIAD-B",
+ "sig": "04ca2fc85b669ed2",
+ "cloud_ts": "2026-12-28T13:59:12.592704+00:00",
+ "at": "2026-12-28T13:59:28.214778+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "v3_relief",
-  "rebuild_catalog",
-  "rclone_converge"
+  "noop"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 127,
-   "spin_working_2min": 126,
+   "spin_2min": 128,
+   "spin_working_2min": 127,
    "working_sessions": 12,
    "active_automation_runs": 0,
    "stale_working_sessions": 6,
@@ -21,35 +19,16 @@
    "peak_minute": 2,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 2.8,
-   "monitor_z_age_sec": 2.2,
-   "breaker_age_sec": 5.6,
-   "spool_files": 2276,
-   "spool_bytes": 1496195505,
+   "monitor_hot_age_sec": 5.3,
+   "monitor_z_age_sec": 5.1,
+   "breaker_age_sec": 4.4,
+   "spool_files": 2304,
+   "spool_bytes": 1498973521,
    "local_spin_active": true
   },
-  "v3_relief": {
+  "noop": {
    "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "20"
-  },
-  "rebuild_catalog": {
-   "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
-  },
-  "rclone_converge": {
-   "ok": true,
-   "mode": "probe_only",
-   "detail": "rclone binary absent; Z:/ probed instead",
-   "z_visible": true
+   "mode": "noop"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
