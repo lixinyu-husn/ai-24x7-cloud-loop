@@ -298,8 +298,8 @@ def cycle():
             "at": utc(),
         },
     }
-    write_json(STATE / "waves/wave-%06d.json" % c, {"cycle": c, "base_version": base_ver, "results": results})
-    write_json(STATE / "fusion/fusion-%06d.json" % c, fusion)
+    write_json(STATE / ("waves/wave-%06d.json" % c), {"cycle": c, "base_version": base_ver, "results": results})
+    write_json(STATE / ("fusion/fusion-%06d.json" % c), fusion)
     write_json(STATE / "VERSION.json", {
         "version": new_ver, "generation": c // WAVES_TOTAL + 1, "deployed_at": utc(),
         "deployed_project_count": PROJECT_COUNT, "previous_version": base_ver,
