@@ -1,0 +1,56 @@
+name: AI 24x7 Omni Hourly Coupling & Recursive 100M Replacement (1H)
+
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'omni-hourly-coupling'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ai-24x7-omni-hourly-coupling
+  cancel-in-progress: false
+
+jobs:
+  hourly_coupling_recursion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Iterate -> Hourly aggregate coupling -> New Omni system -> Replace 100M -> Recurse
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OMNI_SWARM_STATE: state/billion
+        run: |
+          python omni_swarm_1e8.py --verify-coverage
+          python omni_swarm_1e8.py --cycle
+          python omni_hourly_coupling.py --run
+          python omni_swarm_1e8.py --cycle
+          python omni_hourly_coupling.py --status
+          python omni_hourly_coupling.py --verify
+      - name: Commit coupled omni system with push-retry guard
+        run: |
+          git config user.name "omni-hourly-coupling-bot"
+          git config user.email "omni-hourly-coupling-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No new coupling state"
+          else
+            git commit -m "omni hourly coupling $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            for attempt in 1 2 3 4 5 6 7 8; do
+              git -c rebase.autosquash=false pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && break
+              sleep $((attempt * 2))
+            done
+          fi
