@@ -1,39 +1,125 @@
 {
- "sig": "ba331b0d75e53610",
- "cloud_ts": "2026-12-28T12:44:57.810005+00:00",
- "at": "2026-12-28T13:48:33.854418+00:00",
- "owner": "WB-TRIAD-C",
+ "sig": "229ea72e63c06c2e",
+ "cloud_ts": "2026-12-28T13:58:07.643659+00:00",
+ "at": "2026-12-28T13:58:34.651157+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "rebuild_catalog",
+  "concurrency_gate",
+  "spin_telemetry",
   "dns_warm",
-  "z_probe",
-  "v3_relief"
+  "z_probe"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 144,
-   "spin_working_2min": 142,
+   "spin_2min": 129,
+   "spin_working_2min": 128,
    "working_sessions": 12,
-   "active_automation_runs": 1,
-   "monitor_hot_age_sec": 6.8,
-   "monitor_z_age_sec": 6.2,
-   "breaker_age_sec": 0.4,
-   "spool_files": 2115,
-   "spool_bytes": 941528299,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 3.4,
+   "monitor_z_age_sec": 3.1,
+   "breaker_age_sec": 2.5,
+   "spool_files": 2250,
+   "spool_bytes": 1493387076,
    "local_spin_active": true
   },
-  "rebuild_catalog": {
+  "concurrency_gate": {
    "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
+   "mode": "applied",
+   "before": {
+    "peak_minute_load": 9,
+    "peak_minute": 0,
+    "same_minute_groups": {},
+    "spin_2min": 130,
+    "working_sessions": 12
    },
-   "coverage_pct": 100.0
+   "after": {
+    "peak_minute_load": 1,
+    "peak_minute": 2,
+    "same_minute_groups": {}
+   },
+   "changes": [
+    {
+     "id": "b91310ad-652d-4988-8a0e-72440a53820e",
+     "name": "DSH 监工",
+     "field": "rrule",
+     "old": "FREQ=HOURLY;INTERVAL=1",
+     "new": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=2",
+     "reason": "hourly_stagger",
+     "applied": true
+    },
+    {
+     "id": "f4cdeebc-7265-4a60-926b-8c52348730a3",
+     "name": "对话总记忆自动归档",
+     "field": "rrule",
+     "old": "FREQ=HOURLY;INTERVAL=1",
+     "new": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=8",
+     "reason": "hourly_stagger",
+     "applied": true
+    },
+    {
+     "id": "4ba176ac-a24d-4313-84e7-7753a4584283",
+     "name": "Super-Agent 24小时主动执行循环",
+     "field": "rrule",
+     "old": "FREQ=HOURLY;INTERVAL=1",
+     "new": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=14",
+     "reason": "hourly_stagger",
+     "applied": true
+    },
+    {
+     "id": "dd75cb34-33dc-42bc-99b1-a987080b3003",
+     "name": "p13找问题，根据结果，再找再改",
+     "field": "rrule",
+     "old": "FREQ=HOURLY;INTERVAL=1",
+     "new": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=20",
+     "reason": "hourly_stagger",
+     "applied": true
+    },
+    {
+     "id": "bb45e8f1-ba7b-42a4-8a81-6e621a9dee52",
+     "name": "p12",
+     "field": "rrule",
+     "old": "FREQ=HOURLY;INTERVAL=1",
+     "new": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=26",
+     "reason": "hourly_stagger",
+     "applied": true
+    },
+    {
+     "id": "3a711ce0-2e81-4cc9-876d-2409393a2b04",
+     "name": "p10",
+     "field": "rrule",
+     "old": "FREQ=HOURLY;INTERVAL=1",
+     "new": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=32",
+     "reason": "hourly_stagger",
+     "applied": true
+    },
+    {
+     "id": "1cc0b1d9-e0ea-42ad-a1b2-0a8044f53c97",
+     "name": "p9",
+     "field": "rrule",
+     "old": "FREQ=HOURLY;INTERVAL=1",
+     "new": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=38",
+     "reason": "hourly_stagger",
+     "applied": true
+    },
+    {
+     "id": "bf90af00-0d8b-4297-965b-9567b51b609a",
+     "name": "AI架构自愈巡检",
+     "field": "rrule",
+     "old": "FREQ=HOURLY;INTERVAL=1",
+     "new": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=44",
+     "reason": "hourly_stagger",
+     "applied": true
+    }
+   ],
+   "changed_count": 8,
+   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
   },
   "dns_warm": {
    "ok": true,
@@ -42,12 +128,12 @@
    "details": [
     {
      "host": "api.github.com",
-     "ms": 0,
+     "ms": 2,
      "addr": "20.205.243.168"
     },
     {
      "host": "raw.githubusercontent.com",
-     "ms": 0,
+     "ms": 4,
      "addr": "185.199.108.133"
     },
     {
@@ -57,17 +143,17 @@
     },
     {
      "host": "registry.npmjs.org",
-     "ms": 0,
-     "addr": "104.16.6.34"
+     "ms": 77,
+     "addr": "104.16.7.34"
     },
     {
      "host": "huggingface.co",
-     "ms": 0,
-     "addr": "199.59.149.206"
+     "ms": 54,
+     "addr": "108.160.169.175"
     },
     {
      "host": "zzz.wbzai.cn",
-     "ms": 0,
+     "ms": 137,
      "addr": "103.24.218.184"
     }
    ]
@@ -76,16 +162,10 @@
    "ok": true,
    "bytes": 46,
    "path": "Z:\\Outputs\\.triad\\z-probe.txt"
-  },
-  "v3_relief": {
-   "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "22"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
- "forced_reapply": true,
+ "forced_reapply": false,
  "all_ok": true,
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
 }
