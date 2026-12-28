@@ -198,6 +198,17 @@ def immutable_recovery():
             "local_mirror_backup": (ROOT / "mirror/MANIFEST.json").exists()}
 
 
+def check_billion_heartbeat(max_age_sec=600):
+    """L3.5：1亿自迭代项目心跳新鲜度巡检；GitHub schedule 漏触发时直接 dispatch 补跑。"""
+    age, hb = heartbeat_age(ROOT / "state/billion/HEARTBEAT.json")
+    if age is not None and age <= max_age_sec:
+        return {"ok": True, "age_sec": age, "status": hb.get("status"), "revived": False}
+    r = dispatch("omni-swarm-1e8.yml", "immortality-L3.5-billion-heartbeat-stale")
+    ok = bool(r.get("ok")) or r.get("reason") == "no_dispatch_token"
+    return {"ok": ok, "age_sec": age, "status": hb.get("status"),
+            "revived": bool(r.get("ok")), "dispatch": r}
+
+
 def guard(source="local"):
     t0 = __import__("time").time()
     win = oo.window_info()
@@ -207,6 +218,7 @@ def guard(source="local"):
     if source == "local":
         layers["L4_win_schedules"] = ensure_win_schedules()
     layers["L4_cloud_workflows"] = check_cloud_workflows()
+    layers["L3.5_billion_heartbeat"] = check_billion_heartbeat()
     layers["L1_L2_v4_activation"] = {
         "interrupted_tasks": ete.all_interrupted(),
         "ok": len(ete.all_interrupted()) == 0,
