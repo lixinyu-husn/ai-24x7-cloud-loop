@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 18:05:03",
+ "generated": "2026-12-28 00:16:33",
  "services": {
   "sa-core": true,
   "model-bus": true,
@@ -10,84 +10,84 @@
  },
  "brain": {
   "memory": {
-   "episodic": 109114,
-   "semantic": 407,
-   "procedural": 407,
-   "goals": 405,
+   "episodic": 110121,
+   "semantic": 409,
+   "procedural": 408,
+   "goals": 444,
    "models": 10
   },
   "autonomous": true,
   "active_goals": [
    {
-    "id": 405,
-    "title": "磁盘紧张(D盘剩38.7GB)：归档旧仓库/压缩",
+    "id": 444,
+    "title": "磁盘紧张(D盘剩33.6GB)：归档旧仓库/压缩",
     "status": "active",
     "priority": 10,
     "detail": "",
-    "ts": "2026-12-27T17:56:30",
+    "ts": "2026-12-28T00:08:04",
     "done_ts": null
    },
    {
-    "id": 404,
-    "title": "磁盘紧张(D盘剩39.3GB)：归档旧仓库/压缩",
+    "id": 443,
+    "title": "磁盘紧张(D盘剩33.6GB)：归档旧仓库/压缩",
     "status": "active",
     "priority": 10,
     "detail": "",
-    "ts": "2026-12-27T17:46:30",
+    "ts": "2026-12-27T23:58:04",
     "done_ts": null
    },
    {
-    "id": 403,
-    "title": "磁盘紧张(D盘剩39.2GB)：归档旧仓库/压缩",
+    "id": 442,
+    "title": "磁盘紧张(D盘剩33.6GB)：归档旧仓库/压缩",
     "status": "active",
     "priority": 10,
     "detail": "",
-    "ts": "2026-12-27T17:36:29",
+    "ts": "2026-12-27T23:48:04",
     "done_ts": null
    },
    {
-    "id": 402,
-    "title": "磁盘紧张(D盘剩39.3GB)：归档旧仓库/压缩",
+    "id": 441,
+    "title": "磁盘紧张(D盘剩33.6GB)：归档旧仓库/压缩",
     "status": "active",
     "priority": 10,
     "detail": "",
-    "ts": "2026-12-27T17:26:29",
+    "ts": "2026-12-27T23:38:04",
     "done_ts": null
    },
    {
-    "id": 401,
-    "title": "磁盘紧张(D盘剩39.4GB)：归档旧仓库/压缩",
+    "id": 440,
+    "title": "磁盘紧张(D盘剩33.6GB)：归档旧仓库/压缩",
     "status": "active",
     "priority": 10,
     "detail": "",
-    "ts": "2026-12-27T17:16:29",
+    "ts": "2026-12-27T23:28:03",
     "done_ts": null
    },
    {
-    "id": 400,
-    "title": "磁盘紧张(D盘剩39.4GB)：归档旧仓库/压缩",
+    "id": 439,
+    "title": "磁盘紧张(D盘剩33.6GB)：归档旧仓库/压缩",
     "status": "active",
     "priority": 10,
     "detail": "",
-    "ts": "2026-12-27T17:06:29",
+    "ts": "2026-12-27T23:18:03",
     "done_ts": null
    },
    {
-    "id": 399,
-    "title": "磁盘紧张(D盘剩39.7GB)：归档旧仓库/压缩",
+    "id": 438,
+    "title": "磁盘紧张(D盘剩33.6GB)：归档旧仓库/压缩",
     "status": "active",
     "priority": 10,
     "detail": "",
-    "ts": "2026-12-27T16:56:28",
+    "ts": "2026-12-27T23:17:27",
     "done_ts": null
    },
    {
-    "id": 398,
-    "title": "磁盘紧张(D盘剩39.8GB)：归档旧仓库/压缩",
+    "id": 437,
+    "title": "磁盘紧张(D盘剩33.6GB)：归档旧仓库/压缩",
     "status": "active",
     "priority": 10,
     "detail": "",
-    "ts": "2026-12-27T16:46:28",
+    "ts": "2026-12-27T23:16:34",
     "done_ts": null
    }
   ],
@@ -99,27 +99,27 @@
     "endpoint": "http://127.0.0.1:11434/v1",
     "model": "auto",
     "api": "openai",
-    "latency": 0.012,
+    "latency": 0.007,
     "ok": 1,
-    "ts": "2026-12-27T18:03:33"
+    "ts": "2026-12-28T00:03:50"
    },
    {
     "name": "relay:https://openrouter.ai/api/v1",
     "endpoint": "https://openrouter.ai/api/v1",
     "model": "auto",
     "api": "openai",
-    "latency": 4.124,
+    "latency": 3.336,
     "ok": 1,
-    "ts": "2026-12-27T18:03:31"
+    "ts": "2026-12-28T00:03:49"
    },
    {
     "name": "dispatcher",
     "endpoint": "http://127.0.0.1:18900/v1",
     "model": "gpt-6.1-sol",
     "api": "responses",
-    "latency": 7.06,
+    "latency": 13.57,
     "ok": 1,
-    "ts": "2026-12-27T18:03:22"
+    "ts": "2026-12-28T00:16:13"
    },
    {
     "name": "xingchi",
@@ -149,22 +149,13 @@
     "ts": "2026-12-25T17:48:19"
    },
    {
-    "name": "claude-xingchi-probe",
-    "endpoint": "https://api.xingchiapi.com/v1",
-    "model": "claude-opus-5-5",
-    "api": "anthropic",
-    "latency": 999.0,
-    "ok": 0,
-    "ts": "2026-12-27T18:03:15"
-   },
-   {
     "name": "relay:https://api.openai.com/v1",
     "endpoint": "https://api.openai.com/v1",
     "model": "auto",
     "api": "openai",
     "latency": 999.0,
     "ok": 0,
-    "ts": "2026-12-27T18:03:26"
+    "ts": "2026-12-28T00:03:46"
    },
    {
     "name": "relay:https://api.deepseek.com/v1",
@@ -173,7 +164,7 @@
     "api": "openai",
     "latency": 999.0,
     "ok": 0,
-    "ts": "2026-12-27T18:03:31"
+    "ts": "2026-12-28T00:03:49"
    },
    {
     "name": "relay:https://api.groq.com/openai/v1",
@@ -182,105 +173,114 @@
     "api": "openai",
     "latency": 999.0,
     "ok": 0,
-    "ts": "2026-12-27T18:03:33"
+    "ts": "2026-12-28T00:03:50"
+   },
+   {
+    "name": "claude-xingchi-probe",
+    "endpoint": "https://api.xingchiapi.com/v1",
+    "model": "claude-opus-5-5",
+    "api": "anthropic",
+    "latency": 999.0,
+    "ok": 0,
+    "ts": "2026-12-28T00:12:12"
    }
   ],
-  "active_skills": 119,
+  "active_skills": 122,
   "archived_skills": 27753
  },
  "twin": {
-  "utterances": 12815,
+  "utterances": 13080,
   "period": {
    "from": "2026-10-14T17:29:20",
-   "to": "2026-12-27T17:43:47"
+   "to": "2026-12-27T23:18:26"
   },
   "themes": [
    {
     "name": "工具整合/部署",
-    "all": 2170,
-    "recent30d": 1804,
-    "weight": 5778,
+    "all": 2183,
+    "recent30d": 1808,
+    "weight": 5799,
     "samples": [
-     "升级全知系统迭代\n利用全知系统迭代升级\nWorkBuddy\n已完成\n该通知对应早期已被替换的旧任务 RolGA8：其首步 shutil.rmtree(Z:/...\nparts\n) 被 safe-delete 拦截导致整条命令 exit code 1，随后的旧版下载器从未执行。\n本轮 v24 交付完全未依赖它——已改用版本化目录 authority_v3/parts_v3 与修订后的分片命名重跑，284/284 分片 0 失败、95.28 MB 全量落地，15/15 核心资产回读 OK，中文概念精确命中 38,062 条，报告与成果均已交付。无需补救，台账 QUANZHI-V19-2026122",
-     "探索muse使用与能力扩展\nWorkBuddy\n已完成 1m\n不是，方向正好相反。「主动邀请 3 次」是别人填老大的码 QMV1S2，不是老大填别人的码。\n官方接口原文（/api/hatch/invite 200，主号实测）\ntitle: Invite friends and get additional usage\nsubtitle: Invite a friend and you'll both get 1 billion Muse tokens when they redeem your code in Settings within 48 hours of joining. 3 use",
-     "探索muse使用与能力扩展\nWorkBuddy\n已完成 1m\n不是，方向正好相反。「主动邀请 3 次」是别人填老大的码 QMV1S2，不是老大填别人的码。\n官方接口原文（/api/hatch/invite 200，主号实测）\ntitle: Invite friends and get additional usage\nsubtitle: Invite a friend and you'll both get 1 billion Muse tokens when they redeem your code in Settings within 48 hours of joining. 3 use"
+     "全知系统优化改进我之前让你做的那个晚上24小时不间断工作的那个项目。还有我想让所有做的任务和成果都可以保留下来然后再我电脑开机的时候真的把成果对接回到电脑。就等于云上拥有了一台跟我一模一样的电脑，里面的东西都完全一样，能做的操作能访问的网站，拥有的所有资源，信息等等包括账号密码什么的，代理什么的，大模型什么全部一切都要有，一个都不能漏",
+     "全知系统优化改进我之前让你做的那个晚上24小时不间断工作的那个项目。还有我想让所有做的任务和成果都可以保留下来然后再我电脑开机的时候真的把成果对接回到电脑。就等于云上拥有了一台跟我一模一样的电脑，里面的东西都完全一样，能做的操作能访问的网站，拥有的所有资源，信息等等包括账号密码什么的，代理什么的，大模型什么全部一切都要有，一个都不能漏\n\n\n请继续完成未完成的任务。",
+     "全知系统优化改进我之前让你做的那个晚上24小时不间断工作的那个项目。还有我想让所有做的任务和成果都可以保留下来然后再我电脑开机的时候真的把成果对接回到电脑。就等于云上拥有了一台跟我一模一样的电脑，里面的东西都完全一样，能做的操作能访问的网站，拥有的所有资源，信息等等包括账号密码什么的，代理什么的，大模型什么全部一切都要有，一个都不能漏\n\n\n请继续完成未完成的任务。"
     ]
    },
    {
     "name": "模型/大模型/.token",
-    "all": 2078,
-    "recent30d": 1859,
-    "weight": 5796,
+    "all": 2134,
+    "recent30d": 1912,
+    "weight": 5958,
     "samples": [
-     "探索muse使用与能力扩展\nWorkBuddy\n已完成 1m\n不是，方向正好相反。「主动邀请 3 次」是别人填老大的码 QMV1S2，不是老大填别人的码。\n官方接口原文（/api/hatch/invite 200，主号实测）\ntitle: Invite friends and get additional usage\nsubtitle: Invite a friend and you'll both get 1 billion Muse tokens when they redeem your code in Settings within 48 hours of joining. 3 use",
-     "apipaths.com登录了你去看一下是不是，还有pixel也登录了对比一下",
-     "探索muse使用与能力扩展\nWorkBuddy\n已完成 1m\n不是，方向正好相反。「主动邀请 3 次」是别人填老大的码 QMV1S2，不是老大填别人的码。\n官方接口原文（/api/hatch/invite 200，主号实测）\ntitle: Invite friends and get additional usage\nsubtitle: Invite a friend and you'll both get 1 billion Muse tokens when they redeem your code in Settings within 48 hours of joining. 3 use"
+     "最近那个 EMOVION 它不是放出了一个消息说让我们免费跑 GPT-6.3 Extra，但是但是它不是免费的公益站，呃，是我授权它脱敏后编程对话做训练和评测，它给我免费算力。然后呢，权益就是两个模型 GPT-6.3。你去找一下这个，然后看一下怎么才能拿到手，帮我免费去拿这两个模型。嗯，你先告诉我那个训练和测评它是怎么样的，会不会对我造成影响？",
+     "最近那个 EMOVION 它不是放出了一个消息说让我们免费跑 GPT-6.3 Extra，但是但是它不是免费的公益站，呃，是我授权它脱敏后编程对话做训练和评测，它给我免费算力。然后呢，权益就是两个模型 GPT-6.3。你去找一下这个，然后看一下怎么才能拿到手，帮我免费去拿这两个模型。嗯，你先告诉我那个训练和测评它是怎么样的，会不会对我造成影响？\n\n\n请继续完成未完成的任务。",
+     "可以的话，那你直接就帮我拿到这个免费模型吧，由你全权操控，不要抢我的前台就行了。"
     ]
    },
    {
     "name": "性能提速/效率",
-    "all": 1455,
-    "recent30d": 1305,
-    "weight": 4065,
+    "all": 1510,
+    "recent30d": 1348,
+    "weight": 4206,
     "samples": [
-     "探索muse使用与能力扩展\nWorkBuddy\n已完成 1m\n不是，方向正好相反。「主动邀请 3 次」是别人填老大的码 QMV1S2，不是老大填别人的码。\n官方接口原文（/api/hatch/invite 200，主号实测）\ntitle: Invite friends and get additional usage\nsubtitle: Invite a friend and you'll both get 1 billion Muse tokens when they redeem your code in Settings within 48 hours of joining. 3 use",
-     "速度，效率",
-     "哔哩哔哩卡死"
+     "刚刚嗯它又卡死了，因为我开了好几个会话，嗯，五六个会话，然后它又卡死了，然后我点那个一键修复，它也没有给我修复成功。还是那个卡死的状态。然后就是修复的时候能不能也不让这个 WB 重启，然后也能修复的，可以的话就这么做，然后成果就丢到我桌面上。",
+     "还有一点就是嗯。我让它在云端上面跑，它有时候呃我的电脑也会卡死，那么它在云端上面有时候跑着跑着也会卡死那。我需要他有一个永远不死的修复去修复他，就算正太电脑死机了都能去修好他的死机，还有云端镜像的异常状态不能导致我本机出问题，比如云端卡死了不能给我的本机也同步成卡死状态，这种。还有镜像云端的的模型必须全部走免费的，不许碰我的wb积分还有网站上面买的模型",
+     "电脑很卡\n\n\n探针检测\n\n\n请继续完成未完成的任务。\n\n\n为什么自动关我wb窗口啊\n\n\n电脑还是卡wb也是\n\n\n不要重启\n\n\n继续找找\n\n\n继续\n\n\nwb又卡死了刚刚\n\n\n请继续完成未完成的任务。\n\n\n消息发不出去，然后发出去了也没有反应。没有显示，也不动。\n\n\n防一下，下次不要出现这种状况。\n\n\n你可以总结到嗯我历史上所有出现过的 WB 的问题吗？然后做一份一键解决放在电脑上，就算我的 WB 卡死了，然后我双击它之后也可以恢复正常状态，就不用我每次都重启电脑。才能让它恢复了。\n\n\n刚刚嗯它又卡死了，因为我开了好几个会话，嗯，五六个会话，然后它又卡死了，然后我点那个一键修复，它也没有给我修复成"
     ]
    },
    {
     "name": "账号/权限/自动化",
-    "all": 1429,
-    "recent30d": 1261,
-    "weight": 3951,
+    "all": 1450,
+    "recent30d": 1270,
+    "weight": 3990,
     "samples": [
-     "找回今天的记忆 继续muse赚钱项目\nWorkBuddy\n已完成 1m24s\n老大给的 147****4919 已接上断点续做：手机号专属钱包开户与 Muse-60 首单收款执行包落 手机号专属钱包开户与Muse首单收款执行包.md（10,306 B 回读 PASS，落盘脱敏），FIRST_CASH_PLAYBOOK.md 已加第 0 步（4,135 B 回读 PASS）。\n三条可落地路径（按老大手机号逐步操作）\n只用手机号（唯一「仅手机号」钱包）：应用商店装官方「数字人民币 / e-CNY」→ 新用户注册 → 填 147****4919 + 短信验证码 + 登录密码 → 开通/添加钱包 → ",
-     "探索muse使用与能力扩展\nWorkBuddy\n已完成 1m\n不是，方向正好相反。「主动邀请 3 次」是别人填老大的码 QMV1S2，不是老大填别人的码。\n官方接口原文（/api/hatch/invite 200，主号实测）\ntitle: Invite friends and get additional usage\nsubtitle: Invite a friend and you'll both get 1 billion Muse tokens when they redeem your code in Settings within 48 hours of joining. 3 use",
-     "探索muse使用与能力扩展\nWorkBuddy\n已完成 1m\n不是，方向正好相反。「主动邀请 3 次」是别人填老大的码 QMV1S2，不是老大填别人的码。\n官方接口原文（/api/hatch/invite 200，主号实测）\ntitle: Invite friends and get additional usage\nsubtitle: Invite a friend and you'll both get 1 billion Muse tokens when they redeem your code in Settings within 48 hours of joining. 3 use"
+     "可以像真人一样操作我的手机吗？你直接去全部自动操作，我就不用动了。",
+     "电脑很卡\n\n\n探针检测\n\n\n请继续完成未完成的任务。\n\n\n为什么自动关我wb窗口啊\n\n\n电脑还是卡wb也是\n\n\n不要重启\n\n\n继续找找\n\n\n继续\n\n\nwb又卡死了刚刚\n\n\n请继续完成未完成的任务。\n\n\n消息发不出去，然后发出去了也没有反应。没有显示，也不动。\n\n\n防一下，下次不要出现这种状况。",
+     "电脑很卡\n\n\n探针检测\n\n\n请继续完成未完成的任务。\n\n\n为什么自动关我wb窗口啊\n\n\n电脑还是卡wb也是\n\n\n不要重启\n\n\n继续找找\n\n\n继续\n\n\nwb又卡死了刚刚\n\n\n请继续完成未完成的任务。\n\n\n消息发不出去，然后发出去了也没有反应。没有显示，也不动。\n\n\n防一下，下次不要出现这种状况。\n\n\n你可以总结到嗯我历史上所有出现过的 WB 的问题吗？然后做一份一键解决放在电脑上，就算我的 WB 卡死了，然后我双击它之后也可以恢复正常状态，就不用我每次都重启电脑。才能让它恢复了。\n\n\n刚刚嗯它又卡死了，因为我开了好几个会话，嗯，五六个会话，然后它又卡死了，然后我点那个一键修复，它也没有给我修复成"
     ]
    },
    {
     "name": "界面/交互体验",
-    "all": 879,
-    "recent30d": 801,
-    "weight": 2481,
+    "all": 888,
+    "recent30d": 804,
+    "weight": 2496,
     "samples": [
-     "<conversation_history_summary>\nSummary of the conversation between an AI agent and a user.\nAll tasks described below are already completed.\n**DO NOT re-run, re-do or re-execute any of the tasks mentioned!**\nUse this summary only for context understanding.\n\n<analysis>\n按时间线：用户先提出全互联网信息获取愿景，随后聚焦 Muse 账",
+     "查找最便宜的gpt6.3astra\n请继续完成未完成的任务。\n16:43\nWorkBuddy\n已完成 3m22s\n公开可买最低：api.ai-pixel.online #2013（0.03x）→ ¥0.24 / ¥1.2；今日降价次低：api.linianai.com 经济档默认组 → ¥0.40 / ¥2.0（12-27 从 ¥4.0 档降 10 倍，无需邀请码）。\nA 级实拍排名（元/百万 token，输入/输出）：\napi.ai-pixel.online #2013 — ¥0.24 / ¥1.2\napi.linianai.com 经济档 — ¥0.40 / ¥2.0\nqunaapi.co",
      "查找最便宜的gpt6.3astra\n请继续完成未完成的任务。\n16:43\nWorkBuddy\n已完成 3m22s\n公开可买最低：api.ai-pixel.online #2013（0.03x）→ ¥0.24 / ¥1.2；今日降价次低：api.linianai.com 经济档默认组 → ¥0.40 / ¥2.0（12-27 从 ¥4.0 档降 10 倍，无需邀请码）。\nA 级实拍排名（元/百万 token，输入/输出）：\napi.ai-pixel.online #2013 — ¥0.24 / ¥1.2\napi.linianai.com 经济档 — ¥0.40 / ¥2.0\nqunaapi.co",
      "查找最便宜的gpt6.3astra\n请继续完成未完成的任务。\n16:43\nWorkBuddy\n已完成 3m22s\n公开可买最低：api.ai-pixel.online #2013（0.03x）→ ¥0.24 / ¥1.2；今日降价次低：api.linianai.com 经济档默认组 → ¥0.40 / ¥2.0（12-27 从 ¥4.0 档降 10 倍，无需邀请码）。\nA 级实拍排名（元/百万 token，输入/输出）：\napi.ai-pixel.online #2013 — ¥0.24 / ¥1.2\napi.linianai.com 经济档 — ¥0.40 / ¥2.0\nqunaapi.co"
     ]
    },
    {
     "name": "空间/整理/清理",
-    "all": 760,
-    "recent30d": 634,
-    "weight": 2028,
+    "all": 769,
+    "recent30d": 640,
+    "weight": 2049,
     "samples": [
      "查找最便宜的gpt6.3astra\n请继续完成未完成的任务。\n16:43\nWorkBuddy\n已完成 3m22s\n公开可买最低：api.ai-pixel.online #2013（0.03x）→ ¥0.24 / ¥1.2；今日降价次低：api.linianai.com 经济档默认组 → ¥0.40 / ¥2.0（12-27 从 ¥4.0 档降 10 倍，无需邀请码）。\nA 级实拍排名（元/百万 token，输入/输出）：\napi.ai-pixel.online #2013 — ¥0.24 / ¥1.2\napi.linianai.com 经济档 — ¥0.40 / ¥2.0\nqunaapi.co",
-     "探索muse使用与能力扩展\nWorkBuddy\n已完成 1m\n不是，方向正好相反。「主动邀请 3 次」是别人填老大的码 QMV1S2，不是老大填别人的码。\n官方接口原文（/api/hatch/invite 200，主号实测）\ntitle: Invite friends and get additional usage\nsubtitle: Invite a friend and you'll both get 1 billion Muse tokens when they redeem your code in Settings within 48 hours of joining. 3 use",
-     "探索muse使用与能力扩展\nWorkBuddy\n已完成 1m\n不是，方向正好相反。「主动邀请 3 次」是别人填老大的码 QMV1S2，不是老大填别人的码。\n官方接口原文（/api/hatch/invite 200，主号实测）\ntitle: Invite friends and get additional usage\nsubtitle: Invite a friend and you'll both get 1 billion Muse tokens when they redeem your code in Settings within 48 hours of joining. 3 use"
+     "查找最便宜的gpt6.3astra\n请继续完成未完成的任务。\n16:43\nWorkBuddy\n已完成 3m22s\n公开可买最低：api.ai-pixel.online #2013（0.03x）→ ¥0.24 / ¥1.2；今日降价次低：api.linianai.com 经济档默认组 → ¥0.40 / ¥2.0（12-27 从 ¥4.0 档降 10 倍，无需邀请码）。\nA 级实拍排名（元/百万 token，输入/输出）：\napi.ai-pixel.online #2013 — ¥0.24 / ¥1.2\napi.linianai.com 经济档 — ¥0.40 / ¥2.0\nqunaapi.co",
+     "查找最便宜的gpt6.3astra\n请继续完成未完成的任务。\n16:43\nWorkBuddy\n已完成 3m22s\n公开可买最低：api.ai-pixel.online #2013（0.03x）→ ¥0.24 / ¥1.2；今日降价次低：api.linianai.com 经济档默认组 → ¥0.40 / ¥2.0（12-27 从 ¥4.0 档降 10 倍，无需邀请码）。\nA 级实拍排名（元/百万 token，输入/输出）：\napi.ai-pixel.online #2013 — ¥0.24 / ¥1.2\napi.linianai.com 经济档 — ¥0.40 / ¥2.0\nqunaapi.co"
     ]
    },
    {
     "name": "AI全能/自主进化",
-    "all": 680,
-    "recent30d": 620,
-    "weight": 1920,
+    "all": 693,
+    "recent30d": 627,
+    "weight": 1947,
     "samples": [
-     "利用全知系统迭代升级\nWorkBuddy\n已完成\n该通知对应早期已被替换的旧任务 RolGA8：其首步 shutil.rmtree(Z:/.../parts) 被 safe-delete 拦截导致整条命令 exit code 1，随后的旧版下载器从未执行。\n本轮 v24 交付完全未依赖它——已改用版本化目录 authority_v3/parts_v3 与修订后的分片命名重跑，284/284 分片 0 失败、95.28 MB 全量落地，15/15 核心资产回读 OK，中文概念精确命中 38,062 条，报告与成果均已交付。无需补救，台账 QUANZHI-V19-20261227 已固化下一步。\n",
-     "利用全知系统迭代升级\nWorkBuddy\n已完成\n该通知对应早期已被替换的旧任务 RolGA8：其首步 shutil.rmtree(Z:/.../parts) 被 safe-delete 拦截导致整条命令 exit code 1，随后的旧版下载器从未执行。\n本轮 v24 交付完全未依赖它——已改用版本化目录 authority_v3/parts_v3 与修订后的分片命名重跑，284/284 分片 0 失败、95.28 MB 全量落地，15/15 核心资产回读 OK，中文概念精确命中 38,062 条，报告与成果均已交付。无需补救，台账 QUANZHI-V19-20261227 已固化下一步。\n",
-     "升级全知系统迭代\n利用全知系统迭代升级\nWorkBuddy\n已完成\n该通知对应早期已被替换的旧任务 RolGA8：其首步 shutil.rmtree(Z:/...\nparts\n) 被 safe-delete 拦截导致整条命令 exit code 1，随后的旧版下载器从未执行。\n本轮 v24 交付完全未依赖它——已改用版本化目录 authority_v3/parts_v3 与修订后的分片命名重跑，284/284 分片 0 失败、95.28 MB 全量落地，15/15 核心资产回读 OK，中文概念精确命中 38,062 条，报告与成果均已交付。无需补救，台账 QUANZHI-V19-2026122"
+     "升级全知系统迭代\n利用全知系统迭代升级\nWorkBuddy\n已完成\n该通知对应早期已被替换的旧任务 RolGA8：其首步 shutil.rmtree(Z:/...\nparts\n) 被 safe-delete 拦截导致整条命令 exit code 1，随后的旧版下载器从未执行。\n本轮 v24 交付完全未依赖它——已改用版本化目录 authority_v3/parts_v3 与修订后的分片命名重跑，284/284 分片 0 失败、95.28 MB 全量落地，15/15 核心资产回读 OK，中文概念精确命中 38,062 条，报告与成果均已交付。无需补救，台账 QUANZHI-V19-2026122",
+     "<conversation_history_summary>\nSummary of the conversation between an AI agent and a user.\nAll tasks described below are already completed.\n**DO NOT re-run, re-do or re-execute any of the tasks mentioned!**\nUse this summary only for context understanding.\n\n<analysis>\n按时间线，用户从旧 WorkBuddy/全知任务中断与频率限制恢",
+     "<conversation_history_summary>\nSummary of the conversation between an AI agent and a user.\nAll tasks described below are already completed.\n**DO NOT re-run, re-do or re-execute any of the tasks mentioned!**\nUse this summary only for context understanding.\n\n<analysis>\n按时间线，用户从旧 WorkBuddy/全知任务中断与频率限制恢"
     ]
    },
    {
     "name": "开发/架构/全栈",
-    "all": 534,
-    "recent30d": 450,
-    "weight": 1434,
+    "all": 538,
+    "recent30d": 451,
+    "weight": 1440,
     "samples": [
-     "自己想办法解决啊，隔离两个QQ的环境什么的\n\n\n继续\n\n\n继续测试批量加群",
-     "<conversation_history_summary>\nSummary of the conversation between an AI agent and a user.\nAll tasks described below are already completed.\n**DO NOT re-run, re-do or re-execute any of the tasks mentioned!**\nUse this summary only for context understanding.\n\n<analysis>\n按时间线：用户先提出全互联网信息获取愿景，随后聚焦 Muse 账",
-     "<conversation_history_summary>\nSummary of the conversation between an AI agent and a user.\nAll tasks described below are already completed.\n**DO NOT re-run, re-do or re-execute any of the tasks mentioned!**\nUse this summary only for context understanding.\n\n<analysis>\n按时间线：用户先提出全互联网信息获取愿景，随后聚焦 Muse 账"
+     "升级全知系统迭代\n利用全知系统迭代升级\nWorkBuddy\n已完成\n该通知对应早期已被替换的旧任务 RolGA8：其首步 shutil.rmtree(Z:/...\nparts\n) 被 safe-delete 拦截导致整条命令 exit code 1，随后的旧版下载器从未执行。\n本轮 v24 交付完全未依赖它——已改用版本化目录 authority_v3/parts_v3 与修订后的分片命名重跑，284/284 分片 0 失败、95.28 MB 全量落地，15/15 核心资产回读 OK，中文概念精确命中 38,062 条，报告与成果均已交付。无需补救，台账 QUANZHI-V19-2026122",
+     "<conversation_history_summary>\nSummary of the conversation between an AI agent and a user.\nAll tasks described below are already completed.\n**DO NOT re-run, re-do or re-execute any of the tasks mentioned!**\nUse this summary only for context understanding.\n\n<analysis>\n按时间线，用户从旧 WorkBuddy/全知任务中断与频率限制恢",
+     "<conversation_history_summary>\nSummary of the conversation between an AI agent and a user.\nAll tasks described below are already completed.\n**DO NOT re-run, re-do or re-execute any of the tasks mentioned!**\nUse this summary only for context understanding.\n\n<analysis>\n按时间线，用户从旧 WorkBuddy/全知任务中断与频率限制恢"
     ]
    }
   ],
@@ -288,82 +288,40 @@
    {
     "src": "历史偏好",
     "text": "继续推进「模型/大模型/.token」相关能力",
-    "score": 5796
+    "score": 5958
    },
    {
     "src": "历史偏好",
     "text": "继续推进「工具整合/部署」相关能力",
-    "score": 5778
+    "score": 5799
    },
    {
     "src": "历史偏好",
     "text": "继续推进「性能提速/效率」相关能力",
-    "score": 4065
+    "score": 4206
    },
    {
     "src": "历史偏好",
     "text": "继续推进「账号/权限/自动化」相关能力",
-    "score": 3951
+    "score": 3990
    }
   ]
  },
  "selfcheck": {
-  "summary": "RESULT 30/31 PASS  (HAS FAIL)",
-  "fails": [
-   "[FAIL] 分身人格正确                           answer='【SA 本地推理 · 未接入外部模型】\\n问题：当前状态摘要：{\"时间\": \"2026-12-27T17:58:05\", \"记忆\": {\"episodic\": 40006, \"semantic\": 16'"
-  ],
-  "passed": 30,
+  "summary": "RESULT 31/31 PASS  (ALL GREEN)",
+  "fails": [],
+  "passed": 31,
   "total": 31
  },
  "bringup": {
-  "last_line": "[17:58:13]   [FAIL] 分身人格正确                           answer='【SA 本地推理 · 未接入外部模型】\\n问题：当前状态摘要：{\"时间\": \"2026-12-27T17:58:05\", \"记忆\": {\"epi",
-  "mtime": 1798365493.8681042
+  "last_line": "[00:11:03] selfcheck: no summary",
+  "mtime": 1798387863.556789
  },
  "hub_tasks": [
   {
-   "name": "Hub-ContextDiet",
-   "next": "2027/1/3 3:20:00",
-   "last": "2026/12/27 3:20:01",
-   "result": 0,
-   "ok": true,
-   "never": false,
-   "pending": false,
-   "aborted": false
-  },
-  {
-   "name": "Hub-CloudBrain-Snapshot",
-   "next": "2026/12/27 19:54:23",
-   "last": "2026/12/23 21:52:23",
-   "result": 0,
-   "ok": true,
-   "never": false,
-   "pending": false,
-   "aborted": false
-  },
-  {
-   "name": "Hub-AIArt-EfficiencyHunter 2026/12/27 18:28:50 2026/12/27 17:58:51",
-   "next": "2026/12/27 18:28:50",
-   "last": "2026/12/27 17:58:51",
-   "result": 0,
-   "ok": true,
-   "never": false,
-   "pending": false,
-   "aborted": false
-  },
-  {
-   "name": "Hub-DesktopAgents-Check",
-   "next": "2026/12/27 19:05:00",
-   "last": "2026/12/25 13:39:44",
-   "result": 2,
-   "ok": false,
-   "never": false,
-   "pending": false,
-   "aborted": false
-  },
-  {
-   "name": "Hub-CloudResults-Pull",
-   "next": "2026/12/27 18:18:12",
-   "last": "2026/12/27 17:18:13",
+   "name": "Hub-AIArt-EfficiencyHunter 2026/12/28 0:28:50",
+   "next": "2026/12/28 0:28:50",
+   "last": "2026/12/27 23:58:51",
    "result": 0,
    "ok": true,
    "never": false,
@@ -381,9 +339,39 @@
    "aborted": false
   },
   {
-   "name": "Hub-IdleAudit",
-   "next": "2026/12/27 23:30:00",
-   "last": "2026/12/24 23:30:01",
+   "name": "Hub-CloudBrain-Snapshot",
+   "next": "2026/12/28 1:54:23",
+   "last": "2026/12/23 21:52:23",
+   "result": 0,
+   "ok": true,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-CloudResults-Pull",
+   "next": "2026/12/28 0:18:12",
+   "last": "2026/12/27 22:48:15",
+   "result": 2147943467,
+   "ok": false,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-ContextDiet",
+   "next": "2027/1/3 3:20:00",
+   "last": "2026/12/27 3:20:01",
+   "result": 0,
+   "ok": true,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-DesktopAgents-Check",
+   "next": "2026/12/28 1:05:00",
+   "last": "2026/12/25 13:39:44",
    "result": 2,
    "ok": false,
    "never": false,
@@ -392,8 +380,8 @@
   },
   {
    "name": "Hub-Efficiency-Radar",
-   "next": "2026/12/27 19:44:10",
-   "last": "2026/12/27 17:44:11",
+   "next": "2026/12/28 1:44:10",
+   "last": "2026/12/27 23:44:11",
    "result": 2,
    "ok": false,
    "never": false,
@@ -401,58 +389,8 @@
    "aborted": false
   },
   {
-   "name": "Hub-GH-Trending",
-   "next": "2026/12/27 18:10:00",
-   "last": "2026/12/23 18:10:01",
-   "result": 0,
-   "ok": true,
-   "never": false,
-   "pending": false,
-   "aborted": false
-  },
-  {
-   "name": "Hub-GitHub-AutoPull",
-   "next": "2026/12/28 7:30:00",
-   "last": "2026/12/27 9:44:14",
-   "result": 0,
-   "ok": true,
-   "never": false,
-   "pending": false,
-   "aborted": false
-  },
-  {
-   "name": "Hub-Hy4AutoPaid",
-   "next": "2026/12/27 18:09:52",
-   "last": "2026/12/27 17:39:53",
-   "result": 0,
-   "ok": true,
-   "never": false,
-   "pending": false,
-   "aborted": false
-  },
-  {
-   "name": "Hub-Intel-AI-PM",
-   "next": "2026/12/27 18:15:00",
-   "last": "2026/12/26 18:15:01",
-   "result": 0,
-   "ok": true,
-   "never": false,
-   "pending": false,
-   "aborted": false
-  },
-  {
-   "name": "Hub-Intel-AI",
-   "next": "2026/12/28 6:15:00",
-   "last": "1999/11/30 0:00:00",
-   "result": 267011,
-   "ok": true,
-   "never": true,
-   "pending": true,
-   "aborted": false
-  },
-  {
-   "name": "Hub-Intel-Feeds",
-   "next": "2026/12/28 6:10:00",
+   "name": "Hub-EndlessPaintLoop",
+   "next": "2026/12/28 0:17:00",
    "last": "1999/11/30 0:00:00",
    "result": 267011,
    "ok": true,
@@ -471,6 +409,136 @@
    "aborted": false
   },
   {
+   "name": "Hub-GH-Trending",
+   "next": "2026/12/28 2:10:00",
+   "last": "2026/12/23 18:10:01",
+   "result": 0,
+   "ok": true,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-GitHub-AutoPull",
+   "next": "2026/12/28 7:30:00",
+   "last": "2026/12/27 9:44:14",
+   "result": 0,
+   "ok": true,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-IdleAudit",
+   "next": "2026/12/28 23:30:00",
+   "last": "2026/12/24 23:30:01",
+   "result": 2,
+   "ok": false,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-ImmortalLocalGuard",
+   "next": "2026/12/28 0:21:00",
+   "last": "1999/11/30 0:00:00",
+   "result": 267011,
+   "ok": true,
+   "never": true,
+   "pending": true,
+   "aborted": false
+  },
+  {
+   "name": "Hub-Intel-AI",
+   "next": "2026/12/28 6:15:00",
+   "last": "1999/11/30 0:00:00",
+   "result": 267011,
+   "ok": true,
+   "never": true,
+   "pending": true,
+   "aborted": false
+  },
+  {
+   "name": "Hub-Intel-AI-PM",
+   "next": "2026/12/28 18:15:00",
+   "last": "2026/12/27 19:59:30",
+   "result": 0,
+   "ok": true,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-Intel-Feeds",
+   "next": "2026/12/28 6:10:00",
+   "last": "1999/11/30 0:00:00",
+   "result": 267011,
+   "ok": true,
+   "never": true,
+   "pending": true,
+   "aborted": false
+  },
+  {
+   "name": "Hub-Intel-GitHub",
+   "next": "2026/12/28 6:05:00",
+   "last": "1999/11/30 0:00:00",
+   "result": 267011,
+   "ok": true,
+   "never": true,
+   "pending": true,
+   "aborted": false
+  },
+  {
+   "name": "Hub-IntelPanel",
+   "next": "2026/12/28 8:00:00",
+   "last": "2026/12/27 20:00:01",
+   "result": 0,
+   "ok": true,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-Hy4AutoPaid",
+   "next": "2026/12/28 0:39:52",
+   "last": "2026/12/28 0:09:53",
+   "result": 0,
+   "ok": true,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-IntelPanel-Watchdog",
+   "next": "2026/12/28 0:35:00",
+   "last": "2026/12/27 22:35:04",
+   "result": 0,
+   "ok": true,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-JunkProcess-Hunter",
+   "next": "2026/12/28 0:40:03",
+   "last": "2026/12/28 0:10:04",
+   "result": 2,
+   "ok": false,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-LocalToCloudSync",
+   "next": "2026/12/28 0:17:00",
+   "last": "1999/11/30 0:00:00",
+   "result": 267011,
+   "ok": true,
+   "never": true,
+   "pending": true,
+   "aborted": false
+  },
+  {
    "name": "Hub-Lora-AutoCheck",
    "next": "2026/12/28 8:20:00",
    "last": "2026/12/27 9:44:14",
@@ -481,19 +549,19 @@
    "aborted": false
   },
   {
-   "name": "Hub-JunkProcess-Hunter",
-   "next": "2026/12/27 18:10:03",
-   "last": "2026/12/27 17:40:04",
-   "result": 2,
+   "name": "Hub-OneSecond-SLA-Guard",
+   "next": "2026/12/28 0:17:33",
+   "last": "2026/12/28 0:16:34",
+   "result": 267014,
    "ok": false,
    "never": false,
    "pending": false,
    "aborted": false
   },
   {
-   "name": "Hub-IntelPanel",
-   "next": "2026/12/27 20:00:00",
-   "last": "2026/12/27 9:44:15",
+   "name": "Hub-PC-SLA-Probe",
+   "next": "2026/12/28 1:56:08",
+   "last": "2026/12/27 23:56:09",
    "result": 0,
    "ok": true,
    "never": false,
@@ -502,48 +570,18 @@
   },
   {
    "name": "Hub-MemOrchestrator",
-   "next": "2026/12/28 0:05:00",
-   "last": "2026/12/27 0:05:01",
-   "result": 1073807364,
+   "next": "2026/12/29 0:05:00",
+   "last": "2026/12/28 0:05:01",
+   "result": 267009,
    "ok": false,
    "never": false,
    "pending": false,
    "aborted": false
   },
   {
-   "name": "Hub-PC-SLA-Probe",
-   "next": "2026/12/27 19:56:08",
-   "last": "2026/12/27 17:56:09",
-   "result": 0,
-   "ok": true,
-   "never": false,
-   "pending": false,
-   "aborted": false
-  },
-  {
-   "name": "Hub-Relay-Checkin",
-   "next": "2026/12/28 9:00:00",
-   "last": "1999/11/30 0:00:00",
-   "result": 267011,
-   "ok": true,
-   "never": true,
-   "pending": true,
-   "aborted": false
-  },
-  {
    "name": "Hub-Relay-Checkin-PM",
-   "next": "2026/12/27 21:00:00",
-   "last": "1999/11/30 0:00:00",
-   "result": 267011,
-   "ok": true,
-   "never": true,
-   "pending": true,
-   "aborted": false
-  },
-  {
-   "name": "Hub-QQDeepLearn",
-   "next": "2026/12/27 18:16:43",
-   "last": "2026/12/27 17:16:44",
+   "next": "2026/12/28 21:00:00",
+   "last": "2026/12/27 21:00:00",
    "result": 0,
    "ok": true,
    "never": false,
@@ -551,18 +589,8 @@
    "aborted": false
   },
   {
-   "name": "Hub-IntelPanel-Watchdog",
-   "next": "2026/12/27 18:35:00",
-   "last": "2026/12/27 17:05:01",
-   "result": 0,
-   "ok": true,
-   "never": false,
-   "pending": false,
-   "aborted": false
-  },
-  {
-   "name": "Hub-Intel-GitHub",
-   "next": "2026/12/28 6:05:00",
+   "name": "Hub-Relay-KeyHarvest",
+   "next": "2026/12/28 5:30:00",
    "last": "1999/11/30 0:00:00",
    "result": 267011,
    "ok": true,
@@ -581,6 +609,26 @@
    "aborted": false
   },
   {
+   "name": "Hub-Relay-Register",
+   "next": "2026/12/28 4:10:00",
+   "last": "1999/11/30 0:00:00",
+   "result": 267011,
+   "ok": true,
+   "never": true,
+   "pending": true,
+   "aborted": false
+  },
+  {
+   "name": "Hub-Relay-SignCards",
+   "next": "2026/12/28 21:25:00",
+   "last": "2026/12/27 21:25:00",
+   "result": 0,
+   "ok": true,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
    "name": "Hub-Relay-Probe",
    "next": "2026/12/28 3:30:00",
    "last": "1999/11/30 0:00:00",
@@ -591,63 +639,23 @@
    "aborted": false
   },
   {
-   "name": "Hub-Relay-KeyHarvest",
-   "next": "2026/12/28 5:30:00",
-   "last": "1999/11/30 0:00:00",
-   "result": 267011,
-   "ok": true,
-   "never": true,
-   "pending": true,
-   "aborted": false
-  },
-  {
-   "name": "Hub-SA-EvolveLoop",
-   "next": "2026/12/28 0:08:00",
-   "last": "2026/12/27 0:08:01",
-   "result": 1073807364,
-   "ok": false,
-   "never": false,
-   "pending": false,
-   "aborted": false
-  },
-  {
-   "name": "Hub-Social-Bili",
-   "next": "2026/12/28 2:20:00",
-   "last": "1999/11/30 0:00:00",
-   "result": 267011,
-   "ok": true,
-   "never": true,
-   "pending": true,
-   "aborted": false
-  },
-  {
-   "name": "Hub-OneSecond-SLA-Guard",
-   "next": "2026/12/27 18:05:33",
-   "last": "2026/12/27 18:04:34",
-   "result": 2147946720,
-   "ok": false,
-   "never": false,
-   "pending": false,
-   "aborted": true
-  },
-  {
    "name": "Hub-Relay-SignReward",
-   "next": "2026/12/27 21:20:00",
-   "last": "1999/11/30 0:00:00",
-   "result": 267011,
+   "next": "2026/12/28 21:20:00",
+   "last": "2026/12/27 21:20:00",
+   "result": 0,
    "ok": true,
-   "never": true,
-   "pending": true,
+   "never": false,
+   "pending": false,
    "aborted": false
   },
   {
-   "name": "Hub-Social-Douyin",
-   "next": "2026/12/28 2:55:00",
-   "last": "1999/11/30 0:00:00",
-   "result": 267011,
+   "name": "Hub-QQDeepLearn",
+   "next": "2026/12/28 0:46:43",
+   "last": "2026/12/27 22:46:44",
+   "result": 0,
    "ok": true,
-   "never": true,
-   "pending": true,
+   "never": false,
+   "pending": false,
    "aborted": false
   },
   {
@@ -661,8 +669,8 @@
    "aborted": false
   },
   {
-   "name": "Hub-Relay-SignCards",
-   "next": "2026/12/27 21:25:00",
+   "name": "Hub-Relay-Checkin",
+   "next": "2026/12/28 9:00:00",
    "last": "1999/11/30 0:00:00",
    "result": 267011,
    "ok": true,
@@ -671,8 +679,8 @@
    "aborted": false
   },
   {
-   "name": "Hub-Social-QQ",
-   "next": "2026/12/28 1:10:00",
+   "name": "Hub-Social-Bili",
+   "next": "2026/12/28 2:20:00",
    "last": "1999/11/30 0:00:00",
    "result": 267011,
    "ok": true,
@@ -681,33 +689,23 @@
    "aborted": false
   },
   {
-   "name": "Hub-Social-QQAnalyze",
-   "next": "2026/12/28 1:25:00",
-   "last": "1999/11/30 0:00:00",
-   "result": 267011,
-   "ok": true,
-   "never": true,
-   "pending": true,
-   "aborted": false
-  },
-  {
-   "name": "Hub-Relay-Register",
-   "next": "2026/12/28 4:10:00",
-   "last": "1999/11/30 0:00:00",
-   "result": 267011,
-   "ok": true,
-   "never": true,
-   "pending": true,
-   "aborted": false
-  },
-  {
-   "name": "Hub-WB-MemReclaim",
-   "next": "2026/12/27 19:16:10",
-   "last": "2026/12/27 17:16:11",
-   "result": 0,
-   "ok": true,
+   "name": "Hub-SA-EvolveLoop",
+   "next": "2026/12/29 0:08:00",
+   "last": "2026/12/28 0:08:01",
+   "result": 267009,
+   "ok": false,
    "never": false,
    "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-Social-Douyin",
+   "next": "2026/12/28 2:55:00",
+   "last": "1999/11/30 0:00:00",
+   "result": 267011,
+   "ok": true,
+   "never": true,
+   "pending": true,
    "aborted": false
   },
   {
@@ -721,9 +719,29 @@
    "aborted": false
   },
   {
+   "name": "Hub-Vault-Harvest",
+   "next": "2026/12/28 8:00:00",
+   "last": "2026/12/27 20:00:01",
+   "result": 267014,
+   "ok": false,
+   "never": false,
+   "pending": false,
+   "aborted": false
+  },
+  {
+   "name": "Hub-Social-QQ",
+   "next": "2026/12/28 1:10:00",
+   "last": "1999/11/30 0:00:00",
+   "result": 267011,
+   "ok": true,
+   "never": true,
+   "pending": true,
+   "aborted": false
+  },
+  {
    "name": "Hub-YieldWatchdog",
-   "next": "2026/12/27 21:30:00",
-   "last": "2026/12/27 16:05:46",
+   "next": "2026/12/28 3:30:00",
+   "last": "2026/12/27 21:30:01",
    "result": 0,
    "ok": true,
    "never": false,
@@ -731,9 +749,19 @@
    "aborted": false
   },
   {
-   "name": "Hub-Vault-Harvest",
-   "next": "2026/12/27 20:00:00",
-   "last": "2026/12/27 9:44:14",
+   "name": "Hub-Social-QQAnalyze",
+   "next": "2026/12/28 1:25:00",
+   "last": "1999/11/30 0:00:00",
+   "result": 267011,
+   "ok": true,
+   "never": true,
+   "pending": true,
+   "aborted": false
+  },
+  {
+   "name": "Hub-WB-MemReclaim",
+   "next": "2026/12/28 1:16:10",
+   "last": "2026/12/27 23:16:12",
    "result": 0,
    "ok": true,
    "never": false,
@@ -750,106 +778,197 @@
   "best": "dispatcher 自动降级"
  },
  "radar": {
-  "generated_at": "2026-12-27 03:42:37",
-  "count": 0,
-  "alerts": []
+  "generated_at": "2026-12-25 13:34:57",
+  "count": 9,
+  "alerts": [
+   {
+    "type": "NEW",
+    "repo": "ccch1mneyyy/dsh-Go",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "lang": "Dart",
+    "gain": 2386,
+    "stars": 76679,
+    "since": "daily"
+   },
+   {
+    "type": "SURGE",
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "lang": "Python",
+    "gain": 1963,
+    "stars": 171169,
+    "since": "daily"
+   },
+   {
+    "type": "NEW",
+    "repo": "pingdotgg/t3code",
+    "url": "https://github.com/pingdotgg/t3code",
+    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "lang": "TypeScript",
+    "gain": 1283,
+    "stars": 111674,
+    "since": "daily"
+   },
+   {
+    "type": "NEW",
+    "repo": "armanlife/arman-vpn-client",
+    "url": "https://github.com/armanlife/arman-vpn-client",
+    "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+    "lang": "Go",
+    "gain": 396,
+    "stars": 2203,
+    "since": "daily"
+   },
+   {
+    "type": "NEW",
+    "repo": "Gamer92000/echo-dot-assist",
+    "url": "https://github.com/Gamer92000/echo-dot-assist",
+    "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "lang": "C",
+    "gain": 308,
+    "stars": 3544,
+    "since": "daily"
+   },
+   {
+    "type": "NEW",
+    "repo": "pydantic/monty",
+    "url": "https://github.com/pydantic/monty",
+    "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "lang": "Rust",
+    "gain": 281,
+    "stars": 10052,
+    "since": "daily"
+   },
+   {
+    "type": "NEW",
+    "repo": "BerriAI/litellm",
+    "url": "https://github.com/BerriAI/litellm",
+    "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "lang": "Python",
+    "gain": 267,
+    "stars": 65946,
+    "since": "daily"
+   },
+   {
+    "type": "NEW",
+    "repo": "mlflow/mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "lang": "Python",
+    "gain": 95,
+    "stars": 30134,
+    "since": "daily"
+   },
+   {
+    "type": "NEW",
+    "repo": "ccch1mneyyy/dsh-TUI",
+    "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "lang": "TypeScript",
+    "gain": 55,
+    "stars": 9514,
+    "since": "daily"
+   }
+  ]
  },
  "episodes": [
   {
-   "id": 109114,
-   "ts": "2026-12-27T18:03:23",
+   "id": 110121,
+   "ts": "2026-12-28T00:16:13",
+   "kind": "tool",
+   "actor": "self",
+   "content": "decision_gate({\"action\": \"report\"}) -> OK",
+   "score": 1.0
+  },
+  {
+   "id": 110120,
+   "ts": "2026-12-28T00:16:13",
+   "kind": "model",
+   "actor": "self",
+   "content": "dispatcher 推理成功 1617字",
+   "score": 1.0
+  },
+  {
+   "id": 110119,
+   "ts": "2026-12-28T00:14:00",
    "kind": "cycle",
    "actor": "self",
    "content": "来源=dispatcher 动作=4 成功=3",
    "score": 2.0
   },
   {
-   "id": 109113,
-   "ts": "2026-12-27T18:03:22",
+   "id": 110118,
+   "ts": "2026-12-28T00:14:00",
    "kind": "tool",
    "actor": "self",
-   "content": "rsi({\"action\": \"status\"}) -> OK",
-   "score": 1.0
-  },
-  {
-   "id": 109112,
-   "ts": "2026-12-27T18:03:22",
-   "kind": "tool",
-   "actor": "self",
-   "content": "search_memory({\"query\": \"磁盘紧张 重复目标 去重 归档旧仓库 上轮空间分析 失败原因\", \"limit\": 10}) -> OK",
-   "score": 1.0
-  },
-  {
-   "id": 109111,
-   "ts": "2026-12-27T18:03:22",
-   "kind": "tool",
-   "actor": "self",
-   "content": "grep({\"pattern\": \"model_router|watcher_err|def health\", \"path\": \".\", \"limit\": 40}) -> FAIL: 越界：不在沙箱根内",
+   "content": "grep({\"pattern\": \"磁盘紧张|归档旧仓库|disk_pressure|low_disk_space|deduplicate_goal|goal_exists|add_goal\\\\(|create_goal\\\\(\", \"path\": \".\", \"limit\": 40}) -> FAIL: 越界：不在沙箱根内",
    "score": -1.0
   },
   {
-   "id": 109110,
-   "ts": "2026-12-27T18:03:22",
+   "id": 110117,
+   "ts": "2026-12-28T00:14:00",
+   "kind": "tool",
+   "actor": "self",
+   "content": "search_memory({\"query\": \"磁盘紧张 归档旧仓库 磁盘清理 重复目标 去重 上轮执行结果 失败原因\", \"limit\": 15}) -> OK",
+   "score": 1.0
+  },
+  {
+   "id": 110116,
+   "ts": "2026-12-28T00:13:59",
+   "kind": "tool",
+   "actor": "self",
+   "content": "python({\"code\": \"import os,time,heapq,json\\nroot='D:\\\\\\\\'\\nstart=time.monotonic(); sizes={}; largest=[]; errors=0; files=0; complete=True\\nstack=[root]\\nwhile stack:\\n    if time.monotonic()-start>90:\\n     ) -> OK",
+   "score": 1.0
+  },
+  {
+   "id": 110115,
+   "ts": "2026-12-28T00:12:29",
    "kind": "tool",
    "actor": "self",
    "content": "disk_usage({}) -> OK",
    "score": 1.0
   },
   {
-   "id": 109109,
-   "ts": "2026-12-27T18:03:22",
+   "id": 110114,
+   "ts": "2026-12-28T00:12:29",
    "kind": "model",
    "actor": "self",
-   "content": "dispatcher 推理成功 587字",
+   "content": "dispatcher 推理成功 2221字",
    "score": 1.0
   },
   {
-   "id": 109108,
-   "ts": "2026-12-27T18:01:28",
-   "kind": "watcher_err",
+   "id": 110113,
+   "ts": "2026-12-28T00:10:48",
+   "kind": "insight",
    "actor": "self",
-   "content": "health:name 'model_router' is not defined",
-   "score": -1.0
+   "content": "动作多样性偏低，下轮应尝试新工具或推进目标",
+   "score": 0.0
   },
   {
-   "id": 109107,
-   "ts": "2026-12-27T18:01:13",
+   "id": 110112,
+   "ts": "2026-12-28T00:10:48",
+   "kind": "cycle",
+   "actor": "self",
+   "content": "来源=dispatcher 动作=0 成功=0",
+   "score": 0.0
+  },
+  {
+   "id": 110111,
+   "ts": "2026-12-28T00:10:48",
+   "kind": "model",
+   "actor": "self",
+   "content": "dispatcher 推理成功 2字",
+   "score": 1.0
+  },
+  {
+   "id": 110110,
+   "ts": "2026-12-28T00:10:11",
    "kind": "cycle",
    "actor": "self",
    "content": "来源=dispatcher 动作=4 成功=3",
    "score": 2.0
-  },
-  {
-   "id": 109106,
-   "ts": "2026-12-27T18:01:13",
-   "kind": "tool",
-   "actor": "self",
-   "content": "regression({\"action\": \"baseline\"}) -> OK",
-   "score": 1.0
-  },
-  {
-   "id": 109105,
-   "ts": "2026-12-27T18:01:13",
-   "kind": "tool",
-   "actor": "self",
-   "content": "python({\"code\": \"import os,json,shutil,time\\nfrom pathlib import Path\\nroot=Path('D:/')\\nu=shutil.disk_usage(root)\\nprint(json.dumps({'free_gib':round(u.free/2**30,2),'free_pct':round(u.free/u.total*100,2)},) -> OK",
-   "score": 1.0
-  },
-  {
-   "id": 109104,
-   "ts": "2026-12-27T18:00:38",
-   "kind": "tool",
-   "actor": "self",
-   "content": "grep({\"pattern\": \"磁盘紧张|归档旧仓库|disk_pressure|low_disk\", \"path\": \".\", \"limit\": 30}) -> FAIL: 越界：不在沙箱根内",
-   "score": -1.0
-  },
-  {
-   "id": 109103,
-   "ts": "2026-12-27T18:00:38",
-   "kind": "tool",
-   "actor": "self",
-   "content": "search_memory({\"query\": \"D盘 空间分析 大目录 旧仓库 归档 清理 实际释放\", \"limit\": 8}) -> OK",
-   "score": 1.0
   }
  ]
 }
