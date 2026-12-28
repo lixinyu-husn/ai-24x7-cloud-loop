@@ -4,7 +4,8 @@
     "context_and_memory",
     "credential_and_credit_lock",
     "model_routing_and_fallback",
-    "process_and_latency"
+    "process_and_latency",
+    "skills_and_hooks"
   ],
   "findings": [
     {
@@ -64,9 +65,18 @@
       "forbidden_wb_process_touched": false,
       "credit_or_auth_modified": false,
       "at": "2026-12-28T00:32:01+00:00"
+    },
+    {
+      "dim": "skills_and_hooks",
+      "wb_skill_count": 0,
+      "related_skills": [],
+      "readonly": true,
+      "forbidden_wb_process_touched": false,
+      "credit_or_auth_modified": false,
+      "at": "2026-12-28T02:55:16+00:00"
     }
   ],
-  "exhausted": false,
-  "status": "diagnosing",
-  "last_at": "2026-12-28T00:32:01+00:00"
+  "exhausted": true,
+  "status": "completed_exhausted",
+  "last_at": "2026-12-28T02:55:16+00:00"
 }
