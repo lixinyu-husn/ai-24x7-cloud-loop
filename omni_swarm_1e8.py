@@ -310,10 +310,15 @@ def cycle():
     m["last_cycle"] = c
     m["updated_at"] = utc()
     write_json(STATE / "MANIFEST.json", m)
+    _cpl = read_json(STATE / "COUPLING.json", {})
     write_json(STATE / "HEARTBEAT.json", {
         "status": "alive", "at": utc(), "cycles": c + 1, "version": new_ver,
         "last_wave_projects": len(pids), "covered_slots_total": (c + 1) * LANES,
-        "project_count": PROJECT_COUNT, "full_coverage_waves": WAVES_TOTAL,
+        "project_count": PROJECT_COUNT, "active_simultaneous": PROJECT_COUNT,
+        "full_coverage_waves": WAVES_TOTAL,
+        "system_id": _cpl.get("current_system_id"),
+        "hourly_coupling_generation": _cpl.get("couplings"),
+        "hourly_coupling_status": _cpl.get("status"),
         "runtime": "github-actions-24x7",
     })
     return {"cycle": c, "from_version": base_ver, "to_version": new_ver,
