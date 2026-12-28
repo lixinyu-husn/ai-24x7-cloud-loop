@@ -2,7 +2,7 @@ name: AI 24x7 Omni 100M Self-Iterating Projects (5m)
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '4,14,24,34,44,54 * * * *'
   workflow_dispatch:
     inputs:
       cycles:
