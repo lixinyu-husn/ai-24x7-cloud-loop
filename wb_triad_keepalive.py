@@ -409,6 +409,8 @@ def main():
     cloud_put("state/wb-triad/%s.json" % me, me_rec,
               (cloud_get("state/wb-triad/%s.json" % me, tok)[1]), "wb-triad heartbeat", tok)
     wr(NODE / "state/wb-triad/COVERAGE.json", cov)
+    cloud_put("state/wb-triad/COVERAGE.json", cov,
+              (cloud_get("state/wb-triad/COVERAGE.json", tok)[1]), "wb-triad coverage", tok)
     audit = NODE / "state/wb-triad/TRIAD-AUDIT.jsonl"
     audit.parent.mkdir(parents=True, exist_ok=True)
     line = json.dumps({"at": me_rec["at"], "role": role, "lease": owner, "actions": actions,
