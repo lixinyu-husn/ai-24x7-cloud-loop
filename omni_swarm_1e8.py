@@ -16,6 +16,7 @@
   python omni_swarm_1e8.py --verify-coverage
 """
 import argparse
+import concurrent.futures as cfut
 import datetime as dt
 import hashlib
 import json
@@ -48,7 +49,7 @@ OPERATORS = (
     "evaluate", "criticize", "metacognize", "link", "conflict", "blindspot", "lead", "advise",
 )
 PERSPECTIVES = ("事实", "机制", "证据", "缺口", "关联", "应用", "反例", "元认知")
-HTTP_TIMEOUT = 8
+HTTP_TIMEOUT = 5
 
 
 def utc():
@@ -209,35 +210,28 @@ def fetch_info(spec):
     return out, sources
 
 
-def iterate_project(spec, kb):
-    """单个项目的信息自我迭代：采集 → 提取线索/规则 → 与全局 KB 差分。"""
+def iterate_project(spec, known_uids):
+    """单个项目的信息自我迭代：采集 → 与全局 KB 差分 → 输出可融合 delta（无共享写）。"""
     items, sources = fetch_info(spec)
-    new_items, updated = [], 0
+    delta_items, updated = [], 0
     for it in items:
-        if it["uid"] not in kb["items"] and it.get("text"):
-            kb["items"][it["uid"]] = {
+        if it["uid"] not in known_uids and it.get("text"):
+            delta_items.append({
                 "uid": it["uid"], "source": it["source"], "title": it["title"][:200],
                 "url": it.get("url", ""), "text": it["text"],
                 "domain": spec["domain"], "operator": spec["operator"],
                 "perspective": spec["perspective"], "base_version": spec["base_version"],
                 "project_id": spec["project_id"], "at": utc(),
-            }
-            new_items.append(it["uid"])
+            })
             updated += 1
     rule_key = "%s|%s" % (spec["domain"], spec["operator"])
-    kb["rules"][rule_key] = {
-        "domain": spec["domain"], "operator": spec["operator"],
-        "perspective": spec["perspective"], "hits": kb["rules"].get(rule_key, {}).get("hits", 0) + 1,
-        "last_project_id": spec["project_id"], "last_version": spec["base_version"], "at": utc(),
-    }
-    pw = kb["probe_weights"]
-    pw[spec["domain"]] = round(pw.get(spec["domain"], 1.0) + (0.1 if updated else -0.02), 3)
     return {
         "project_id": spec["project_id"], "project_code": spec["project_code"],
         "operator": spec["operator"], "domain": spec["domain"],
-        "base_version": spec["base_version"], "lane": spec["lane"],
-        "sources": sources, "collected": len(items), "new_items": len(new_items),
-        "new_uids": new_items[:10], "rule_key": rule_key, "at": utc(),
+        "perspective": spec["perspective"], "base_version": spec["base_version"],
+        "lane": spec["lane"], "sources": sources, "collected": len(items),
+        "new_items": len(delta_items), "delta_items": delta_items,
+        "rule_key": rule_key, "at": utc(),
     }
 
 
@@ -254,14 +248,38 @@ def cycle():
     base_ver = current_version()
     pids = wave_pids(c)
     kb = kb_load()
-    results = []
-    for pid in pids:
+    known_uids = set(kb.get("items", {}).keys())
+
+    def _one(pid):
         spec = project_spec(pid, base_ver)
         try:
-            results.append(iterate_project(spec, kb))
+            return iterate_project(spec, known_uids)
         except Exception as e:
-            results.append({"project_id": pid, "error": str(e)[:160], "at": utc()})
-    new_total = sum(r.get("new_items", 0) for r in results)
+            return {"project_id": pid, "error": str(e)[:160], "at": utc()}
+
+    results = []
+    with cfut.ThreadPoolExecutor(max_workers=min(LANES, 16)) as ex:
+        for r in ex.map(_one, pids):
+            results.append(r)
+    results.sort(key=lambda x: x["project_id"])
+    # 串行融合全部 50 路 delta，消除并发写竞态，保证版本升级确定性
+    new_total = 0
+    for r in results:
+        for it in r.pop("delta_items", []):
+            if it["uid"] not in kb["items"]:
+                kb["items"][it["uid"]] = it
+                new_total += 1
+        rk = r.get("rule_key")
+        if rk:
+            kb["rules"][rk] = {
+                "domain": r["domain"], "operator": r["operator"],
+                "perspective": r["perspective"],
+                "hits": kb["rules"].get(rk, {}).get("hits", 0) + 1,
+                "last_project_id": r["project_id"], "last_version": base_ver, "at": utc(),
+            }
+            d = r["domain"]
+            kb["probe_weights"][d] = round(
+                kb["probe_weights"].get(d, 1.0) + (0.1 if r.get("new_items") else -0.02), 3)
     new_ver = version_bump(base_ver)
     kb["version"] = new_ver
     kb["updated_at"] = utc()
