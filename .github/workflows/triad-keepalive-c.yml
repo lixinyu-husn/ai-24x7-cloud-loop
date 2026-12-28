@@ -1,0 +1,48 @@
+name: AI 24x7 Triad Keepalive C (triangle mutual heal)
+
+on:
+  schedule:
+    - cron: '*/11 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'triad-c-dispatch'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ai-24x7-triad-c
+  cancel-in-progress: false
+
+jobs:
+  triad_c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Triad C guards target + 2 sibling keepalives
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AI_ENDPOINT: ''
+          AI_API_KEY: ''
+          FREE_AI_ENDPOINT: ''
+          FREE_AI_KEY: ''
+        run: python triad_keepalive.py --role C --source cloud
+      - name: Commit triad audit
+        run: |
+          git config user.name "ai-24x7-triad-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No new triad audit"
+          else
+            git commit -m "24x7 triad-c $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git -c rebase.autosquash=false pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+            git push

@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "architecture": "cloud_triad_mutual_keepalive",
+  "rule": "每个保活机制覆盖 3 个目标：1 个老大指定项目 + 另外 2 个保活机制",
+  "roles": {
+    "A": "triad-keepalive-a.yml",
+    "B": "triad-keepalive-b.yml",
+    "C": "triad-keepalive-c.yml"
+  },
+  "crons": {
+    "A": "*/5 * * * *",
+    "B": "*/7 * * * *",
+    "C": "*/11 * * * *"
+  },
+  "cooldown_sec": 120,
+  "watch_target": {
+    "name": "通宵五任务与24x7主循环",
+    "heartbeat_files": [
+      "state/overnight/LAST-TICK-cloud.json",
+      "state/overnight/KEEPALIVE-cloud.json"
+    ],
+    "max_age_sec": 900,
+    "dispatch_workflows": [
+      "overnight-watchdog.yml",
+      "endless-paint.yml",
+      "always-on-heal.yml"
+    ],
+    "local_commands": []
+  },
+  "forbidden": [
+    "wb_credit_touched",
+    "paid_model_touched",
+    "forbidden_wb_process_touched",
+    "cloud_result_auto_restored"
+  ]
+}
