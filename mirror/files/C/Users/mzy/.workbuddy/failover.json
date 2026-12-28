@@ -28,10 +28,13 @@
   },
   "health": {
     "https://www.workbuddy.cn": {
-      "failures": [],
+      "failures": [
+        1798424230097,
+        1798424230100
+      ],
       "failedRecoveryCount": 0,
-      "lastFailureAt": 1798423413487,
-      "lastSuccessAt": 1798423418806
+      "lastFailureAt": 1798424230100,
+      "lastSuccessAt": 1798424121978
     },
     "https://copilot.tencent.com": {
       "failures": [],
@@ -44,5 +47,5 @@
       "lastSuccessAt": 1798423418256
     }
   },
-  "updatedAt": 1798423418836
+  "updatedAt": 1798424230100
 }

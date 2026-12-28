@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "change": {
+    "id": "035d4eed-5332-4cd2-9320-a2bda8cf0e58,b11173e1395fd25ed59bd154241695c6",
+    "conversationId": "035d4eed-5332-4cd2-9320-a2bda8cf0e58",
+    "requestId": "b11173e1395fd25ed59bd154241695c6",
+    "checkpointId": "01a1f46f-53f3-7cac-9964-4027ab003ce1",
+    "summary": "1 个文件变更，+17 −0",
+    "files": [
+      {
+        "filePath": "C:\\Users\\mzy\\WorkBuddy\\2026-11-19-21-29-48\\.workbuddy\\memory\\2026-11-19.md",
+        "action": "create",
+        "additions": 17,
+        "deletions": 0,
+        "hunks": [
+          {
+            "oldStart": 0,
+            "oldLines": 0,
+            "newStart": 1,
+            "newLines": 17,
+            "lines": [
+              "+# 2026-11-19",
+              "+",
+              "+## 助产专业职业生涯规划（PPT + Word 报告）",
+              "+",
+              "+项目目录：`C:/Users/mzy/Desktop/助产专业职业生涯规划/`",
+              "+",
+              "+### 交付物",
+              "+- `助产专业职业生涯规划.pptx` — 17 页，python-pptx 手工构建（slidep 引擎缺失，已绕开）",
+              "+- `output/midwifery-report-01/stage3/助产学大学生职业生涯规划报告.docx` — 7 页 / 4215 字，A4",
+              "+",
+              "+### 关键经验",
+              "+- **html-to-docx 转换器缺陷**：会丢弃所有 CSS `border` 与 `background`（callout 框、`border-left`、`border-bottom` 全部不渲染）；且默认给所有段落设 `JUSTIFY`，中文两端对齐会把短行（封面标题、落款）拉伸成\"助 产 学 大 学 生\"。解法：源 HTML 不用边框/底色，转换后用 python-docx 后处理——有首行缩进的段落才设 JUSTIFY，其余设 LEFT。",
+              "+- **`letter-spacing` 在 docx 里被转成字符间距**，同样导致拉伸，封面/标题类样式应全部去掉。",
+              "+- **`<ol>/<ul>` 会保留 List Bullet 样式**，若文案自带\"一、二、三\"编号会重复；改用 `<ul>` + python-docx 后处理移除列表样式、设悬挂缩进。",
+              "+- **表格单元格内的英文引号 `\"...\"`** 偶尔被误识别为字段而产生黄色高亮，改用中文直角引号「」规避。",
+              "+- **环境**：托管 venv `C:/Users/mzy/.venv-html-to-docx` 初建时无 pip，需 `-m ensurepip`；`setup-html-to-docx.sh` 装依赖会静默失败，须手动 `pip install -r requirements.txt --only-binary=:all:`（约 6 分钟）。",
+              "+- **预览链路**：Word COM `SaveAs(..., 17)` 导出 PDF → PyMuPDF `get_pixmap(dpi=110)` 逐页 PNG → Read 目视核对。系统 python 有 win32com，venv 里没有。",
+              ""
+            ]
+          }
+        ],
+        "content": null
+      }
+    ],
+    "additions": 17,
+    "deletions": 0,
+    "createdAt": 1795102299109,
+    "revision": "d3ea2306-65ef-4226-9c80-7c9589557334"
+  }
+}
