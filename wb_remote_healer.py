@@ -8,6 +8,7 @@
 import datetime
 import json
 import os
+import time
 import urllib.parse
 import urllib.request
 
@@ -115,7 +116,20 @@ def decide(heart, catalog):
     return actions, hits, sig
 
 
+def triad_lock_held():
+    """三角保活持锁期间，旧 10 分钟单链修复器只做只读观测，绝不覆盖 plan.json 造成冲突。"""
+    p = os.path.join(ROOT, "state", "wb-triad", "LOCK.json")
+    try:
+        d = load(p, {})
+        return bool(d.get("owner") and float(d.get("until", 0)) > time.time())
+    except Exception:
+        return False
+
+
 def main():
+    if triad_lock_held():
+        print("CLOUD_PLAN skip: WB-TRIAD lease active (conflict-free guard)")
+        return
     free_ok, model = assert_free_mode()
     heart = load(HEART, {})
     catalog = load(CATALOG, {})
