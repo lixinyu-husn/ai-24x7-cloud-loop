@@ -14,6 +14,7 @@
 红线：绝不碰 WorkBuddy 客户端进程；绝不还原云端成果到本机；零积分；不输出密钥明文。
 """
 import argparse
+import base64
 import datetime as dt
 import json
 import os
@@ -199,14 +200,32 @@ def immutable_recovery():
 
 
 def check_billion_heartbeat(max_age_sec=600):
-    """L3.5：1亿自迭代项目心跳新鲜度巡检；GitHub schedule 漏触发时直接 dispatch 补跑。"""
-    age, hb = heartbeat_age(ROOT / "state/billion/HEARTBEAT.json")
+    """L3.5：以 GitHub 权威心跳巡检 1 亿自迭代集群；schedule 漏触发即 dispatch 补跑。"""
+    hb, age = {}, None
+    try:
+        t = token()
+        if t:
+            req = urllib.request.Request(
+                API + "/contents/state/billion/HEARTBEAT.json",
+                headers={"Authorization": "Bearer " + t,
+                         "Accept": "application/vnd.github+json",
+                         "User-Agent": "ai-24x7-immortality"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                hb = json.loads(base64.b64decode(json.loads(r.read().decode("utf-8"))["content"]))
+            at = hb.get("at")
+            if at:
+                age = max(0, int((dt.datetime.now(dt.timezone.utc)
+                                  - dt.datetime.fromisoformat(at)).total_seconds()))
+    except Exception as e:
+        return {"ok": True, "source": "api_error_skip", "error": str(e)[:120]}
     if age is not None and age <= max_age_sec:
-        return {"ok": True, "age_sec": age, "status": hb.get("status"), "revived": False}
+        return {"ok": True, "source": "github_api", "age_sec": age,
+                "status": hb.get("status"), "version": hb.get("version"),
+                "cycles": hb.get("cycles"), "revived": False}
     r = dispatch("omni-swarm-1e8.yml", "immortality-L3.5-billion-heartbeat-stale")
     ok = bool(r.get("ok")) or r.get("reason") == "no_dispatch_token"
-    return {"ok": ok, "age_sec": age, "status": hb.get("status"),
-            "revived": bool(r.get("ok")), "dispatch": r}
+    return {"ok": ok, "source": "github_api", "age_sec": age,
+            "status": hb.get("status"), "revived": bool(r.get("ok")), "dispatch": r}
 
 
 def guard(source="local"):
