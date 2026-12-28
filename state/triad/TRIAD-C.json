@@ -2,7 +2,7 @@
   "role": "TRIAD-C",
   "status": "alive",
   "source": "cloud",
-  "at": "2026-12-28T02:55:28.465441+00:00",
+  "at": "2026-12-28T02:57:05.293280+00:00",
   "guards": [
     "WATCH_TARGET",
     "TRIAD-A",
@@ -12,35 +12,15 @@
   "actions": [
     {
       "target": "WATCH_TARGET:通宵五任务与24x7主循环",
-      "workflow": "overnight-watchdog.yml",
-      "action": "dispatch_failed:Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "target": "WATCH_TARGET:通宵五任务与24x7主循环",
-      "workflow": "endless-paint.yml",
-      "action": "dispatch_failed:Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "target": "WATCH_TARGET:通宵五任务与24x7主循环",
-      "workflow": "always-on-heal.yml",
-      "action": "dispatch_failed:Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "target": "WATCH_TARGET:通宵五任务与24x7主循环",
       "kind": "specified_project",
       "heartbeat_ages_sec": {
-        "state/overnight/LAST-TICK-cloud.json": 8602,
-        "state/overnight/KEEPALIVE-cloud.json": 8602
+        "state/overnight/LAST-TICK-cloud.json": 81,
+        "state/overnight/KEEPALIVE-cloud.json": 81
       },
-      "stale": true,
+      "stale": false,
       "inactive": [],
       "missing": [],
-      "result": "revive_failed"
-    },
-    {
-      "target": "TRIAD-A",
-      "workflow": "triad-keepalive-a.yml",
-      "action": "dispatch_failed:Expecting value: line 1 column 1 (char 0)"
+      "result": "ok"
     },
     {
       "target": "TRIAD-A",
@@ -51,23 +31,18 @@
       "stale": true,
       "inactive": [],
       "missing": [],
-      "result": "revive_failed"
-    },
-    {
-      "target": "TRIAD-B",
-      "workflow": "triad-keepalive-b.yml",
-      "action": "dispatch_failed:Expecting value: line 1 column 1 (char 0)"
+      "result": "cooldown_skip"
     },
     {
       "target": "TRIAD-B",
       "kind": "sibling_keepalive",
       "heartbeat_ages_sec": {
-        "state/triad/TRIAD-B.json": null
+        "state/triad/TRIAD-B.json": 79
       },
-      "stale": true,
+      "stale": false,
       "inactive": [],
       "missing": [],
-      "result": "revive_failed"
+      "result": "ok"
     }
   ],
   "forbidden_wb_process_touched": false,
