@@ -42,6 +42,9 @@ REQUIRED_CLOUD_WORKFLOWS = [
     "always-on-a.yml", "always-on-b.yml", "always-on-c.yml",
     "always-on-heal.yml", "endless-paint.yml",
     "overnight-watchdog.yml", "immortality-umbrella.yml",
+    "triad-keepalive-a.yml", "triad-keepalive-b.yml", "triad-keepalive-c.yml",
+    "wb-triad-a.yml", "wb-triad-b.yml", "wb-triad-c.yml",
+    "wb-remote-healer.yml",
 ]
 CROSS_STALE_SEC = 1500  # 25 分钟（云端 10 分钟一轮，容忍 2 轮抖动）
 WINDOW_END = oo.END_UTC
@@ -130,7 +133,13 @@ def check_cloud_workflows():
             ws = json.loads(r.read().decode("utf-8"))["workflows"]
         by = {w["path"].split("/")[-1]: w for w in ws}
         missing = [x for x in REQUIRED_CLOUD_WORKFLOWS if x not in by or by[x].get("state") != "active"]
-        return {"ok": not missing, "active": len(ws), "missing_or_inactive": missing}
+        revived = []
+        for wf in missing:
+            r = dispatch(wf, "immortality-L4-revive-inactive-workflow")
+            revived.append({"workflow": wf, "dispatched": bool(r.get("ok"))})
+        return {"ok": not missing or all(x["dispatched"] for x in revived),
+                "active": len(ws), "required": len(REQUIRED_CLOUD_WORKFLOWS),
+                "missing_or_inactive": missing, "revived": revived}
     except Exception as e:
         return {"ok": False, "error": str(e)[:180]}
 
@@ -170,6 +179,7 @@ def immutable_recovery():
     critical = ["overnight_orchestrator.py", "endless_task_engine.py",
                 "cross_session_activate.py", "heal_agent.py", "immortality_fabric.py",
                 ".github/workflows/overnight-watchdog.yml",
+                ".github/workflows/endless-paint.yml",
                 ".github/workflows/immortality-umbrella.yml"]
     missing = [p for p in critical if not (ROOT / p).exists() or (ROOT / p).stat().st_size == 0]
     restored = []
