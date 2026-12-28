@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""通宵云端自治编排器（本地 + 云端同源）· 2026-12-27 夜 → 2026-12-28 早
+"""24x7 云端自治编排器（本地 + 云端同源）· 永久运行直到老大明确删除
 
 老大 2026-12-28 00:16 定死：五条任务一整晚一直跑到早上不许停；云上不死；
 所有任务自己调用资源；有保活盯着；利用全知系统。
+老大 2026-12-28 21:13 再次定死：持续任务只要没下令删除就必须 24 小时一直跑，
+不是跑完一轮就停；多个三角形保活系统必须保活这些云上项目。
 
 红线（全轮持续有效）：
   - 信息第一性：每轮先查家底/权威源/全量信息，穷举不抽样，沉淀可复用信息；
@@ -33,9 +35,9 @@ STATE = ROOT / "state" / "overnight"
 STATE.mkdir(parents=True, exist_ok=True)
 LOCAL_STATE = ROOT / "_state" / "overnight"
 
-# 通宵窗口：2026-12-27 16:16Z（本地 00:16）→ 2026-12-27 23:30Z（本地 07:30 早上）
+# 永久运行窗口：2026-12-27 16:16Z 起，24x7 不间断，仅老大明确删除指令终止
 START_UTC = dt.datetime(2026, 12, 27, 16, 16, tzinfo=dt.timezone.utc)
-END_UTC = dt.datetime(2026, 12, 27, 23, 30, tzinfo=dt.timezone.utc)
+END_UTC = dt.datetime(2099, 12, 31, 23, 59, 59, tzinfo=dt.timezone.utc)
 STALE_SEC = {"local": 900, "cloud": 1200}
 
 GOALS = [
@@ -80,6 +82,8 @@ def window_info():
         "active": now < END_UTC,
         "remaining_sec": max(0, int((END_UTC - now).total_seconds())),
         "must_run_until_morning": True,
+        "permanent_24x7_until_user_delete": True,
+        "termination_condition": "仅老大明确下令删除持续任务时终止",
     }
 
 
