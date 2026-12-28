@@ -1,0 +1,856 @@
+{
+  "cycle": 16,
+  "base_version": "v1.0.17",
+  "results": [
+    {
+      "project_id": 800,
+      "project_code": "OMNI-1E8-00000800",
+      "operator": "verify",
+      "domain": "天文观测",
+      "perspective": "事实",
+      "base_version": "v1.0.17",
+      "lane": 0,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "天文观测|verify",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 801,
+      "project_code": "OMNI-1E8-00000801",
+      "operator": "verify",
+      "domain": "机器人",
+      "perspective": "机制",
+      "base_version": "v1.0.17",
+      "lane": 1,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 3,
+      "rule_key": "机器人|verify",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 802,
+      "project_code": "OMNI-1E8-00000802",
+      "operator": "verify",
+      "domain": "哲学与方法论",
+      "perspective": "证据",
+      "base_version": "v1.0.17",
+      "lane": 2,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "哲学与方法论|verify",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 803,
+      "project_code": "OMNI-1E8-00000803",
+      "operator": "verify",
+      "domain": "算力与芯片",
+      "perspective": "缺口",
+      "base_version": "v1.0.17",
+      "lane": 3,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "算力与芯片|verify",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 804,
+      "project_code": "OMNI-1E8-00000804",
+      "operator": "verify",
+      "domain": "边缘计算",
+      "perspective": "关联",
+      "base_version": "v1.0.17",
+      "lane": 4,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "边缘计算|verify",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 805,
+      "project_code": "OMNI-1E8-00000805",
+      "operator": "verify",
+      "domain": "经济与产业",
+      "perspective": "应用",
+      "base_version": "v1.0.17",
+      "lane": 5,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "经济与产业|verify",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 806,
+      "project_code": "OMNI-1E8-00000806",
+      "operator": "question",
+      "domain": "能源系统",
+      "perspective": "反例",
+      "base_version": "v1.0.17",
+      "lane": 6,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "能源系统|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 807,
+      "project_code": "OMNI-1E8-00000807",
+      "operator": "question",
+      "domain": "信息科学",
+      "perspective": "元认知",
+      "base_version": "v1.0.17",
+      "lane": 7,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "信息科学|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 808,
+      "project_code": "OMNI-1E8-00000808",
+      "operator": "question",
+      "domain": "认知科学",
+      "perspective": "事实",
+      "base_version": "v1.0.17",
+      "lane": 8,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "认知科学|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 809,
+      "project_code": "OMNI-1E8-00000809",
+      "operator": "question",
+      "domain": "材料科学",
+      "perspective": "机制",
+      "base_version": "v1.0.17",
+      "lane": 9,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "材料科学|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 810,
+      "project_code": "OMNI-1E8-00000810",
+      "operator": "question",
+      "domain": "多模态理解",
+      "perspective": "证据",
+      "base_version": "v1.0.17",
+      "lane": 10,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "多模态理解|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 811,
+      "project_code": "OMNI-1E8-00000811",
+      "operator": "question",
+      "domain": "复杂系统",
+      "perspective": "缺口",
+      "base_version": "v1.0.17",
+      "lane": 11,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "复杂系统|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 812,
+      "project_code": "OMNI-1E8-00000812",
+      "operator": "question",
+      "domain": "大模型",
+      "perspective": "关联",
+      "base_version": "v1.0.17",
+      "lane": 12,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 2,
+      "rule_key": "大模型|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 813,
+      "project_code": "OMNI-1E8-00000813",
+      "operator": "question",
+      "domain": "分布式系统",
+      "perspective": "应用",
+      "base_version": "v1.0.17",
+      "lane": 13,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "分布式系统|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 814,
+      "project_code": "OMNI-1E8-00000814",
+      "operator": "question",
+      "domain": "物理前沿",
+      "perspective": "反例",
+      "base_version": "v1.0.17",
+      "lane": 14,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "物理前沿|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 815,
+      "project_code": "OMNI-1E8-00000815",
+      "operator": "question",
+      "domain": "产品与工具",
+      "perspective": "元认知",
+      "base_version": "v1.0.17",
+      "lane": 15,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "产品与工具|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 816,
+      "project_code": "OMNI-1E8-00000816",
+      "operator": "question",
+      "domain": "人工智能",
+      "perspective": "事实",
+      "base_version": "v1.0.17",
+      "lane": 16,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "人工智能|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 817,
+      "project_code": "OMNI-1E8-00000817",
+      "operator": "question",
+      "domain": "自动化系统",
+      "perspective": "机制",
+      "base_version": "v1.0.17",
+      "lane": 17,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "自动化系统|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 818,
+      "project_code": "OMNI-1E8-00000818",
+      "operator": "question",
+      "domain": "生物信息",
+      "perspective": "证据",
+      "base_version": "v1.0.17",
+      "lane": 18,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "生物信息|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 819,
+      "project_code": "OMNI-1E8-00000819",
+      "operator": "question",
+      "domain": "语言与语义",
+      "perspective": "缺口",
+      "base_version": "v1.0.17",
+      "lane": 19,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "语言与语义|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 820,
+      "project_code": "OMNI-1E8-00000820",
+      "operator": "question",
+      "domain": "社会计算",
+      "perspective": "关联",
+      "base_version": "v1.0.17",
+      "lane": 20,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "社会计算|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 821,
+      "project_code": "OMNI-1E8-00000821",
+      "operator": "question",
+      "domain": "开源生态",
+      "perspective": "应用",
+      "base_version": "v1.0.17",
+      "lane": 21,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "开源生态|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 822,
+      "project_code": "OMNI-1E8-00000822",
+      "operator": "question",
+      "domain": "网络安全",
+      "perspective": "反例",
+      "base_version": "v1.0.17",
+      "lane": 22,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "网络安全|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 823,
+      "project_code": "OMNI-1E8-00000823",
+      "operator": "question",
+      "domain": "数学基础",
+      "perspective": "元认知",
+      "base_version": "v1.0.17",
+      "lane": 23,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "数学基础|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 824,
+      "project_code": "OMNI-1E8-00000824",
+      "operator": "question",
+      "domain": "软件工程",
+      "perspective": "事实",
+      "base_version": "v1.0.17",
+      "lane": 24,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "软件工程|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 825,
+      "project_code": "OMNI-1E8-00000825",
+      "operator": "question",
+      "domain": "历史文献",
+      "perspective": "机制",
+      "base_version": "v1.0.17",
+      "lane": 25,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "历史文献|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 826,
+      "project_code": "OMNI-1E8-00000826",
+      "operator": "question",
+      "domain": "数据工程",
+      "perspective": "证据",
+      "base_version": "v1.0.17",
+      "lane": 26,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "数据工程|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 827,
+      "project_code": "OMNI-1E8-00000827",
+      "operator": "question",
+      "domain": "量子信息",
+      "perspective": "缺口",
+      "base_version": "v1.0.17",
+      "lane": 27,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "量子信息|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 828,
+      "project_code": "OMNI-1E8-00000828",
+      "operator": "question",
+      "domain": "教育学习",
+      "perspective": "关联",
+      "base_version": "v1.0.17",
+      "lane": 28,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "教育学习|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 829,
+      "project_code": "OMNI-1E8-00000829",
+      "operator": "question",
+      "domain": "空间信息",
+      "perspective": "应用",
+      "base_version": "v1.0.17",
+      "lane": 29,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "空间信息|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 830,
+      "project_code": "OMNI-1E8-00000830",
+      "operator": "question",
+      "domain": "知识图谱",
+      "perspective": "反例",
+      "base_version": "v1.0.17",
+      "lane": 30,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "知识图谱|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 831,
+      "project_code": "OMNI-1E8-00000831",
+      "operator": "question",
+      "domain": "演化算法",
+      "perspective": "元认知",
+      "base_version": "v1.0.17",
+      "lane": 31,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "演化算法|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 832,
+      "project_code": "OMNI-1E8-00000832",
+      "operator": "question",
+      "domain": "天文观测",
+      "perspective": "事实",
+      "base_version": "v1.0.17",
+      "lane": 32,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "天文观测|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 833,
+      "project_code": "OMNI-1E8-00000833",
+      "operator": "question",
+      "domain": "机器人",
+      "perspective": "机制",
+      "base_version": "v1.0.17",
+      "lane": 33,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "机器人|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 834,
+      "project_code": "OMNI-1E8-00000834",
+      "operator": "question",
+      "domain": "哲学与方法论",
+      "perspective": "证据",
+      "base_version": "v1.0.17",
+      "lane": 34,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "哲学与方法论|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 835,
+      "project_code": "OMNI-1E8-00000835",
+      "operator": "question",
+      "domain": "算力与芯片",
+      "perspective": "缺口",
+      "base_version": "v1.0.17",
+      "lane": 35,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "算力与芯片|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 836,
+      "project_code": "OMNI-1E8-00000836",
+      "operator": "question",
+      "domain": "边缘计算",
+      "perspective": "关联",
+      "base_version": "v1.0.17",
+      "lane": 36,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "边缘计算|question",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 837,
+      "project_code": "OMNI-1E8-00000837",
+      "operator": "doubt",
+      "domain": "经济与产业",
+      "perspective": "应用",
+      "base_version": "v1.0.17",
+      "lane": 37,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "经济与产业|doubt",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 838,
+      "project_code": "OMNI-1E8-00000838",
+      "operator": "doubt",
+      "domain": "能源系统",
+      "perspective": "反例",
+      "base_version": "v1.0.17",
+      "lane": 38,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "能源系统|doubt",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 839,
+      "project_code": "OMNI-1E8-00000839",
+      "operator": "doubt",
+      "domain": "信息科学",
+      "perspective": "元认知",
+      "base_version": "v1.0.17",
+      "lane": 39,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "信息科学|doubt",
+      "at": "2026-12-28T16:13:01+00:00"
+    },
+    {
+      "project_id": 840,
+      "project_code": "OMNI-1E8-00000840",
+      "operator": "doubt",
+      "domain": "认知科学",
+      "perspective": "事实",
+      "base_version": "v1.0.17",
+      "lane": 40,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "认知科学|doubt",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 841,
+      "project_code": "OMNI-1E8-00000841",
+      "operator": "doubt",
+      "domain": "材料科学",
+      "perspective": "机制",
+      "base_version": "v1.0.17",
+      "lane": 41,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "材料科学|doubt",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 842,
+      "project_code": "OMNI-1E8-00000842",
+      "operator": "doubt",
+      "domain": "多模态理解",
+      "perspective": "证据",
+      "base_version": "v1.0.17",
+      "lane": 42,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "多模态理解|doubt",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 843,
+      "project_code": "OMNI-1E8-00000843",
+      "operator": "doubt",
+      "domain": "复杂系统",
+      "perspective": "缺口",
+      "base_version": "v1.0.17",
+      "lane": 43,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "复杂系统|doubt",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 844,
+      "project_code": "OMNI-1E8-00000844",
+      "operator": "doubt",
+      "domain": "大模型",
+      "perspective": "关联",
+      "base_version": "v1.0.17",
+      "lane": 44,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "大模型|doubt",
+      "at": "2026-12-28T16:13:01+00:00"
+    },
+    {
+      "project_id": 845,
+      "project_code": "OMNI-1E8-00000845",
+      "operator": "doubt",
+      "domain": "分布式系统",
+      "perspective": "应用",
+      "base_version": "v1.0.17",
+      "lane": 45,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "分布式系统|doubt",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 846,
+      "project_code": "OMNI-1E8-00000846",
+      "operator": "doubt",
+      "domain": "物理前沿",
+      "perspective": "反例",
+      "base_version": "v1.0.17",
+      "lane": 46,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "物理前沿|doubt",
+      "at": "2026-12-28T16:13:00+00:00"
+    },
+    {
+      "project_id": 847,
+      "project_code": "OMNI-1E8-00000847",
+      "operator": "doubt",
+      "domain": "产品与工具",
+      "perspective": "元认知",
+      "base_version": "v1.0.17",
+      "lane": 47,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "产品与工具|doubt",
+      "at": "2026-12-28T16:13:01+00:00"
+    },
+    {
+      "project_id": 848,
+      "project_code": "OMNI-1E8-00000848",
+      "operator": "doubt",
+      "domain": "人工智能",
+      "perspective": "事实",
+      "base_version": "v1.0.17",
+      "lane": 48,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "人工智能|doubt",
+      "at": "2026-12-28T16:13:01+00:00"
+    },
+    {
+      "project_id": 849,
+      "project_code": "OMNI-1E8-00000849",
+      "operator": "doubt",
+      "domain": "自动化系统",
+      "perspective": "机制",
+      "base_version": "v1.0.17",
+      "lane": 49,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "自动化系统|doubt",
+      "at": "2026-12-28T16:13:01+00:00"
+    }
+  ]
+}
