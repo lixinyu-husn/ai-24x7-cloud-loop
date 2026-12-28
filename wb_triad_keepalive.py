@@ -335,9 +335,12 @@ def main():
                         "heartbeat_files": ["state/wb-triad/WB-TRIAD-%s.json" % sib],
                         "max_age_sec": HEARTBEAT_MAX_AGE_SEC})
     wf_state = {}
-    wfs, _ = api("GET", "actions/workflows", tok=tok)
-    for w in (wfs or {}).get("workflows", []):
-        wf_state[w["path"].split("/")[-1]] = w.get("state")
+    wfs, wf_code = api("GET", "actions/workflows", tok=tok)
+    wf_api_ok = wf_code == 200 and isinstance(wfs, dict) and isinstance(wfs.get("workflows"), list)
+    if wf_api_ok:
+        for w in wfs["workflows"]:
+            if isinstance(w, dict) and w.get("path"):
+                wf_state[w["path"].split("/")[-1]] = w.get("state")
     checks = []
     for tg in targets:
         ages = [age_sec(NODE / f) for f in tg["heartbeat_files"]]
@@ -346,7 +349,7 @@ def main():
             ages = [age_sec(NODE / tg["heartbeat_files"][0])]
         stale = any(v is None or v > tg["max_age_sec"] for v in ages)
         inactive = [w for w in tg["workflows"] if wf_state.get(w) not in (None, "active")]
-        missing = [w for w in tg["workflows"] if w not in wf_state]
+        missing = [w for w in tg["workflows"] if w not in wf_state] if wf_api_ok else []
         checks.append({"target": tg["name"], "kind": tg["kind"], "ages_sec": ages,
                        "stale": stale, "inactive": inactive, "missing": missing,
                        "need_revive": stale or bool(inactive) or bool(missing)})
