@@ -45,6 +45,7 @@ REQUIRED_CLOUD_WORKFLOWS = [
     "triad-keepalive-a.yml", "triad-keepalive-b.yml", "triad-keepalive-c.yml",
     "wb-triad-a.yml", "wb-triad-b.yml", "wb-triad-c.yml",
     "wb-remote-healer.yml",
+    "omni-swarm-1e8.yml",
 ]
 CROSS_STALE_SEC = 1500  # 25 分钟（云端 10 分钟一轮，容忍 2 轮抖动）
 WINDOW_END = oo.END_UTC
