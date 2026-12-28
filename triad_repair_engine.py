@@ -211,7 +211,7 @@ def acquire_lease(cloud, owner, ttl=LEASE_SEC):
                         {"owner": owner, "at": utc(), "until": now_ts + ttl, "ttl_sec": ttl,
                          "purpose": "triad_global_single_writer"},
                         "triad global lease acquire " + owner)
-    return ok, cur
+    return (owner if ok else False), cur
 
 
 def release_lease(cloud, owner):
