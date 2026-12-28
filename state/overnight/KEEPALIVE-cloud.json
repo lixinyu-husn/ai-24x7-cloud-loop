@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-27T20:51:33+00:00",
+  "at": "2026-12-28T00:32:01+00:00",
   "source": "cloud",
   "session_id": "OVERNIGHT-CLOUD-KEEPALIVE",
   "window": {
     "start_utc": "2026-12-27T16:16:00+00:00",
     "end_utc": "2026-12-27T23:30:00+00:00",
-    "now_utc": "2026-12-27T20:51:33.304845+00:00",
-    "active": true,
-    "remaining_sec": 9506,
+    "now_utc": "2026-12-28T00:32:01.053833+00:00",
+    "active": false,
+    "remaining_sec": 0,
     "must_run_until_morning": true
   },
   "resources": {
     "source": "cloud",
-    "at": "2026-12-27T20:51:33+00:00",
+    "at": "2026-12-28T00:32:01+00:00",
     "resource_map": false,
     "skill_routes": false,
     "skill_dir": false,
@@ -20,7 +20,7 @@
     "z_outputs": false,
     "repo_docs": [],
     "free_guard": {
-      "checked_at": "2026-12-27T20:51:33.305145+00:00",
+      "checked_at": "2026-12-28T00:32:01.054166+00:00",
       "mode": "deterministic",
       "provider": "none",
       "model": "deterministic",
@@ -48,29 +48,29 @@
   },
   "goals": {
     "OMNI-ITERATE": {
-      "round": 3,
+      "round": 5,
       "status": "iterating",
-      "last_run_at": "2026-12-27T20:51:33+00:00"
+      "last_run_at": "2026-12-28T00:32:01+00:00"
     },
     "MUSE-REVENUE": {
-      "round": 3,
+      "round": 5,
       "status": "mapping_and_verifying",
-      "last_run_at": "2026-12-27T20:51:33+00:00"
+      "last_run_at": "2026-12-28T00:32:01+00:00"
     },
     "WB-DEEP-DIAG": {
-      "round": 3,
+      "round": 5,
       "status": "diagnosing",
-      "last_run_at": "2026-12-27T20:51:33+00:00"
+      "last_run_at": "2026-12-28T00:32:01+00:00"
     },
     "RELAY-FREE-LLM": {
-      "round": 3,
+      "round": 5,
       "status": "optimizing",
-      "last_run_at": "2026-12-27T20:51:33+00:00"
+      "last_run_at": "2026-12-28T00:32:01+00:00"
     },
     "ARCH-EVOLVE": {
-      "round": 3,
+      "round": 5,
       "status": "evolving",
-      "last_run_at": "2026-12-27T20:51:33+00:00"
+      "last_run_at": "2026-12-28T00:32:01+00:00"
     }
   }
 }
