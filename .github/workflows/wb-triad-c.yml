@@ -1,0 +1,36 @@
+name: WB Remote Healer Triad C (24x7 conflict-free)
+
+on:
+  schedule:
+    - cron: '*/11 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'wb-triad-c-dispatch'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: wb-triad-c
+  cancel-in-progress: false
+
+jobs:
+  wb_triad_c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: WB triad C guards healer + 2 sibling keepalives
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FREE_AI_ENDPOINT: ${{ secrets.FREE_AI_ENDPOINT }}
+          FREE_AI_KEY: ${{ secrets.FREE_AI_KEY }}
+          FREE_AI_MODEL: ${{ secrets.FREE_AI_MODEL }}
+        run: python wb_triad_keepalive.py --role C --source cloud
