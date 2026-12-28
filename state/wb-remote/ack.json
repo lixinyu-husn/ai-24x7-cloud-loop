@@ -1,1 +1,59 @@
-{"ts": "2026-12-28 21:58:45", "cloud_ts": "2026-12-28T13:58:07.643659+00:00", "sig": "229ea72e63c06c2e", "triad_owner": "WB-TRIAD-A", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": true, "receipts": [{"at": "2026-12-28 21:58:45", "action": "dns_warm", "ok": true, "verified": true, "evidence": "warm=4 bad=[]", "error": "", "wb_pids": [5188, 6540, 15124, 15276, 15332, 15660, 15848, 21952, 25308, 26488], "wb_untouched": true}, {"at": "2026-12-28 21:58:45", "action": "z_probe", "ok": true, "verified": true, "evidence": "Z:/Outputs visible=True", "error": "", "wb_pids": [5188, 6540, 15124, 15276, 15332, 15660, 15848, 21952, 25308, 26488], "wb_untouched": true}], "actions": ["dns_warm", "z_probe"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [5188, 6540, 15124, 15276, 15332, 15660, 15848, 21952, 25308, 26488]}
+{
+ "sig": "e073516695082ed3",
+ "cloud_ts": "2026-12-28T13:58:53.896103+00:00",
+ "at": "2026-12-28T13:59:02.433526+00:00",
+ "owner": "WB-TRIAD-B",
+ "actions": [
+  "v3_relief",
+  "rebuild_catalog",
+  "rclone_converge"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 127,
+   "spin_working_2min": 126,
+   "working_sessions": 12,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 2.8,
+   "monitor_z_age_sec": 2.2,
+   "breaker_age_sec": 5.6,
+   "spool_files": 2276,
+   "spool_bytes": 1496195505,
+   "local_spin_active": true
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "20"
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  },
+  "rclone_converge": {
+   "ok": true,
+   "mode": "probe_only",
+   "detail": "rclone binary absent; Z:/ probed instead",
+   "z_visible": true
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
