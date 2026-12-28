@@ -350,8 +350,8 @@ def main():
         stale = any(v is None or v > tg["max_age_sec"] for v in ages)
         inactive = [w for w in tg["workflows"] if wf_state.get(w) not in (None, "active")]
         missing = [w for w in tg["workflows"] if w not in wf_state] if wf_api_ok else []
-        checks.append({"target": tg["name"], "kind": tg["kind"], "ages_sec": ages,
-                       "stale": stale, "inactive": inactive, "missing": missing,
+        checks.append({"target": tg["name"], "kind": tg["kind"], "workflows": tg["workflows"],
+                       "ages_sec": ages, "stale": stale, "inactive": inactive, "missing": missing,
                        "need_revive": stale or bool(inactive) or bool(missing)})
 
     # 2) 症状 → 全量历史问题库匹配 + 100% 覆盖归类
