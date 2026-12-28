@@ -93,18 +93,6 @@ jobs:
           FREE_AI_ENDPOINT: ''
           FREE_AI_KEY: ''
         run: python triad_keepalive.py --role {role} --source cloud
-      - name: Commit triad audit
-        run: |
-          git config user.name "ai-24x7-triad-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then
-            echo "No new triad audit"
-          else
-            git commit -m "24x7 triad-{role.lower()} $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git -c rebase.autosquash=false pull --rebase -X theirs origin "${{GITHUB_REF_NAME}}"
-            git push
-          fi
 """
         (NODE / ".github/workflows" / wf).write_text(txt, encoding="utf-8")
     cfg = {
@@ -183,10 +171,25 @@ def main():
     wr(STATE / "COOLDOWN.json", cooldown)
     audit = STATE / "TRIAD-AUDIT.jsonl"
     audit.parent.mkdir(parents=True, exist_ok=True)
-    with open(audit, "a", encoding="utf-8") as f:
-        f.write(json.dumps({"at": me["at"], "role": role, "guards": me["guards"],
-                            "revived": [x for x in actions if x.get("action") == "dispatched"]},
-                           ensure_ascii=False) + "\n")
+    line = json.dumps({"at": me["at"], "role": role, "guards": me["guards"],
+                       "revived": [x for x in actions if x.get("action") == "dispatched"]},
+                      ensure_ascii=False) + "\n"
+    with open(audit, "a", encoding="utf-8") as f: f.write(line)
+    def put_state(rel, content):
+        for _ in range(3):
+            try:
+                cur = None
+                try: cur = api("GET", "contents/" + rel, tok=tok).get("sha")
+                except Exception: pass
+                body = {"message": "triad-" + role.lower() + " heartbeat",
+                        "content": base64.b64encode(content.encode("utf-8")).decode("ascii")}
+                if cur: body["sha"] = cur
+                api("PUT", "contents/" + rel, body, tok); return True
+            except Exception: time.sleep(1)
+        return False
+    put_state(f"state/triad/TRIAD-{role}.json", json.dumps(me, ensure_ascii=False, indent=2) + "\n")
+    try: put_state("state/triad/TRIAD-AUDIT.jsonl", audit.read_text(encoding="utf-8")[-20000:] + line)
+    except Exception: pass
     print(json.dumps({"role": role, "status": "alive", "guards": me["guards"],
                       "actions": actions, "workflow_states": wf_state}, ensure_ascii=False))
 
