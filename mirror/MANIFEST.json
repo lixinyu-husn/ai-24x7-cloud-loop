@@ -2,8 +2,8 @@
   "version": "1.0",
   "generated_at": "2026-12-27T13:42:31.923450+00:00",
   "host": "LAPTOP-TPLKA7KR",
-  "file_count": 894,
-  "total_bytes": 63937930,
+  "file_count": 939,
+  "total_bytes": 74947437,
   "full_index_count": 219911,
   "full_index_gzip_bytes": 3054980,
   "vault_entry_count": 1229,
@@ -142,6 +142,18 @@
       "sha256": "f6a9e3b238a326d62ade4f9eefd4e9383ef15bcb526fc6dabf33fdccb60ce952"
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0016_add_automation_workspace_scope.sql",
+      "size": 56,
+      "mtime": 1791077625,
+      "sha256": "0d2880a06365a9ea73d392a769b672c825cc1ac7c3603fcfe3a9050174d42b24"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0017_backfill_automation_workspace_scope.sql",
+      "size": 3875,
+      "mtime": 1791816626,
+      "sha256": "a70189f13762caf588cfe6722082e99d6a67e879b5968633c3877b7285d6cc4b"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/meta/_journal.json",
       "size": 2838,
       "sha256": "260c54e91e0afb8a31d50978c6ba631e98c235a6c9d05bc455abe809d652bcba",
@@ -206,9 +218,9 @@
     },
     {
       "rel": "C/Users/mzy/.workbuddy/AI情报全景面板.html",
-      "size": 274360,
-      "mtime": 1798372879,
-      "sha256": "210b89b73b0826465ea4ac2784a6c7a11b56858d45fc16cd96aef12a1ea27d8c"
+      "size": 274684,
+      "mtime": 1798422178,
+      "sha256": "a41874b590b8968b10c17fb3dd574330d6194c079993cac9a71ed327df005f94"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/IDENTITY.md",
@@ -233,16 +245,16 @@
     },
     {
       "rel": "C/Users/mzy/.workbuddy/SA指挥中心数据.json",
-      "size": 33741,
-      "sha256": "531a53f97cb0f2cf394309f21aff090a2fa95133b23c03ce58ae98a27bd66da6",
-      "mtime": 1798388206,
+      "size": 5534,
+      "sha256": "f6ed8673257c06ececfee1b47fe8131054b342143da0b74f3be8631b5ae453d1",
+      "mtime": 1798422122,
       "prio": 1
     },
     {
       "rel": "C/Users/mzy/.workbuddy/SA统一指挥中心.html",
-      "size": 46710,
-      "mtime": 1798388206,
-      "sha256": "86c6562d7c4cae84389ef2e81e82dc284c5ae5f38811ae3b58c0f9f4f0bd14d8"
+      "size": 21893,
+      "mtime": 1798422122,
+      "sha256": "abd043bd1037e93e32a19d7556e847e73987adb765e2ce5f05be23edb0904022"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/SOUL.md",
@@ -420,6 +432,12 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/app/cache/experts/version.txt",
+      "size": 5,
+      "mtime": 1790822818,
+      "sha256": "92521fc3cbd964bdc9f584a991b89fddaa5754ed1cc96d6d42445338669c1305"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/app/close-to-tray-hint.json",
       "size": 35,
       "sha256": "162ef96631b7f8e01ec8f258a7b39221cfc44f98d68d2bbacdca8053bb0ee4bd",
@@ -434,6 +452,12 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/app/electron-log-preload.js",
+      "size": 960,
+      "mtime": 1798421820,
+      "sha256": "1931d2ea0893ceb9b7c1c5a615a0d1d134f4ff19733b1b51ef7744aca86a8839"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/app/gpu-crash-info.json",
       "size": 79,
       "sha256": "53a6b422f6ae4bd0ce5c1ac9e26aea2fb952a2ff12e0fbdb79cc4a3da6342ef5",
@@ -443,8 +467,8 @@
     {
       "rel": "C/Users/mzy/.workbuddy/app/memory/polling-lease-mzy.json",
       "size": 170,
-      "sha256": "74f6845c12913429a9a200f15428db5b68fe4842f788df5c514de2963047b513",
-      "mtime": 1798422008,
+      "sha256": "3d89c3315c6281292a41b8f2944e1d07d58dd825e711445a0139994387eae4fa",
+      "mtime": 1798422263,
       "prio": 1
     },
     {
@@ -931,6 +955,54 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/appearance-resources/theme-touwaq-1795691536000/skin.css",
+      "size": 481168,
+      "mtime": 1795760653,
+      "sha256": "78eb190e3f7e43b15f368bb310f66ce29c0b9e448d281fc896f044b8f5d7ca55"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/appearance-resources/theme-touwaq-1795691536000/skin.v2.css",
+      "size": 482442,
+      "mtime": 1795760653,
+      "sha256": "0af20b8eed50e999dd11ed430492789d5971cd19549450c3a06e6d45ac9e9c04"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/appearance-resources/theme-touwaq-1795775900000/skin.css",
+      "size": 481168,
+      "mtime": 1796309338,
+      "sha256": "78eb190e3f7e43b15f368bb310f66ce29c0b9e448d281fc896f044b8f5d7ca55"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/appearance-resources/theme-touwaq-1795775900000/skin.v2.css",
+      "size": 482442,
+      "mtime": 1796309338,
+      "sha256": "36393ac69a9eff5cd61ed5f8e6b345148d0d7b3810482e2f2d7969d4f92c569d"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/appearance-resources/theme-touwj6-1795691516000/skin.css",
+      "size": 406340,
+      "mtime": 1795760640,
+      "sha256": "87441287b2c047e5b102e3d5e7ae5600b92f5aced9a053642c3bc8b145ff110f"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/appearance-resources/theme-touwj6-1795691516000/skin.v2.css",
+      "size": 406886,
+      "mtime": 1795760640,
+      "sha256": "cf753f7ff98499d2f6ff7491301cca671141fc3ef11ce60e4bc9cd84e3bfd4ef"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/appearance-resources/theme-touwj6-1796124878000/skin.css",
+      "size": 406084,
+      "mtime": 1796480171,
+      "sha256": "d6275e8704b9fb646655749819e386a721ff46a7830a2ad1439946c2c1ee60d6"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/appearance-resources/theme-touwj6-1796124878000/skin.v2.css",
+      "size": 406630,
+      "mtime": 1796480171,
+      "sha256": "911dba9c4150eab824f95e5e9a0b7d52a4f60c9e958d03a8db8f165f11810bb3"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/artifact-index/02ce9d17-66dd-459c-97ea-413ce913fbd8.json",
       "size": 11277,
       "sha256": "9b560d00cedfc62ccc4d1af17fe2938591fbb1a2a294698f8fe8cf44ec934dd4",
@@ -957,6 +1029,12 @@
       "sha256": "b1096f22be0c39a32cc91f685003831c6acc38f218e6da39be9fee71906d4805",
       "mtime": 1795409952,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/artifact-index/04d7e572-00e9-4bcf-92b6-eea3762df030.json",
+      "size": 1593,
+      "mtime": 1798385009,
+      "sha256": "73217f42a077bd294f03265c6d47aa391b7ce12e145d2886ae20bde606f0af7b"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/artifact-index/04ffe133-bfaa-400f-bd54-ca2d9f7a4be8.json",
@@ -1139,6 +1217,12 @@
       "sha256": "96d1deb0686bfcdee1d8968aaa452bb2df20a04ab990afd07af0131e43f8da2c",
       "mtime": 1797407564,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/artifact-index/2005d9ce-f2d1-4958-89fb-2d81fc2a0166.json",
+      "size": 2644,
+      "mtime": 1798385300,
+      "sha256": "24f5b0cf5b9735d4b5fe3d23dbd3272753ceeb72ff85f051a0ea0cc9dec46a84"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/artifact-index/2399bf8c-c2ca-4d9f-abff-63eaca18c808.json",
@@ -2555,11 +2639,35 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/binaries/PortableGit/versions/1.3.0/LICENSE.txt",
+      "size": 18765,
+      "mtime": 1797506426,
+      "sha256": "5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/binaries/PortableGit/versions/1.3.0/etc/nsswitch.conf",
+      "size": 211,
+      "mtime": 1797506426,
+      "sha256": "0823a988d6c923855be5565bed6f1900e1899ee60513a58ad550389bed276f14"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/binaries/PortableGit/versions/1.3.0/etc/package-versions.txt",
+      "size": 3992,
+      "mtime": 1797506426,
+      "sha256": "1d4f7f23049e8d8d09519cfb14901245f852697ed1346afe20e97a4d1e5875be"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/CHANGELOG.md",
       "size": 54727,
       "sha256": "9ded28aaec9f302bc967e78a981f69216bec73f7c53a4d5309fd12c314727ccb",
       "mtime": 1792497096,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/LICENSE",
+      "size": 148217,
+      "mtime": 1792497096,
+      "sha256": "8cc9bb466b19fc7e7cc99d03e9df1132021fda8b01eea2624c58bb372dbef576"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/README.md",
@@ -2646,11 +2754,23 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/pnpm.CMD",
+      "size": 210,
+      "mtime": 1796430178,
+      "sha256": "045eb4580b746837ecf0091d32384dbf519fa4f33f9f1d4da9452b8cea7dc232"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/pnpm.ps1",
       "size": 849,
       "sha256": "20f74dc3a724cae781e4297188028c4b4512c201add63868f9a9852135adf5f5",
       "mtime": 1796430178,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/pnpx.CMD",
+      "size": 210,
+      "mtime": 1796430178,
+      "sha256": "05ac43e3237b9a146e432c3d785a22822828acce122740c0aad3dee35221b5c4"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/pnpx.ps1",
@@ -2674,11 +2794,23 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/yarn.CMD",
+      "size": 210,
+      "mtime": 1796430178,
+      "sha256": "2daa763e70eae568ffdd7edaeb4f9edeeff5e8bad0fc773b1c3d750833629654"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/yarn.ps1",
       "size": 849,
       "sha256": "7975e73914107ec48224be53e0a88317cc9595a71d637ef12a7c10ccd61ec53d",
       "mtime": 1796430178,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/yarnpkg.CMD",
+      "size": 216,
+      "mtime": 1796430178,
+      "sha256": "30fed702510a977562baefa059b3179ce4456d5b9f459671ba420e63ae81743b"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/binaries/node/versions/22.23.4-6/yarnpkg.ps1",
@@ -2721,6 +2853,18 @@
       "sha256": "158be3c78ded85dbdb91669888b3135f7f51c6c14bd1cfb5a3ec58dae76506a0",
       "mtime": 1795450501,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/binaries/python/envs/default/pyvenv.cfg",
+      "size": 337,
+      "mtime": 1795449740,
+      "sha256": "388f9345414c5976a99cfb56cad619f320e2b55300fd4ab72322152844c5e36c"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/binaries/python/versions/3.13.12/LICENSE.txt",
+      "size": 22055,
+      "mtime": 1797506436,
+      "sha256": "76900732e5f075b725f754000ad5cab1b2cf89e355c1570138476956b6413cd3"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/binaries/python/versions/3.13.12/Lib/__future__.py",
@@ -3766,6 +3910,12 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/brain/ai-smart-projects.html",
+      "size": 8162,
+      "mtime": 1797608525,
+      "sha256": "13766aa7de9899cfa8505fccd9c6574b5e71dc2d39dfe1a82d9cac9e012f6c6e"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/brain/ai-smart-projects.json",
       "size": 7676,
       "sha256": "b204a126941c1c628ab081bcd87b862513b9714bf2511bc9fa6330a1e623cbac",
@@ -3841,6 +3991,12 @@
       "sha256": "06398f1f11c73e23cc922fcc1fe2922a03ce60754a692c226cf9d1b1daed2739",
       "mtime": 1795530804,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/browser-profile/Default/README",
+      "size": 182,
+      "mtime": 1795449265,
+      "sha256": "a0c9abae18599f0a65fc654ad36251f6330794bea66b718a09d8b297f3e38e87"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/browser-profile/Default/arbitration_service_config.json",
@@ -3983,6 +4139,12 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-15540-e533e3e5-340a-41bd-bf7d-96234d2c6a9a.json",
+      "size": 371065,
+      "mtime": 1798381419,
+      "sha256": "62635b6741594b364edeb4ddd0a17a028cc5eb197982d6619aa19997d468cf6e"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-16460-4593ea5c-b532-4175-af2d-0075fed380bd.json",
       "size": 371065,
       "sha256": "62635b6741594b364edeb4ddd0a17a028cc5eb197982d6619aa19997d468cf6e",
@@ -4025,6 +4187,12 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-19788-13cf3f1b-4929-494f-a34b-503f6ad88a59.json",
+      "size": 371065,
+      "mtime": 1798421819,
+      "sha256": "62635b6741594b364edeb4ddd0a17a028cc5eb197982d6619aa19997d468cf6e"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-19844-beec8b5a-9e1d-4341-b7b0-fa494178c00e.json",
       "size": 402356,
       "sha256": "66f9209696c5c7b28799715cea21f6ab8a138f129539bd5b928d08e4550a94ed",
@@ -4044,6 +4212,12 @@
       "sha256": "9a3aec4d62d8b68868859ce5f3dde9cfefffc9dd587d362c2f99d4ce3349c92d",
       "mtime": 1798350269,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-20640-6291de5a-9a1c-4db9-9ee8-bf17ed9ed010.json",
+      "size": 371065,
+      "mtime": 1798383970,
+      "sha256": "62635b6741594b364edeb4ddd0a17a028cc5eb197982d6619aa19997d468cf6e"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-20964-93bb9329-2e46-412b-a770-d413b08a7a42.json",
@@ -4095,6 +4269,12 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-21864-a3aaaeee-6c60-4677-9cb5-4a2dd03bb1e2.json",
+      "size": 402442,
+      "mtime": 1798384003,
+      "sha256": "9a3aec4d62d8b68868859ce5f3dde9cfefffc9dd587d362c2f99d4ce3349c92d"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-21920-ba9d8659-f5e5-45af-8879-43887fbd1197.json",
       "size": 402442,
       "sha256": "9a3aec4d62d8b68868859ce5f3dde9cfefffc9dd587d362c2f99d4ce3349c92d",
@@ -4114,6 +4294,12 @@
       "sha256": "66f9209696c5c7b28799715cea21f6ab8a138f129539bd5b928d08e4550a94ed",
       "mtime": 1798247905,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-22852-d23a1589-cd4f-4f61-bac3-586fa2db3f5d.json",
+      "size": 402442,
+      "mtime": 1798381447,
+      "sha256": "9a3aec4d62d8b68868859ce5f3dde9cfefffc9dd587d362c2f99d4ce3349c92d"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-23732-ac08da81-c91b-4136-94c1-f41ced6ed24f.json",
@@ -4240,6 +4426,12 @@
       "sha256": "9a3aec4d62d8b68868859ce5f3dde9cfefffc9dd587d362c2f99d4ce3349c92d",
       "mtime": 1798260233,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-8036-923a065b-a464-4f9a-b6ca-7ef8e30bf795.json",
+      "size": 402442,
+      "mtime": 1798421867,
+      "sha256": "9a3aec4d62d8b68868859ce5f3dde9cfefffc9dd587d362c2f99d4ce3349c92d"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/cache/acc-product-config-v3-8768-b5e43055-b864-4b79-9c66-125bf2e8d7f5.json",
@@ -4522,6 +4714,12 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-u4b4fc3c79429aae5-018ec2cef897c39f.json",
+      "size": 402621,
+      "mtime": 1798260015,
+      "sha256": "1d7926961af09cbe394a2928ee14a765d17926f86c2261ca31b8bb549acdfe0d"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-u4b4fc3c79429aae5-0b9529202372ea3f.json",
       "size": 402621,
       "sha256": "1d7926961af09cbe394a2928ee14a765d17926f86c2261ca31b8bb549acdfe0d",
@@ -4564,6 +4762,12 @@
       "prio": 1
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-u4b4fc3c79429aae5-37b0b6d886105b9a.json",
+      "size": 402621,
+      "mtime": 1798260015,
+      "sha256": "1d7926961af09cbe394a2928ee14a765d17926f86c2261ca31b8bb549acdfe0d"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-u4b4fc3c79429aae5-3b72164fd1b10681.json",
       "size": 402621,
       "sha256": "1d7926961af09cbe394a2928ee14a765d17926f86c2261ca31b8bb549acdfe0d",
@@ -4583,6 +4787,12 @@
       "sha256": "1d7926961af09cbe394a2928ee14a765d17926f86c2261ca31b8bb549acdfe0d",
       "mtime": 1798260015,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-u4b4fc3c79429aae5-491e99642c5221be.json",
+      "size": 402621,
+      "mtime": 1798260015,
+      "sha256": "1d7926961af09cbe394a2928ee14a765d17926f86c2261ca31b8bb549acdfe0d"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-u4b4fc3c79429aae5-4a528141771a1187.json",
@@ -4611,6 +4821,12 @@
       "sha256": "1d7926961af09cbe394a2928ee14a765d17926f86c2261ca31b8bb549acdfe0d",
       "mtime": 1798260015,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-u4b4fc3c79429aae5-805ac874fdda4d06.json",
+      "size": 402621,
+      "mtime": 1798260015,
+      "sha256": "1d7926961af09cbe394a2928ee14a765d17926f86c2261ca31b8bb549acdfe0d"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-u4b4fc3c79429aae5-81d6aabfadaa5102.json",
@@ -4688,6 +4904,18 @@
       "sha256": "1d7926961af09cbe394a2928ee14a765d17926f86c2261ca31b8bb549acdfe0d",
       "mtime": 1798260015,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-u4b4fc3c79429aae5-e1c0a2faa12736b9.json",
+      "size": 402621,
+      "mtime": 1798260015,
+      "sha256": "1d7926961af09cbe394a2928ee14a765d17926f86c2261ca31b8bb549acdfe0d"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-u4b4fc3c79429aae5-f07ec7024d8493be.json",
+      "size": 402621,
+      "mtime": 1798260015,
+      "sha256": "1d7926961af09cbe394a2928ee14a765d17926f86c2261ca31b8bb549acdfe0d"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-u4b4fc3c79429aae5-f3d5a92e270e0428.json",
@@ -4793,6 +5021,48 @@
       "sha256": "79359b7a871a58b42d22e69332793cae784213cceebe3211629f66d90efe617f",
       "mtime": 1797570917,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-ua8515db3787c8f37-c16f8a69ec22310e.json",
+      "size": 426862,
+      "mtime": 1797570917,
+      "sha256": "79359b7a871a58b42d22e69332793cae784213cceebe3211629f66d90efe617f"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-ua934363a8aab3db3-05a3b9ba52c6711a.json",
+      "size": 426837,
+      "mtime": 1797519191,
+      "sha256": "b090b83b268edf0c6fb46218f1d089609a570cd5249a44ed22757ca725cbf1b8"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-ua934363a8aab3db3-07496f91ff032825.json",
+      "size": 426837,
+      "mtime": 1797519191,
+      "sha256": "b090b83b268edf0c6fb46218f1d089609a570cd5249a44ed22757ca725cbf1b8"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-ua934363a8aab3db3-0b473d2053cad8c3.json",
+      "size": 426837,
+      "mtime": 1797519191,
+      "sha256": "b090b83b268edf0c6fb46218f1d089609a570cd5249a44ed22757ca725cbf1b8"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-ua934363a8aab3db3-1934b534bcc6bc3b.json",
+      "size": 426837,
+      "mtime": 1797519191,
+      "sha256": "b090b83b268edf0c6fb46218f1d089609a570cd5249a44ed22757ca725cbf1b8"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/conversation-product-spill/acc-product-config-v3-ua934363a8aab3db3-35a53d138e20735e.json",
+      "size": 426651,
+      "mtime": 1797514588,
+      "sha256": "7cba98853e90073bb43f547c7d8472289869db4bab145aa88e8dc4ce560faec3"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/cache/update-endpoint.json",
+      "size": 39,
+      "mtime": 1798421894,
+      "sha256": "aed11e5ca24e0a786828f79b2ae73fba580dbaf2cf844757e66fe0d67f029ffa"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/connectors-marketplace-sources/workbuddy-connector-plugins-official/connectors/dcs-cloud/skills/SKILL.md",
@@ -5341,8 +5611,8 @@
     {
       "rel": "C/Users/mzy/.workbuddy/failover.json",
       "size": 985,
-      "mtime": 1798422004,
-      "sha256": "bb1ee6a03881e77a1dd3aeb020140f4b62855da0d589cd9220e10a2fa2fd93f5"
+      "mtime": 1798422266,
+      "sha256": "11ae45a4d7e27928ef6f9185c6f34b83b6529963c9786fa5330347d6d23fc6cd"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/gh-archive-report.html",
@@ -6138,5 +6408,5 @@
       "sha256": "e62d11ba4220862107bacc253eeb7e03549e31e5fa3636707450efa0aee1e044"
     }
   ],
-  "synced_at": "2026-12-28T01:40:10.102586+00:00"
+  "synced_at": "2026-12-28T01:44:53.318339+00:00"
 }
