@@ -23,7 +23,8 @@ PAID_ENV = ("WB_TOKEN", "WORKBUDDY_TOKEN", "WORKBUDDY_API_KEY", "ASTRA_TOKEN",
             "ASTRA_API_KEY", "PAID_API_KEY", "OPENAI_API_KEY", "ANTHROPIC_API_KEY")
 
 # 白名单动作：本机薄桥只执行下列确定性、可回滚动作
-WHITELIST = ["dns_warm", "z_probe", "rclone_converge", "v3_relief", "rebuild_catalog", "noop"]
+WHITELIST = ["concurrency_gate", "spin_telemetry", "dns_warm", "z_probe", "rclone_converge",
+             "v3_relief", "rebuild_catalog", "noop"]
 
 
 def now():
@@ -99,6 +100,12 @@ def decide(heart, catalog):
     z_bad = (not scan.get("z_probe", True)) or bool(scan.get("mount_visible_false"))
     age = heart.get("age_sec", 99999)
     actions = []
+    storm = bool(scan.get("concurrency_storm"))
+    # 云端必须先取回本机真实空转/多会话遥测，并下发真实错峰减压动作
+    if spin >= 30 or storm or age > 120:
+        actions.append("spin_telemetry")
+    if spin >= 30 or storm:
+        actions.append("concurrency_gate")
     if age > 600:
         actions.append("dns_warm")  # 本机心跳断流，先要求预热与探测
     if dns_bad or spin >= 20:
