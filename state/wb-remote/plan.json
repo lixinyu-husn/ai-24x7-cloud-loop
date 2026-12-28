@@ -1,9 +1,10 @@
 {
- "cloud_ts": "2026-12-28T02:23:34Z",
- "sig": "dns_warm|spin=0|dns=False|z=False|age=99999",
+ "cloud_ts": "2026-12-28T02:47:37Z",
+ "sig": "dns_warm,v3_relief|spin=157|dns=True|z=False|age=829",
  "model_mode": "deterministic",
  "actions": [
-  "dns_warm"
+  "dns_warm",
+  "v3_relief"
  ],
  "catalog_hits": [
   {
@@ -115,7 +116,7 @@
    "next_action": ""
   }
  ],
- "heartbeat_age_sec": null,
+ "heartbeat_age_sec": 829,
  "reason": "deterministic historical-catalog match",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table"
 }
