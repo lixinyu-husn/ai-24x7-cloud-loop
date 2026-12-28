@@ -1,0 +1,856 @@
+{
+  "cycle": 6,
+  "base_version": "v1.0.6",
+  "results": [
+    {
+      "project_id": 300,
+      "project_code": "OMNI-1E8-00000300",
+      "operator": "conflict",
+      "domain": "能源系统",
+      "perspective": "证据",
+      "base_version": "v1.0.6",
+      "lane": 0,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "能源系统|conflict",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 301,
+      "project_code": "OMNI-1E8-00000301",
+      "operator": "conflict",
+      "domain": "信息科学",
+      "perspective": "缺口",
+      "base_version": "v1.0.6",
+      "lane": 1,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "信息科学|conflict",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 302,
+      "project_code": "OMNI-1E8-00000302",
+      "operator": "conflict",
+      "domain": "认知科学",
+      "perspective": "关联",
+      "base_version": "v1.0.6",
+      "lane": 2,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "认知科学|conflict",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 303,
+      "project_code": "OMNI-1E8-00000303",
+      "operator": "conflict",
+      "domain": "材料科学",
+      "perspective": "应用",
+      "base_version": "v1.0.6",
+      "lane": 3,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "材料科学|conflict",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 304,
+      "project_code": "OMNI-1E8-00000304",
+      "operator": "conflict",
+      "domain": "多模态理解",
+      "perspective": "反例",
+      "base_version": "v1.0.6",
+      "lane": 4,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "多模态理解|conflict",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 305,
+      "project_code": "OMNI-1E8-00000305",
+      "operator": "conflict",
+      "domain": "复杂系统",
+      "perspective": "元认知",
+      "base_version": "v1.0.6",
+      "lane": 5,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "复杂系统|conflict",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 306,
+      "project_code": "OMNI-1E8-00000306",
+      "operator": "conflict",
+      "domain": "大模型",
+      "perspective": "事实",
+      "base_version": "v1.0.6",
+      "lane": 6,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "大模型|conflict",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 307,
+      "project_code": "OMNI-1E8-00000307",
+      "operator": "conflict",
+      "domain": "分布式系统",
+      "perspective": "机制",
+      "base_version": "v1.0.6",
+      "lane": 7,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "分布式系统|conflict",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 308,
+      "project_code": "OMNI-1E8-00000308",
+      "operator": "conflict",
+      "domain": "物理前沿",
+      "perspective": "证据",
+      "base_version": "v1.0.6",
+      "lane": 8,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "物理前沿|conflict",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 309,
+      "project_code": "OMNI-1E8-00000309",
+      "operator": "conflict",
+      "domain": "产品与工具",
+      "perspective": "缺口",
+      "base_version": "v1.0.6",
+      "lane": 9,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "产品与工具|conflict",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 310,
+      "project_code": "OMNI-1E8-00000310",
+      "operator": "blindspot",
+      "domain": "人工智能",
+      "perspective": "关联",
+      "base_version": "v1.0.6",
+      "lane": 10,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "人工智能|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 311,
+      "project_code": "OMNI-1E8-00000311",
+      "operator": "blindspot",
+      "domain": "自动化系统",
+      "perspective": "应用",
+      "base_version": "v1.0.6",
+      "lane": 11,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "自动化系统|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 312,
+      "project_code": "OMNI-1E8-00000312",
+      "operator": "blindspot",
+      "domain": "生物信息",
+      "perspective": "反例",
+      "base_version": "v1.0.6",
+      "lane": 12,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "生物信息|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 313,
+      "project_code": "OMNI-1E8-00000313",
+      "operator": "blindspot",
+      "domain": "语言与语义",
+      "perspective": "元认知",
+      "base_version": "v1.0.6",
+      "lane": 13,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "语言与语义|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 314,
+      "project_code": "OMNI-1E8-00000314",
+      "operator": "blindspot",
+      "domain": "社会计算",
+      "perspective": "事实",
+      "base_version": "v1.0.6",
+      "lane": 14,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "社会计算|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 315,
+      "project_code": "OMNI-1E8-00000315",
+      "operator": "blindspot",
+      "domain": "开源生态",
+      "perspective": "机制",
+      "base_version": "v1.0.6",
+      "lane": 15,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "开源生态|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 316,
+      "project_code": "OMNI-1E8-00000316",
+      "operator": "blindspot",
+      "domain": "网络安全",
+      "perspective": "证据",
+      "base_version": "v1.0.6",
+      "lane": 16,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "网络安全|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 317,
+      "project_code": "OMNI-1E8-00000317",
+      "operator": "blindspot",
+      "domain": "数学基础",
+      "perspective": "缺口",
+      "base_version": "v1.0.6",
+      "lane": 17,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "数学基础|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 318,
+      "project_code": "OMNI-1E8-00000318",
+      "operator": "blindspot",
+      "domain": "软件工程",
+      "perspective": "关联",
+      "base_version": "v1.0.6",
+      "lane": 18,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "软件工程|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 319,
+      "project_code": "OMNI-1E8-00000319",
+      "operator": "blindspot",
+      "domain": "历史文献",
+      "perspective": "应用",
+      "base_version": "v1.0.6",
+      "lane": 19,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "历史文献|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 320,
+      "project_code": "OMNI-1E8-00000320",
+      "operator": "blindspot",
+      "domain": "数据工程",
+      "perspective": "反例",
+      "base_version": "v1.0.6",
+      "lane": 20,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "数据工程|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 321,
+      "project_code": "OMNI-1E8-00000321",
+      "operator": "blindspot",
+      "domain": "量子信息",
+      "perspective": "元认知",
+      "base_version": "v1.0.6",
+      "lane": 21,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "量子信息|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 322,
+      "project_code": "OMNI-1E8-00000322",
+      "operator": "blindspot",
+      "domain": "教育学习",
+      "perspective": "事实",
+      "base_version": "v1.0.6",
+      "lane": 22,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "教育学习|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 323,
+      "project_code": "OMNI-1E8-00000323",
+      "operator": "blindspot",
+      "domain": "空间信息",
+      "perspective": "机制",
+      "base_version": "v1.0.6",
+      "lane": 23,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "空间信息|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 324,
+      "project_code": "OMNI-1E8-00000324",
+      "operator": "blindspot",
+      "domain": "知识图谱",
+      "perspective": "证据",
+      "base_version": "v1.0.6",
+      "lane": 24,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "知识图谱|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 325,
+      "project_code": "OMNI-1E8-00000325",
+      "operator": "blindspot",
+      "domain": "演化算法",
+      "perspective": "缺口",
+      "base_version": "v1.0.6",
+      "lane": 25,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "演化算法|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 326,
+      "project_code": "OMNI-1E8-00000326",
+      "operator": "blindspot",
+      "domain": "天文观测",
+      "perspective": "关联",
+      "base_version": "v1.0.6",
+      "lane": 26,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "天文观测|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 327,
+      "project_code": "OMNI-1E8-00000327",
+      "operator": "blindspot",
+      "domain": "机器人",
+      "perspective": "应用",
+      "base_version": "v1.0.6",
+      "lane": 27,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 1,
+      "rule_key": "机器人|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 328,
+      "project_code": "OMNI-1E8-00000328",
+      "operator": "blindspot",
+      "domain": "哲学与方法论",
+      "perspective": "反例",
+      "base_version": "v1.0.6",
+      "lane": 28,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "哲学与方法论|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 329,
+      "project_code": "OMNI-1E8-00000329",
+      "operator": "blindspot",
+      "domain": "算力与芯片",
+      "perspective": "元认知",
+      "base_version": "v1.0.6",
+      "lane": 29,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "算力与芯片|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 330,
+      "project_code": "OMNI-1E8-00000330",
+      "operator": "blindspot",
+      "domain": "边缘计算",
+      "perspective": "事实",
+      "base_version": "v1.0.6",
+      "lane": 30,
+      "sources": [
+        "github:3",
+        "arxiv"
+      ],
+      "collected": 3,
+      "new_items": 0,
+      "rule_key": "边缘计算|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 331,
+      "project_code": "OMNI-1E8-00000331",
+      "operator": "blindspot",
+      "domain": "经济与产业",
+      "perspective": "机制",
+      "base_version": "v1.0.6",
+      "lane": 31,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "经济与产业|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 332,
+      "project_code": "OMNI-1E8-00000332",
+      "operator": "blindspot",
+      "domain": "能源系统",
+      "perspective": "证据",
+      "base_version": "v1.0.6",
+      "lane": 32,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "能源系统|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 333,
+      "project_code": "OMNI-1E8-00000333",
+      "operator": "blindspot",
+      "domain": "信息科学",
+      "perspective": "缺口",
+      "base_version": "v1.0.6",
+      "lane": 33,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "信息科学|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 334,
+      "project_code": "OMNI-1E8-00000334",
+      "operator": "blindspot",
+      "domain": "认知科学",
+      "perspective": "关联",
+      "base_version": "v1.0.6",
+      "lane": 34,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "认知科学|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 335,
+      "project_code": "OMNI-1E8-00000335",
+      "operator": "blindspot",
+      "domain": "材料科学",
+      "perspective": "应用",
+      "base_version": "v1.0.6",
+      "lane": 35,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "材料科学|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 336,
+      "project_code": "OMNI-1E8-00000336",
+      "operator": "blindspot",
+      "domain": "多模态理解",
+      "perspective": "反例",
+      "base_version": "v1.0.6",
+      "lane": 36,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "多模态理解|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 337,
+      "project_code": "OMNI-1E8-00000337",
+      "operator": "blindspot",
+      "domain": "复杂系统",
+      "perspective": "元认知",
+      "base_version": "v1.0.6",
+      "lane": 37,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "复杂系统|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 338,
+      "project_code": "OMNI-1E8-00000338",
+      "operator": "blindspot",
+      "domain": "大模型",
+      "perspective": "事实",
+      "base_version": "v1.0.6",
+      "lane": 38,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "大模型|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 339,
+      "project_code": "OMNI-1E8-00000339",
+      "operator": "blindspot",
+      "domain": "分布式系统",
+      "perspective": "机制",
+      "base_version": "v1.0.6",
+      "lane": 39,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "分布式系统|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 340,
+      "project_code": "OMNI-1E8-00000340",
+      "operator": "blindspot",
+      "domain": "物理前沿",
+      "perspective": "证据",
+      "base_version": "v1.0.6",
+      "lane": 40,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "物理前沿|blindspot",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 341,
+      "project_code": "OMNI-1E8-00000341",
+      "operator": "lead",
+      "domain": "产品与工具",
+      "perspective": "缺口",
+      "base_version": "v1.0.6",
+      "lane": 41,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "产品与工具|lead",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 342,
+      "project_code": "OMNI-1E8-00000342",
+      "operator": "lead",
+      "domain": "人工智能",
+      "perspective": "关联",
+      "base_version": "v1.0.6",
+      "lane": 42,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "人工智能|lead",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 343,
+      "project_code": "OMNI-1E8-00000343",
+      "operator": "lead",
+      "domain": "自动化系统",
+      "perspective": "应用",
+      "base_version": "v1.0.6",
+      "lane": 43,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "自动化系统|lead",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 344,
+      "project_code": "OMNI-1E8-00000344",
+      "operator": "lead",
+      "domain": "生物信息",
+      "perspective": "反例",
+      "base_version": "v1.0.6",
+      "lane": 44,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "生物信息|lead",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 345,
+      "project_code": "OMNI-1E8-00000345",
+      "operator": "lead",
+      "domain": "语言与语义",
+      "perspective": "元认知",
+      "base_version": "v1.0.6",
+      "lane": 45,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "语言与语义|lead",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 346,
+      "project_code": "OMNI-1E8-00000346",
+      "operator": "lead",
+      "domain": "社会计算",
+      "perspective": "事实",
+      "base_version": "v1.0.6",
+      "lane": 46,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "社会计算|lead",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 347,
+      "project_code": "OMNI-1E8-00000347",
+      "operator": "lead",
+      "domain": "开源生态",
+      "perspective": "机制",
+      "base_version": "v1.0.6",
+      "lane": 47,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "开源生态|lead",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 348,
+      "project_code": "OMNI-1E8-00000348",
+      "operator": "lead",
+      "domain": "网络安全",
+      "perspective": "证据",
+      "base_version": "v1.0.6",
+      "lane": 48,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "网络安全|lead",
+      "at": "2026-12-28T14:35:53+00:00"
+    },
+    {
+      "project_id": 349,
+      "project_code": "OMNI-1E8-00000349",
+      "operator": "lead",
+      "domain": "数学基础",
+      "perspective": "缺口",
+      "base_version": "v1.0.6",
+      "lane": 49,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "数学基础|lead",
+      "at": "2026-12-28T14:35:53+00:00"
+    }
+  ]
+}
