@@ -2,7 +2,7 @@
   "role": "TRIAD-B",
   "status": "alive",
   "source": "cloud",
-  "at": "2026-12-28T02:55:45.598181+00:00",
+  "at": "2026-12-28T02:57:02.405199+00:00",
   "guards": [
     "WATCH_TARGET",
     "TRIAD-A",
@@ -14,8 +14,8 @@
       "target": "WATCH_TARGET:通宵五任务与24x7主循环",
       "kind": "specified_project",
       "heartbeat_ages_sec": {
-        "state/overnight/LAST-TICK-cloud.json": 29,
-        "state/overnight/KEEPALIVE-cloud.json": 29
+        "state/overnight/LAST-TICK-cloud.json": 78,
+        "state/overnight/KEEPALIVE-cloud.json": 78
       },
       "stale": false,
       "inactive": [],
@@ -37,12 +37,12 @@
       "target": "TRIAD-C",
       "kind": "sibling_keepalive",
       "heartbeat_ages_sec": {
-        "state/triad/TRIAD-C.json": null
+        "state/triad/TRIAD-C.json": 93
       },
-      "stale": true,
+      "stale": false,
       "inactive": [],
       "missing": [],
-      "result": "cooldown_skip"
+      "result": "ok"
     }
   ],
   "forbidden_wb_process_touched": false,
