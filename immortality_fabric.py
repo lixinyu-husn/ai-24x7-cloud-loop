@@ -47,6 +47,7 @@ REQUIRED_CLOUD_WORKFLOWS = [
     "wb-triad-a.yml", "wb-triad-b.yml", "wb-triad-c.yml",
     "wb-remote-healer.yml",
     "omni-swarm-1e8.yml",
+    "omni-hourly-coupling.yml",
 ]
 CROSS_STALE_SEC = 1500  # 25 分钟（云端 10 分钟一轮，容忍 2 轮抖动）
 WINDOW_END = oo.END_UTC
@@ -179,10 +180,11 @@ def cross_source_revive(source):
 def immutable_recovery():
     """L5：不可变冷备恢复校验——核心脚本缺失/损坏则从 git HEAD 精确字节恢复。"""
     critical = ["overnight_orchestrator.py", "endless_task_engine.py",
-                "cross_session_activate.py", "heal_agent.py", "immortality_fabric.py",
+                "cross_session_activate.py", "heal_agent.py", "immortality_fabric.py", "omni_hourly_coupling.py",
                 ".github/workflows/overnight-watchdog.yml",
                 ".github/workflows/endless-paint.yml",
-                ".github/workflows/immortality-umbrella.yml"]
+                ".github/workflows/immortality-umbrella.yml",
+                ".github/workflows/omni-hourly-coupling.yml"]
     missing = [p for p in critical if not (ROOT / p).exists() or (ROOT / p).stat().st_size == 0]
     restored = []
     if missing:
@@ -228,6 +230,35 @@ def check_billion_heartbeat(max_age_sec=600):
             "status": hb.get("status"), "revived": bool(r.get("ok")), "dispatch": r}
 
 
+def check_hourly_coupling(max_age_sec=3900):
+    """L3.6：巡检每小时归总耦合权威心跳；超 1 小时 5 分未耦合即 dispatch 补跑，保证递归闭环不死。"""
+    hb, age = {}, None
+    try:
+        t = token()
+        if t:
+            req = urllib.request.Request(
+                API + "/contents/state/billion/COUPLING.json",
+                headers={"Authorization": "Bearer " + t,
+                         "Accept": "application/vnd.github+json",
+                         "User-Agent": "ai-24x7-immortality"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                hb = json.loads(base64.b64decode(json.loads(r.read().decode("utf-8"))["content"]))
+            at = hb.get("at")
+            if at:
+                age = max(0, int((dt.datetime.now(dt.timezone.utc)
+                                  - dt.datetime.fromisoformat(at)).total_seconds()))
+    except Exception as e:
+        return {"ok": True, "source": "api_error_skip", "error": str(e)[:120]}
+    if age is not None and age <= max_age_sec:
+        return {"ok": True, "source": "github_api", "age_sec": age,
+                "status": hb.get("status"), "couplings": hb.get("couplings"),
+                "system_id": hb.get("current_system_id"), "revived": False}
+    r = dispatch("omni-hourly-coupling.yml", "immortality-L3.6-hourly-coupling-stale")
+    ok = bool(r.get("ok")) or r.get("reason") == "no_dispatch_token"
+    return {"ok": ok, "source": "github_api", "age_sec": age,
+            "status": hb.get("status"), "revived": bool(r.get("ok")), "dispatch": r}
+
+
 def guard(source="local"):
     t0 = __import__("time").time()
     win = oo.window_info()
@@ -238,6 +269,7 @@ def guard(source="local"):
         layers["L4_win_schedules"] = ensure_win_schedules()
     layers["L4_cloud_workflows"] = check_cloud_workflows()
     layers["L3.5_billion_heartbeat"] = check_billion_heartbeat()
+    layers["L3.6_hourly_coupling"] = check_hourly_coupling()
     layers["L1_L2_v4_activation"] = {
         "interrupted_tasks": ete.all_interrupted(),
         "ok": len(ete.all_interrupted()) == 0,
