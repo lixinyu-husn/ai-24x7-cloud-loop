@@ -21,6 +21,10 @@ import time
 import urllib.error
 import urllib.request
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import triad_repair_engine as eng
 
 NODE = Path(__file__).resolve().parent
 REPO = "lixinyu-husn/ai-24x7-cloud-loop"
@@ -233,22 +237,18 @@ def decide_actions(heart, cov, role, cooldowns, now_ts):
 
 
 def acquire_lock(me, tok=""):
-    cur, sha = cloud_get("state/wb-triad/LOCK.json", tok)
-    now_ts = time.time()
-    if isinstance(cur, dict) and cur.get("owner") and float(cur.get("until", 0)) > now_ts:
-        return None, cur
-    ok = cloud_put("state/wb-triad/LOCK.json",
-                   {"owner": me, "at": utc(), "until": now_ts + LEASE_SEC, "ttl_sec": LEASE_SEC},
-                   sha, "wb-triad lock acquire", tok)
+    """统一全局单写者租约锁（与 triad_keepalive.py 六个角色共享），镜像兼容旧 LOCK.json。"""
+    cloud = eng.Cloud(tok)
+    ok, cur = eng.acquire_lease(cloud, me)
+    if ok:
+        eng.sync_compat_wb_lock(cloud, me, True)
     return (me if ok else None), cur
 
 
 def release_lock(me, tok=""):
-    cur, sha = cloud_get("state/wb-triad/LOCK.json", tok)
-    if isinstance(cur, dict) and cur.get("owner") == me:
-        cloud_put("state/wb-triad/LOCK.json",
-                  {"owner": None, "at": utc(), "until": 0, "ttl_sec": LEASE_SEC},
-                  sha, "wb-triad lock release", tok)
+    cloud = eng.Cloud(tok)
+    eng.sync_compat_wb_lock(cloud, me, False)
+    eng.release_lease(cloud, me)
 
 
 def gen_workflows():

@@ -1,4 +1,4 @@
-name: AI 24x7 Triad Keepalive C (triangle mutual heal)
+name: AI 24x7 Triad Keepalive C (triangle mutual heal + real repair)
 
 on:
   schedule:
@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Triad C guards target + 2 sibling keepalives
+      - name: Triad C guards target + 2 sibling keepalives with real repair
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           AI_ENDPOINT: ''

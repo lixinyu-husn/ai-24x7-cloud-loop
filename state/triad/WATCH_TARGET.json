@@ -32,5 +32,13 @@
     "paid_model_touched",
     "forbidden_wb_process_touched",
     "cloud_result_auto_restored"
+  ],
+  "repair_engine": "triad_repair_engine.py",
+  "global_lease": "state/triad/GLOBAL-LEASE.json",
+  "repair_capabilities": [
+    "sync",
+    "wb",
+    "sibling_revive",
+    "workflow_exact_byte_rebuild"
   ]
 }

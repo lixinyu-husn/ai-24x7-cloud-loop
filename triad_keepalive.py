@@ -1,62 +1,29 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""云端三层三角互保：A/B/C 每个保活盯 1 个指定项目 + 另外 2 个保活机制，任一失效由另两者修复。"""
-import argparse, base64, datetime, hashlib, json, os, subprocess, sys, time, urllib.request
+"""云端三层三角互保：A/B/C 每个保活盯 1 个指定项目 + 另外 2 个保活机制，真实修复落地。
+
+修复能力由 triad_repair_engine.py 提供（同步修复、WB 修复、兄弟保活修复、workflow 精确字节重建）。
+防冲突：全 6 角色共享 state/triad/GLOBAL-LEASE.json SHA-CAS 原子租约锁 + 动作冷却 + 幂等。
+"""
+import argparse
+import json
+import os
+import sys
+import time
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import triad_repair_engine as eng
 
 NODE = Path(__file__).resolve().parent
 STATE = NODE / "state/triad"
-REPO = "lixinyu-husn/ai-24x7-cloud-loop"
-API = "https://api.github.com/repos/" + REPO
-ROLES = {"A": "triad-keepalive-a.yml", "B": "triad-keepalive-b.yml", "C": "triad-keepalive-c.yml"}
+ROLES = eng.ROLES
 CRONS = {"A": "*/5 * * * *", "B": "*/7 * * * *", "C": "*/11 * * * *"}
-COOLDOWN_SEC = 120
 
-def utc(): return datetime.datetime.now(datetime.timezone.utc).isoformat()
-def rd(p, d):
-    try: return json.loads(p.read_text(encoding="utf-8"))
-    except Exception: return d
-def wr(p, o):
-    p.parent.mkdir(parents=True, exist_ok=True)
-    b = (json.dumps(o, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
-    t = p.with_name(p.name + ".tmp"); t.write_bytes(b); os.replace(t, p)
-    return hashlib.sha256(b).hexdigest()
-
-def token():
-    t = os.environ.get("GITHUB_TOKEN", "").strip()
-    if t: return t
-    try: return subprocess.check_output(["gh", "auth", "token"], text=True, timeout=15).strip()
-    except Exception: return ""
-
-def api(method, path, payload=None, tok=""):
-    t = tok or token()
-    data = json.dumps(payload).encode() if payload is not None else None
-    req = urllib.request.Request(API + "/" + path, data=data, method=method,
-        headers={"Authorization": "Bearer " + t, "Accept": "application/vnd.github+json",
-                 "User-Agent": "triad-keepalive/1.0", "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.loads(r.read().decode("utf-8"))
-
-def dispatch(wf, reason, tok=""):
-    try:
-        api("POST", "actions/workflows/" + wf + "/dispatches",
-            {"ref": "main", "inputs": {"reason": reason}}, tok)
-        return "dispatched"
-    except Exception as e:
-        return "dispatch_failed:" + str(e)[:80]
-
-def age_sec(p):
-    if not p.exists(): return None
-    s = rd(p, {}).get("at")
-    if not s: return None
-    try:
-        dt = datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
-        return max(0, int((datetime.datetime.now(datetime.timezone.utc) - dt).total_seconds()))
-    except Exception: return None
 
 def gen_workflows():
     for role, wf in ROLES.items():
-        txt = f"""name: AI 24x7 Triad Keepalive {role} (triangle mutual heal)
+        txt = f"""name: AI 24x7 Triad Keepalive {role} (triangle mutual heal + real repair)
 
 on:
   schedule:
@@ -85,7 +52,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Triad {role} guards target + 2 sibling keepalives
+      - name: Triad {role} guards target + 2 sibling keepalives with real repair
         env:
           GITHUB_TOKEN: ${{{{ secrets.GITHUB_TOKEN }}}}
           AI_ENDPOINT: ''
@@ -95,21 +62,23 @@ jobs:
         run: python triad_keepalive.py --role {role} --source cloud
 """
         (NODE / ".github/workflows" / wf).write_text(txt, encoding="utf-8")
-    cfg = {
-        "version": "1.0", "architecture": "cloud_triad_mutual_keepalive",
-        "rule": "每个保活机制覆盖 3 个目标：1 个老大指定项目 + 另外 2 个保活机制",
-        "roles": ROLES, "crons": CRONS, "cooldown_sec": COOLDOWN_SEC,
-        "watch_target": {
-            "name": "通宵五任务与24x7主循环",
-            "heartbeat_files": ["state/overnight/LAST-TICK-cloud.json", "state/overnight/KEEPALIVE-cloud.json"],
-            "max_age_sec": 900,
-            "dispatch_workflows": ["overnight-watchdog.yml", "endless-paint.yml", "always-on-heal.yml"],
-            "local_commands": []
-        },
-        "forbidden": ["wb_credit_touched", "paid_model_touched", "forbidden_wb_process_touched", "cloud_result_auto_restored"]
-    }
-    wr(STATE / "WATCH_TARGET.json", cfg)
+    cfg = eng.rd(STATE / "WATCH_TARGET.json", {})
+    if not cfg.get("watch_target"):
+        cfg = {
+            "version": "1.0", "architecture": "cloud_triad_mutual_keepalive",
+            "rule": "每个保活机制覆盖 3 个目标：1 个老大指定项目 + 另外 2 个保活机制",
+            "roles": ROLES, "crons": CRONS, "cooldown_sec": eng.ACTION_COOLDOWN_SEC,
+            "watch_target": {
+                "name": "通宵五任务与24x7主循环",
+                "heartbeat_files": ["state/overnight/LAST-TICK-cloud.json", "state/overnight/KEEPALIVE-cloud.json"],
+                "max_age_sec": 900,
+                "dispatch_workflows": eng.SYNC_WORKFLOWS, "local_commands": []},
+            "repair_engine": "triad_repair_engine.py",
+            "forbidden": ["wb_credit_touched", "paid_model_touched",
+                          "forbidden_wb_process_touched", "cloud_result_auto_restored"]}
+        eng.wr(STATE / "WATCH_TARGET.json", cfg)
     print("WORKFLOWS_GENERATED", len(ROLES))
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -118,80 +87,86 @@ def main():
     ap.add_argument("--generate-workflows", action="store_true")
     a = ap.parse_args()
     if a.generate_workflows:
-        gen_workflows(); return
+        gen_workflows()
+        return
+
     role = a.role
-    cfg = rd(STATE / "WATCH_TARGET.json", {})
-    cooldown = rd(STATE / "COOLDOWN.json", {})
-    tok = token()
-    targets = []
+    me = "TRIAD-" + role
+    cloud = eng.Cloud()
+    cfg = eng.rd(STATE / "WATCH_TARGET.json", {})
     wt = cfg.get("watch_target", {})
-    targets.append({"name": "WATCH_TARGET:" + wt.get("name", "default"),
-                    "kind": "specified_project", "dispatch_workflows": wt.get("dispatch_workflows", []),
-                    "heartbeat_files": wt.get("heartbeat_files", []), "max_age_sec": wt.get("max_age_sec", 900)})
+    cooldowns, _ = cloud.get_json("state/triad/COOLDOWN.json")
+    cooldowns = cooldowns if isinstance(cooldowns, dict) else {}
+    wf_state = cloud.workflows()
+
+    # 三目标检测：指定项目 + 另外两个保活角
+    targets = [{"name": "WATCH_TARGET:" + wt.get("name", "通宵五任务与24x7主循环"),
+                "kind": "specified_project",
+                "dispatch_workflows": wt.get("dispatch_workflows", eng.SYNC_WORKFLOWS),
+                "heartbeat_files": wt.get("heartbeat_files", []),
+                "max_age_sec": int(wt.get("max_age_sec", 900))}]
     for sib in [x for x in ROLES if x != role]:
         targets.append({"name": "TRIAD-" + sib, "kind": "sibling_keepalive",
                         "dispatch_workflows": [ROLES[sib]],
-                        "heartbeat_files": [f"state/triad/TRIAD-{sib}.json"], "max_age_sec": 900})
-
-    actions = []
-    wf_state = {}
-    try:
-        for w in api("GET", "actions/workflows", tok=tok).get("workflows", []):
-            wf_state[w["path"].split("/")[-1]] = w["state"]
-    except Exception as e:
-        actions.append({"target": "workflow_state_api", "action": "error", "error": str(e)[:80]})
-
+                        "heartbeat_files": ["state/triad/TRIAD-%s.json" % sib],
+                        "max_age_sec": 900})
+    checks = []
     for tg in targets:
-        name = tg["name"]
-        ages = {f: age_sec(NODE / f) for f in tg["heartbeat_files"]}
-        stale = any(v is None or v > tg["max_age_sec"] for v in ages.values())
+        ages = {}
+        for f in tg["heartbeat_files"]:
+            o, _ = cloud.get_json(f)
+            ages[f] = eng.age_sec(o)
+        stale = any(v is None or v > tg["max_age_sec"] for v in ages.values()) if ages else True
         inactive = [w for w in tg["dispatch_workflows"] if wf_state.get(w) not in (None, "active")]
         missing = [w for w in tg["dispatch_workflows"] if w not in wf_state]
-        need = stale or bool(inactive) or bool(missing)
-        last = cooldown.get(name, 0)
-        cooled = (time.time() - last) >= COOLDOWN_SEC
-        act = "ok"
-        if need and cooled:
-            for w in tg["dispatch_workflows"]:
-                r = dispatch(w, f"triad-{role.lower()}-revives-{name}", tok)
-                actions.append({"target": name, "workflow": w, "action": r})
-                act = "revived" if r == "dispatched" else "revive_failed"
-            cooldown[name] = time.time()
-        elif need:
-            act = "cooldown_skip"
-        actions.append({"target": name, "kind": tg["kind"], "heartbeat_ages_sec": ages,
-                        "stale": stale, "inactive": inactive, "missing": missing, "result": act})
+        checks.append({"target": tg["name"], "kind": tg["kind"],
+                       "workflows": tg["dispatch_workflows"], "heartbeat_ages_sec": ages,
+                       "stale": stale, "inactive": inactive, "missing": missing,
+                       "need_revive": stale or bool(inactive) or bool(missing),
+                       "_cooldowns": cooldowns})
 
-    me = {"role": "TRIAD-" + role, "status": "alive", "source": a.source, "at": utc(),
-          "guards": ["WATCH_TARGET"] + ["TRIAD-" + x for x in ROLES if x != role],
-          "guard_count": 3, "actions": actions,
-          "forbidden_wb_process_touched": False, "wb_credit_touched": False, "paid_model_touched": False,
-          "cloud_result_auto_restored": False}
-    wr(STATE / f"TRIAD-{role}.json", me)
-    wr(STATE / "COOLDOWN.json", cooldown)
+    # 全局单写者租约锁：持锁者执行真实修复（同步 + WB + 兄弟 + workflow 重建）
+    owner, _ = eng.acquire_lease(cloud, me)
+    receipts = []
+    if owner == me:
+        try:
+            eng.sync_compat_wb_lock(cloud, me, True)
+            eng.repair_sync(cloud, role, checks, cooldowns, receipts)
+            eng.repair_wb(cloud, role, cooldowns, receipts)
+            for sib in [x for x in ROLES if x != role]:
+                eng.repair_sibling(cloud, role, "TRIAD-" + sib, checks, receipts)
+            # 顺带修主三角 A/B/C 自身 workflow 文件（互修落地）
+            for wf in ROLES.values():
+                eng.repair_workflow(cloud, wf, receipts)
+            cloud.put_json("state/triad/COOLDOWN.json", cooldowns, "triad-" + role.lower() + " cooldown")
+        finally:
+            eng.sync_compat_wb_lock(cloud, me, False)
+            eng.release_lease(cloud, me)
+
+    me_rec = {"role": me, "status": "alive", "source": a.source, "at": eng.utc(),
+              "guards": ["WATCH_TARGET"] + ["TRIAD-" + x for x in ROLES if x != role],
+              "guard_count": 3, "checks": [{k: v for k, v in c.items() if not k.startswith("_")} for c in checks],
+              "lease_owner": owner, "lock_contended": owner != me,
+              "repair_receipts": receipts,
+              "repair_capabilities": ["sync", "wb", "sibling_revive", "workflow_exact_byte_rebuild"],
+              "forbidden_wb_process_touched": False, "wb_credit_touched": False,
+              "paid_model_touched": False, "cloud_result_auto_restored": False}
+    eng.wr(STATE / ("%s.json" % me), me_rec)
+    cloud.put_json("state/triad/%s.json" % me, me_rec, "triad-" + role.lower() + " heartbeat")
     audit = STATE / "TRIAD-AUDIT.jsonl"
-    audit.parent.mkdir(parents=True, exist_ok=True)
-    line = json.dumps({"at": me["at"], "role": role, "guards": me["guards"],
-                       "revived": [x for x in actions if x.get("action") == "dispatched"]},
-                      ensure_ascii=False) + "\n"
-    with open(audit, "a", encoding="utf-8") as f: f.write(line)
-    def put_state(rel, content):
-        for _ in range(3):
-            try:
-                cur = None
-                try: cur = api("GET", "contents/" + rel, tok=tok).get("sha")
-                except Exception: pass
-                body = {"message": "triad-" + role.lower() + " heartbeat",
-                        "content": base64.b64encode(content.encode("utf-8")).decode("ascii")}
-                if cur: body["sha"] = cur
-                api("PUT", "contents/" + rel, body, tok); return True
-            except Exception: time.sleep(1)
-        return False
-    put_state(f"state/triad/TRIAD-{role}.json", json.dumps(me, ensure_ascii=False, indent=2) + "\n")
-    try: put_state("state/triad/TRIAD-AUDIT.jsonl", audit.read_text(encoding="utf-8")[-20000:] + line)
-    except Exception: pass
-    print(json.dumps({"role": role, "status": "alive", "guards": me["guards"],
-                      "actions": actions, "workflow_states": wf_state}, ensure_ascii=False))
+    line = json.dumps({"at": me_rec["at"], "role": role, "lease": owner,
+                       "repairs": [r for r in receipts if "repaired" in r.get("result", "")
+                                   or r.get("result") == "dispatched"]}, ensure_ascii=False) + "\n"
+    with open(audit, "a", encoding="utf-8") as f:
+        f.write(line)
+    old_audit, _ = cloud.get_raw("state/triad/TRIAD-AUDIT.jsonl")
+    tail = ((old_audit.decode("utf-8", "replace") if old_audit else "")[-18000:] + line).encode("utf-8")
+    cloud.put_exact("state/triad/TRIAD-AUDIT.jsonl", tail, "triad-" + role.lower() + " audit append")
+    print(json.dumps({"role": me, "status": "alive", "guards": me_rec["guards"],
+                      "lease_owner": owner, "repair_receipts": len(receipts),
+                      "repaired": [r for r in receipts if "repaired" in r.get("result", "")],
+                      "dispatched": [r for r in receipts if r.get("result") == "dispatched"]}, ensure_ascii=False))
+
 
 if __name__ == "__main__":
     main()
