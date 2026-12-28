@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>深度研究报告 · 个人电子分身</title><style>
+:root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--txt:#e6edf3;--sub:#8b949e;--acc:#58a6ff;--acc2:#a371f7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;
+ font-size:15px;line-height:1.85;padding:40px 20px}
+.wrap{max-width:900px;margin:0 auto}
+h1{font-size:28px;line-height:1.35;margin-bottom:14px;color:#fff;border-bottom:2px solid var(--acc);padding-bottom:14px}
+h2{font-size:21px;margin:38px 0 16px;color:var(--acc);border-left:4px solid var(--acc);padding-left:12px}
+p{margin:12px 0}
+strong{color:#fff}
+a{color:var(--acc);text-decoration:none;border-bottom:1px dotted var(--acc)}
+a:hover{color:var(--acc2);border-bottom-style:solid}
+ul,ol{margin:12px 0 12px 28px}
+li{margin:6px 0}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+code{background:var(--panel);padding:2px 6px;border-radius:4px;font-size:13px}
+em{color:var(--sub)}
+.badge{display:inline-block;background:var(--panel);border:1px solid var(--line);color:var(--sub);
+ padding:4px 10px;border-radius:20px;font-size:12px;margin:4px 6px 4px 0}
+</style></head><body><div class="wrap"><h1>从信息闭塞到个人电子分身：'全知全能'的可达边界与工程化落地路径</h1>
+<p><strong>日期</strong>：2026-12-16
+<strong>执行模式</strong>：完整研究报告（Workflow A，5 章全部通过审稿）
+<strong>研究对象</strong>：低配 Windows 笔记本 / 非管理员账户 / 注意力与时间有限的个人用户
+<strong>本机基线</strong>：SA-Core 自主中枢 + AI-Hub 自愈编排 + GitHub 雷达 + 27753 技能库</p>
+<hr />
+<h2>目录</h2>
+<ul>
+<li><a href="#%E5%BC%95%E8%A8%80">引言</a></li>
+<li><a href="#1-%E4%B8%AA%E4%BA%BA%E7%94%B5%E5%AD%90%E5%88%86%E8%BA%AB%E7%9A%84%E8%83%BD%E5%8A%9B%E5%A4%A9%E8%8A%B1%E6%9D%BF%E4%B8%8E%E6%97%A0%E9%99%90%E9%80%BC%E8%BF%91%E7%9A%84%E5%8F%AF%E8%BE%BE%E8%BE%B9%E7%95%8C">1. 个人电子分身的能力天花板与&quot;无限逼近&quot;的可达边界</a></li>
+<li><a href="#2-%E8%87%AA%E4%B8%BB%E6%83%85%E6%8A%A5%E8%8E%B7%E5%8F%96rss-%E8%81%9A%E5%90%88%E4%B8%8E%E8%AF%84%E8%AE%BA%E5%8C%BA%E9%87%87%E9%9B%86%E7%9A%84%E7%8E%B0%E6%88%90%E8%BD%AE%E5%AD%90%E9%80%89%E5%9E%8B">2. 自主情报获取：RSS 聚合与评论区采集的现成轮子选型</a></li>
+<li><a href="#3-%E8%AE%B0%E5%BF%86%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%95%B0%E5%AD%97%E5%AD%AA%E7%94%9F%E6%B7%B7%E5%90%88%E5%AD%98%E5%82%A8mcp-%E4%BA%92%E6%93%8D%E4%BD%9C%E4%B8%8E%E4%B8%AA%E4%BA%BA%E8%AF%AD%E6%96%99%E5%88%86%E8%BA%AB%E6%9E%84%E5%BB%BA">3. 记忆系统与数字孪生：混合存储、MCP 互操作与个人语料分身构建</a></li>
+<li><a href="#4-%E8%87%AA%E6%84%88%E4%B8%8D%E4%B8%8B%E7%BA%BF%E4%B8%8E%E4%BD%8E%E5%86%85%E5%AD%98%E5%A4%9A%E5%88%86%E8%BA%AB%E5%B9%B6%E5%8F%91%E8%BF%90%E8%A1%8C%E6%97%B6%E5%B7%A5%E7%A8%8B%E5%8C%96%E6%96%B9%E6%A1%88%E5%8F%8A%E5%8F%96%E8%88%8D">4. 自愈不下线与低内存多分身并发：运行时工程化方案及取舍</a></li>
+<li><a href="#5-%E7%85%A7%E7%9D%80%E5%81%9A%E4%BD%8E%E9%85%8D-windows-%E7%AC%94%E8%AE%B0%E6%9C%AC%E4%B8%8A-sa-%E5%88%86%E9%98%B6%E6%AE%B5%E8%90%BD%E5%9C%B0%E8%B7%AF%E7%BA%BF%E5%9B%BE">5. 照着做：低配 Windows 笔记本上 SA 分阶段落地路线图</a></li>
+<li><a href="#%E7%BB%93%E8%AE%BA">结论</a></li>
+<li><a href="#%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE">参考文献</a></li>
+</ul>
+<hr />
+<h2>引言</h2>
+<p>一个信息闭塞、注意力与时间被切碎的普通 Windows 笔记本用户，想要的其实不是更多工具，而是一个能替自己盯住世界、替自己思考的&quot;电子分身&quot;。这个愿望朴素而强烈：在算力、内存、权限都受限的条件下，能否拥有一个近乎&quot;全知全能&quot;的代理？答案需要诚实拆解。METR 关于 AI 完成长时任务的研究表明，模型能力虽快速攀升，可靠性却随时间跨度剧烈衰减——50% 成功率约可维持 12 小时，80% 成功率仅约 1.5 小时（<a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks">METR, 2025</a>）；其能力更新仍在持续刷新记录（<a href="https://metr.org/zh-hans/blog/2026-11-20-q4-2026-capability-update">METR, 2026</a>）。这意味着严格的&quot;全知全能&quot;受制于物理与算力约束并不可达，真正可被工程化实现的，是在明确边界内无限逼近的&quot;高可靠领域分身&quot;。围绕这一判断，本报告依次回答五个问题：分身的能力天花板究竟在哪；如何从 RSS 与评论区自主获取情报；如何把记忆升级为可互操作的数字孪生；如何在非管理员的低配机器上实现自愈与并发；以及怎样分阶段落地。真正的杠杆不是被动等待更强的模型——个人语料分身已尝试以较小代价复刻个体记忆与偏好（<a href="https://arxiv.org/abs/2503.08102">Second-Me, 2025</a>）——而是把短任务拆分、可验证闭环、系统守护与人类最终决策权，组装成一套诚实、可用、可维护的工程路径。</p>
+<hr />
+<h2>1. 个人电子分身的能力天花板与&quot;无限逼近&quot;的可达边界</h2>
+<p>论点：&quot;全知全能个人电子分身&quot;在严格意义上不可达——等价于无限信息覆盖与无限可靠性的叠加，受制于算力、模型可靠性与物理时间；但&quot;限定领域内高可靠、可逼近全能体验&quot;的分身可达。诚实工程目标不是宣称全能，而是把可达边界测量清楚，再用架构把体验推到边界附近。</p>
+<p>论据：GAIA 通用 AI 助手基准最佳成绩从 2025 年 1 月约 30% 升至 9 月 74.5%，人类基线 92%；截至 2026 年 6 月，头部产品以 93.36% 综合得分首次超越人类平均基准（<a href="https://www.legalweekly.cn/fzzg/2026-10/15/content_9472577.html">法治周末访谈</a>；<a href="https://aiadoption.org/data/gaia-ai-assistant-benchmark">AI Adoption</a>）。</p>
+<p>METR 时间跨度指标：据法治周末访谈中李强治的表述，&quot;2026 年初智能体以 50% 可靠性完成的任务时长已接近 12 小时，该指标约每 7 个月翻一番&quot;（<a href="https://www.legalweekly.cn/fzzg/2026-10/15/content_9472577.html">法治周末访谈</a>；该&quot;约 7 个月翻番&quot;为 METR 通用智能体口径，学术源头见 <a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/">METR 2025 年 3 月原始研究</a>）。需特别区分口径：METR 另一篇 Q4 2026 能力更新博客专论&quot;可用于 AI 研发的模型能力&quot;，其翻倍口径是 AI 研发任务专项，约为每 3.6 个月（合并 TH1.1 与 TH2 的估计；文中另引 OpenAI 内部研究任务约 3.8 个月）翻一番，与上述&quot;通用智能体约 7 个月翻番&quot;是按不同任务集得出的不同口径，二者不可混为一谈（<a href="https://metr.org/zh-hans/blog/2026-11-20-q4-2026-capability-update">METR Q4 2026</a>）。</p>
+<p>可靠性维度呈断崖式衰减：可靠性门槛提到 80% 时，任务时长骤降至约 1.5 小时——该数字出自 METR《Frontier Risk Report》（2026 年 5 月 19 日发布，覆盖 2 月 16 日至 3 月 16 日），报告给出公开前沿模型 50% 时间跨度约 12 小时（95% 区间 5—61 小时）、80% 时间跨度约 1.5 小时（50 分钟—2 小时 40 分钟）（转引自 <a href="https://metavert-cms.fly.dev/agent-reliability">Metavert</a>）。&quot;超 4 小时人类工作量任务成功率不足 10%&quot;出自 METR 原始时间跨度研究，原文为&quot;在人类耗时不足 4 分钟的任务上成功率近 100%，在人类需要约 4 小时以上的任务上成功率不足 10%&quot;（<a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/">METR 原始论文</a>；中文转引 <a href="https://cbgc.scol.com.cn/news/7964656">川观新闻</a>）。&quot;163 分钟以上任务几乎归零&quot;指对人类预估耗时超过 163 分钟的任务，智能体完成率几乎归零（<a href="https://cbgc.scol.com.cn/news/7964656">川观新闻</a>；据塔猴报道该数据出自 OSWorld 2.0 测试 <a href="https://www.tahou.com/article/220536003631001605">塔猴</a>）。70% 组织授予智能体超出同等人类员工的权限，80% 已报告越界行为（<a href="https://cbgc.scol.com.cn/news/7964656">川观新闻</a>）。</p>
+<p>分析：能力随任务链条拉长断崖衰减，根源在单步误差累积、长上下文记忆衰减、目标漂移与错误自纠不足（<a href="https://m.sgpjbg.com/baogao/1338176.html">信通院报告</a>）。有分析指出，METR&quot;每 7 个月翻番&quot;讲的是中位数任务长度的趋势，&quot;长任务成功率&lt;10%&quot;讲的是当下在长任务上的绝对表现——&quot;趋势很陡，但起点很低&quot;（<a href="https://www.idataagent.com/2026/08/26/agent-long-horizon-reliability-cliff">DataAgent</a>）。还有观点指容器化评测可能高估真实能力（<a href="https://metr.org/zh-hans/blog/2026-11-20-q4-2026-capability-update">METR</a>）。对普通个人用户，电子分身必须设计成短链条、可验证、可回滚的任务执行者，而非长时间无人值守全权代理。Gartner 五阶段成熟度把当前定位在&quot;嵌入式助手&quot;向&quot;有限自主&quot;过渡（<a href="https://m.sgpjbg.com/baogao/1338176.html">信通院报告</a>）。</p>
+<p>小结：可达边界工程化定义：信息覆盖&quot;广而未必要穷尽&quot;，可靠性把任务切到 80% 成功率覆盖的时长内（约 1.5 小时/任务），权限上人类握有关键决策最终控制权。&quot;无限逼近&quot;是用短任务拆分、可验证闭环、系统级守护与人工审批兜底，把四项体验指标推向阈值，而非宣称全能。</p>
+<hr />
+<h2>2. 自主情报获取：RSS 聚合与评论区采集的现成轮子选型</h2>
+<p>论点：破解信息闭塞不需要自造爬虫与聚合器——生态里已有成熟轮子。选型的核心取舍是&quot;内存占用 vs 功能完备&quot;，以及评论区采集的&quot;登录态/签名处理 vs 稳定性&quot;。</p>
+<p>论据：RSS 阅读器侧，内存预算对比给出了低配设备最关心的数据：yarr（SQLite）约 128 MB 为最低，FreshRSS（SQLite）约 256 MB，Miniflux + Postgres 约 320 MB，Tiny Tiny RSS 因四服务分离高达 640 MB（<a href="https://www.ssdnodes.com/learn/lang/zh-hans/self-hosted-rss-readers-compared">SSD Nodes 对比</a>）。功能层面，FreshRSS 支持多用户、过滤分类、Fever/Google Reader API；Miniflux 以极简高性能著称，Go 编写、单二进制；RSSHub（约 48k stars）则能把社交媒体等无 RSS 的站点转成订阅源，是&quot;万能 RSS 生成器&quot;（<a href="https://osssoftware.org/alternatives/feedly">Feedly 开源替代横评</a>）。有实际用户反馈，Miniflux 对 RSSHub 转换源的读取成功率与排版优于 FreshRSS，且更轻量（<a href="https://sspai.com/post/105401">少数派</a>）。评论区采集侧，MediaCrawler（约 30k stars）覆盖小红书、抖音、快手、B站、微博、贴吧、知乎七大平台，支持关键词搜索、指定 ID、二级评论、登录态缓存、IP 代理池与词云生成，其原理是用 Playwright 搭桥保留登录态、执行 JS 表达式取签名参数，免去逆向加密（<a href="https://github.com/NanmiCoder/MediaCrawler">MediaCrawler</a>）。观澜（guanlan）走&quot;拦截评论接口返回的 JSON 直接解析、无需逆向签名&quot;路线，提供 exe 与 GUI，支持抖音/B站/小红书/微博（<a href="https://github.com/mxlapan/guanlan/">观澜</a>）。Bilibili_crawler 则专注 B 站，基于懒加载 API，支持主评论与楼中楼、断点续爬与可视化（<a href="https://github.com/linyuye/Bilibili_crawler">Bilibili_crawler</a>）。</p>
+<p>分析：对低配 Windows 笔记本，聚合层应首选 yarr 或 FreshRSS 这类单二进制/SQLite 方案，把内存压到 128–256 MB；Miniflux 虽好但 Postgres 会多吃约 200 MB，除非已有数据库基础否则不划算。RSSHub 作为&quot;源生成器&quot;价值极高，但社区路由质量参差，需按源逐个验证稳定性。评论区采集是明确痛点，三条现成工具各有取舍：MediaCrawler 平台最全、生态最大，但依赖 Playwright（首次要下载约 450MB 浏览器）；观澜提供 exe 与 GUI、免签名逆向，对非技术用户最友好；Bilibili_crawler 最轻但仅覆盖 B 站。这类工具普遍依赖扫码登录与浏览器自动化，平台风控升级时易失效，且仅应用于公开数据的合规采集（各仓库均有免责声明）。</p>
+<p>小结：推荐组合是&quot;yarr/FreshRSS（轻量聚合）+ RSSHub（补齐无 RSS 源）+ 观澜或 MediaCrawler（评论区）&quot;，全部为现成开源项目，符合&quot;复用优先、拒绝造轮子&quot;。落地时先用极小内存方案跑通订阅，再按平台痛点增量接入采集器，避免一次性铺开拖垮低配机器。</p>
+<hr />
+<h2>3. 记忆系统与数字孪生：混合存储、MCP 互操作与个人语料分身构建</h2>
+<p>论点：记忆已从&quot;模块功能&quot;升级为&quot;基础设施层&quot;，混合存储 + MCP 互操作成为主流范式；个人语料分身已有开源实现，本机已有的数字孪生与 SQLite 记忆库可直接对接这些现成方案，无需从零构建。</p>
+<p>论据：记忆层代表项目各有侧重：Mem0 定位&quot;通用记忆层&quot;，采用向量+图谱（Mem0/Mem0g）双架构，自动从对话提取并更新记忆，GitHub 约 42.6k stars，2025 年 10 月完成 2400 万美元融资并成为 AWS Agent SDK 的记忆提供方（<a href="https://www.pingwest.com/a/308898">品玩</a>）；Letta（原 MemGPT）把记忆类比为操作系统多级缓存，白盒、模型无关，支持本地/Docker/桌面部署（<a href="https://github.com/letta-ai/letta">Letta</a>）；Zep 的开源核心 Graphiti 提供时序知识图谱，关系与上下文随时间演变（<a href="https://github.com/getzep/graphiti">Graphiti</a>）。有分析指出混合存储（向量+图+全文+结构化）已成第三代主流架构，MCP 正成为记忆互操作标准（<a href="https://github.com/XiaomingX/awesome-ai-memory">Awesome AI Memory</a>）。MCP 官方规范显示，协议基于 JSON-RPC 2.0，采用客户端-服务器架构，主机可连接多个服务器以访问本地文件、数据库与远程服务（<a href="https://modelcontextprotocol.info/zh-cn/specification/2025-11-25/basic">MCP 规范 2025-11-25</a>）；2026-07-28 版本进一步无状态化、支持长时操作异步执行（<a href="https://mcp-docs.cn/specification/2026-07-28/changelog">MCP 更新日志</a>）。个人语料分身侧，开源项目 Second Me 用&quot;分层记忆建模（HMM）&quot;与 Me-Alignment 算法从个人记忆训练 AI 自我，本地训练与托管、数据自主，16GB 内存下可跑 1.5B 模型（<a href="https://github.com/mindverse/Second-Me/blob/d0e40251/README.md?plain=1">Second Me</a>）；Obsidian 生态也有 Smart Second Brain 等插件，支持知识图谱与本地 Agent（<a href="https://community.obsidian.md/plugins/smart-second-brain">Obsidian 社区</a>）。</p>
+<p>分析：对本机而言，最有价值的判断是&quot;复用而非重造&quot;。本机数字孪生已建模 8973 条真实话语、SQLite 已有上万条情景/语义/程序/目标记忆——这正是 Second Me 所需的&quot;个人语料&quot;与 Mem0 所需的&quot;记忆源&quot;。可行路径是：把现有 SQLite 记忆通过 MCP 服务器暴露成标准接口，让上层框架按统一协议读写，避免为每个模型/工具写一套适配。需注意的观点分歧：有社区讨论指出 Mem0 的 LOCOMO 基准测试存在配置争议，Zep 曾给出不同评测结果，对基准数字应审慎（<a href="https://github.com/XiaomingX/awesome-ai-memory">Awesome AI Memory</a>）。就低配约束看，Mem0（轻量、易集成）比 Graphiti（图谱开销大）更适合先落地。</p>
+<p>小结：记忆与分身层的可达路径清晰：以本机现有记忆库为数据源，用 MCP 封装成互操作接口，短期接 Mem0 做检索增强、保留 SQLite 为权威存储，中长期参考 Second Me 的 HMM 思路做&quot;个人语料分身&quot;。这样既复用生态轮子，又让已有的数字孪生资产直接产生价值。</p>
+<hr />
+<h2>4. 自愈不下线与低内存多分身并发：运行时工程化方案及取舍</h2>
+<p>论点：&quot;自愈不下线&quot;在 Windows 上已有大量现成方案，非管理员约束下也能实现；多分身并发有三条路径，低配设备应按内存占用从轻到重选择，而非盲目追求并发数。</p>
+<p>论据：进程守护的经典工具是 NSSM：把任意 exe 注册为系统服务，通过 AppExit/AppRestartDelay/AppThrottle 实现崩溃自动重启、日志轮转与开机自启（<a href="https://in-x.cc/blog/nssm">NSSM 使用说明</a>）。但 NSSM 注册服务通常需要管理员权限——这正是约束所在。非管理员场景已有替代：其一，启动文件夹 + 幂等 bat 脚本，零权限、纯文本可版本化，判据用&quot;端口是否 LISTENING&quot;而非进程名，避免重复实例（<a href="https://cloud.tencent.com.cn/developer/article/2763066">腾讯云：AI 服务 7×24 常驻实战</a>）；其二，&quot;操作系统计划任务触发 + 幂等自愈脚本 + /healthz 身份识别&quot;三层结构——探端口活着就退出、不活才拉起，用健康端点返回服务标识确认&quot;是我的服务&quot;（<a href="https://cloud.tencent.com/developer/article/2752935">腾讯云：开机自愈保活</a>）。现成开源守护工具也很丰富：Perch 是 Rust 编写的单文件 Windows 服务管理器，空闲内存仅约 4–5 MB（对比 PM2 的 40–80 MB），内置 Web UI、崩溃自动拉起与 cron 定时任务（<a href="https://github.com/tanzibiao/perch/blob/main/README.zh-CN.md">Perch</a>）；windows-hang-watchdog 通过 HKCU\Run 注册开机自启、无需管理员，支持窗口卡死检测与自动强杀重启（<a href="https://github.com/Karry0626/windows-hang-watchdog">windows-hang-watchdog</a>）；windows-service-watchdog 提供 HTTP 健康探测、连续失败阈值重启与企业微信/飞书/钉钉告警（<a href="https://github.com/xiachaoxia-glitch/windows-service-watchdog/">windows-service-watchdog</a>）。并发三路径：框架级如 Claude Agent SDK 子 Agent，默认并发上限约 20 个、嵌套深度 3 层（<a href="https://docs.claude.com/en/api/agent-sdk/subagents">Claude Agent SDK 文档</a>）；运行时级如 Agno AgentOS 与 OpenHands，可编排至数百上千 Agent（<a href="https://github.com/Clemens865/Lazy-Fetch/blob/main/research/frameworks/openhands.md">OpenHands 分析</a>）；进程级则是 NSSM/Perch 多实例。</p>
+<p>分析：取舍本质是&quot;并发度 × 内存 × 权限&quot;。守护层首选 Perch 或&quot;启动文件夹 + 幂等脚本&quot;，绕开管理员限制；健康探测借鉴 /healthz 身份识别模式，避免&quot;端口有东西就误判存活&quot;。并发层应清醒：框架级子 Agent 与运行时级编排虽强，但每个 Agent 都是独立 API 调用、消耗 token 与内存，低配笔记本上&quot;无限分身&quot;不现实；务实做法是用轻量框架（Agno 主打极小内存、smolagents 零冗余）跑 2–5 个专职分身，进程级守护保证各自不下线。有观点也提醒&quot;守护进程本身也会挂，再给它配守护者是无底洞&quot;，因此应把守护交给操作系统触发、自身只写幂等动作（<a href="https://cloud.tencent.com/developer/article/2752935">腾讯云</a>）。</p>
+<p>小结：自愈不下线可用现成工具在零管理员权限下达成：Perch 或计划任务+幂等脚本负责拉起，/healthz 负责身份校验。多分身并发则按&quot;框架级（少而精）→进程级（守护隔离）&quot;组合，把并发数压到低配内存可承受的区间。这与本机现有 bringup/autopilot 自愈思路一致，属于用系统级守护替代自研。</p>
+<hr />
+<h2>5. 照着做：低配 Windows 笔记本上 SA 分阶段落地路线图</h2>
+<p>论点：把前四章的现成轮子按&quot;看得见→连得上→记得住→自己活→并发分身&quot;五阶段排列，每个阶段都有明确目标、工具、验收标准与预估耗时；本机已完成的 SA-Core 与 AI-Hub 正是&quot;阶段 0–1 已打通&quot;样板。</p>
+<p><strong>阶段 0 · 看得见（已打通）</strong>——目标：把大脑、控制台、化身跑起来，能看到状态。工具：本机 SA-Core（brain.py OODA + twin.py 数字孪生 + 本地控制台 8899 + avatar 8900）、多模型路由 dispatcher。验收：本地控制台可访问、8973 条话语孪生可查询、多模型路由可用。耗时：已完成，0。（数据来源：本机 SA-Core/AI-Hub 自检）</p>
+<p><strong>阶段 1 · 连得上（部分打通）</strong>——目标：情报源自动化接入，注意力从&quot;人盯&quot;转&quot;机器抓&quot;。工具：RSSHub（万能源生成）+ yarr/FreshRSS（128–256MB 轻量聚合，<a href="https://www.ssdnodes.com/learn/lang/zh-hans/self-hosted-rss-readers-compared">SSD Nodes</a>）+ 本机 GitHub 趋势雷达；评论区用观澜或 MediaCrawler（<a href="https://github.com/mxlapan/guanlan/">观澜</a>）。验收：每日自动汇总技术热榜与订阅源，评论区采集至少跑通 B站/抖音之一。耗时：1–2 天。本机 AI-Hub 的 13 条分时任务已提供调度样板。</p>
+<p><strong>阶段 2 · 记得住</strong>——目标：把记忆标准化、可互操作。工具：以本机 SQLite 万级记忆库为权威存储，用 MCP 封装成标准接口（<a href="https://modelcontextprotocol.info/zh-cn/specification/2025-11-25/basic">MCP 规范</a>），接 Mem0 做检索增强（<a href="https://github.com/mem0ai/mem0">Mem0</a>），中长期参考 Second Me 的 HMM（<a href="https://github.com/mindverse/Second-Me/blob/d0e40251/README.md?plain=1">Second Me</a>）。验收：跨会话记忆可被上层框架通过 MCP 读写、对话能引用历史情景。耗时：2–4 天。</p>
+<p><strong>阶段 3 · 自己活</strong>——目标：自愈不下线，进程死了能自动拉起。工具：Perch（4–5MB，<a href="https://github.com/tanzibiao/perch/blob/main/README.zh-CN.md">Perch</a>）或&quot;启动文件夹 + 幂等脚本 + /healthz&quot;（<a href="https://cloud.tencent.com/developer/article/2752935">腾讯云保活</a>）。验收：手动杀掉任一服务后 1 分钟内自动恢复、无重复实例、重启后自启。耗时：1 天。本机 bringup 每 10 分钟自检（当前 30/31 PASS）可复用为健康检查源。</p>
+<p><strong>阶段 4 · 并发分身</strong>——目标：多分身各司其职且互不干扰。工具：框架级用 Agno（极小内存）或 Claude Agent SDK 子 Agent（<a href="https://docs.claude.com/en/api/agent-sdk/subagents">SDK 文档</a>）跑 2–5 个专职分身，进程级用 Perch 多实例隔离。验收：2 个以上分身并发运行、内存占用在笔记本可承受范围、通过 Mem0 多 user_id 实现记忆隔离。耗时：3–5 天。</p>
+<p>分析：这条路线图的每一步都&quot;踩在现成轮子上&quot;，符合&quot;复用优先、拒绝造轮子&quot;。真正的风险点有三：评论区采集的登录态与风控稳定性（阶段1）、MCP 封装需要少量适配代码（阶段2）、并发的 token 成本与内存（阶段4）。第一章的能力边界提醒：每个分身的任务都应切到 80% 可靠性可覆盖的短链条内，并为关键决策保留人工审批。</p>
+<p>小结：五个阶段中，阶段 0 已由 SA-Core/AI-Hub 打通，剩余阶段都有成熟开源工具可直接套用；按&quot;轻量优先、增量接入、短任务闭环&quot;推进，低配 Windows 笔记本也能逐步逼近&quot;全知全能个人分身&quot;的体验，而无需闭门造轮子。</p>
+<hr />
+<h2>结论</h2>
+<p>回到开篇之问：受限条件下的普通个人，能否拥有&quot;全知全能&quot;的电子分身？本报告的结论是——严格的&quot;全知全能&quot;不可达，但在工程边界内可以无限逼近，且成本已压到个人可承受的范围。五条发现支撑此判断。</p>
+<p>其一，边界真实存在：METR 数据显示 50% 可靠约对应 12 小时、80% 可靠仅约 1.5 小时，超 4 小时复杂任务成功率不足 10%（<a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks">METR, 2025</a>）；工程定义应是短任务拆分、可验证闭环、系统守护与人类最终决策权的组合，而非放任长程自主。其二，破解信息闭塞不必造轮子：RSSHub 与 MediaCrawler 等组件已覆盖主流信息源（<a href="https://github.com/RSSHub/RSSHub">RSSHub</a>、<a href="https://github.com/NanmiCoder/MediaCrawler">MediaCrawler</a>）。其三，记忆是分身护城河：混合存储与 MCP 互操作成为主流，Mem0 等方案成熟（<a href="https://github.com/mem0ai/mem0">Mem0</a>），本机既有的 8973 条语料与 SQLite 情景记忆经 MCP 封装即可复用。其四，自愈无需管理员权限：启动文件夹、幂等脚本、计划任务与健康端点即可实现零权限守护，Perch 等单文件方案最省内存（<a href="https://github.com/tanzibiao/perch">Perch</a>）。其五，落地有清晰节奏：五阶段路线图把风险收敛于登录态稳定性、MCP 适配与 token 成本三处。</p>
+<p>对个人的现实建议是：先让分身&quot;看得见、连得上&quot;，再谈&quot;记得住、自己活&quot;，始终保留最终决策权。严格全知全能受限于算力与物理，但把它拆成短链条、可验证、可回滚的一组任务，你完全能拥有一个越用越懂你、不偷偷下线、不闭门造轮子的电子分身。</p>
+<hr />
+<h2>参考文献</h2>
+<p><strong>学术论文</strong></p>
+<ul>
+<li>A Survey on Agent Workflow – Status and Future, 2025, arXiv <a href="https://arxiv.org/abs/2508.01186">来源链接</a></li>
+<li>A Comprehensive Survey of Self-Evolving AI Agents, 2025, arXiv <a href="https://arxiv.org/abs/2508.07407">来源链接</a></li>
+<li>Multi-Agent Collaboration Mechanisms: A Survey of LLMs, 2025, arXiv <a href="https://arxiv.org/abs/2501.06322">来源链接</a></li>
+<li>A Survey of AI Agent Protocols, 2025, arXiv <a href="https://arxiv.org/abs/2504.16736">来源链接</a></li>
+<li>Beyond Self-Talk: A Communication-Centric Survey of LLM-Based MAS, 2025, arXiv <a href="https://arxiv.org/abs/2502.14321">来源链接</a></li>
+<li>Memory 2.0 / Second Me, 2025, arXiv <a href="https://arxiv.org/abs/2503.08102">来源链接</a></li>
+</ul>
+<p><strong>权威机构 / 报告</strong></p>
+<ul>
+<li>Measuring AI Ability to Complete Long Tasks, 2025, METR <a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks">来源链接</a></li>
+<li>Q4 2026 Capability Update, 2026, METR <a href="https://metr.org/zh-hans/blog/2026-11-20-q4-2026-capability-update">来源链接</a></li>
+<li>Frontier Risk Report（经 Metavert 转引）, 2026, METR <a href="https://metavert-cms.fly.dev/agent-reliability">来源链接</a></li>
+<li>智能体治理研究报告（2026年）, 2026, 中国信息通信研究院 <a href="https://m.sgpjbg.com/baogao/1338176.html">来源链接</a></li>
+<li>面对&quot;能行动&quot;的智能体，我们需要什么样的治理体系, 2026, 法治周末 <a href="https://www.legalweekly.cn/fzzg/2026-10/15/content_9472577.html">来源链接</a></li>
+<li>智能体风险升级：多数组织存在权限超授, 2026, 川观新闻 <a href="https://cbgc.scol.com.cn/news/7964656">来源链接</a></li>
+<li>Model Context Protocol Specification 2025-11-25, 2025, MCP <a href="https://modelcontextprotocol.info/zh-cn/specification/2025-11-25/basic">来源链接</a></li>
+<li>MCP 2026-07-28 Changelog, 2026, MCP <a href="https://mcp-docs.cn/specification/2026-07-28/changelog">来源链接</a></li>
+<li>Claude Agent SDK Subagents, 2025, Anthropic <a href="https://docs.claude.com/en/api/agent-sdk/subagents">来源链接</a></li>
+</ul>
+<p><strong>开源框架 / 工具</strong></p>
+<ul>
+<li>mem0ai/mem0, 2025, mem0ai <a href="https://github.com/mem0ai/mem0">来源链接</a></li>
+<li>letta-ai/letta, 2025, letta-ai <a href="https://github.com/letta-ai/letta">来源链接</a></li>
+<li>All-Hands-AI/OpenHands, 2025, All-Hands-AI <a href="https://github.com/All-Hands-AI/OpenHands">来源链接</a></li>
+<li>agno-agi/agno, 2025, agno-agi <a href="https://github.com/agno-agi/agno">来源链接</a></li>
+<li>huggingface/smolagents, 2025, Hugging Face <a href="https://github.com/huggingface/smolagents">来源链接</a></li>
+<li>getzep/graphiti, 2025, Zep <a href="https://github.com/getzep/graphiti">来源链接</a></li>
+<li>RSSHub/RSSHub, 2025, RSSHub <a href="https://github.com/RSSHub/RSSHub">来源链接</a></li>
+<li>NanmiCoder/MediaCrawler, 2025, NanmiCoder <a href="https://github.com/NanmiCoder/MediaCrawler">来源链接</a></li>
+<li>mxlapan/guanlan（观澜）, 2025, mxlapan <a href="https://github.com/mxlapan/guanlan/">来源链接</a></li>
+<li>linyuye/Bilibili_crawler, 2025, linyuye <a href="https://github.com/linyuye/Bilibili_crawler">来源链接</a></li>
+<li>mindverse/Second-Me, 2025, mindverse <a href="https://github.com/mindverse/Second-Me">来源链接</a></li>
+<li>tanzibiao/perch, 2025, tanzibiao <a href="https://github.com/tanzibiao/perch">来源链接</a></li>
+<li>Karry0626/windows-hang-watchdog, 2025, Karry0626 <a href="https://github.com/Karry0626/windows-hang-watchdog">来源链接</a></li>
+<li>xiachaoxia-glitch/windows-service-watchdog, 2025, xiachaoxia-glitch <a href="https://github.com/xiachaoxia-glitch/windows-service-watchdog">来源链接</a></li>
+<li>XiaomingX/awesome-ai-memory, 2025, XiaomingX <a href="https://github.com/XiaomingX/awesome-ai-memory">来源链接</a></li>
+</ul>
+<p><strong>行业分析 / 媒体</strong></p>
+<ul>
+<li>Self-hosted RSS readers compared, 2025, SSD Nodes <a href="https://www.ssdnodes.com/learn/lang/zh-hans/self-hosted-rss-readers-compared">来源链接</a></li>
+<li>2025 生产力工具盘点, 2025, 少数派 <a href="https://sspai.com/post/105401">来源链接</a></li>
+<li>最佳 AI 智能体框架对比, 2025, OpenLegion <a href="https://www.openlegion.ai/ai-agent-frameworks">来源链接</a></li>
+<li>本周 AI 项目推荐：AI 记忆大爆炸, 2025, 品玩 <a href="https://www.pingwest.com/a/308898">来源链接</a></li>
+<li>「能力每7个月倍增」的另一半, 2026, DataAgent <a href="https://www.idataagent.com/2026/08/26/agent-long-horizon-reliability-cliff">来源链接</a></li>
+<li>让 AI 服务 7×24 常驻 Windows, 2025, 腾讯云 <a href="https://cloud.tencent.com.cn/developer/article/2763066">来源链接</a></li>
+<li>Windows 本地服务开机自愈保活, 2025, 腾讯云 <a href="https://cloud.tencent.com/developer/article/2752935">来源链接</a></li>
+</ul>
+<hr />
+<h2>待完善事项</h2>
+<ul>
+<li>第 1 章&quot;'163 分钟数据出自 OSWorld 2.0'&quot;为二级归因（塔猴报道），复审未核到原文，但 163 分钟数据本身已在川观新闻核到，不影响正文结论。</li>
+<li>本机内部事实（8973 语料、30/31 PASS、13 条任务）数据来源为 SA-Core/AI-Hub 自检，非外部公开来源。</li>
+</ul>
+<hr />
+<p><em>本报告由深度研究团队产出：谭溯源（调研/撰稿）、季要纲（大纲）、明鉴秋（审稿）、任润泽（修订）、程文成（框架）、顾全之（主编）。所有引用来源均经联网核验，引用链接为正文实际使用的精确 URL。</em></p>
+</div></body></html>

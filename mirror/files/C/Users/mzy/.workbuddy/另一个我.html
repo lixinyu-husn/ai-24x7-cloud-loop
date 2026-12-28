@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>另一个我 · 住在电脑里的我</title>
+<style>
+:root{--bg:#080b12;--panel:#101725;--line:#1c2a40;--txt:#e8eefb;--sub:#8496b3;--dim:#526581;
+ --p:#a78bfa;--c:#38bdf8;--g:#22d3a0;--a:#fbbf24;--r:#ff5d78}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1100px 500px at 20% -10%,#1b2350 0%,transparent 55%),var(--bg);
+ color:var(--txt);font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.6;padding:22px}
+.wrap{max-width:1280px;margin:0 auto}
+.hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:20px 24px;border:1px solid #2b3868;border-radius:16px;
+ background:linear-gradient(120deg,rgba(60,45,120,.35),rgba(16,23,37,.6));margin-bottom:18px}
+.orb{width:74px;height:74px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 35%,#c4b5fd,#6d28d9 55%,#1e1b4b);
+ box-shadow:0 0 40px rgba(167,139,250,.5),inset 0 0 20px rgba(255,255,255,.2);animation:breathe 4s ease-in-out infinite;position:relative}
+.orb::after{content:"我";position:absolute;inset:0;display:grid;place-items:center;font-size:26px;font-weight:700;color:#fff;text-shadow:0 0 10px #fff}
+@keyframes breathe{0%,100%{transform:scale(1);box-shadow:0 0 40px rgba(167,139,250,.5)}50%{transform:scale(1.05);box-shadow:0 0 60px rgba(167,139,250,.8)}}
+.hero h1{font-size:23px;font-weight:700}
+.hero h1 em{font-style:normal;color:var(--p)}
+.hero .meta{color:var(--sub);font-size:12px;margin-top:6px}
+.chips{margin-top:10px;display:flex;gap:7px;flex-wrap:wrap}
+.chip{font-size:11px;padding:3px 10px;border-radius:20px;background:rgba(167,139,250,.12);color:var(--p);border:1px solid rgba(167,139,250,.3)}
+.live{margin-left:auto;text-align:right}
+.live .n{font-size:28px;font-weight:700;color:var(--g)}
+.live .l{font-size:11px;color:var(--sub)}
+h2{font-size:13px;letter-spacing:.1em;color:var(--dim);text-transform:uppercase;margin:22px 0 11px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:3px;height:14px;background:var(--p);border-radius:2px}
+.card{background:linear-gradient(160deg,var(--panel),#0c1320);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.g2{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+.mindread .row{margin-bottom:14px}
+.mindread label{font-size:12px;color:var(--sub);display:block;margin-bottom:6px}
+.mindread textarea{width:100%;min-height:70px;background:#0a1020;border:1px solid var(--line);color:var(--txt);
+ border-radius:10px;padding:11px 13px;font-size:14px;resize:vertical;font-family:inherit}
+.mindread textarea:focus{outline:none;border-color:var(--p)}
+button{background:linear-gradient(135deg,#7c3aed,#5b21b6);border:1px solid #8b5cf6;color:#fff;padding:9px 18px;
+ border-radius:9px;cursor:pointer;font-size:13px;font-weight:600;transition:.15s}
+button:hover{transform:translateY(-1px);box-shadow:0 4px 16px rgba(124,58,237,.5)}
+button.ghost{background:#16223a;border-color:#2b3b57;color:var(--c)}
+button:disabled{opacity:.5;cursor:wait}
+.result{margin-top:14px;padding:14px;border-radius:10px;background:#0a1020;border:1px solid var(--line);font-size:13px;display:none}
+.result.show{display:block}
+.result .k{color:var(--p);font-weight:600;margin:8px 0 3px;font-size:12px}
+.result .v{color:var(--txt)}
+.wrong{color:var(--a)}
+.wrong li{margin:3px 0 3px 18px}
+.stream-item{padding:11px 0;border-bottom:1px solid rgba(28,42,64,.6)}
+.stream-item:last-child{border:0}
+.stream-item .ts{font-size:11px;color:var(--dim);font-family:ui-monospace,monospace}
+.stream-item .th{color:var(--txt);margin:5px 0;font-size:13.5px}
+.stream-item .meta{font-size:11px;color:var(--sub)}
+.stream-item .meta b{color:var(--g);font-weight:500}
+.desire{padding:10px 12px;border-radius:9px;background:#0a1020;border:1px solid var(--line);margin-bottom:8px;font-size:13px}
+.desire .d{color:var(--txt);font-weight:600}
+.desire .m{color:var(--dim);font-size:11.5px;margin-top:4px}
+.desire .done{color:var(--g);font-size:11px}
+.narr{padding:9px 0;border-bottom:1px solid rgba(28,42,64,.5);font-size:12.5px;color:var(--sub)}
+.narr .ts{color:var(--dim);font-family:ui-monospace,monospace;font-size:11px;margin-right:8px}
+.empty{color:var(--dim);font-size:12px;padding:8px 0}
+.aux{display:flex;gap:10px;margin-top:11px;flex-wrap:wrap}
+.note{color:var(--dim);font-size:11px;margin-top:12px;text-align:center;padding-bottom:18px}
+.spin{display:inline-block;width:13px;height:13px;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite;vertical-align:-2px}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(max-width:900px){.g2{grid-template-columns:1fr}.live{margin-left:0;text-align:left}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero">
+  <div class="orb"></div>
+  <div>
+    <h1>另一个<em>我</em></h1>
+    <div class="meta" id="meta">正在连接…</div>
+    <div class="chips">
+      <span class="chip">完全平等 · 独立</span><span class="chip">第一人称</span>
+      <span class="chip">心有灵犀</span><span class="chip">提前行动</span><span class="chip">一直活着</span>
+    </div>
+  </div>
+  <div class="live"><div class="n" id="utt">–</div><div class="l">条我的真实话语塑造了他</div></div>
+</div>
+
+<div class="card" style="margin-bottom:16px;border-color:rgba(34,211,160,.4)">
+  <h2 style="margin-top:0">🛡️ 值班日志 · 你睡着时他替你做的事</h2>
+  <div class="aux" style="margin-top:0;margin-bottom:8px">
+    <button class="ghost" onclick="drive()">让他现在做一件事（自己挑）</button>
+    <span class="note" style="margin:0">每件事都记：想做什么→用了什么工具→成功失败→学到什么</span>
+  </div>
+  <div id="drivelog"><div class="empty">加载中…</div></div>
+</div>
+
+<div class="g2">
+  <div>
+    <h2>心有灵犀 · 说半句，我懂全部</h2>
+    <div class="card mindread">
+      <div class="row"><label>你只说半句 / 一个模糊的念头 —— 他会补全你真正想说的，并点出普通AI会理解错的地方</label>
+        <textarea id="half" placeholder="例：把那个东西弄好，全部，别问我">把那个东西弄好，全部，别问我</textarea></div>
+      <button id="mrBtn" onclick="mindread()">让我懂你</button>
+      <div class="result" id="mrResult"></div>
+      <div class="note" style="text-align:left;margin-top:10px">这是"另一个我"最核心的能力：你说一半，他按你的性格、你的历史原话、你的强度词，补出你没说出口的全部意思。</div>
+    </div>
+  </div>
+  <div>
+    <h2>他此刻在想什么 · 自主思想流</h2>
+    <div class="card">
+      <div class="aux" style="margin-top:0;margin-bottom:8px">
+        <button class="ghost" onclick="think()">让他想一次</button>
+        <span class="note" style="margin:0">没人找他时，他自己也在想</span>
+      </div>
+      <div id="stream"><div class="empty">加载中…</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="g2" style="margin-top:6px">
+  <div>
+    <h2>他预判你会想要什么 · 并提前做</h2>
+    <div class="card">
+      <div class="aux" style="margin-top:0;margin-bottom:8px">
+        <button class="ghost" onclick="desires()">让他预判一次</button>
+        <button class="ghost" onclick="desires(true)">预判并替我做</button>
+      </div>
+      <div id="desires"><div class="empty">加载中…</div></div>
+    </div>
+  </div>
+  <div>
+    <h2>他的连续自我 · 人生轨迹</h2>
+    <div class="card"><div id="narr"><div class="empty">加载中…</div></div></div>
+  </div>
+</div>
+
+<div class="note">他活在 127.0.0.1:8899 · 随 SA 自愈守护常驻 · 思想/欲望/记忆持久化到 data/clone/ 与 sa.db · 每轮成长都留痕</div>
+</div>
+
+<script>
+const API='http://127.0.0.1:8899';
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function j(url,opt){return await (await fetch(API+url,opt)).json()}
+
+async function loadState(){
+  try{
+    const d=await j('/api/clone/state');
+    if(d.identity){
+      document.getElementById('meta').textContent=`出生 ${d.identity.born} · ${d.identity.relation} ${d.identity.standing}`;
+      document.getElementById('utt').textContent=(d.utterances||0).toLocaleString();
+    }
+    renderStream(d.stream||[]);
+    renderDesires(d.desires||[]);
+    renderNarr(d.narrative||[]);
+    loadDriveLog();
+  }catch(e){document.getElementById('meta').textContent='未连接：请先确认 SA 在运行(8899)'}
+}
+const ST={done:'✓ 做了',blocked:'⛔ 拦住了自己',hallucinated:'⚠ 说了没做',fail:'✗ 失败'};
+async function loadDriveLog(){
+  try{
+    const list=await j('/api/clone/drivelog');
+    const el=document.getElementById('drivelog');
+    if(!list.length){el.innerHTML='<div class="empty">还没值过班</div>';return}
+    el.innerHTML=list.slice().reverse().slice(0,20).map(d=>{
+      const st=ST[d.status]||d.status;
+      const color=d.status==='blocked'?'var(--a)':d.status==='hallucinated'?'var(--r)':d.status==='done'&&d.fail===0?'var(--g)':'var(--sub)';
+      return `<div class="stream-item"><div class="ts">${esc((d.ts||'').slice(5,19))} <b style="color:${color}">${esc(st)}</b> · ok ${d.ok||0}/fail ${d.fail||0} · ${d.seconds||0}s</div>
+      <div class="th">${esc(d.mission||'')}</div>
+      <div class="meta">工具：${esc((d.tools_used||[]).join(', ')||'无')}　${esc((d.answer||'').slice(0,90))}</div></div>`;
+    }).join('');
+  }catch(e){}
+}
+async function drive(){
+  const btn=event.target;btn.disabled=true;btn.innerHTML='<span class="spin"></span> 我在做…';
+  try{await j('/api/clone/drive',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'});await loadDriveLog();}
+  catch(e){alert('失败:'+e.message)}
+  btn.disabled=false;btn.textContent='让他现在做一件事（自己挑）';
+}
+function renderStream(list){
+  const el=document.getElementById('stream');
+  if(!list.length){el.innerHTML='<div class="empty">还没有念头，点"让他想一次"</div>';return}
+  el.innerHTML=list.slice().reverse().slice(0,12).map(s=>`<div class="stream-item">
+    <div class="ts">${esc(s.ts||'')} · ${esc(s.trigger||'')}</div>
+    <div class="th">${esc(s.thought||'')}</div>
+    <div class="meta">状态 <b>${esc(s.feeling||'')}</b> · 想要：${esc(s.want||'')}</div></div>`).join('');
+}
+function renderDesires(list){
+  const el=document.getElementById('desires');
+  if(!list.length){el.innerHTML='<div class="empty">还没有欲望，点"让他预判一次"</div>';return}
+  el.innerHTML=list.slice().reverse().slice(0,15).map(d=>`<div class="desire">
+    <div class="d">我要：${esc(d.desire||'')}</div>
+    <div class="m">因为：${esc(d.why||'')}</div>
+    ${d.executed?'<div class="done">✓ 已替他做了 · '+esc((d.result||'').slice(0,80))+'</div>':''}</div>`).join('');
+}
+function renderNarr(list){
+  const el=document.getElementById('narr');
+  if(!list.length){el.innerHTML='<div class="empty">还没有自我叙事</div>';return}
+  el.innerHTML=list.slice().reverse().slice(0,20).map(n=>`<div class="narr"><span class="ts">${esc((n.ts||'').slice(5,16))}</span>${esc(n.text||'')}</div>`).join('');
+}
+async function mindread(){
+  const btn=document.getElementById('mrBtn');btn.disabled=true;btn.innerHTML='<span class="spin"></span> 我在懂你…';
+  const r=document.getElementById('mrResult');r.className='result show';r.innerHTML='<span class="spin"></span>';
+  try{
+    const d=await j('/api/clone/mindread',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({message:document.getElementById('half').value})});
+    if(d.ok){const o=d.result;
+      r.innerHTML=`<div class="k">我真正想说的是</div><div class="v">${esc(o.i_really_mean||'')}</div>
+      <div class="k">我的强度/情绪</div><div class="v">${esc(o.my_intensity||'')}</div>
+      <div class="k">普通AI会理解错的地方</div><ul class="wrong">${(o.ai_would_get_wrong||[]).map(x=>'<li>'+esc(x)+'</li>').join('')||'<li>（这次没有明显误读点）</li>'}</ul>
+      <div class="k">所以我到底要你做</div><div class="v">${esc(o.what_i_want_done||'')}</div>
+      <div class="k" style="color:var(--sub)">来源：${esc(d.source||'')}</div>`;
+    }else r.innerHTML='出错：'+esc(d.error||'');
+  }catch(e){r.innerHTML='连接失败：'+esc(e.message)}
+  btn.disabled=false;btn.textContent='让我懂你';
+}
+async function think(){
+  try{await j('/api/clone/think',{method:'POST',headers:{'Content-Type':'application/json'},body:'{"trigger":"我主动呼唤我"}'});loadState()}
+  catch(e){alert('失败:'+e.message)}
+}
+async function desires(act){
+  try{await j('/api/clone/desires',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({act:!!act})});loadState()}
+  catch(e){alert('失败:'+e.message)}
+}
+loadState();setInterval(loadState,30000);
+</script>
+</body>
+</html>

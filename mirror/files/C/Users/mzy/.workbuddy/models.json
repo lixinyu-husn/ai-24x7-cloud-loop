@@ -1,0 +1,29 @@
+[
+  {
+    "id": "xingchi/gpt-6.3-astra-brain",
+    "name": "大脑 · 真·ChatGPT 6.3 Astra（Pixel 排行榜最多人用 · 唯一模型）",
+    "vendor": "custom",
+    "url": "http://127.0.0.1:18900/v1/responses",
+    "apiKey": "sk-36e40228103cbc8d0616bc43d2df06f794ade0774b9b81e25f12ede65591a3e9",
+    "api": "openai-responses",
+    "useCustomProtocol": true,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": true,
+    "onlyReasoning": false,
+    "reasoning": {
+      "defaultEffort": "high",
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "canDisableThinking": false
+    },
+    "maxInputTokens": 960000,
+    "maxOutputTokens": 32768,
+    "disabled": false
+  }
+]

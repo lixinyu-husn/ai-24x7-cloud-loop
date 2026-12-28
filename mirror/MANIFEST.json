@@ -2,8 +2,8 @@
   "version": "1.0",
   "generated_at": "2026-12-27T13:42:31.923450+00:00",
   "host": "LAPTOP-TPLKA7KR",
-  "file_count": 847,
-  "total_bytes": 63463273,
+  "file_count": 894,
+  "total_bytes": 63937930,
   "full_index_count": 219911,
   "full_index_gzip_bytes": 3054980,
   "vault_entry_count": 1229,
@@ -16,8 +16,8 @@
     {
       "rel": "C/Users/mzy/.workbuddy/.editor-sdk-recent-port.json",
       "size": 33,
-      "sha256": "390e2d45ff4082412d823d7194b5a9be13a27091af39a11150f6be0fb39193a6",
-      "mtime": 1798384008,
+      "sha256": "4b3fe251b5af6bf02def9ee030b7525e3633a09c29e78766ae3482eea4915abd",
+      "mtime": 1798421874,
       "prio": 1
     },
     {
@@ -26,6 +26,120 @@
       "sha256": "84d2f0dab446514b39ccfd864c2e39af6312162a6a462b242e9e2ac8e698aa2f",
       "mtime": 1796656847,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0000_workbuddy_sqlite_baseline.sql",
+      "size": 4562,
+      "mtime": 1790822815,
+      "sha256": "b48ae6652d47d52449f2fa749c9b84986938e697e2fd14c6bc2b136d4103538d"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0001_session_plugin_context.sql",
+      "size": 58,
+      "mtime": 1790822815,
+      "sha256": "974ea17b7c71a7023cec9f485345d1dd277b6796478063fab9d0a16a3b549501"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0002_add_addon_selection.sql",
+      "size": 53,
+      "mtime": 1790822815,
+      "sha256": "1d17bf73b2146bbe30d75ab31c80457311f1d1e0233aadbeba5986a475b81f0d"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0003_add_session_settings.sql",
+      "size": 54,
+      "mtime": 1790822815,
+      "sha256": "7f48e5e16e969ffe3b1696e3b450c99077e26808f10790f245b745153a296acb"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0004_last_user_prompt_expert_selection.sql",
+      "size": 71,
+      "mtime": 1790822815,
+      "sha256": "28ce485213adcb1270af17d8a4050e3769164c7eb9886428d58eaab879919ac1"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0005_add_session_context_window.sql",
+      "size": 55,
+      "mtime": 1790822815,
+      "sha256": "ec6602db249ae5b48d79dfc49145ab5f5b3ae2d38c9a2469c3cf1f65d27de49d"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0006_add_automation_runs_indexes.sql",
+      "size": 219,
+      "mtime": 1790822815,
+      "sha256": "d266f65576b3aeae0863ee9960b4faebb471eee47e7903dd3555e7e6de0e1103"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0007_add_buddy_snapshots.sql",
+      "size": 647,
+      "mtime": 1790822815,
+      "sha256": "0bc36a99eeda6af370e67bd0d48ce66b6188edafbdac050167c47561abcde8c7"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0008_add_session_thought_level.sql",
+      "size": 51,
+      "mtime": 1790822815,
+      "sha256": "77aa65443fa21493c428f22826f9ec7fa2e2b675804d7e6c71432f7dc24524c4"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0009_add_automation_context_window.sql",
+      "size": 58,
+      "mtime": 1790822815,
+      "sha256": "d2a0cfb82228579a90548f2f1f1098ead597dc71f47c00a5388ff949f3329741"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0010_add_automation_reasoning_effort.sql",
+      "size": 57,
+      "mtime": 1791077625,
+      "sha256": "2c880233e3f3a90e767be44141b6b6483706f6ccb7842ae59c5f0dc256032ee0"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0010_create_cloud_conversations.sql",
+      "size": 1793,
+      "mtime": 1790822815,
+      "sha256": "14792f35b203bb1047ae3183d06318e9d0ecc27c0686e8654e1102bdcebcd66d"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0011_create_cloud_conversations.sql",
+      "size": 1793,
+      "mtime": 1791077625,
+      "sha256": "14792f35b203bb1047ae3183d06318e9d0ecc27c0686e8654e1102bdcebcd66d"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0011_unify_sessions_cloud.sql",
+      "size": 1465,
+      "mtime": 1790822815,
+      "sha256": "61812921421503fee5347e12b9c3b6d141c4eca61b3ba0a6dbfdc0eca7c54806"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0012_add_automation_reasoning_effort.sql",
+      "size": 57,
+      "mtime": 1790822815,
+      "sha256": "2c880233e3f3a90e767be44141b6b6483706f6ccb7842ae59c5f0dc256032ee0"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0012_unify_sessions_cloud.sql",
+      "size": 1465,
+      "mtime": 1791077625,
+      "sha256": "61812921421503fee5347e12b9c3b6d141c4eca61b3ba0a6dbfdc0eca7c54806"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0013_add_session_unread.sql",
+      "size": 66,
+      "mtime": 1790822815,
+      "sha256": "2e06445b12846e77aca86f3c49cd8046eb38365e4d32f7bfc233a6f23df7459b"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0014_add_automation_runs_failure_code.sql",
+      "size": 139,
+      "mtime": 1790822815,
+      "sha256": "05fd4a1727dbc3b68285981a71a67798ead74012eb48151b3f1ececb40b7ee5b"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/0015_workspace_trust_decisions.sql",
+      "size": 261,
+      "mtime": 1791077625,
+      "sha256": "f6a9e3b238a326d62ade4f9eefd4e9383ef15bcb526fc6dabf33fdccb60ce952"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/.workbuddy-sqlite-migrations/meta/_journal.json",
@@ -71,9 +185,9 @@
     },
     {
       "rel": "C/Users/mzy/.workbuddy/8ccc4b7f-cd5b-4412-a401-dafb5fb673d6/sidebar-list-snapshot.json",
-      "size": 5899,
-      "sha256": "2a6377ca0c6e31ce9574fdc396764fa607776e9045b47861e0535cd6354ec835",
-      "mtime": 1798388825,
+      "size": 5873,
+      "sha256": "7011675854a1159396cf6928a04625a32eed03fa81a83b2b681b8d838cffdbeb",
+      "mtime": 1798421869,
       "prio": 1
     },
     {
@@ -123,6 +237,12 @@
       "sha256": "531a53f97cb0f2cf394309f21aff090a2fa95133b23c03ce58ae98a27bd66da6",
       "mtime": 1798388206,
       "prio": 1
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/SA统一指挥中心.html",
+      "size": 46710,
+      "mtime": 1798388206,
+      "sha256": "86c6562d7c4cae84389ef2e81e82dc284c5ae5f38811ae3b58c0f9f4f0bd14d8"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/SOUL.md",
@@ -322,9 +442,9 @@
     },
     {
       "rel": "C/Users/mzy/.workbuddy/app/memory/polling-lease-mzy.json",
-      "size": 171,
-      "sha256": "669ae9e253f147c2ecc832893841e54ea04ccb6fe90e4b323158fefab7f7b8ad",
-      "mtime": 1798389577,
+      "size": 170,
+      "sha256": "74f6845c12913429a9a200f15428db5b68fe4842f788df5c514de2963047b513",
+      "mtime": 1798422008,
       "prio": 1
     },
     {
@@ -5219,11 +5339,65 @@
       "sha256": "7374b5d7b67880b9d1c6b86cc99546d37a09c6fc9eaea7f4c5623ca1a464006b"
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/failover.json",
+      "size": 985,
+      "mtime": 1798422004,
+      "sha256": "bb1ee6a03881e77a1dd3aeb020140f4b62855da0d589cd9220e10a2fa2fd93f5"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/gh-archive-report.html",
+      "size": 84612,
+      "mtime": 1798335954,
+      "sha256": "fa617ee849036f8e0a35000a40375a60816ae6841216bf8ce2a648b7c562bab9"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/gh-radar-panel.html",
+      "size": 29816,
+      "mtime": 1798389464,
+      "sha256": "77b29fde6d3ff2b7f4b41be5ab56ed24d94a85136b079bf07eda61130467bc52"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/github-top5000-report.html",
+      "size": 59202,
+      "mtime": 1797347306,
+      "sha256": "9dff48e9cadfab133515d736afb051dd2c80121c652369e87372e95165badd6a"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/ioa-im-override.json",
+      "size": 32,
+      "mtime": 1798421864,
+      "sha256": "32edd9d2f7e69949e72a581f58d2961a1c7ead27123eba4a41b07a32425496df"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/last-launch.json",
+      "size": 110,
+      "mtime": 1798421821,
+      "sha256": "e4f71aefe22f44659b31ab2eaea9a9a875db24c5fa0e8da482ec18e36d0bd608"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/mcp-approvals.json",
+      "size": 987,
+      "mtime": 1796296146,
+      "sha256": "ea6fdf0f65236552552198e707c933ff48b94a7be8187f89ff6c9de9d7ff1a78"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/mcp-tool-list.json",
+      "size": 106187,
+      "mtime": 1798421886,
+      "sha256": "b7d727cf425345a30133b7830ede39c4ae39605cb138762823baddf96b3482f9"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/mcp.json",
       "size": 2907,
       "sha256": "0dfc44282c36668c441b0b77fbfd56c026b7fe76663e64fe399dc7759df29a97",
       "mtime": 1798260839,
       "prio": 0
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/models.json",
+      "size": 806,
+      "mtime": 1798214981,
+      "sha256": "abb0d51704cc595a755a909e436a6cf6dc7bf08d62682399c4376891208e5480"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/native-runtimes/browser-use/browser-use/skills/workbuddy-browser-use/SKILL.md",
@@ -5245,6 +5419,24 @@
       "sha256": "d23516ddca5035760ac1905c78ac09077df604e017c3122161eef02731508eb2",
       "mtime": 946684800,
       "prio": 0
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/package-lock.json",
+      "size": 4508,
+      "mtime": 1797608430,
+      "sha256": "ddbf42f2cccc91c2360ec432a7f162defae5e8f2ca6f64a8bd679c637db64350"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/package.json",
+      "size": 109,
+      "mtime": 1797608430,
+      "sha256": "ef9118756da8be16c0137b2d14d515102a29b8b480e233460a75f0b6ed5afd6e"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/plugin-status-daily.json",
+      "size": 1193,
+      "mtime": 1798421866,
+      "sha256": "0973afb373fb7eddc01f62e3e481bb01071f21f21ada272b20fd9d4bd2595efc"
     },
     {
       "rel": "C/Users/mzy/.workbuddy/plugins/cache/workbuddy-builtin/skill-ardot-design-core/5.6.2-wb.39298511.g37a65c0b.he233403f909a/SKILL.md",
@@ -5842,6 +6034,12 @@
       "prio": 0
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/qimei-cache.json",
+      "size": 77,
+      "mtime": 1798170241,
+      "sha256": "70d5a89cd5f078224ed718acf98a6842d932a24092369dd85c2420a682abdf77"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/settings.json",
       "size": 50263,
       "sha256": "ac8f9ba71f7d1c582b1fee7bf4814ebab0cc500c2a4db96e2fe3df7770524716",
@@ -5849,12 +6047,96 @@
       "prio": 0
     },
     {
+      "rel": "C/Users/mzy/.workbuddy/signin_reward_cards.html",
+      "size": 18098,
+      "mtime": 1798377954,
+      "sha256": "5e36b00b41371314e9a16bb1184fe104be9b4bf1d97b55ba4b277bf693c48e1c"
+    },
+    {
       "rel": "C/Users/mzy/.workbuddy/skill-routes.json",
       "size": 74889,
       "sha256": "b70806674716d8bd3d5ec80fc43aa1ec835d624a99b085398e8ae441738eac11",
       "mtime": 1798386330,
       "prio": 0
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/startup-seed-version.json",
+      "size": 23,
+      "mtime": 1797514080,
+      "sha256": "0fef691ca17bd0fea5275fb57d7e399993b7139bc15833cbf9a7903b026914cd"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/usage-log.json",
+      "size": 26785,
+      "mtime": 1798421890,
+      "sha256": "63096b1a83430d6db2ce50624d98546a07463fef2ef1c9d2dfb490e1cd358fd0"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/user-state.json",
+      "size": 130,
+      "mtime": 1796311916,
+      "sha256": "f83d4c14437f4e6d2471159f91cab564e4bb321ffe205d615796d5da0ba3987b"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/workspace-display-names.json",
+      "size": 4653,
+      "mtime": 1797504155,
+      "sha256": "50ab3e1ee570573ec98285a47a1b11deef2dfc96881ca2f5f891ff20e86c0973"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/workspace-state.json",
+      "size": 135,
+      "mtime": 1790825222,
+      "sha256": "e2930c1763068a53dc5c744dd0451d4b464c807634195d88d537417ba4619f70"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/zhudong-agent-prev.json",
+      "size": 117,
+      "mtime": 1796829031,
+      "sha256": "f37b39febdf54d951feea840e943662892d2c89ecfa6673de8509ba5a0c16aac"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/zhudong-style-prev.json",
+      "size": 117,
+      "mtime": 1796829031,
+      "sha256": "f37b39febdf54d951feea840e943662892d2c89ecfa6673de8509ba5a0c16aac"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/刷新-SA指挥中心.cmd",
+      "size": 178,
+      "mtime": 1797403643,
+      "sha256": "f9a398e4b115e86857548005b7c04e536f5017e9a7b62740112472c3eeb4e4c2"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/另一个我-说明.md",
+      "size": 3411,
+      "mtime": 1797405082,
+      "sha256": "e25cb3ff950b5c5bf6f9371e881890ad28fa0a172d0f2705b167f397bfbba210"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/另一个我.html",
+      "size": 13030,
+      "mtime": 1797406229,
+      "sha256": "f731b504fef3dc21df193ba18500c2d2c447138a6aacc0f937c3b2734a5486c1"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/找到另一个我.cmd",
+      "size": 89,
+      "mtime": 1797405070,
+      "sha256": "e01634780b870cde6865e02b01dd5bb189b379a4678baf78808e0fc3243932d4"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/深度研究报告_个人电子分身.html",
+      "size": 32235,
+      "mtime": 1797403918,
+      "sha256": "f66b8d87bf1a3a1e395432c35875adc48b3ee7abeedc15af7435bdec3b3e9bc5"
+    },
+    {
+      "rel": "C/Users/mzy/.workbuddy/深度研究报告_个人电子分身.md",
+      "size": 27425,
+      "mtime": 1797403882,
+      "sha256": "e62d11ba4220862107bacc253eeb7e03549e31e5fa3636707450efa0aee1e044"
     }
   ],
-  "synced_at": "2026-12-28T01:37:33.570988+00:00"
+  "synced_at": "2026-12-28T01:40:10.102586+00:00"
 }
