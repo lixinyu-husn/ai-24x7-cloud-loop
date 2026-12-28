@@ -18,6 +18,7 @@ import hashlib
 import json
 import os
 import time
+import uuid
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -108,6 +109,15 @@ def cloud_put(rel, obj, sha=None, msg="wb-triad heartbeat", tok=""):
         body["sha"] = sha
     _, code = api("PUT", "contents/" + rel, body, tok)
     return code in (200, 201)
+
+
+def cloud_put_retry(rel, obj, msg, tok="", tries=4):
+    for _ in range(tries):
+        _, sha = cloud_get(rel, tok)
+        if cloud_put(rel, obj, sha, msg, tok):
+            return True
+        time.sleep(0.4)
+    return False
 
 
 def dispatch(wf, reason, tok=""):
@@ -417,11 +427,9 @@ def main():
                 "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
                 "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model",
             }
-            plan_written = cloud_put("state/wb-remote/plan.json", plan,
-                (cloud_get("state/wb-remote/plan.json", tok)[1]),
+            plan_written = cloud_put_retry("state/wb-remote/plan.json", plan,
                 "wb-triad-" + role.lower() + " plan", tok)
-            cloud_put("state/wb-triad/COOLDOWN.json", cooldowns,
-                (cloud_get("state/wb-triad/COOLDOWN.json", tok)[1]),
+            cloud_put_retry("state/wb-triad/COOLDOWN.json", cooldowns,
                 "wb-triad-" + role.lower() + " cooldown", tok)
         finally:
             release_lock(me, tok)
