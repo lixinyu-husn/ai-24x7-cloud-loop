@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T09:55:43.079692+00:00",
+ "at": "2026-12-29T10:23:04.488209+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    584
+    1617
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "WB-TRIAD-B",
@@ -45,21 +45,21 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    538
+    1643
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   }
  ],
  "actions": [
   "rebuild_catalog",
-  "guards_keepalive",
   "z_probe",
-  "dns_upstream_fix"
+  "dns_upstream_fix",
+  "guards_keepalive"
  ],
- "sig": "76a68c16e3d7ddd5",
+ "sig": "e1d88eefc312157f",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -71,13 +71,6 @@
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
    "verify": "Z writable and outputs on Z",
    "escalate": "z_probe"
-  },
-  {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
-   "escalate": "noop"
   },
   {
    "action": "z_probe",
@@ -92,11 +85,20 @@
    "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
    "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
    "escalate": "dns_warm"
+  },
+  {
+   "action": "guards_keepalive",
+   "recipe": "R24-wb-restart-ban",
+   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
+   "verify": "WB pids snapshot unchanged by repair",
+   "escalate": "noop"
   }
  ],
  "retry_failed_actions": [
   "rebuild_catalog",
-  "guards_keepalive"
+  "guards_keepalive",
+  "z_probe",
+  "dns_upstream_fix"
  ],
  "catalog_dispositions": {
   "auto_match": 47,
@@ -252,7 +254,17 @@
  "lease_owner": "WB-TRIAD-C",
  "lock_contended": false,
  "plan_written": true,
- "revivals": [],
+ "revivals": [
+  {
+   "target": "WB-TRIAD-A",
+   "workflow": "wb-triad-a.yml",
+   "result": "dispatch_failed:0"
+  },
+  {
+   "target": "WB-TRIAD-B",
+   "result": "cooldown_skip"
+  }
+ ],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
