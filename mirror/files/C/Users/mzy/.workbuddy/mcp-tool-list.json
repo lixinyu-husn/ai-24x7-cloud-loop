@@ -627,20 +627,24 @@
     ],
     "75e878c762909dbc36e1e2100bdd0291": [
       {
-        "name": "tdrive.search_file",
-        "description": "按文件名/目录名关键词匹配（标题级，不读正文）。必须指定 dir_id 限定搜索范围。用本工具：按名字/扩展名找。按内容/语义找用 search_content；已知 dir_id 想枚举其下用 dir_list。"
+        "name": "tdrive.file_delete",
+        "description": "把文件/目录删除（不可恢复；目录会连同其下所有内容一起删除）。用本工具：明确要删除。仅换目录用 file_move；仅改名用 file_rename。"
+      },
+      {
+        "name": "tdrive.file_download",
+        "description": "为网盘已有文件签发临时下载 URL（约 60 分钟有效，请勿长期缓存；不能对目录使用）。⚠️ 重要：本工具只返回 download_url，不会返回文件内容。返回的 download_url 已包含 Token 签名，是一个完整可用的 URL，禁止对其做任何拆分、解析或修改，必须原样使用。获取到 URL 后，通过 shell 执行 curl 下载文件到本地，示例：curl -sSL -o OUTPUT_FILE \"DOWNLOAD_URL\" 将 DOWNLOAD_URL 替换为本工具返回的完整 download_url, OUTPUT_FILE 替换为本地保存路径（含文件名）。-S 显示错误、-s 静默进度、-L 自动跟随重定向（下载链接通常会 302 跳转）、-o 指定输出文件。用本工具：拿文件链接/下载地址。读正文/做内容总结优先 search_content；上传新文件用 file_upload。"
       },
       {
         "name": "tdrive.search_content",
         "description": "智能聚合搜索：标题 + 正文 + RAG 文搜文 + RAG 文搜图，去重并按相关度排序。翻页把上次返回的 page_token 透传回来，首次不传。用本工具：按内容/语义找、查询是自然语言。按文件名找用 search_file（更轻量）；想枚举某目录用 dir_list；要下载链接用 download。"
       },
       {
-        "name": "tdrive.file_rename",
-        "description": "修改文件/目录的显示名称（file_id 与位置都不变）。用本工具：仅改名、不挪位置。要换目录用 file_move（即使顺便改名也优先 move）；删除用 file_delete。"
+        "name": "tdrive.dir_list",
+        "description": "列出指定目录下的直接子项（文件 + 子目录），不递归。用本工具：已有 dir_id 想枚举其下内容。按文件名找用 search_file；按内容/语义找用 search_content。"
       },
       {
-        "name": "tdrive.file_delete",
-        "description": "把文件/目录删除（不可恢复；目录会连同其下所有内容一起删除）。用本工具：明确要删除。仅换目录用 file_move；仅改名用 file_rename。"
+        "name": "tdrive.file_rename",
+        "description": "修改文件/目录的显示名称（file_id 与位置都不变）。用本工具：仅改名、不挪位置。要换目录用 file_move（即使顺便改名也优先 move）；删除用 file_delete。"
       },
       {
         "name": "tdrive.file_upload",
@@ -651,8 +655,8 @@
         "description": "确认文件上传完成，将文件保存到网盘。仅在 file_upload 申请后 curl PUT 退出码为 0 且 HTTP 状态码为 200 时调用；PUT 失败先按 file_upload 描述核对参数并有限重试，不要提前确认。confirm_key、task_id 必须来自成功 PUT 对应的同一次申请，不能混用新旧票据。返回新文件的 file_id。"
       },
       {
-        "name": "tdrive.dir_list",
-        "description": "列出指定目录下的直接子项（文件 + 子目录），不递归。用本工具：已有 dir_id 想枚举其下内容。按文件名找用 search_file；按内容/语义找用 search_content。"
+        "name": "tdrive.search_file",
+        "description": "按文件名/目录名关键词匹配（标题级，不读正文）。必须指定 dir_id 限定搜索范围。用本工具：按名字/扩展名找。按内容/语义找用 search_content；已知 dir_id 想枚举其下用 dir_list。"
       },
       {
         "name": "tdrive.dir_create",
@@ -661,10 +665,6 @@
       {
         "name": "tdrive.file_move",
         "description": "把文件/目录搬到另一个已存在的目录下（file_id 不变，原位置不保留）。目标不存在请先 dir_create。用本工具：换目录放。仅改名用 file_rename；上传新文件用 file_upload。"
-      },
-      {
-        "name": "tdrive.file_download",
-        "description": "为网盘已有文件签发临时下载 URL（约 60 分钟有效，请勿长期缓存；不能对目录使用）。⚠️ 重要：本工具只返回 download_url，不会返回文件内容。返回的 download_url 已包含 Token 签名，是一个完整可用的 URL，禁止对其做任何拆分、解析或修改，必须原样使用。获取到 URL 后，通过 shell 执行 curl 下载文件到本地，示例：curl -sSL -o OUTPUT_FILE \"DOWNLOAD_URL\" 将 DOWNLOAD_URL 替换为本工具返回的完整 download_url, OUTPUT_FILE 替换为本地保存路径（含文件名）。-S 显示错误、-s 静默进度、-L 自动跟随重定向（下载链接通常会 302 跳转）、-o 指定输出文件。用本工具：拿文件链接/下载地址。读正文/做内容总结优先 search_content；上传新文件用 file_upload。"
       }
     ],
     "f3934781f2c638baf55c36c5f961e3b4": [
