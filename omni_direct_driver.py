@@ -266,7 +266,27 @@ def status():
     return out
 
 
+class _Tee:
+    def __init__(self, a, path):
+        self.a, self.path = a, path
+    def write(self, s):
+        self.a.write(s)
+        self.a.flush()
+        try:
+            with open(self.path, "a", encoding="utf-8") as f:
+                f.write(s)
+        except Exception:
+            pass
+    def flush(self):
+        self.a.flush()
+
+
 def main():
+    logp = os.environ.get("OMNI_DIRECT_LOG", "")
+    if not logp and Path("D:/DiskExpander/omni-direct").is_dir():
+        logp = "D:/DiskExpander/omni-direct/tick.log"
+    if logp:
+        sys.stdout = _Tee(sys.stdout, logp)
     ap = argparse.ArgumentParser()
     ap.add_argument("--catchup", type=int, default=0)
     ap.add_argument("--tick", action="store_true")
