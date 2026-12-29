@@ -1,0 +1,82 @@
+{
+ "shard": 601,
+ "total": 1000,
+ "batch_id": "b-20261229T153213Z",
+ "domain": "fusion",
+ "plan_id": "fusion/1000路分片归总/batch_size",
+ "ts": "2026-12-29T15:32:31+00:00",
+ "zero_credit": true,
+ "wb_restart": false,
+ "source_status": "api_ok",
+ "change": {
+  "plan_id": "fusion/1000路分片归总/batch_size",
+  "domain": "fusion",
+  "domain_cn": "融合归总",
+  "sub_surface": "1000路分片归总",
+  "sub_index": 0,
+  "lever": "batch_size",
+  "lever_cn": "批处理粒度",
+  "shard": 601,
+  "batch_id": "b-20261229T153213Z",
+  "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=159（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+  "change": "在 fusion 上把 1000路分片归总 的 批处理粒度 从当前基线 159 调至 186.03，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+  "rule": "按 API 限速与单批耗时自适应放大批次",
+  "expected_gain": "单位吞吐提升 20-45%",
+  "baseline": {
+   "metric": "generation",
+   "value": 159,
+   "target": 186.03,
+   "source": "state/deep-armor/STATE.json",
+   "source_status": "api_ok"
+  },
+  "evidence": {
+   "authority_file": "state/deep-armor/STATE.json",
+   "authority_bytes": 612,
+   "metrics": {
+    "sources": [
+     "local-skill",
+     "awesome-uncensored-ai-apis",
+     "huggingface-api",
+     "aihorde-live:/v1/models",
+     "wb-repair-recipes"
+    ],
+    "generation": 159,
+    "verified_endpoints": 24,
+    "models": 145,
+    "zero_credit": true,
+    "wb_restart": false
+   },
+   "keys": [
+    "generation",
+    "hf_mapping",
+    "horde_live_models",
+    "horde_source",
+    "level",
+    "models",
+    "new_this_tick",
+    "probed_this_tick",
+    "providers",
+    "sources",
+    "target_level",
+    "ts",
+    "verified_endpoints",
+    "wb_restart",
+    "zero_credit"
+   ]
+  },
+  "impact_score": 78.66,
+  "applied_scope": "shard_private_only",
+  "redlines": [
+   "zero_workbuddy_credit",
+   "no_plaintext_key_out_of_local",
+   "no_system_proxy_hijack",
+   "no_delete_user_data",
+   "no_account_action_without_confirm",
+   "z_first_output",
+   "no_shared_state_write_from_shard"
+  ],
+  "zero_credit": true,
+  "wb_restart": false,
+  "ts": "2026-12-29T15:32:31+00:00"
+ }
+}
