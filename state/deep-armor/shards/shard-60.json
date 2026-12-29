@@ -1,0 +1,27 @@
+{
+ "shard": 60,
+ "total": 100,
+ "dimension": "direct_endpoint",
+ "arg": "https://api.apillmfree.com/v1",
+ "ts": "2026-12-29T12:07:54+00:00",
+ "sources": [
+  "https://api.apillmfree.com/v1/models"
+ ],
+ "candidates": 1,
+ "probed": 1,
+ "verified": 1,
+ "items": [
+  {
+   "provider": "DirectEndpoint",
+   "model": "free-ai",
+   "endpoint": "https://api.apillmfree.com/v1/chat/completions",
+   "source": "https://api.apillmfree.com/v1/models",
+   "probed_at": "2026-12-29T12:07:53+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
