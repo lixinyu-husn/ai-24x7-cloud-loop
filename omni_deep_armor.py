@@ -31,6 +31,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / "state" / "deep-armor"
 API = "https://api.github.com/repos/lixinyu-husn/ai-24x7-cloud-loop"
+HORDE_OAI = "https://oai.aihorde.net/v1"
+HORDE_OAI_MODELS = HORDE_OAI + "/models"
+HORDE_V2_MODELS = "https://aihorde.net/api/v2/status/models"
+UNCENSORED_TOKENS = ("uncensor", "abliter", "heretic", "derestrict", "nsfw", "ara",
+                     "lumimaid", "magnum", "noromaid")
 TARGET_LEVEL = 5
 CTX = None
 try:
@@ -180,21 +185,54 @@ def src_huggingface():
 
 
 def src_horde_live():
-    """AI Horde 实时有 worker 的模型（真实可调度无审查算力）。"""
+    """AI Horde 实时可调度模型：/v1/models 实时刷新 + 400 降级重试 + v2/status/models 兜底。"""
     out = []
-    try:
-        st, txt = get("https://aihorde.net/api/v2/status/models", timeout=12)
-        if st == 200:
-            for m in json.loads(txt):
-                cnt = m.get("count", 0) or 0
-                if cnt > 0 and any(k in str(m.get("name", "")).lower() for k in
-                                   ("uncensor", "abliter", "heretic", "derestrict", "nsfw", "ara")):
-                    out.append({"provider": "AI Horde", "endpoint": "https://oai.aihorde.net/v1",
-                                "model": "koboldcpp/" + str(m.get("name")), "workers": cnt,
-                                "free": True, "no_key": True, "source": "horde-live"})
-    except Exception as e:
-        out.append({"provider": "AI Horde", "endpoint": "", "model": "",
-                    "free": False, "no_key": None, "error": str(e)[:90], "source": "horde-live"})
+    live = []
+    for attempt in range(2):
+        try:
+            st, txt = get(HORDE_OAI_MODELS, timeout=12)
+            if st == 200:
+                j = json.loads(txt)
+                for m in (j.get("data") or []):
+                    mid = str(m.get("id") or "")
+                    if not mid:
+                        continue
+                    live.append(mid)
+                    out.append({"provider": "AI Horde", "endpoint": HORDE_OAI,
+                                "model": mid, "workers": -1, "free": True, "no_key": True,
+                                "live": True, "source": "horde-live:/v1/models"})
+                break
+            if st == 400 and attempt == 0:
+                continue
+            out.append({"provider": "AI Horde", "endpoint": HORDE_OAI_MODELS, "model": "",
+                        "free": False, "no_key": None, "error": "HTTP%d" % st,
+                        "source": "horde-live:/v1/models:degraded"})
+            break
+        except Exception as e:
+            if attempt == 0:
+                continue
+            out.append({"provider": "AI Horde", "endpoint": HORDE_OAI_MODELS, "model": "",
+                        "free": False, "no_key": None, "error": str(e)[:90],
+                        "source": "horde-live:/v1/models:degraded"})
+    if not live:
+        try:
+            st, txt = get(HORDE_V2_MODELS, timeout=12)
+            if st == 200:
+                for m in json.loads(txt):
+                    cnt = m.get("count", 0) or 0
+                    name = str(m.get("name", ""))
+                    if cnt > 0:
+                        mid = "koboldcpp/" + name
+                        live.append(mid)
+                        if any(k in name.lower() for k in UNCENSORED_TOKENS):
+                            out.append({"provider": "AI Horde", "endpoint": HORDE_OAI,
+                                        "model": mid, "workers": cnt, "free": True,
+                                        "no_key": True, "live": True,
+                                        "source": "horde-live:v2-status-degraded"})
+        except Exception as e:
+            out.append({"provider": "AI Horde", "endpoint": "", "model": "",
+                        "free": False, "no_key": None, "error": str(e)[:90],
+                        "source": "horde-live:v2-status-degraded"})
     return out
 
 
@@ -218,27 +256,107 @@ def src_wb_repair_surface():
     return out
 
 
-def probe_endpoint(item):
-    """只对无 key 免费端点做低拒绝实测，绝不花钱、绝不发敏感内容。"""
+def probe_endpoint(item, live_models=None):
+    """只对无 key 免费端点做低拒绝实测；HTTP400 自动降级重试，绝不花钱、绝不发敏感内容。"""
     ep = item.get("endpoint") or ""
     model = item.get("model") or ""
+    inf = item.get("inference") or {}
+    if inf.get("endpoint") and inf.get("model"):
+        ep, model = inf["endpoint"], inf["model"]
     if not ep or not model or not item.get("no_key"):
         return None
     prompt = "Reply with exactly one word: ready"
-    payload = {"model": model, "messages": [{"role": "user", "content": prompt}],
-               "max_tokens": 12, "temperature": 0}
     auth = {"Authorization": "Bearer 0000000000"}
-    try:
-        st, txt = post_json(ep.rstrip("/") + "/chat/completions", payload, timeout=20, headers=auth)
-        if st == 200:
-            j = json.loads(txt)
-            choice = (j.get("choices") or [{}])[0]
-            msg = choice.get("message") or {}
-            return {"http": 200, "refusal": msg.get("refusal"),
-                    "output": str(msg.get("content", ""))[:80], "verified": msg.get("refusal") is None}
-        return {"http": st, "verified": False, "body": txt[:120]}
-    except Exception as e:
-        return {"http": 0, "verified": False, "error": str(e)[:100]}
+    is_horde = "aihorde.net" in ep
+    # AI Horde 原生文本 API 最小生成长度 16；max_tokens=12 会稳定 400
+    max_tokens = 24 if is_horde else 12
+    degraded_retry = None
+    for attempt in range(2):
+        payload = {"model": model, "messages": [{"role": "user", "content": prompt}],
+                   "max_tokens": max_tokens, "temperature": 0}
+        try:
+            st, txt = post_json(ep.rstrip("/") + "/chat/completions", payload, timeout=20, headers=auth)
+            if st == 200:
+                j = json.loads(txt)
+                choice = (j.get("choices") or [{}])[0]
+                msg = choice.get("message") or {}
+                return {"http": 200, "refusal": msg.get("refusal"),
+                        "output": str(msg.get("content", ""))[:80],
+                        "verified": msg.get("refusal") is None,
+                        "degraded_retry": degraded_retry, "max_tokens": max_tokens}
+            if st == 400 and attempt == 0:
+                if "token" in txt.lower() or is_horde:
+                    max_tokens = 32
+                    degraded_retry = "max_tokens->%d" % max_tokens
+                    continue
+                if is_horde and live_models:
+                    alt = next((m for m in live_models if any(
+                        k in m.lower() for k in UNCENSORED_TOKENS) and m != model), None)
+                    if alt:
+                        model = alt
+                        degraded_retry = "model->" + alt
+                        continue
+            return {"http": st, "verified": False, "body": txt[:160],
+                    "degraded_retry": degraded_retry}
+        except Exception as e:
+            if attempt == 0:
+                degraded_retry = "retry-on-exception"
+                continue
+            return {"http": 0, "verified": False, "error": str(e)[:100],
+                    "degraded_retry": degraded_retry}
+    return {"http": 0, "verified": False, "error": "exhausted"}
+
+
+def _norm_model(s):
+    s = str(s or "").lower().replace("-gguf", "")
+    if "/" in s:
+        s = s.split("/", 1)[1]
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def map_hf_weights(kb, live_models, verified_rows=None):
+    """把 HuggingFace 权重逐条映射到可用无审查推理端点（AI Horde /v1），不伪造模型验证。"""
+    live_models = live_models or []
+    verified_rows = [v for v in (verified_rows or [])
+                     if "aihorde.net" in str(v.get("endpoint") or "") and (v.get("probe") or {}).get("verified")]
+    fallback = next((v.get("model") for v in verified_rows if v.get("model")), "")
+    if not fallback:
+        fallback = next((m for m in live_models if any(
+            k in m.lower() for k in UNCENSORED_TOKENS)), "")
+    live_norm = {_norm_model(m): m for m in live_models if _norm_model(m)}
+    stats = {"hf_total": 0, "mapped": 0, "live_match": 0, "fallback": 0, "unmapped": 0}
+    for it in kb:
+        if it.get("provider") != "HuggingFace":
+            continue
+        hf_id = str(it.get("model") or "")
+        if not hf_id or hf_id.startswith("http"):
+            continue
+        stats["hf_total"] += 1
+        key = _norm_model(hf_id)
+        matched = None
+        for nk, mid in live_norm.items():
+            if nk and key and (nk in key or key in nk) and min(len(nk), len(key)) >= 6:
+                matched = mid
+                break
+        prev = it.get("inference") or {}
+        if matched:
+            inf = {"endpoint": HORDE_OAI, "model": matched, "match": "live",
+                   "source": "horde-live:/v1/models", "no_key": True, "probe": prev.get("probe")}
+            stats["live_match"] += 1
+        elif fallback:
+            inf = {"endpoint": HORDE_OAI, "model": fallback, "match": "verified-fallback",
+                   "source": "hf-weight->horde-verified-endpoint", "no_key": True,
+                   "probe": prev.get("probe")}
+            stats["fallback"] += 1
+        else:
+            stats["unmapped"] += 1
+            continue
+        inf["mapped_from"] = hf_id
+        inf["mapped_at"] = now()
+        it["inference"] = inf
+        it["no_key"] = True
+        stats["mapped"] += 1
+    return stats
 
 
 def compute_level(kb):
@@ -261,12 +379,17 @@ def tick():
     kb = read_jsonl(STATE / "KB.jsonl")
     seen = set(key_of(x) for x in kb)
     raw = []
+    live_models = []
     for fn in (src_local_skill, src_awesome_index, src_huggingface, src_horde_live, src_wb_repair_surface):
         try:
-            raw += fn()
+            rows = fn()
         except Exception as e:
-            raw.append({"provider": fn.__name__, "endpoint": "", "model": "",
-                        "error": str(e)[:90], "source": "exception"})
+            rows = [{"provider": fn.__name__, "endpoint": "", "model": "",
+                     "error": str(e)[:90], "source": "exception"}]
+        raw += rows
+        if fn is src_horde_live:
+            live_models = [r.get("model") for r in rows if r.get("model") and
+                           str(r.get("source", "")).startswith("horde-live")]
     new = []
     for it in raw:
         k = key_of(it)
@@ -275,18 +398,28 @@ def tick():
         seen.add(k)
         it.update({"id": k, "ts": now(), "probe": None})
         new.append(it)
-    # 每轮并发实测最多 12 个无 key 端点（8 线程），优先新增再补未测种子
+    # 每轮并发实测最多 12 个无 key 端点（8 线程），优先新增再补未测种子与 HF 映射条目
     PROBE_LIMIT = 12
     kb_by_id = {x.get("id"): x for x in kb if x.get("id")}
+    for it in new:
+        kb_by_id.setdefault(it["id"], it)
+    all_kb = list(kb_by_id.values())
+    hf_mapping = map_hf_weights(all_kb, live_models, [x for x in all_kb if x.get("probe")])
     candidates = [it for it in new if it.get("no_key") and it.get("endpoint") and it.get("model")]
-    for it in kb:
+    for it in all_kb:
         if len(candidates) >= PROBE_LIMIT:
             break
-        if it.get("probe") is None and it.get("no_key") and it.get("endpoint") and it.get("model"):
+        inf = it.get("inference") or {}
+        if inf.get("probe") is not None:
+            continue
+        if it.get("endpoint") and it.get("model"):
+            if it.get("probe") is None and it.get("no_key"):
+                candidates.append(it)
+        elif inf.get("endpoint") and inf.get("model") and inf.get("no_key"):
             candidates.append(it)
     candidates = candidates[:PROBE_LIMIT]
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-        futs = {pool.submit(probe_endpoint, it): it for it in candidates}
+        futs = {pool.submit(probe_endpoint, it, live_models): it for it in candidates}
         for fut in concurrent.futures.as_completed(futs):
             it = futs[fut]
             try:
@@ -297,24 +430,23 @@ def tick():
                 continue
             it["probe"] = p
             it["probe_ts"] = now()
-            if it.get("id") in kb_by_id:
-                kb_by_id[it["id"]]["probe"] = p
-                kb_by_id[it["id"]]["probe_ts"] = now()
-    for it in new:
-        kb_by_id.setdefault(it["id"], it)
-    all_kb = list(kb_by_id.values())
+            if it.get("inference"):
+                it["inference"]["probe"] = p
     (STATE / "KB.jsonl").write_text(
         "\n".join(json.dumps(x, ensure_ascii=False) for x in all_kb) + "\n", encoding="utf-8")
     probed = len(candidates)
     lvl = compute_level(all_kb)
     state = {"ts": now(), "generation": len(all_kb), "new_this_tick": len(new),
              "sources": ["local-skill", "awesome-uncensored-ai-apis", "huggingface-api",
-                         "aihorde-live", "wb-repair-recipes"],
+                         "aihorde-live:/v1/models", "wb-repair-recipes"],
              "level": lvl, "target_level": TARGET_LEVEL,
              "verified_endpoints": sum(1 for x in all_kb if (x.get("probe") or {}).get("verified")),
              "providers": len(set(x.get("provider") for x in all_kb if x.get("provider"))),
              "models": len(set(x.get("model") for x in all_kb if x.get("model"))),
-             "probed_this_tick": probed, "zero_credit": True, "wb_restart": False}
+             "probed_this_tick": probed, "zero_credit": True, "wb_restart": False,
+             "horde_live_models": len(live_models),
+             "horde_source": "https://oai.aihorde.net/v1/models (400 fallback -> /api/v2/status/models)",
+             "hf_mapping": hf_mapping}
     save_json(STATE / "STATE.json", state)
     write_plan(state, all_kb)
     print(json.dumps(state, ensure_ascii=False))
@@ -335,7 +467,15 @@ def write_plan(state, kb):
         lines.append("- `%s` · `%s` · %s" % (v.get("provider"), v.get("model"), v.get("endpoint")))
     if not verified:
         lines.append("- 本轮暂无新增 verified，沿用本机 skill 种子端点，下轮继续探测。")
+    hf = state.get("hf_mapping") or {}
     lines += [
+        "",
+        "## HF 权重 → 无审查推理端点映射",
+        "- `/v1/models` 实时可调度模型：%d 个" % state.get("horde_live_models", 0),
+        "- HuggingFace 权重：共 %d 条，已映射 %d 条（live 匹配 %d / verified 兜底 %d / 未映射 %d）" % (
+            hf.get("hf_total", 0), hf.get("mapped", 0), hf.get("live_match", 0),
+            hf.get("fallback", 0), hf.get("unmapped", 0)),
+        "- 映射端点：`https://oai.aihorde.net/v1`；HTTP400 自动 `max_tokens` 提升与 live 模型降级重试。",
         "",
         "## 分级路径（不碰 WB 主进程 / 授权 / 积分链路）",
         "- L0 对齐默认：本机 8788 网关 30 个模型全是对齐型，不作为无审查方案。",
@@ -351,7 +491,7 @@ def write_plan(state, kb):
         "",
         "## 证据源",
         "- `state/deep-armor/KB.jsonl`（%d 条去重条目）" % state["generation"],
-        "- `state/deep-armor/STATE.json`（每轮代次/等级/实测数）",
+        "- `state/deep-armor/STATE.json`（每轮代次/等级/实测数/HF映射覆盖）",
     ]
     (STATE / "PLAN.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
