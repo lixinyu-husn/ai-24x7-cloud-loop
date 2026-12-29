@@ -1,0 +1,71 @@
+{
+ "shard": 312,
+ "total": 1000,
+ "batch_id": "b-20261229T153213Z",
+ "domain": "retrieval",
+ "plan_id": "retrieval/skill路由表/dedup_key",
+ "ts": "2026-12-29T15:34:31+00:00",
+ "zero_credit": true,
+ "wb_restart": false,
+ "source_status": "api_ok",
+ "change": {
+  "plan_id": "retrieval/skill路由表/dedup_key",
+  "domain": "retrieval",
+  "domain_cn": "检索召回",
+  "sub_surface": "skill路由表",
+  "sub_index": 1,
+  "lever": "dedup_key",
+  "lever_cn": "规范化去重键",
+  "shard": 312,
+  "batch_id": "b-20261229T153213Z",
+  "diagnosis": "域[检索召回]子面[skill路由表]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+  "change": "在 retrieval 上把 skill路由表 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+  "rule": "以内容 SHA256/规范主键取代原始文本判重",
+  "expected_gain": "重复融合与重复计算下降 25-70%",
+  "baseline": {
+   "metric": "active_simultaneous",
+   "value": 100000000,
+   "target": 119000000.0,
+   "source": "state/billion/OMNI_SYSTEM.json",
+   "source_status": "api_ok"
+  },
+  "evidence": {
+   "authority_file": "state/billion/OMNI_SYSTEM.json",
+   "authority_bytes": 5176,
+   "metrics": {
+    "generation": 22,
+    "version": "v1.0.118",
+    "active_simultaneous": 100000000
+   },
+   "keys": [
+    "active_simultaneous",
+    "aggregated_scope",
+    "couplings_since_start",
+    "created_at",
+    "execution_model",
+    "generation",
+    "previous_system_id",
+    "recursive_self_improvement",
+    "replaces",
+    "semantic_digest",
+    "system_hash",
+    "system_id",
+    "version"
+   ]
+  },
+  "impact_score": 97.0,
+  "applied_scope": "shard_private_only",
+  "redlines": [
+   "zero_workbuddy_credit",
+   "no_plaintext_key_out_of_local",
+   "no_system_proxy_hijack",
+   "no_delete_user_data",
+   "no_account_action_without_confirm",
+   "z_first_output",
+   "no_shared_state_write_from_shard"
+  ],
+  "zero_credit": true,
+  "wb_restart": false,
+  "ts": "2026-12-29T15:34:31+00:00"
+ }
+}
