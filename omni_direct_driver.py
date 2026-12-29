@@ -296,15 +296,22 @@ class _Tee:
     def __init__(self, a, path):
         self.a, self.path = a, path
     def write(self, s):
-        self.a.write(s)
-        self.a.flush()
+        try:
+            self.a.write(s)
+            self.a.flush()
+        except Exception:
+            pass
         try:
             with open(self.path, "a", encoding="utf-8") as f:
                 f.write(s)
         except Exception:
             pass
+        return len(s)
     def flush(self):
-        self.a.flush()
+        try:
+            self.a.flush()
+        except Exception:
+            pass
 
 
 def main():
