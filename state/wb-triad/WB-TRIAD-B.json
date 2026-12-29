@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T07:42:52.886438+00:00",
+ "at": "2026-12-29T07:49:20.599794+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1868
+    316
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   },
   {
    "target": "WB-TRIAD-C",
@@ -45,40 +45,25 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    1820
+    384
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   }
  ],
  "actions": [
-  "guards_keepalive",
-  "v3_relief",
   "rebuild_catalog",
-  "dns_upstream_fix"
+  "dns_upstream_fix",
+  "guards_keepalive"
  ],
- "sig": "763435e151e55963",
+ "sig": "96a9737b015da600",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
-  {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
-   "escalate": "noop"
-  },
-  {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
   {
    "action": "rebuild_catalog",
    "recipe": "R20-memory-disk",
@@ -92,11 +77,16 @@
    "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
    "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
    "escalate": "dns_warm"
+  },
+  {
+   "action": "guards_keepalive",
+   "recipe": "R24-wb-restart-ban",
+   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
+   "verify": "WB pids snapshot unchanged by repair",
+   "escalate": "noop"
   }
  ],
- "retry_failed_actions": [
-  "guards_keepalive"
- ],
+ "retry_failed_actions": [],
  "catalog_dispositions": {
   "auto_match": 48,
   "whitelist_ready": 289,
@@ -253,17 +243,7 @@
  "lease_owner": "WB-TRIAD-B",
  "lock_contended": false,
  "plan_written": true,
- "revivals": [
-  {
-   "target": "WB-TRIAD-A",
-   "workflow": "wb-triad-a.yml",
-   "result": "dispatch_failed:0"
-  },
-  {
-   "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
-  }
- ],
+ "revivals": [],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
