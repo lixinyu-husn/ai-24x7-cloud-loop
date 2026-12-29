@@ -1,0 +1,65 @@
+name: Wish Video Immortal Watchdog (15m)
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'wish-video-watchdog'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: wish-video-immortal
+  cancel-in-progress: false
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      WISH_VIDEO_ROOT: state/wish_video
+      WISH_VIDEO_MIRROR: state/wish_video
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Free offline TTS (espeak-ng)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng >/dev/null || true
+      - name: Heartbeat check + self-heal + catch-up
+        run: |
+          python - <<'PY'
+          import json, os, time
+          p = "state/wish_video/heartbeat.json"
+          try:
+              hb = json.load(open(p, encoding="utf-8"))
+              age = time.time() - float(hb.get("ts", 0))
+          except Exception:
+              age = 999999
+          print("HEARTBEAT_AGE_SEC", int(age))
+          need = age > 5400  # >90min no cloud heartbeat -> catch-up
+          open("state/wish_video/.need_catchup", "w").write("1" if need else "0")
+          PY
+          if [ "$(cat state/wish_video/.need_catchup)" = "1" ]; then
+            echo "CATCH-UP fused round triggered by immortal watchdog"
+            python wish_video_chief.py --cloud-tick --no-ai
+            ls -1t state/wish_video/final/*.mp4 2>/dev/null | tail -n +3 | xargs -r rm -f
+          fi
+      - name: Commit watchdog receipt
+        run: |
+          git config user.name "wish-video-watchdog-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Wish video alive, no commit"
+          else
+            git commit -m "wish-video watchdog $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git -c rebase.autosquash=false pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+            git push
+          fi

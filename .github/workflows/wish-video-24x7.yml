@@ -1,0 +1,51 @@
+name: Wish Video 24x7 (10 avatars + hourly fuse)
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'wish-video-hourly'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: wish-video-24x7
+  cancel-in-progress: false
+
+jobs:
+  wish-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      WISH_VIDEO_ROOT: state/wish_video
+      WISH_VIDEO_MIRROR: state/wish_video
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Free offline TTS (espeak-ng)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng >/dev/null || true
+      - name: Ten avatars parallel + hourly fuse + re-split (zero WB credit)
+        run: |
+          python wish_video_chief.py --cloud-tick --no-ai
+          # keep only latest 2 fused clips to protect repo size
+          ls -1t state/wish_video/final/*.mp4 2>/dev/null | tail -n +3 | xargs -r rm -f
+      - name: Commit state and receipt
+        run: |
+          git config user.name "wish-video-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No new wish-video state"
+          else
+            git commit -m "wish-video hourly fuse $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git -c rebase.autosquash=false pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+            git push
+          fi
