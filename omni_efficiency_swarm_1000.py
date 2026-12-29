@@ -401,29 +401,29 @@ def acquire_lease(owner):
 
 
 def sync_latest(timeout=25):
-    """fuse job 的 checkout 是触发时旧快照，必须从 Contents API 拉当前 shard 与权威文件。"""
+    """fuse job 的 checkout 是触发时旧快照，必须从 Contents API 拉当前 group 包与权威文件。"""
     if not os.environ.get("GITHUB_TOKEN"):
         return []
-    SHARDS.mkdir(parents=True, exist_ok=True)
+    gdir = ROOT / PREFIX / "groups"
+    gdir.mkdir(parents=True, exist_ok=True)
     metas = []
     try:
-        rows = get_json(API + PREFIX + "shards", timeout=timeout, retry=4)
-        metas = [x for x in rows if isinstance(x, dict) and re.fullmatch(r"shard-\d{3}\.json", x.get("name", ""))]
+        rows = get_json(API + PREFIX + "groups", timeout=timeout, retry=4)
+        metas = [x for x in rows if isinstance(x, dict) and re.fullmatch(r"group-\d{2}\.json", x.get("name", ""))]
     except Exception as e:
         print("SYNC_LIST_ERR", type(e).__name__, flush=True)
     def fetch(x):
         for k in range(5):
             try:
-                o = get_json(API + PREFIX + "shards/" + x["name"], timeout=timeout, retry=1)
+                o = get_json(API + PREFIX + "groups/" + x["name"], timeout=timeout, retry=1)
                 if o.get("content"):
-                    raw = base64.b64decode(o["content"])
-                    (SHARDS / x["name"]).write_bytes(raw)
+                    (gdir / x["name"]).write_bytes(base64.b64decode(o["content"]))
                     return True
             except Exception:
                 time.sleep(0.8 + k)
         return False
     import concurrent.futures
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
         ok = sum(1 for r in ex.map(fetch, metas) if r)
     for name in ["BATCH.json", "EFFICIENCY_KB.jsonl", "STATE.json", "PLAN.md", "FUSION_LOG.jsonl", "FUSE_WRITER.json"]:
         for k in range(4):
@@ -434,7 +434,7 @@ def sync_latest(timeout=25):
                 break
             except Exception:
                 time.sleep(0.7 + k)
-    print("SYNC_SHARDS", ok, "/", len(metas), flush=True)
+    print("SYNC_GROUPS", ok, "/", len(metas), flush=True)
     return metas
 
 
@@ -445,14 +445,25 @@ def fuse(total=TOTAL, sync=False, push=False, owner="fuse-after-1h"):
     bid = batch.get("batch_id") or ("unknown-" + utc())
     lease = acquire_lease(owner)
     SHARDS.mkdir(parents=True, exist_ok=True)
-    files = sorted(SHARDS.glob("shard-[0-9][0-9][0-9].json"))
-    shards, stale = [], 0
-    for p in files:
+    gdir = ROOT / PREFIX / "groups"
+    by_idx, stale = {}, 0
+    for p in sorted(gdir.glob("group-*.json")):
+        g = read_json(p, {})
+        for s in g.get("shards", []):
+            if s.get("batch_id") and s.get("batch_id") != bid:
+                stale += 1
+                continue
+            by_idx[int(s.get("shard", -1))] = s
+    for p in sorted(SHARDS.glob("shard-[0-9][0-9][0-9].json")):
         s = read_json(p, {})
+        idx = int(s.get("shard", -1))
+        if idx in by_idx:
+            continue
         if s.get("batch_id") and s.get("batch_id") != bid:
             stale += 1
             continue
-        shards.append(s)
+        by_idx[idx] = s
+    shards = [by_idx[k] for k in sorted(by_idx) if k >= 0]
     kb = read_jsonl(STATE / "EFFICIENCY_KB.jsonl")
     seen = {x.get("plan_id") or sha(json.dumps(x, sort_keys=True, ensure_ascii=False).encode()) for x in kb}
     added = 0
@@ -528,36 +539,41 @@ def fuse(total=TOTAL, sync=False, push=False, owner="fuse-after-1h"):
 def run_group(group, group_size, batch_id, workers=8, timeout=12, push=True):
     """一个云端 runner 内并行执行 group_size 个独立 AI 分片岗位。
 
-    每个 shard 绑定唯一维度、只读权威家底、只 CAS PUT 自己的 shard-NNN.json，
-    组间区间严格不重叠，因此 10 组 × 100 = 1000 岗位零冲突。
+    每个 shard 绑定唯一维度、只读权威家底、产出独立私有结果；
+    组内聚合为一个 group-NN.json 一次 CAS PUT，把仓库写请求从 1000 次降到 10 次，
+    彻底规避 GitHub Contents API 逐 commit 写限速。10 组区间严格不重叠，
+    因此 10 组 × 100 = 1000 个独立 AI 岗位零冲突。
     """
     lo = group * group_size
     hi = min(TOTAL, lo + group_size)
-    SHARDS.mkdir(parents=True, exist_ok=True)
+    groups_dir = ROOT / PREFIX / "groups"
+    groups_dir.mkdir(parents=True, exist_ok=True)
 
     def one(shard):
         try:
             s = collect(shard, batch_id, total=TOTAL, timeout=timeout)
-            rel = PREFIX + "shards/shard-%03d.json" % shard
-            raw = (json.dumps(s, ensure_ascii=False, indent=1) + "\n").encode("utf8")
-            write_json(ROOT / rel, s)
-            st = "local_only"
-            if push:
-                st = gh_push(rel, raw)
-            return {"shard": shard, "ok": True, "plan_id": s["plan_id"],
-                    "source_status": s["source_status"], "push": st}
+            return {"shard": shard, "ok": True, "data": s}
         except Exception as e:
             return {"shard": shard, "ok": False, "error": type(e).__name__ + ":" + str(e)[:120]}
 
     import concurrent.futures
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
         rows = list(ex.map(one, range(lo, hi)))
-    ok = sum(1 for r in rows if r["ok"])
-    errs = [r for r in rows if not r["ok"]]
+    results = [r["data"] for r in rows if r["ok"]]
+    errs = [{"shard": r["shard"], "error": r["error"]} for r in rows if not r["ok"]]
+    payload = {"group": group, "batch_id": batch_id, "range": [lo, hi],
+               "expected": hi - lo, "count": len(results), "shards": results,
+               "errors": errs[:20], "zero_credit": True, "wb_restart": False,
+               "ts": utc()}
+    rel = PREFIX + "groups/group-%02d.json" % group
+    raw = (json.dumps(payload, ensure_ascii=False, indent=1) + "\n").encode("utf8")
+    write_json(ROOT / rel, payload)
+    if push:
+        payload["push"] = gh_push(rel, raw)
     out = {"group": group, "batch_id": batch_id, "range": [lo, hi],
-           "shards": hi - lo, "ok": ok, "failed": len(errs),
-           "errors": errs[:20], "zero_credit": True, "wb_restart": False,
-           "ts": utc()}
+           "expected": hi - lo, "ok": len(results), "failed": len(errs),
+           "push": payload.get("push", "local_only"), "errors": errs[:10],
+           "zero_credit": True, "wb_restart": False, "ts": utc()}
     print(json.dumps(out, ensure_ascii=False), flush=True)
     return out
 
