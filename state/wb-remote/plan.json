@@ -1,14 +1,13 @@
 {
- "cloud_ts": "2026-12-29T09:45:57.759903+00:00",
- "sig": "59ab7dcf584a4623",
+ "cloud_ts": "2026-12-29T09:46:28.081140+00:00",
+ "sig": "c4b52ddbb6137ce3",
  "owner": "WB-TRIAD-B",
  "role": "B",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
   "guards_keepalive",
-  "v3_relief",
-  "z_probe"
+  "dns_upstream_fix"
  ],
  "catalog_hits": [
   {
@@ -174,18 +173,11 @@
    "escalate": "noop"
   },
   {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
+   "action": "dns_upstream_fix",
+   "recipe": "R01-dns-upstream",
+   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "escalate": "dns_warm"
   }
  ],
  "verify_required": true,
