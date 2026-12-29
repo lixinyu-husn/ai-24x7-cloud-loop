@@ -1,1 +1,64 @@
-{"ts": "2026-12-29 18:59:07", "cloud_ts": "2026-12-29T10:58:50.664974+00:00", "sig": "dae5b78ab6dab2b9", "triad_owner": "WB-TRIAD-C", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": false, "receipts": [{"at": "2026-12-29 18:59:04", "action": "rebuild_catalog", "ok": true, "verified": false, "evidence": "count=0 coverage=None ", "error": "", "wb_pids": [9724, 17648, 20752, 20840, 25008, 26224, 29124, 30116], "wb_untouched": true}, {"at": "2026-12-29 18:59:04", "action": "z_probe", "ok": false, "verified": false, "evidence": "Z:/Outputs visible=False", "error": "", "wb_pids": [9724, 17648, 20752, 20840, 25008, 26224, 29124, 30116], "wb_untouched": true}, {"at": "2026-12-29 18:59:04", "action": "dns_upstream_fix", "ok": false, "verified": false, "evidence": "", "error": "FileNotFoundError(2, '系统找不到指定的路径。', None, 3, None)", "wb_pids": [9724, 17648, 20752, 20840, 25008, 26224, 29124, 30116], "wb_untouched": true}, {"at": "2026-12-29 18:59:07", "action": "guards_keepalive", "ok": false, "verified": false, "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'spawn_unconfirmed', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=None", "error": "", "wb_pids": [9724, 17648, 20752, 20840, 25008, 26224, 29124, 30116], "wb_untouched": true}], "actions": ["rebuild_catalog", "z_probe", "dns_upstream_fix", "guards_keepalive"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [9724, 17648, 20752, 20840, 25008, 26224, 29124, 30116]}
+{
+ "sig": "7a34660df2d18470",
+ "cloud_ts": "2026-12-29T10:55:59.444444+00:00",
+ "at": "2026-12-29T10:59:12.113600+00:00",
+ "owner": "WB-TRIAD-A",
+ "actions": [
+  "z_probe",
+  "rebuild_catalog",
+  "dns_upstream_fix",
+  "guards_keepalive"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 0,
+   "spin_working_2min": 0,
+   "working_sessions": 6,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 2.1,
+   "monitor_z_age_sec": null,
+   "breaker_age_sec": null,
+   "spool_files": 38481,
+   "spool_bytes": 2181796673,
+   "local_spin_active": true
+  },
+  "z_probe": {
+   "ok": false,
+   "error": "Z:/ not visible"
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  },
+  "dns_upstream_fix": {
+   "ok": false,
+   "verified": false,
+   "evidence": "",
+   "delegated_to": "wb_local_repair.py"
+  },
+  "guards_keepalive": {
+   "ok": true,
+   "verified": true,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=None",
+   "delegated_to": "wb_local_repair.py"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": false,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
