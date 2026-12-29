@@ -337,8 +337,43 @@ def gh_push(rel_path, content_bytes):
     raise last_err
 
 
+def sync_from_repo():
+    """fuse job 的 checkout 是触发时旧快照，必须从 Contents API 拉最新 shard 与基线。"""
+    if not os.environ.get("GITHUB_TOKEN"):
+        return
+    base = "state/deep-armor/"
+
+    def fetch_dir(rel):
+        try:
+            rows = get_json(API + rel, timeout=25, retry=2)
+            return [x for x in rows if isinstance(x, dict) and x.get("name")]
+        except Exception:
+            return []
+
+    def fetch_file(rel):
+        try:
+            o = get_json(API + rel, timeout=25, retry=2)
+            if o.get("content"):
+                return base64.b64decode(o["content"])
+        except Exception:
+            pass
+        return None
+
+    SHARDS.mkdir(parents=True, exist_ok=True)
+    for x in fetch_dir(base + "shards"):
+        if x["name"].startswith("shard-") and x["name"].endswith(".json"):
+            raw = fetch_file(base + "shards/" + x["name"])
+            if raw:
+                (SHARDS / x["name"]).write_bytes(raw)
+    for name in ["KB.jsonl", "STATE.json", "PLAN.md", "FUSION_LOG.jsonl"]:
+        raw = fetch_file(base + name)
+        if raw:
+            (STATE / name).write_bytes(raw)
+
+
 def fuse(total=100):
     """每小时把 100 个 shard 成果去重融合到统一 KB/STATE/PLAN/FUSION_REPORT。"""
+    sync_from_repo()
     SHARDS.mkdir(parents=True, exist_ok=True)
     files = sorted(SHARDS.glob("shard-*.json"))
     shards = [read_json(p, {}) for p in files]
@@ -367,8 +402,8 @@ def fuse(total=100):
         "generation": int(state.get("generation", 0)) + 1,
         "swarm_shards": len(shards),
         "swarm_total": total,
-        "verified_endpoints": len({(p, e) for p, m, e in vkeys}),
-        "models": len({m for p, m, e in vkeys}),
+        "verified_endpoints": max(int(state.get("verified_endpoints", 0) or 0), len({(p, e) for p, m, e in vkeys})),
+        "models": max(int(state.get("models", 0) or 0), len({m for p, m, e in vkeys})),
         "new_merged_this_hour": added,
         "zero_credit": True,
         "wb_restart": False,
