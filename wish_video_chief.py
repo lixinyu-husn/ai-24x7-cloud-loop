@@ -459,7 +459,7 @@ def fuse_segments(wish: Wish, root: str, cycle: int, seg_paths: list) -> dict:
     list_path = os.path.join(root, "state", "concat_%04d.txt" % cycle)
     with open(list_path, "w", encoding="utf-8") as f:
         for p in seg_paths:
-            f.write("file '%s'\n" % p.replace("\\", "/"))
+            f.write("file '%s'\n" % os.path.abspath(p).replace("\\", "/"))
     out = os.path.join(root, "final", "wish_fusion_%04d.mp4" % cycle)
     once = os.path.join(root, "state", "fusion_once_%04d.mp4" % cycle)
     r = run([ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", list_path,
@@ -471,7 +471,7 @@ def fuse_segments(wish: Wish, root: str, cycle: int, seg_paths: list) -> dict:
     big_list = os.path.join(root, "state", "concat_full_%04d.txt" % cycle)
     with open(big_list, "w", encoding="utf-8") as f:
         for _ in range(loops):
-            f.write("file '%s'\n" % once.replace("\\", "/"))
+            f.write("file '%s'\n" % os.path.abspath(once).replace("\\", "/"))
     r = run([ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", big_list,
              "-t", str(wish.duration_sec), "-c", "copy", "-movflags", "+faststart", out], timeout=300)
     if r.returncode != 0 or not os.path.isfile(out):
