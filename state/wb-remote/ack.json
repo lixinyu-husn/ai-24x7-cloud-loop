@@ -1,1 +1,73 @@
-{"ts": "2026-12-29 22:56:57", "cloud_ts": "2026-12-29T14:56:26.356404+00:00", "sig": "f308ab8932d56089", "triad_owner": "WB-TRIAD-A", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": false, "receipts": [{"at": "2026-12-29 22:56:54", "action": "rebuild_catalog", "ok": true, "verified": false, "evidence": "count=0 coverage=None ", "error": "", "wb_pids": [1188, 2004, 3568, 7912, 8260, 11444, 18236, 28500, 28512], "wb_untouched": true}, {"at": "2026-12-29 22:56:57", "action": "guards_keepalive", "ok": false, "verified": false, "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'spawn_unconfirmed', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=5126.072113", "error": "", "wb_pids": [1188, 2004, 3568, 7912, 8260, 11444, 18236, 28500, 28512], "wb_untouched": true}], "actions": ["rebuild_catalog", "guards_keepalive"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [1188, 2004, 3568, 7912, 8260, 11444, 18236, 28500, 28512]}
+{
+ "sig": "f308ab8932d56089",
+ "cloud_ts": "2026-12-29T14:56:26.356404+00:00",
+ "at": "2026-12-29T14:57:31.775667+00:00",
+ "owner": "WB-TRIAD-A",
+ "actions": [
+  "rebuild_catalog",
+  "guards_keepalive",
+  "concurrency_gate",
+  "spin_telemetry"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 55,
+   "spin_working_2min": 55,
+   "working_sessions": 11,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 19.6,
+   "monitor_z_age_sec": 18.8,
+   "breaker_age_sec": 5152.3,
+   "spool_files": 40769,
+   "spool_bytes": 3787541586,
+   "local_spin_active": true
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  },
+  "guards_keepalive": {
+   "ok": false,
+   "verified": false,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=5134.628613",
+   "delegated_to": "wb_local_repair.py"
+  },
+  "concurrency_gate": {
+   "ok": true,
+   "mode": "applied",
+   "before": {
+    "peak_minute_load": 1,
+    "peak_minute": 2,
+    "same_minute_groups": {},
+    "spin_2min": 65,
+    "working_sessions": 11
+   },
+   "after": {
+    "peak_minute_load": 1,
+    "peak_minute": 2,
+    "same_minute_groups": {}
+   },
+   "changes": [],
+   "changed_count": 0,
+   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": false,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
