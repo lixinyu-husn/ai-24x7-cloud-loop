@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "likes",
- "ts": "2026-12-29T13:31:59+00:00",
+ "ts": "2026-12-29T14:57:14+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
@@ -19,10 +19,10 @@
    "horde_live_match": "koboldcpp/Qwen3-0.6B",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
    "hf_weight": "Qwen/Qwen3-32B-AWQ",
-   "probed_at": "2026-12-29T13:31:48+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "<think>\nOkay, the user wants me to reply with \"OK\n(Reasoning budget exceeded)\nTime to respond now"
+   "probed_at": "2026-12-29T14:57:04+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -31,31 +31,31 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
    "hf_weight": "cyankiwi/Qwen3.8-27B-AWQ-INT4",
-   "probed_at": "2026-12-29T13:31:48+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
-   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
-   "hf_weight": "Qwen/Qwen2.5-VL-7B-Instruct-AWQ",
-   "probed_at": "2026-12-29T13:31:48+00:00",
+   "probed_at": "2026-12-29T14:57:04+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "model": "koboldcpp/Qwen2.5-0.5B-Instruct",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "horde_live_match": "koboldcpp/Qwen2.5-0.5B-Instruct",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "hf_weight": "Qwen/Qwen2.5-VL-7B-Instruct-AWQ",
+   "probed_at": "2026-12-29T14:57:04+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen2.5-0.5B-Instruct",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen2.5-0.5B-Instruct",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
    "hf_weight": "Qwen/Qwen2.5-32B-Instruct-AWQ",
-   "probed_at": "2026-12-29T13:31:49+00:00",
+   "probed_at": "2026-12-29T14:57:04+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -67,19 +67,19 @@
    "horde_live_match": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
    "hf_weight": "cyankiwi/gemma-4-26B-A4B-it-AWQ-4bit",
-   "probed_at": "2026-12-29T13:31:50+00:00",
+   "probed_at": "2026-12-29T14:57:05+00:00",
    "status": 200,
    "verified": true,
    "sample": "<|channel>thought\nThinking Process:\n\n1.  **Analyze the Request\n(Reasoning budget exceeded)\nTime to"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "model": "koboldcpp/Qwen2.5-0.5B-Instruct",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "horde_live_match": "koboldcpp/Qwen2.5-0.5B-Instruct",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
    "hf_weight": "Qwen/Qwen2.5-72B-Instruct-AWQ",
-   "probed_at": "2026-12-29T13:31:53+00:00",
+   "probed_at": "2026-12-29T14:57:08+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
