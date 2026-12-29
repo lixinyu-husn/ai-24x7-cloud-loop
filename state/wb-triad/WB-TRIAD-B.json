@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T09:55:27.142032+00:00",
+ "at": "2026-12-29T10:22:23.253506+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1544
+    1581
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    1559
+    1591
    ],
    "stale": true,
    "inactive": [],
@@ -55,11 +55,11 @@
  ],
  "actions": [
   "rebuild_catalog",
-  "guards_keepalive",
-  "v3_relief",
-  "dns_warm"
+  "z_probe",
+  "dns_upstream_fix",
+  "guards_keepalive"
  ],
- "sig": "1d89f5f72b02df84",
+ "sig": "7db0d111e5130ffd",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -73,30 +73,32 @@
    "escalate": "z_probe"
   },
   {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
+  },
+  {
+   "action": "dns_upstream_fix",
+   "recipe": "R01-dns-upstream",
+   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "escalate": "dns_warm"
+  },
+  {
    "action": "guards_keepalive",
    "recipe": "R24-wb-restart-ban",
    "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
    "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
-  },
-  {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
-  {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
   }
  ],
  "retry_failed_actions": [
   "rebuild_catalog",
-  "guards_keepalive"
+  "guards_keepalive",
+  "z_probe",
+  "dns_upstream_fix"
  ],
  "catalog_dispositions": {
   "auto_match": 47,
