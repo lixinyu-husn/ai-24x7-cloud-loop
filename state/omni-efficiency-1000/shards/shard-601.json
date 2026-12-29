@@ -1,10 +1,10 @@
 {
  "shard": 601,
  "total": 1000,
- "batch_id": "b-20261229T153213Z",
+ "batch_id": "b-20261229T153630Z",
  "domain": "fusion",
  "plan_id": "fusion/1000路分片归总/batch_size",
- "ts": "2026-12-29T15:32:31+00:00",
+ "ts": "2026-12-29T15:36:45+00:00",
  "zero_credit": true,
  "wb_restart": false,
  "source_status": "api_ok",
@@ -17,7 +17,7 @@
   "lever": "batch_size",
   "lever_cn": "批处理粒度",
   "shard": 601,
-  "batch_id": "b-20261229T153213Z",
+  "batch_id": "b-20261229T153630Z",
   "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=159（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
   "change": "在 fusion 上把 1000路分片归总 的 批处理粒度 从当前基线 159 调至 186.03，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
   "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -77,6 +77,6 @@
   ],
   "zero_credit": true,
   "wb_restart": false,
-  "ts": "2026-12-29T15:32:31+00:00"
+  "ts": "2026-12-29T15:36:45+00:00"
  }
 }
