@@ -1,54 +1,77 @@
 name: AI 24x7 Triad Keepalive A (triangle mutual heal + real repair)
 
+
+
 on:
+
   schedule:
+
     - cron: '*/5 * * * *'
+
   workflow_dispatch:
+
     inputs:
+
       reason:
+
         description: '触发原因'
+
         required: false
+
         default: 'triad-a-dispatch'
 
+
+
 permissions:
+
   contents: write
+
   actions: write
 
+
+
 concurrency:
+
   group: ai-24x7-triad-a
+
   cancel-in-progress: false
 
+
+
 jobs:
+
   triad_a:
+
     runs-on: ubuntu-latest
+
     timeout-minutes: 6
+
     steps:
+
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
+
         with:
+
           python-version: '3.12'
+
       - name: Triad A guards target + 2 sibling keepalives with real repair
+
+        env:
+
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+          AI_ENDPOINT: ''
+
+          AI_API_KEY: ''
+
+          FREE_AI_ENDPOINT: ''
+
+          FREE_AI_KEY: ''
+
+        run: python triad_keepalive.py --role A --source cloud
+      - name: Omni 24x7 immortal loop (auto-chain next round + stalled repair)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          AI_ENDPOINT: ''
-          AI_API_KEY: ''
-          FREE_AI_ENDPOINT: ''
-          FREE_AI_KEY: ''
-        run: python triad_keepalive.py --role A --source cloud
-      - name: Omni triple-suite 15m scheduler (dispatch-driven)
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          M=$(date -u +%M)
-          R=$((10#$M % 15))
-          API="https://api.github.com/repos/lixinyu-husn/ai-24x7-cloud-loop/actions/workflows"
-          WID=""
-          if [ "$R" -eq 0 ]; then WID=472409255; fi
-          if [ "$R" -eq 5 ]; then WID=472409278; fi
-          if [ "$R" -eq 10 ]; then WID=472409299; fi
-          if [ -n "$WID" ]; then
-            curl -fsS -X POST -H "Authorization: Bearer $GH_TOKEN" \
-              -H "Accept: application/vnd.github+json" \
-              "$API/$WID/dispatches" -d '{"ref":"main"}'
-            echo "dispatched omni workflow $WID at minute $M"
-          fi
+        run: python omni_immortal_loop.py
