@@ -1,14 +1,14 @@
 {
- "cloud_ts": "2026-12-29T12:49:09.421281+00:00",
- "sig": "c25987b8c4dc3af3",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-29T13:06:17.628553+00:00",
+ "sig": "62b32d7a4c82a542",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
   "concurrency_gate",
   "spin_telemetry",
-  "dns_warm",
-  "z_probe"
+  "v3_relief",
+  "rebuild_catalog"
  ],
  "catalog_hits": [
   {
@@ -174,18 +174,18 @@
    "escalate": "noop"
   },
   {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
   },
   {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
  "verify_required": true,
@@ -194,7 +194,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 2812,
+ "heartbeat_age_sec": 3909,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
