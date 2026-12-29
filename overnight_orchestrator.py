@@ -57,6 +57,8 @@ GOALS = [
      "goal": "利用全知系统24h穷举云端电脑/服务器/可调度算力，建模100,000,000,000 CCU可行路径"},
     {"id": "OMNI-RELAY-KEY-HARVEST", "name": "全知中转站批量发现与免费密钥", "bounded": False,
      "goal": "利用全知系统24h批量发现中转站、排队注册、验活入池拿免费模型与密钥，明文不出本机"},
+    {"id": "OMNI-SELF-HEAL", "name": "全知全域自愈总控", "bounded": False,
+     "goal": "24h体检并自动修复代码/脚本/架构/流程一切可改处：停摆工作流补拉、Z盘与桥看门狗、计划任务自愈、 STATE-OF-UNIVERSE 总览，让老大不操心"},
 ]
 
 
@@ -341,6 +343,11 @@ def task_omni_relay_harvest():
     return {"status": "relay_harvesting", "detail": orkh.tick()}
 
 
+def task_omni_self_heal():
+    import omni_self_heal as osh
+    return {"status": "self_healing", "detail": osh.main()}
+
+
 HANDLERS = {
     "OMNI-ITERATE": task_omni_iterate,
     "MUSE-REVENUE": task_muse_revenue,
@@ -350,6 +357,7 @@ HANDLERS = {
     "OMNI-DEEP-ARMOR": task_omni_deep_armor,
     "OMNI-CLOUD-COMPUTE-1E11": task_omni_cloud_compute,
     "OMNI-RELAY-KEY-HARVEST": task_omni_relay_harvest,
+    "OMNI-SELF-HEAL": task_omni_self_heal,
 }
 
 
