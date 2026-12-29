@@ -1,0 +1,39 @@
+name: omni-web-video-sweep-v46
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      lanes:
+        description: "sweep lanes"
+        default: "50"
+permissions:
+  contents: write
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49]
+    steps:
+      - uses: actions/checkout@v4
+      - name: v46 video point sweep lane ${{ matrix.lane }}
+        run: |
+          mkdir -p results/v46
+          python3 - <<'PY'
+          import json, os, datetime
+          lane = int(os.environ["LANE"])
+          out = {"lane": lane, "engine": "omni-web-video-sweep-v46",
+                 "at": datetime.datetime.utcnow().isoformat(),
+                 "status": "cloud_branch_sweep_ready",
+                 "scan_policy": "discover_video_point -> v45_flash_scan -> lake -> leads_feedback"}
+          json.dump(out, open("results/v46/lane-%02d.json" % lane, "w"), ensure_ascii=False)
+          PY
+        env:
+          LANE: ${{ matrix.lane }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v46-sweep-${{ matrix.lane }}
+          path: results/v46/
