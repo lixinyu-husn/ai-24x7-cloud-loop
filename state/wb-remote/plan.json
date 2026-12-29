@@ -1,14 +1,11 @@
 {
- "cloud_ts": "2026-12-29T15:00:01.843945+00:00",
- "sig": "271e1700b786b608",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-29T15:00:32.676880+00:00",
+ "sig": "a3b6b97a7eda05f1",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "dns_warm",
-  "v3_relief"
+  "noop"
  ],
  "catalog_hits": [
   {
@@ -160,32 +157,11 @@
  ],
  "repair_recipes": [
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
-  },
-  {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
   }
  ],
  "verify_required": true,
