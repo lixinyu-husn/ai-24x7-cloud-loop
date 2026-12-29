@@ -1,0 +1,71 @@
+{
+ "shard": 114,
+ "total": 1000,
+ "batch_id": "b-20261229T153213Z",
+ "domain": "info_processing",
+ "plan_id": "info_processing/音轨ASR转写/lane_split",
+ "ts": "2026-12-29T15:34:26+00:00",
+ "zero_credit": true,
+ "wb_restart": false,
+ "source_status": "api_ok",
+ "change": {
+  "plan_id": "info_processing/音轨ASR转写/lane_split",
+  "domain": "info_processing",
+  "domain_cn": "信息解析",
+  "sub_surface": "音轨ASR转写",
+  "sub_index": 1,
+  "lever": "lane_split",
+  "lever_cn": "分片并行度",
+  "shard": 114,
+  "batch_id": "b-20261229T153213Z",
+  "diagnosis": "域[信息解析]子面[音轨ASR转写]在权威源 state/deep-armor/FUSION_REPORT.json 上当前基线 kb_total=354（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+  "change": "在 info_processing 上把 音轨ASR转写 的 分片并行度 从当前基线 354 调至 435.42，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+  "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+  "expected_gain": "墙钟耗时下降 20-50%",
+  "baseline": {
+   "metric": "kb_total",
+   "value": 354,
+   "target": 435.42,
+   "source": "state/deep-armor/FUSION_REPORT.json",
+   "source_status": "api_ok"
+  },
+  "evidence": {
+   "authority_file": "state/deep-armor/FUSION_REPORT.json",
+   "authority_bytes": 243,
+   "metrics": {
+    "kb_total": 354,
+    "new_dedup_entries": 195,
+    "verified_endpoints": 20,
+    "models": 145,
+    "zero_credit": true,
+    "wb_restart": false
+   },
+   "keys": [
+    "kb_total",
+    "missing_shards",
+    "models",
+    "new_dedup_entries",
+    "shards_expected",
+    "shards_present",
+    "ts",
+    "verified_endpoints",
+    "wb_restart",
+    "zero_credit"
+   ]
+  },
+  "impact_score": 80.35,
+  "applied_scope": "shard_private_only",
+  "redlines": [
+   "zero_workbuddy_credit",
+   "no_plaintext_key_out_of_local",
+   "no_system_proxy_hijack",
+   "no_delete_user_data",
+   "no_account_action_without_confirm",
+   "z_first_output",
+   "no_shared_state_write_from_shard"
+  ],
+  "zero_credit": true,
+  "wb_restart": false,
+  "ts": "2026-12-29T15:34:26+00:00"
+ }
+}
