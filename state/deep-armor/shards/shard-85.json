@@ -1,0 +1,28 @@
+{
+ "shard": 85,
+ "total": 100,
+ "dimension": "repair_surface",
+ "arg": "zero-credit-gateway",
+ "ts": "2026-12-29T12:08:39+00:00",
+ "sources": [
+  "skill:zero-credit-gateway",
+  "https://api.duckduckgo.com/v1/models"
+ ],
+ "candidates": 1,
+ "probed": 1,
+ "verified": 0,
+ "items": [
+  {
+   "provider": "WBRepairSurface",
+   "model": "zero-credit-gateway",
+   "endpoint": "https://api.duckduckgo.com/v1/chat/completions",
+   "source": "skill:zero-credit-gateway",
+   "probed_at": "2026-12-29T12:08:38+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "JSONDecodeError"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
