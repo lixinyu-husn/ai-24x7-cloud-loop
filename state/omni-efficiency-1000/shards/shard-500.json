@@ -1,10 +1,10 @@
 {
  "shard": 500,
  "total": 1000,
- "batch_id": "b-20261229T153213Z",
+ "batch_id": "b-20261229T153630Z",
  "domain": "cloud_fleet",
  "plan_id": "cloud_fleet/50路池评分选路/cache_ttl",
- "ts": "2026-12-29T15:32:28+00:00",
+ "ts": "2026-12-29T15:36:46+00:00",
  "zero_credit": true,
  "wb_restart": false,
  "source_status": "api_ok",
@@ -17,7 +17,7 @@
   "lever": "cache_ttl",
   "lever_cn": "缓存有效期分级",
   "shard": 500,
-  "batch_id": "b-20261229T153213Z",
+  "batch_id": "b-20261229T153630Z",
   "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
   "change": "在 cloud_fleet 上把 50路池评分选路 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
   "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -55,6 +55,6 @@
   ],
   "zero_credit": true,
   "wb_restart": false,
-  "ts": "2026-12-29T15:32:28+00:00"
+  "ts": "2026-12-29T15:36:46+00:00"
  }
 }
