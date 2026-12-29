@@ -1,0 +1,71 @@
+{
+ "shard": 106,
+ "total": 1000,
+ "batch_id": "b-20261229T153213Z",
+ "domain": "info_processing",
+ "plan_id": "info_processing/视频秒级速览/lease_ttl",
+ "ts": "2026-12-29T15:32:27+00:00",
+ "zero_credit": true,
+ "wb_restart": false,
+ "source_status": "api_ok",
+ "change": {
+  "plan_id": "info_processing/视频秒级速览/lease_ttl",
+  "domain": "info_processing",
+  "domain_cn": "信息解析",
+  "sub_surface": "视频秒级速览",
+  "sub_index": 0,
+  "lever": "lease_ttl",
+  "lever_cn": "租约与单写者窗口",
+  "shard": 106,
+  "batch_id": "b-20261229T153213Z",
+  "diagnosis": "域[信息解析]子面[视频秒级速览]在权威源 state/deep-armor/FUSION_REPORT.json 上当前基线 kb_total=354（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+  "change": "在 info_processing 上把 视频秒级速览 的 租约与单写者窗口 从当前基线 354 调至 449.58，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+  "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
+  "expected_gain": "覆盖写冲突降至 0",
+  "baseline": {
+   "metric": "kb_total",
+   "value": 354,
+   "target": 449.58,
+   "source": "state/deep-armor/FUSION_REPORT.json",
+   "source_status": "api_ok"
+  },
+  "evidence": {
+   "authority_file": "state/deep-armor/FUSION_REPORT.json",
+   "authority_bytes": 243,
+   "metrics": {
+    "kb_total": 354,
+    "new_dedup_entries": 195,
+    "verified_endpoints": 20,
+    "models": 145,
+    "zero_credit": true,
+    "wb_restart": false
+   },
+   "keys": [
+    "kb_total",
+    "missing_shards",
+    "models",
+    "new_dedup_entries",
+    "shards_expected",
+    "shards_present",
+    "ts",
+    "verified_endpoints",
+    "wb_restart",
+    "zero_credit"
+   ]
+  },
+  "impact_score": 86.35,
+  "applied_scope": "shard_private_only",
+  "redlines": [
+   "zero_workbuddy_credit",
+   "no_plaintext_key_out_of_local",
+   "no_system_proxy_hijack",
+   "no_delete_user_data",
+   "no_account_action_without_confirm",
+   "z_first_output",
+   "no_shared_state_write_from_shard"
+  ],
+  "zero_credit": true,
+  "wb_restart": false,
+  "ts": "2026-12-29T15:32:27+00:00"
+ }
+}
