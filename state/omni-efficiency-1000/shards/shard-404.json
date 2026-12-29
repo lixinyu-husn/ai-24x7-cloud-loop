@@ -1,0 +1,70 @@
+{
+ "shard": 404,
+ "total": 1000,
+ "batch_id": "b-20261229T153213Z",
+ "domain": "scheduling",
+ "plan_id": "scheduling/云端matrix分片/lane_split",
+ "ts": "2026-12-29T15:32:31+00:00",
+ "zero_credit": true,
+ "wb_restart": false,
+ "source_status": "api_ok",
+ "change": {
+  "plan_id": "scheduling/云端matrix分片/lane_split",
+  "domain": "scheduling",
+  "domain_cn": "调度并发",
+  "sub_surface": "云端matrix分片",
+  "sub_index": 0,
+  "lever": "lane_split",
+  "lever_cn": "分片并行度",
+  "shard": 404,
+  "batch_id": "b-20261229T153213Z",
+  "diagnosis": "域[调度并发]子面[云端matrix分片]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+  "change": "在 scheduling 上把 云端matrix分片 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+  "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+  "expected_gain": "墙钟耗时下降 20-50%",
+  "baseline": {
+   "metric": "active_simultaneous",
+   "value": 100000000,
+   "target": 123000000.0,
+   "source": "state/billion/HEARTBEAT.json",
+   "source_status": "api_ok"
+  },
+  "evidence": {
+   "authority_file": "state/billion/HEARTBEAT.json",
+   "authority_bytes": 410,
+   "metrics": {
+    "version": "v1.0.119",
+    "active_simultaneous": 100000000
+   },
+   "keys": [
+    "active_simultaneous",
+    "at",
+    "covered_slots_total",
+    "cycles",
+    "full_coverage_waves",
+    "hourly_coupling_generation",
+    "hourly_coupling_status",
+    "last_wave_projects",
+    "project_count",
+    "runtime",
+    "status",
+    "system_id",
+    "version"
+   ]
+  },
+  "impact_score": 103.0,
+  "applied_scope": "shard_private_only",
+  "redlines": [
+   "zero_workbuddy_credit",
+   "no_plaintext_key_out_of_local",
+   "no_system_proxy_hijack",
+   "no_delete_user_data",
+   "no_account_action_without_confirm",
+   "z_first_output",
+   "no_shared_state_write_from_shard"
+  ],
+  "zero_credit": true,
+  "wb_restart": false,
+  "ts": "2026-12-29T15:32:31+00:00"
+ }
+}
