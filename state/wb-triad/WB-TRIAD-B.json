@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T09:29:38.089775+00:00",
+ "at": "2026-12-29T09:46:04.881013+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1617
+    985
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    1580
+    1000
    ],
    "stale": true,
    "inactive": [],
@@ -55,9 +55,11 @@
  ],
  "actions": [
   "rebuild_catalog",
-  "guards_keepalive"
+  "guards_keepalive",
+  "v3_relief",
+  "z_probe"
  ],
- "sig": "a37306ffec255bcf",
+ "sig": "59ab7dcf584a4623",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -76,10 +78,25 @@
    "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
    "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
+  },
+  {
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   }
  ],
  "retry_failed_actions": [
-  "rebuild_catalog"
+  "rebuild_catalog",
+  "guards_keepalive"
  ],
  "catalog_dispositions": {
   "auto_match": 48,
@@ -240,7 +257,8 @@
  "revivals": [
   {
    "target": "WB-TRIAD-A",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-a.yml",
+   "result": "dispatch_failed:0"
   },
   {
    "target": "WB-TRIAD-C",
