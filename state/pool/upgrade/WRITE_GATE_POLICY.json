@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-29T05:14:17+00:00",
+  "external_new_min_share": 0.6,
+  "emergent_new_max_share": 0.4,
+  "mandatory_provenance_fields": [
+    "url",
+    "fetched_at",
+    "sha256",
+    "confidence"
+  ],
+  "density_min": 0.3,
+  "conflict_action": "quarantine_negative_sample",
+  "kpi_shift": "条数 → 外部占比/通道可达/多跳命中/信息增益/检索P95/纠错率"
+}
