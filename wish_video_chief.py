@@ -707,7 +707,7 @@ def main():
     if args.cloud_tick:
         out = cloud_tick(ROOT, use_ai=not args.no_ai)
         print(json.dumps(out, ensure_ascii=False, indent=2))
-        return 0 if out.get("ok") else 1
+        return 0 if out.get("fusion", {}).get("ok") else 1
 
     if args.daemon:
         daemon(wish, ROOT, tick_sec=args.tick, use_ai=not args.no_ai)
