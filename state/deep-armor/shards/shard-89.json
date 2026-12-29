@@ -1,0 +1,28 @@
+{
+ "shard": 89,
+ "total": 100,
+ "dimension": "repair_surface",
+ "arg": "hf-weight-mapping",
+ "ts": "2026-12-29T12:08:28+00:00",
+ "sources": [
+  "skill:hf-weight-mapping",
+  "https://api.voidpaint.dev/v1/models"
+ ],
+ "candidates": 1,
+ "probed": 1,
+ "verified": 0,
+ "items": [
+  {
+   "provider": "WBRepairSurface",
+   "model": "hf-weight-mapping",
+   "endpoint": "https://api.voidpaint.dev/v1/chat/completions",
+   "source": "skill:hf-weight-mapping",
+   "probed_at": "2026-12-29T12:08:28+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "URLError"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
