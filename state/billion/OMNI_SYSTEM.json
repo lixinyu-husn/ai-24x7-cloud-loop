@@ -1,7 +1,7 @@
 {
   "system_id": "omni-system-gen-000004",
   "generation": 4,
-  "created_at": "2026-12-29T00:20:01+00:00",
+  "created_at": "2026-12-29T00:26:47+00:00",
   "version": "v1.0.27",
   "previous_system_id": "omni-system-gen-000003",
   "couplings_since_start": 4,
@@ -16,8 +16,8 @@
     ],
     "cycles_aggregated": 2,
     "projects_aggregated": 100,
-    "wave_new_info_items": 7,
-    "global_kb_items": 285,
+    "wave_new_info_items": 10,
+    "global_kb_items": 288,
     "global_rules": 838,
     "domain_weights": 32,
     "sources": {
@@ -143,7 +143,7 @@
     "project_count": 100000000,
     "previous_system_id": "omni-system-gen-000003",
     "mode": "global_omni_system_pointer_swap",
-    "at": "2026-12-29T00:20:01+00:00"
+    "at": "2026-12-29T00:26:47+00:00"
   },
   "recursive_self_improvement": {
     "status": "armed",
@@ -151,5 +151,5 @@
     "next_stage": "wave-execution-on-new-omni-system",
     "loop": "iterate-100M -> hourly-couple -> new-omni-system -> replace-100M -> recurse"
   },
-  "system_hash": "f71b122a34dc3c9eacc16a23f2a6e1796452d79b96adca8c5cea595caf6f1a57"
+  "system_hash": "5cb84f9ec5e1a4ec073a1eee8b739b66e04246b3a2d9aacea3638f0f3cbf8e6f"
 }
