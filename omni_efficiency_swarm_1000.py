@@ -98,7 +98,7 @@ def fetch_raw(rel, timeout=12, retry=2, limit=262144):
 
 
 def gh_push(rel_path, content_bytes, message=None):
-    """GitHub Contents API 精确字节 CAS PUT；409/429/5xx 退避重试。"""
+    """GitHub Contents API 精确字节 CAS PUT；直 PUT 省一次 GET，422 缺 sha 再取 sha 重试；409/429/5xx 退避。"""
     tok = os.environ.get("GITHUB_TOKEN") or ""
     if not tok:
         raise RuntimeError("GITHUB_TOKEN missing")
@@ -106,17 +106,9 @@ def gh_push(rel_path, content_bytes, message=None):
                "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "omni-efficiency-swarm-1000/1.0"}
     url = API + rel_path
     last = None
+    sha_cur = None
     for attempt in range(10):
         try:
-            sha_cur = None
-            try:
-                o = get_json(url, timeout=20, retry=0)
-                sha_cur = o.get("sha")
-                if o.get("content") and base64.b64decode(o["content"]) == content_bytes:
-                    return "unchanged"
-            except urllib.error.HTTPError as e:
-                if e.code != 404:
-                    raise
             payload = {"message": message or ("omni efficiency 1000 [%s]" % rel_path),
                        "content": base64.b64encode(content_bytes).decode("ascii")}
             if sha_cur:
@@ -127,14 +119,24 @@ def gh_push(rel_path, content_bytes, message=None):
                 return "put:" + str(r.status)
         except urllib.error.HTTPError as e:
             last = e
-            if e.code in (409, 429, 500, 502, 503) and attempt < 9:
-                time.sleep(min(6.0, 1.1 * (attempt + 1)))
+            if e.code == 422 and not sha_cur:
+                try:
+                    o = get_json(url, timeout=20, retry=1)
+                    sha_cur = o.get("sha")
+                    if o.get("content") and base64.b64decode(o["content"]) == content_bytes:
+                        return "unchanged"
+                    if sha_cur:
+                        continue
+                except Exception:
+                    pass
+            if e.code in (409, 422, 429, 500, 502, 503) and attempt < 9:
+                time.sleep(min(5.0, 0.8 * (attempt + 1)))
                 continue
             raise
         except Exception as e:
             last = e
             if attempt < 9:
-                time.sleep(min(6.0, 1.1 * (attempt + 1)))
+                time.sleep(min(5.0, 0.8 * (attempt + 1)))
                 continue
             raise
     raise last
@@ -253,13 +255,19 @@ def shard_spec(shard, total=TOTAL):
     return d, d["subs"][sub_idx], LEVERS[lev_idx], sub_idx, lev_idx
 
 
+_BASE_CACHE = {}
+
+
 def domain_baseline(domain):
     """从云端真实权威文件解析域级指标；拿不到就诚实标注 unavailable，不臆测。
 
     云端 Runner 优先走 GitHub Contents API（带 GITHUB_TOKEN，已由 100 路模板实证）；
     raw 兜底；本机无 token 且有本地权威文件时读本地文件以便端到端自检。
+    同域 100 个分片在读进程内共享一次权威快照，避免 1000 次重复 GET 触发限流。
     """
     rel = domain["source"]
+    if rel in _BASE_CACHE:
+        return dict(_BASE_CACHE[rel])
     txt, st = None, "unavailable"
     if os.environ.get("GITHUB_TOKEN"):
         try:
@@ -281,6 +289,7 @@ def domain_baseline(domain):
     b = {"source": rel, "status": st, "bytes": len(txt or "")}
     if not txt:
         b["metrics"] = {}
+        _BASE_CACHE[rel] = b
         return b
     try:
         obj = json.loads(txt)
@@ -302,6 +311,7 @@ def domain_baseline(domain):
     else:
         m["lines"] = len(txt.splitlines())
     b["metrics"] = m
+    _BASE_CACHE[rel] = b
     return b
 
 
