@@ -1,0 +1,150 @@
+{
+ "shard": 18,
+ "total": 100,
+ "dimension": "hf_weight",
+ "arg": "likes",
+ "ts": "2026-12-29T12:06:58+00:00",
+ "sources": [
+  "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+  "https://oai.aihorde.net/v1/models"
+ ],
+ "candidates": 12,
+ "probed": 12,
+ "verified": 2,
+ "items": [
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen3-0.6B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen3-0.6B",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "hf_weight": "Qwen/Qwen3-32B-AWQ",
+   "probed_at": "2026-12-29T12:06:46+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<think>\nOkay, the user just said \"OK only.\" I\n(Reasoning budget exceeded)\nTime to respond now"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Qwen/Qwen3.8-Flash-Next",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "hf_weight": "cyankiwi/Qwen3.8-27B-AWQ-INT4",
+   "probed_at": "2026-12-29T12:06:46+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "hf_weight": "Qwen/Qwen2.5-VL-7B-Instruct-AWQ",
+   "probed_at": "2026-12-29T12:06:46+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "hf_weight": "Qwen/Qwen2.5-32B-Instruct-AWQ",
+   "probed_at": "2026-12-29T12:06:47+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "hf_weight": "cyankiwi/gemma-4-26B-A4B-it-AWQ-4bit",
+   "probed_at": "2026-12-29T12:06:47+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "hf_weight": "Qwen/Qwen2.5-72B-Instruct-AWQ",
+   "probed_at": "2026-12-29T12:06:51+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Qwen/QwQ-32B-AWQ",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "cyankiwi/Qwen3.6-27B-AWQ-INT4",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "hugging-quants/Meta-Llama-3.1-70B-Instruct-AWQ-INT4",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "hugging-quants/Meta-Llama-3.1-8B-Instruct-AWQ-INT4",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "QuixiAI/DeepSeek-R1-AWQ",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=likes&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
