@@ -24,7 +24,6 @@ jobs:
     timeout-minutes: 5
     outputs:
       batch_id: ${{ steps.batch.outputs.batch_id }}
-      shards: ${{ steps.batch.outputs.shards }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,26 +37,26 @@ jobs:
           python omni_efficiency_swarm_1000.py --start-batch
 
   shard:
-    name: eff-shard-${{ matrix.shard }}
+    name: eff-group-${{ matrix.group }}-x100
     needs: start_batch
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     strategy:
       fail-fast: false
-      max-parallel: 20
+      max-parallel: 10
       matrix:
-        shard: ${{ fromJson(needs.start_batch.outputs.shards) }}
+        group: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Omni efficiency shard (zero credit / single writer / unique dimension)
+      - name: 100 independent AI efficiency shards (unique slot, CAS single writer)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BATCH_ID: ${{ needs.start_batch.outputs.batch_id }}
         run: |
-          python omni_efficiency_swarm_1000.py --shard ${{ matrix.shard }} --total 1000 --batch "$BATCH_ID" --push
+          python omni_efficiency_swarm_1000.py --group ${{ matrix.group }} --group-size 100 --workers 8 --total 1000 --batch "$BATCH_ID" --push
 
   fuse:
     name: fuse-1000-shards-after-1-hour
