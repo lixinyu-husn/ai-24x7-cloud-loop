@@ -1,10 +1,10 @@
 {
  "shard": 804,
  "total": 1000,
- "batch_id": "b-20261229T153213Z",
+ "batch_id": "b-20261229T153630Z",
  "domain": "automation_bridge",
  "plan_id": "automation_bridge/看门狗自愈/lane_split",
- "ts": "2026-12-29T15:32:27+00:00",
+ "ts": "2026-12-29T15:37:11+00:00",
  "zero_credit": true,
  "wb_restart": false,
  "source_status": "api_ok",
@@ -17,7 +17,7 @@
   "lever": "lane_split",
   "lever_cn": "分片并行度",
   "shard": 804,
-  "batch_id": "b-20261229T153213Z",
+  "batch_id": "b-20261229T153630Z",
   "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
   "change": "在 automation_bridge 上把 看门狗自愈 的 分片并行度 从当前基线 3483 调至 4284.09，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
   "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -60,6 +60,6 @@
   ],
   "zero_credit": true,
   "wb_restart": false,
-  "ts": "2026-12-29T15:32:27+00:00"
+  "ts": "2026-12-29T15:37:11+00:00"
  }
 }
