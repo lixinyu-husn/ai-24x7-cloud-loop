@@ -1,21 +1,19 @@
 {
-  "at": "2026-12-29T08:43:49+00:00",
+  "at": "2026-12-29T09:44:22+00:00",
   "top_action": {
     "rank": 0,
-    "action": "tighten_external_gate_and_inject_curiosity",
-    "reason": "外部占比 1.000 已达标，提高门控并把好奇心长尾查询注入采集",
-    "target": "WRITE_GATE_POLICY.json + QUERY_SET.json",
-    "new_min_share": 0.64,
-    "gain": 1.02
+    "action": "raise_external_collect_quota",
+    "reason": "外部新增占比 0.000 < 门控 0.64",
+    "target": "WRITE_GATE_POLICY.json",
+    "gain": 1.64
   },
   "all_answers": [
     {
       "rank": 0,
-      "action": "tighten_external_gate_and_inject_curiosity",
-      "reason": "外部占比 1.000 已达标，提高门控并把好奇心长尾查询注入采集",
-      "target": "WRITE_GATE_POLICY.json + QUERY_SET.json",
-      "new_min_share": 0.64,
-      "gain": 1.02
+      "action": "raise_external_collect_quota",
+      "reason": "外部新增占比 0.000 < 门控 0.64",
+      "target": "WRITE_GATE_POLICY.json",
+      "gain": 1.64
     },
     {
       "rank": 1,
@@ -27,14 +25,14 @@
     {
       "rank": 3,
       "action": "curiosity_driven_query_dispatch",
-      "reason": "JS散度 0.56014，50 个高信息增益长尾实体待探",
+      "reason": "JS散度 0.58766，50 个高信息增益长尾实体待探",
       "target": "QUERY_SET.json",
       "gain": 0.9
     },
     {
       "rank": 2,
       "action": "expand_active_graph_multihop",
-      "reason": "活图谱 305 节点 / 4967 边 / 203 多跳问题，继续证据回写",
+      "reason": "活图谱 436 节点 / 7004 边 / 206 多跳问题，继续证据回写",
       "target": "ACTIVE_GRAPH.json",
       "gain": 0.85
     },
