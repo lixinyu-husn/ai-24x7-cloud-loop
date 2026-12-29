@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "horde_live",
  "arg": null,
- "ts": "2026-12-29T12:03:37+00:00",
+ "ts": "2026-12-29T12:07:37+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
@@ -13,13 +13,13 @@
  "items": [
   {
    "provider": "AI Horde",
-   "model": "koboldcpp/Qwen3-0.6B",
+   "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2026-12-29T12:03:31+00:00",
+   "probed_at": "2026-12-29T12:07:33+00:00",
    "status": 200,
    "verified": true,
-   "sample": "<think>\nOkay, the user said \"Reply with OK only.\"\n(Reasoning budget exceeded)\nTime to respond now"
+   "sample": "OK"
   }
  ],
  "zero_credit": true,
