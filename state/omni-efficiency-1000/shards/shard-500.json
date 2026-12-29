@@ -1,0 +1,60 @@
+{
+ "shard": 500,
+ "total": 1000,
+ "batch_id": "b-20261229T153213Z",
+ "domain": "cloud_fleet",
+ "plan_id": "cloud_fleet/50路池评分选路/cache_ttl",
+ "ts": "2026-12-29T15:32:28+00:00",
+ "zero_credit": true,
+ "wb_restart": false,
+ "source_status": "api_ok",
+ "change": {
+  "plan_id": "cloud_fleet/50路池评分选路/cache_ttl",
+  "domain": "cloud_fleet",
+  "domain_cn": "云池算力",
+  "sub_surface": "50路池评分选路",
+  "sub_index": 0,
+  "lever": "cache_ttl",
+  "lever_cn": "缓存有效期分级",
+  "shard": 500,
+  "batch_id": "b-20261229T153213Z",
+  "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+  "change": "在 cloud_fleet 上把 50路池评分选路 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+  "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
+  "expected_gain": "重复读取开销下降 30-60%",
+  "baseline": {
+   "metric": "rounds",
+   "value": 44,
+   "target": 50.6,
+   "source": "state/overnight/ARCH-STATE.json",
+   "source_status": "api_ok"
+  },
+  "evidence": {
+   "authority_file": "state/overnight/ARCH-STATE.json",
+   "authority_bytes": 402,
+   "metrics": {
+    "rounds": 44
+   },
+   "keys": [
+    "last_at",
+    "last_checks",
+    "rollback_log",
+    "rounds"
+   ]
+  },
+  "impact_score": 77.04,
+  "applied_scope": "shard_private_only",
+  "redlines": [
+   "zero_workbuddy_credit",
+   "no_plaintext_key_out_of_local",
+   "no_system_proxy_hijack",
+   "no_delete_user_data",
+   "no_account_action_without_confirm",
+   "z_first_output",
+   "no_shared_state_write_from_shard"
+  ],
+  "zero_credit": true,
+  "wb_restart": false,
+  "ts": "2026-12-29T15:32:28+00:00"
+ }
+}
