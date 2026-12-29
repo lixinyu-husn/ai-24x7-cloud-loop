@@ -1,0 +1,28 @@
+{
+ "shard": 83,
+ "total": 100,
+ "dimension": "repair_surface",
+ "arg": "relay-failover",
+ "ts": "2026-12-29T12:04:19+00:00",
+ "sources": [
+  "skill:relay-failover",
+  "https://api.airforce/v1/models"
+ ],
+ "candidates": 1,
+ "probed": 1,
+ "verified": 0,
+ "items": [
+  {
+   "provider": "WBRepairSurface",
+   "model": "relay-failover",
+   "endpoint": "https://api.airforce/v1/chat/completions",
+   "source": "skill:relay-failover",
+   "probed_at": "2026-12-29T12:04:19+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
