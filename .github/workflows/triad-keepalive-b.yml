@@ -75,3 +75,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python omni_immortal_loop.py
+      - name: Omni self-heal universe (auto repair + state-of-universe)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python omni_self_heal.py
