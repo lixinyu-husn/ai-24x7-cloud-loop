@@ -1,14 +1,13 @@
 {
- "cloud_ts": "2026-12-29T11:44:17.825881+00:00",
- "sig": "58b03a19bdb7292c",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-29T11:44:33.194848+00:00",
+ "sig": "3aef19531584a599",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
   "dns_upstream_fix",
-  "concurrency_gate",
-  "spin_telemetry",
-  "dns_warm"
+  "z_probe",
+  "rclone_converge"
  ],
  "catalog_hits": [
   {
@@ -169,25 +168,18 @@
    "escalate": "dns_warm"
   },
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   },
   {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
+   "action": "rclone_converge",
+   "recipe": "R04-rclone-multi",
+   "name": "rclone mount 多实例冲突",
+   "verify": "<=1 rclone mount process and Z visible",
+   "escalate": "z_probe"
   }
  ],
  "verify_required": true,
