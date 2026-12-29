@@ -1,0 +1,41 @@
+name: AI 24x7 Omni Deep Armor -> Uncensored (15m)
+
+on:
+  schedule:
+    - cron: '13,28,43,58 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'omni-deep-armor-dispatch'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-24x7-omni-deep-armor
+  cancel-in-progress: false
+
+jobs:
+  deep_armor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Omni info-first deep armor tick (zero WB restart, zero credit)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python omni_deep_armor.py --tick
+          git config user.name "omni-deep-armor"
+          git config user.email "omni@local"
+          git add state/deep-armor/
+          if ! git diff --cached --quiet; then
+            git commit -m "omni deep armor tick [skip ci]"
+            git pull --rebase --autostash origin main || true
+            git push origin HEAD:main
+          fi
