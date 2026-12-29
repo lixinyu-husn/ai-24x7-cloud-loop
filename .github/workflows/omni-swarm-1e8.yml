@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       cycles:
-        description: '连续执行 cycle 数'
+        description: '连续执行 cycle 数（CAS 幂等）'
         required: false
         default: '1'
       reason:
@@ -28,32 +28,14 @@ jobs:
     timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run 100M-project self-iteration wave, fusion, version bump and redeploy
+      - name: CAS direct driver - 100M wave, fusion, version bump, redeploy
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          OMNI_SWARM_STATE: state/billion
         run: |
-          N="${{ github.event.inputs.cycles || '1' }}"
-          for i in $(seq 1 "$N"); do
-            python omni_swarm_1e8.py --cycle
-          done
-          python omni_swarm_1e8.py --status
-      - name: Commit swarm state with push-retry guard
-        run: |
-          git config user.name "omni-1e8-bot"
-          git config user.email "omni-1e8-bot@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then
-            echo "No new swarm state"
-          else
-            git commit -m "omni-1e8 cycle $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            for attempt in 1 2 3 4 5 6 7 8; do
-              git -c rebase.autosquash=false pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && break
-              sleep $((attempt * 2))
-            done
-          fi
+          python omni_swarm_1e8.py --verify-coverage
+          python omni_direct_driver.py --status
+          python omni_direct_driver.py --tick
+          python omni_direct_driver.py --status

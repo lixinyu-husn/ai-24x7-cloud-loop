@@ -24,33 +24,14 @@ jobs:
     timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Iterate -> Hourly aggregate coupling -> New Omni system -> Replace 100M -> Recurse
+      - name: CAS direct driver - verify 100M, iterate, hourly couple, replace 100M, recurse
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          OMNI_SWARM_STATE: state/billion
         run: |
           python omni_swarm_1e8.py --verify-coverage
-          python omni_swarm_1e8.py --cycle
-          python omni_hourly_coupling.py --run
-          python omni_swarm_1e8.py --cycle
-          python omni_hourly_coupling.py --status
-          python omni_hourly_coupling.py --verify
-      - name: Commit coupled omni system with push-retry guard
-        run: |
-          git config user.name "omni-hourly-coupling-bot"
-          git config user.email "omni-hourly-coupling-bot@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then
-            echo "No new coupling state"
-          else
-            git commit -m "omni hourly coupling $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            for attempt in 1 2 3 4 5 6 7 8; do
-              git -c rebase.autosquash=false pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && break
-              sleep $((attempt * 2))
-            done
-          fi
+          python omni_direct_driver.py --status
+          python omni_direct_driver.py --tick
+          python omni_direct_driver.py --status
