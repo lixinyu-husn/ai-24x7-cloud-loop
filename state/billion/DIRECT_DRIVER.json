@@ -111,12 +111,19 @@
       "cycle": 48,
       "new_info_items": 0,
       "coupling_generation": 12
+    },
+    {
+      "at": "2026-12-29T05:21:58+00:00",
+      "reason": "heartbeat-direct-tick",
+      "cycle": 50,
+      "new_info_items": 14,
+      "coupling_generation": null
     }
   ],
   "status": "alive",
-  "at": "2026-12-29T05:10:42+00:00",
+  "at": "2026-12-29T05:21:58+00:00",
   "driver": "direct-github-api-cas",
   "bypasses": "github-actions-runner-queue",
-  "last_reason": "hourly-coupling-direct-tick",
-  "executions": 16
+  "last_reason": "heartbeat-direct-tick",
+  "executions": 17
 }
