@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T09:29:28.308587+00:00",
+ "at": "2026-12-29T09:45:47.901753+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -31,7 +31,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    1600
+    956
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    1580
+    981
    ],
    "stale": true,
    "inactive": [],
@@ -55,9 +55,11 @@
  ],
  "actions": [
   "rebuild_catalog",
-  "guards_keepalive"
+  "guards_keepalive",
+  "concurrency_gate",
+  "spin_telemetry"
  ],
- "sig": "99bef866d0ca666a",
+ "sig": "06e5ab86aeacedf8",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -76,10 +78,25 @@
    "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
    "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
+  },
+  {
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
   }
  ],
  "retry_failed_actions": [
-  "rebuild_catalog"
+  "rebuild_catalog",
+  "guards_keepalive"
  ],
  "catalog_dispositions": {
   "auto_match": 48,
@@ -240,11 +257,13 @@
  "revivals": [
   {
    "target": "WB-TRIAD-B",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-b.yml",
+   "result": "dispatch_failed:0"
   },
   {
    "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-c.yml",
+   "result": "dispatch_failed:0"
   }
  ],
  "free_model_ok": false,
