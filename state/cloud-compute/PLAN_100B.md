@@ -1,6 +1,6 @@
 # 全知云端算力 100,000,000,000 CCU · 可行方案（24x7 自动迭代）
 
-更新 2026-12-29T08:12:27+00:00 ｜ 目标 100,000,000,000 CCU ｜ 已实证可调度 375 CCU ｜ 已穷举供给 57 类
+更新 2026-12-29T08:43:37+00:00 ｜ 目标 100,000,000,000 CCU ｜ 已实证可调度 214 CCU ｜ 已穷举供给 57 类
 
 ## 口径与事实边界
 - 1 CCU = 1 个可并发调度的云端执行实例槽位（serverless 并发 / CI runner / 容器 / VM / 志愿 GPU worker）。
@@ -19,22 +19,22 @@
 6. **联邦调度层**：统一 CCU 记账、CAS 幂等派单、失败转移，达到 1e11 CCU 组合容量建模目标。
 
 ## 已穷举供给分类
-- `serverless`：140 项
-- `container`：98 项
-- `vps`：98 项
-- `edge`：84 项
-- `ci-runner`：84 项
-- `cloud-ide`：70 项
-- `gpu-cloud`：56 项
-- `spot-vm`：28 项
-- `volunteer-grid`：28 项
-- `notebook-gpu`：28 项
-- `free-vm`：14 项
-- `gpu-container`：14 项
-- `serverless-gpu`：14 项
-- `self`：14 项
-- `volunteer-gpu`：14 项
-- `decentralized`：14 项
+- `serverless`：150 项
+- `container`：105 项
+- `vps`：105 项
+- `edge`：90 项
+- `ci-runner`：90 项
+- `cloud-ide`：75 项
+- `gpu-cloud`：60 项
+- `spot-vm`：30 项
+- `volunteer-grid`：30 项
+- `notebook-gpu`：30 项
+- `free-vm`：15 项
+- `gpu-container`：15 项
+- `serverless-gpu`：15 项
+- `self`：15 项
+- `volunteer-gpu`：15 项
+- `decentralized`：15 项
 
 ## 证据源
 - `state/cloud-compute/CATALOG.jsonl`（57 条供给，去重按 name）
