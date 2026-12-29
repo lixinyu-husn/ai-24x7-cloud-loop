@@ -1,0 +1,29 @@
+{
+ "shard": 20,
+ "total": 100,
+ "dimension": "hf_weight",
+ "arg": "modified",
+ "ts": "2026-12-29T12:07:04+00:00",
+ "sources": [
+  "https://huggingface.co/api/models?search=uncensored&sort=modified&direction=-1&limit=20",
+  "hf_api_error:HTTPError"
+ ],
+ "candidates": 1,
+ "probed": 1,
+ "verified": 0,
+ "items": [
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:uncensored",
+   "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+   "probed_at": "2026-12-29T12:06:54+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
