@@ -1,11 +1,11 @@
 {
- "version": "2.0",
- "at": "2026-12-29T16:09:51+00:00",
- "rule": "所有保活项目每个监管者数 >= 60，每 3 个监管者组成 1 个永生保活三角，20 个篮子完全隔离且可跨三角互修",
+ "version": "2.1",
+ "at": "2026-12-29T16:13:23+00:00",
+ "rule": "所有保活项目与所有自动24h任务每个监管者数>=60；每3个成永生保活三角；20篮子隔离+跨三角互修；今后新自动任务自动纳管",
  "min_guardians": 60,
  "triangles": 20,
  "guardians_per_triangle": 3,
- "source": "lixinyu-husn/ai-24x7-cloud-loop active workflows + registered cross/local keepalives",
+ "auto_24h_coverage": "ALL active scheduled workflows + dynamic discovery every run",
  "projects": [
   {
    "id": "CLOUD:always-on-a",
@@ -104,7 +104,7 @@
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "workflow": "omni-deep-armor-swarm-100.yml",
    "max_age_sec": 7200,
-   "last_run_conclusion": null,
+   "last_run_conclusion": "success",
    "last_run_at": "2026-12-29T15:57:51Z"
   },
   {
@@ -155,7 +155,7 @@
    "workflow": "omni-swarm-1e8.yml",
    "max_age_sec": 7200,
    "last_run_conclusion": null,
-   "last_run_at": "2026-12-29T16:09:05Z"
+   "last_run_at": "2026-12-29T16:12:08Z"
   },
   {
    "id": "CLOUD:omni-web-video-sweep-v46",
