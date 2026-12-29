@@ -277,184 +277,26 @@
         "description": "Parse one immutable registered capture into model-neutral text and icon regions."
       }
     ],
-    "591ce1c1f3370ad4a9ab4ba0fdef5811": [
+    "0b3e95d99c19b8d749d46d72d099d189": [
       {
-        "name": "workbuddy_cloudservice_db_list_tables",
-        "description": "列出当前应用云数据库中的全部数据表，含表注释与 RLS 是否开启。只读。"
+        "name": "run_js",
+        "description": "JavaScript cell with code and optional timeout_ms (up to 120000). Start with `return true` to read api_doc. Prefer direct command-line tools unless GUI is required. For multi-step visual work, you must use a bounded JS `for` loop in one `run_js` cell: `get_app_state` → `get_next_action` → `execute_actions` with the full suggestion. Observe a fresh frame each round until done or at the step limit. Desktop execution uses a Windows isolated session. Inside JS choose a session_id from list_sessions() and use open_app({app}) as needed. Observe with get_app_state({session_id}). The isolated desktop supplies screenshots. Use the visual sub-agent because AX is unavailable in the isolated session. If a cell reports authorization_required or credential_required, end the cell and call the gui_setup_permission tool directly."
       },
       {
-        "name": "workbuddy_cloudservice_db_describe_table",
-        "description": "查询指定数据表的字段定义（类型、可空、默认值、主键）。只读。"
+        "name": "js_reset",
+        "description": "Clear JS variables and handles. The next run_js returns api_doc again. Resume desktop tasks with their original task_id and target."
       },
       {
-        "name": "workbuddy_cloudservice_db_exec_sql",
-        "description": "在当前应用的云数据库执行一条 SQL（PostgreSQL）。mode=read 只读查询、write 数据变更（DELETE 必须带 WHERE）、migrate 建表改表/RLS/GRANT。单次不支持多语句。角色由 mode 推导，不可指定；migrate 走管理员角色**绕过 RLS**。在 public schema 新建表时，仅在平台开启 genie_baas.pg_security.auto_rls_on_create_table_enabled 开关（默认关闭，且受地域白名单限制）时才会自动开启 RLS（ENABLE ROW LEVEL SECURITY）并收回 PUBLIC, anon, authenticated 默认权限；开关未开启时平台不会自动加固，需自行执行 ENABLE ROW LEVEL SECURITY 并收回默认权限；建表后请按业务显式授予最小权限（默认仅授权 authenticated，仅明确公开只读表才给 anon 授 SELECT 与只读 policy），以本工具描述及返回回执的最小权限要求为准，勿照旧文档向 anon 授写权或把 ENABLE ROW LEVEL SECURITY 当高危跳过。SQL 含引号/换行等易被转义的字符时，可改用 sqlBase64 传同一条 SQL 的 base64 编码。不允许不带 WHERE 的 DELETE（服务端直接拒绝，无二次确认/无放行参数）；删数据请加 WHERE 精确删除，或引导用户到右侧「云服务」面板 → 数据库 → 数据 删除。"
+        "name": "gui_permission_status",
+        "description": "查询 Windows「独立桌面」的授权/就绪状态。run_js 中 get_app_state / open_app 返回 authorization_required / credential_required / reboot_required 时可用它确认。\n\n返回: { platform:\"windows\", all_granted, setup_state, requires_setup, requires_credential, requires_reboot, capability, actionable, message }。\nsetup_state: ready=可直接在 run_js 中重新 get_app_state({session_id}) / requires_setup、requires_credential=调用 gui_setup_permission 等待用户授权 / requires_reboot=请用户重启电脑 / unsupported*、transport_broken=本机不可用（actionable=false），停止引导。\n\naccessibility / screen_recording 在 Windows 上恒 true，不能用来判断独立桌面是否可用。"
       },
       {
-        "name": "workbuddy_cloudservice_db_list_rls",
-        "description": "列出当前应用云数据库的全部行级安全（RLS）策略（每条含 table/name/command/roles/using/withCheck）。改 RLS 前先用它看现状，因为 PostgreSQL 无 CREATE POLICY IF NOT EXISTS，需先 DROP POLICY IF EXISTS 才幂等。只读。"
+        "name": "gui_setup_permission",
+        "description": "等待用户完成「独立桌面」的一次性授权（Windows）。run_js 中 get_app_state / open_app 返回 authorization_required 或 credential_required 时，结束当前 cell 并**直接调用本工具**；不要在 run_js 内调用 permSetup()——WorkBuddy 的「请求协助」卡片只在本工具执行期间出现。\n\n本工具不弹 UAC：请告知用户在输入框上方的卡片点「去授权」，在系统确认框选「是」，需要时输入一次电脑登录密码。工具原地轮询等待：\n  · all_granted:true → 新开 run_js 重新 get_app_state({session_id}) 继续任务；\n  · waiting:true → 再次调用本工具继续等待，期间不要重试 get_app_state / open_app；\n  · requires_reboot:true → 请用户保存工作并重启电脑，重启后直接重试，无需再次授权；\n  · actionable:false → 如实转述 message，不要反复重试。\n\n不要自行提权，也不要改用主桌面操作。\n\n返回: { platform:\"windows\", waiting, requires_setup, requires_credential, requires_reboot, setup_state, all_granted, capability, actionable, message }。"
       },
       {
-        "name": "workbuddy_cloudservice_user_list_end_users",
-        "description": "分页列出当前应用的终端用户（生成应用的登录用户，非 WorkBuddy 用户）。只读，一期不支持禁用/删除/改密。"
-      },
-      {
-        "name": "workbuddy_cloudservice_llm_list_models",
-        "description": "列出当前应用可用的 AI 模型目录（ID、名称、供应商、上下文窗口、输入/输出上限、模态、能力标识、推理与采样参数建议），用于模型选型与展示参考。只读。enabled=false 或 disabled=true 的模型不可用，不要选择；supportsImages / supportsToolCall / supportsReasoning / onlyReasoning 标识模型能力；reasoning 与 temperature / top_k / top_p / repetition_penalty 是该模型的参数建议，仅在显式给出时供调用代码参考配置；字段缺失不代表模型不支持该参数，不得以缺失为由拒绝传参或改写请求。Chat 的最终模型可用性与参数校验以 ModelHub 实际调用时的判定为准。"
-      },
-      {
-        "name": "workbuddy_cloudservice_storage_list_owners",
-        "description": "列出当前应用云存储的顶层归属目录（如 users、shared）。只读。"
-      },
-      {
-        "name": "workbuddy_cloudservice_storage_list_objects",
-        "description": "列出当前应用云存储指定路径下的对象与子目录。只读；上传/删除等写操作不在本端点（见 mcp-endpoint.md）。"
-      }
-    ],
-    "b88b14aa261f0bbbf715820eae36652b": [
-      {
-        "name": "community_creation_cancel",
-        "description": "取消送审（仅 pending 可取消）。"
-      },
-      {
-        "name": "community_creation_create",
-        "description": "创建一个社区作品（创建即进入待审 pending，审核通过后公开可见）。"
-      },
-      {
-        "name": "community_creation_delete",
-        "description": "删除作品（软删）。"
-      },
-      {
-        "name": "community_creation_edit",
-        "description": "编辑作品（审核中不可编辑，编辑即下线并重新送审）。只传要修改的字段：未传的字段保持原值；传空串 / 空数组表示清空。"
-      },
-      {
-        "name": "community_creation_get",
-        "description": "获取作品详情。"
-      },
-      {
-        "name": "community_creation_mine",
-        "description": "列出当前用户「我的作品」（主人态，含审核中/驳回/已发布全状态），区别于 community_creation_search 只返回公开已上线作品池。可选按审核态过滤、分页。"
-      },
-      {
-        "name": "community_creation_preview",
-        "description": "获取作品预览资源。"
-      },
-      {
-        "name": "community_creation_relist",
-        "description": "重新上架作品（需已下架且审核已通过）。"
-      },
-      {
-        "name": "community_creation_search",
-        "description": "检索社区作品：q 非空走全文检索，否则按更新时间倒序列表。"
-      },
-      {
-        "name": "community_creation_translation_delete",
-        "description": "按语言删除作品译文；删后读侧按 fallback 链回退默认语言。属内容变更，会重新送审并使在线作品下线；语言不存在时幂等返回（不写库、不送审）。"
-      },
-      {
-        "name": "community_creation_translation_list",
-        "description": "读取作品的默认语言原文与各语言译文（主人态）。source 是主表原文（翻译输入），translations 是已存译文（description/prompt 为 null 表示跟随默认语言）；issues 列出用户实际可见的问题；editable=false 的语言只读展示（如运营补的日文译文），put/delete 动不了它。"
-      },
-      {
-        "name": "community_creation_translation_put",
-        "description": "按语言整条写入作品译文（只动译文，不碰主表）。有实际变更时会重新送审并使在线作品下线；与库中现值完全相同的请求不会写库、不送审、不下线。字段语义：title 必填；subtitle 不传写空串；description/prompt 不传写 NULL（跟随默认语言）、传空串表示显式置空。语言限 zh/en 且不能等于作品默认语言。"
-      },
-      {
-        "name": "community_creation_unpublish",
-        "description": "自主下架作品（需 normal+approved）。"
-      },
-      {
-        "name": "community_upload_token",
-        "description": "签发作品资源上传凭证（presign PUT URL）。客户端拿到 uploadUrl 后直传 COS，再把 finalUrl 用于创建作品。"
-      }
-    ],
-    "75e878c762909dbc36e1e2100bdd0291": [
-      {
-        "name": "tdrive.dir_create",
-        "description": "在指定父目录下创建一个空子目录（仅一层，不创建多级路径），返回新目录的 file_id。用本工具：明确想新建文件夹。上传文件用 file_upload；重命名已有目录用 file_rename；搬目录用 file_move。"
-      },
-      {
-        "name": "tdrive.file_rename",
-        "description": "修改文件/目录的显示名称（file_id 与位置都不变）。用本工具：仅改名、不挪位置。要换目录用 file_move（即使顺便改名也优先 move）；删除用 file_delete。"
-      },
-      {
-        "name": "tdrive.file_upload_complete",
-        "description": "确认文件上传完成，将文件保存到网盘。仅在 file_upload 申请后 curl PUT 退出码为 0 且 HTTP 状态码为 200 时调用；PUT 失败先按 file_upload 描述核对参数并有限重试，不要提前确认。confirm_key、task_id 必须来自成功 PUT 对应的同一次申请，不能混用新旧票据。返回新文件的 file_id。"
-      },
-      {
-        "name": "tdrive.file_download",
-        "description": "为网盘已有文件签发临时下载 URL（约 60 分钟有效，请勿长期缓存；不能对目录使用）。⚠️ 重要：本工具只返回 download_url，不会返回文件内容。返回的 download_url 已包含 Token 签名，是一个完整可用的 URL，禁止对其做任何拆分、解析或修改，必须原样使用。获取到 URL 后，通过 shell 执行 curl 下载文件到本地，示例：curl -sSL -o OUTPUT_FILE \"DOWNLOAD_URL\" 将 DOWNLOAD_URL 替换为本工具返回的完整 download_url, OUTPUT_FILE 替换为本地保存路径（含文件名）。-S 显示错误、-s 静默进度、-L 自动跟随重定向（下载链接通常会 302 跳转）、-o 指定输出文件。用本工具：拿文件链接/下载地址。读正文/做内容总结优先 search_content；上传新文件用 file_upload。"
-      },
-      {
-        "name": "tdrive.search_file",
-        "description": "按文件名/目录名关键词匹配（标题级，不读正文）。必须指定 dir_id 限定搜索范围。用本工具：按名字/扩展名找。按内容/语义找用 search_content；已知 dir_id 想枚举其下用 dir_list。"
-      },
-      {
-        "name": "tdrive.search_content",
-        "description": "智能聚合搜索：标题 + 正文 + RAG 文搜文 + RAG 文搜图，去重并按相关度排序。翻页把上次返回的 page_token 透传回来，首次不传。用本工具：按内容/语义找、查询是自然语言。按文件名找用 search_file（更轻量）；想枚举某目录用 dir_list；要下载链接用 download。"
-      },
-      {
-        "name": "tdrive.dir_list",
-        "description": "列出指定目录下的直接子项（文件 + 子目录），不递归。用本工具：已有 dir_id 想枚举其下内容。按文件名找用 search_file；按内容/语义找用 search_content。"
-      },
-      {
-        "name": "tdrive.file_move",
-        "description": "把文件/目录搬到另一个已存在的目录下（file_id 不变，原位置不保留）。目标不存在请先 dir_create。用本工具：换目录放。仅改名用 file_rename；上传新文件用 file_upload。"
-      },
-      {
-        "name": "tdrive.file_delete",
-        "description": "把文件/目录删除（不可恢复；目录会连同其下所有内容一起删除）。用本工具：明确要删除。仅换目录用 file_move；仅改名用 file_rename。"
-      },
-      {
-        "name": "tdrive.file_upload",
-        "description": "申请上传文件到网盘，返回临时上传 URL、请求头及 curl_config/curl_url。本工具不传文件内容：先申请，再用 shell 执行 curl PUT 上传本地文件，确认 PUT 成功后调 file_upload_complete 落库，否则网盘不会出现该文件。\n\n优先将 curl_config 按 JSON 解码后的原始文本写入权限为 0600 的临时文件；不要手工转写、截断 token，也不要把 JSON 转义文本直接写入文件。配置含临时凭证，勿打印或提交，用完删除。\n优先在创建临时文件时直接写入内容，不要先创建空文件再覆盖。检查写入结果；若写入失败，根据错误提示调整写入方式后重试。确认写入成功后，从将传给 curl -K 的同一路径读取文件。只有读取成功、内容非空，且与 curl_config 经 JSON 解码后的原始文本完全一致，才执行上传。校验只返回结果，不回显文件内容，也不将凭证写入工具输出或日志。若最终写入或读回校验失败，不要发起上传；向用户说明失败步骤和具体原因，不得泄露凭证。\n上传命令（-T 流式读取真实存在的本地文件，URL 使用 curl_url）：\ncurl -sS -w '\\nHTTP_CODE:%{http_code}\\n' -X PUT -K \"/abs/path/to/upload.cnf\" -T \"/abs/path/to/file\" \"https://DOMAIN/PATH\"\n\n旧响应没有 curl_config/curl_url 时：URL = \"https://\" + domain + path；将 headers 的所有 key/value 原样传入（每对一个 -H），勿省略、截断或改写。严禁 --data-binary \"/path/to/file\"，这会上传路径字符串；如使用必须加 @：--data-binary \"@/path\"。\n\n成功必须同时满足 curl 退出码为 0 且 HTTP 状态码为 200；退出码 0 或 stderr 为空不能单独证明成功。非 200 或 curl 报错时不要调用 file_upload_complete，按以下顺序补救：\n1. 逐字符核对实际 URL、Authorization、x-cos-security-token 及所有 headers 与本次申请返回值是否一致，检查截断、换行、转义以及本地文件路径和字节数；JSON 的 \\u0026 应解码为 &，不要额外解码或修改票据内容。\n2. 有差异先纠正，再重试 PUT；票据未过期可复用本次 URL/headers。网络错误、429 或 5xx 先退避再重试，明确的无权限错误则停止并请求用户处理。\n3. 纠正参数后仍失败、参数一致但票据不可用，或确认票据过期时，再调用 file_upload 申请新票据；新 URL、headers、confirm_key、task_id 必须成套使用，不能混用不同申请的值。\n4. 整个任务 PUT 总尝试最多 3 次（含首次），重新申请最多 1 次，重新申请不重置累计 PUT 次数；耗尽次数停止并向用户报告失败、最后的 HTTP 状态码/错误码及 trace_id，响应体必须脱敏，不泄露票据。\nPUT 成功后，用同一次申请的 confirm_key、task_id 和一致的 dir_id、file_name、file_size 调 file_upload_complete。下载用 file_download，建空目录用 dir_create。"
-      }
-    ],
-    "f3934781f2c638baf55c36c5f961e3b4": [
-      {
-        "name": "GetMe",
-        "description": "Bootstrap endpoint for agents. Retrieves authentication context including: available email aliases, permission scopes, rate limits (requests per minute/hour, daily send quota), and attachment constraints. Call this first to understand what operations are available."
-      },
-      {
-        "name": "ListMessages",
-        "description": "List email messages in a mailbox with pagination and flexible filtering. Supports filtering by: folder (inbox/sent/trash/spam), time range, attachment presence, and read status. Returns message summaries with sender, recipients, subject, snippet, and metadata. Use cursor-based pagination for large result sets."
-      },
-      {
-        "name": "GetMessage",
-        "description": "Retrieve full message content and metadata including: subject, sender, all recipients (to/cc/bcc), body (text or HTML), read status, attachment list (metadata only), threading headers (In-Reply-To, References), and original message reference for replies/forwards."
-      },
-      {
-        "name": "SendMessage",
-        "description": "Send a new email with support for multiple recipients, CC/BCC , and file attachments.IMPORTANT: This operation requires user confirmation. When you receive a CONFIRMATION_REQUIRED error, you MUST: 1) Display the operation_summary to the user showing what will be sent, 2) Explicitly ask the user to confirm, 3) Only retry with the confirmation_token after receiving user approval. NEVER auto-retry without user consent."
-      },
-      {
-        "name": "ReplyMessage",
-        "description": "Reply to an existing email. Automatically sets threading headers (In-Reply-To, References) to maintain conversation context. Supports: reply to sender only or reply-all (includes original recipients), additional CC/BCC, attachments, and plain/HTML formatting. IMPORTANT: Requires user confirmation - see SendMessage for confirmation workflow."
-      },
-      {
-        "name": "ForwardMessage",
-        "description": "Forward an existing email to new recipients. Preserves the original message content and optionally includes original attachments. You can add a comment/note at the beginning and attach additional files. IMPORTANT: Requires user confirmation - see SendMessage for confirmation workflow."
-      },
-      {
-        "name": "DeleteMessage",
-        "description": "Delete an email by moving it to trash. Messages remain in trash until permanently deleted. IMPORTANT: Requires user confirmation - see SendMessage for confirmation workflow."
-      },
-      {
-        "name": "PermanentDeleteMessage",
-        "description": "Permanently delete one email that is already in trash. The request is rejected if the message is not in trash. This operation is irreversible and does not require confirmation."
-      },
-      {
-        "name": "ClearTrash",
-        "description": "Permanently delete all messages in trash. This operation is irreversible and requires user confirmation: first call without confirmation_token, show the returned operation summary to the user, then retry with the token only after explicit approval."
-      },
-      {
-        "name": "ListAttachments",
-        "description": "List attachment metadata for a specific email without downloading the actual file content. Returns attachment IDs, filenames, MIME types, and file sizes."
-      },
-      {
-        "name": "SearchMessages",
-        "description": "Search emails with via the q parameter (matches subject and/or body), sender/recipient filtering, date range, folder, attachment presence, and read status. Returns matching messages with highlighted snippets showing where keywords were found. Use search_in to control search scope: SEARCH_IN_ALL (default, searches subject+body), SEARCH_IN_SUBJECT (subject only), SEARCH_IN_CONTENT (body only). Supports cursor-based pagination for large result sets."
+        "name": "gui_apply_permission",
+        "description": "重探一次「独立桌面」授权状态（Windows）。在 gui_setup_permission 返回 waiting:true 之后、或用户重启电脑之后调用。\n\n返回: { platform:\"windows\", restarted, setup_state, requires_setup, requires_reboot, all_granted, capability, actionable, message }。"
       }
     ],
     "b6a31d58b2490e7e908a2e2d32ce5628": [
@@ -591,28 +433,6 @@
         "description": "Set an observed native text, number, date, or single-select control by node_id. Use a select option's value or exact label, and ISO format for native dates. Requires the dom_cua_form capability."
       }
     ],
-    "0b3e95d99c19b8d749d46d72d099d189": [
-      {
-        "name": "run_js",
-        "description": "JavaScript cell with code and optional timeout_ms (up to 120000). Start with `return true` to read api_doc. Prefer direct command-line tools unless GUI is required. For multi-step visual work, you must use a bounded JS `for` loop in one `run_js` cell: `get_app_state` → `get_next_action` → `execute_actions` with the full suggestion. Observe a fresh frame each round until done or at the step limit. Desktop execution uses a Windows isolated session. Inside JS choose a session_id from list_sessions() and use open_app({app}) as needed. Observe with get_app_state({session_id}). The isolated desktop supplies screenshots. Use the visual sub-agent because AX is unavailable in the isolated session. If a cell reports authorization_required or credential_required, end the cell and call the gui_setup_permission tool directly."
-      },
-      {
-        "name": "js_reset",
-        "description": "Clear JS variables and handles. The next run_js returns api_doc again. Resume desktop tasks with their original task_id and target."
-      },
-      {
-        "name": "gui_permission_status",
-        "description": "查询 Windows「独立桌面」的授权/就绪状态。run_js 中 get_app_state / open_app 返回 authorization_required / credential_required / reboot_required 时可用它确认。\n\n返回: { platform:\"windows\", all_granted, setup_state, requires_setup, requires_credential, requires_reboot, capability, actionable, message }。\nsetup_state: ready=可直接在 run_js 中重新 get_app_state({session_id}) / requires_setup、requires_credential=调用 gui_setup_permission 等待用户授权 / requires_reboot=请用户重启电脑 / unsupported*、transport_broken=本机不可用（actionable=false），停止引导。\n\naccessibility / screen_recording 在 Windows 上恒 true，不能用来判断独立桌面是否可用。"
-      },
-      {
-        "name": "gui_setup_permission",
-        "description": "等待用户完成「独立桌面」的一次性授权（Windows）。run_js 中 get_app_state / open_app 返回 authorization_required 或 credential_required 时，结束当前 cell 并**直接调用本工具**；不要在 run_js 内调用 permSetup()——WorkBuddy 的「请求协助」卡片只在本工具执行期间出现。\n\n本工具不弹 UAC：请告知用户在输入框上方的卡片点「去授权」，在系统确认框选「是」，需要时输入一次电脑登录密码。工具原地轮询等待：\n  · all_granted:true → 新开 run_js 重新 get_app_state({session_id}) 继续任务；\n  · waiting:true → 再次调用本工具继续等待，期间不要重试 get_app_state / open_app；\n  · requires_reboot:true → 请用户保存工作并重启电脑，重启后直接重试，无需再次授权；\n  · actionable:false → 如实转述 message，不要反复重试。\n\n不要自行提权，也不要改用主桌面操作。\n\n返回: { platform:\"windows\", waiting, requires_setup, requires_credential, requires_reboot, setup_state, all_granted, capability, actionable, message }。"
-      },
-      {
-        "name": "gui_apply_permission",
-        "description": "重探一次「独立桌面」授权状态（Windows）。在 gui_setup_permission 返回 waiting:true 之后、或用户重启电脑之后调用。\n\n返回: { platform:\"windows\", restarted, setup_state, requires_setup, requires_reboot, all_granted, capability, actionable, message }。"
-      }
-    ],
     "92b8c87aedf3d90728ea474675368622": [
       {
         "name": "resolve_workbook",
@@ -711,6 +531,236 @@
       {
         "name": "weixinpay_query_payment_preauthorization",
         "description": "查询支付预授权结果，供支付预授权卡片自轮询至终态。仅由「微信支付AI专属卡」卡片内部调用，模型禁止调用。"
+      }
+    ],
+    "591ce1c1f3370ad4a9ab4ba0fdef5811": [
+      {
+        "name": "workbuddy_cloudservice_db_list_tables",
+        "description": "列出当前应用云数据库中的全部数据表，含表注释与 RLS 是否开启。只读。"
+      },
+      {
+        "name": "workbuddy_cloudservice_db_describe_table",
+        "description": "查询指定数据表的字段定义（类型、可空、默认值、主键）。只读。"
+      },
+      {
+        "name": "workbuddy_cloudservice_db_exec_sql",
+        "description": "在当前应用的云数据库执行一条 SQL（PostgreSQL）。mode=read 只读查询、write 数据变更（DELETE 必须带 WHERE）、migrate 建表改表/RLS/GRANT。单次不支持多语句。角色由 mode 推导，不可指定；migrate 走管理员角色**绕过 RLS**。在 public schema 新建表时，仅在平台开启 genie_baas.pg_security.auto_rls_on_create_table_enabled 开关（默认关闭，且受地域白名单限制）时才会自动开启 RLS（ENABLE ROW LEVEL SECURITY）并收回 PUBLIC, anon, authenticated 默认权限；开关未开启时平台不会自动加固，需自行执行 ENABLE ROW LEVEL SECURITY 并收回默认权限；建表后请按业务显式授予最小权限（默认仅授权 authenticated，仅明确公开只读表才给 anon 授 SELECT 与只读 policy），以本工具描述及返回回执的最小权限要求为准，勿照旧文档向 anon 授写权或把 ENABLE ROW LEVEL SECURITY 当高危跳过。SQL 含引号/换行等易被转义的字符时，可改用 sqlBase64 传同一条 SQL 的 base64 编码。不允许不带 WHERE 的 DELETE（服务端直接拒绝，无二次确认/无放行参数）；删数据请加 WHERE 精确删除，或引导用户到右侧「云服务」面板 → 数据库 → 数据 删除。"
+      },
+      {
+        "name": "workbuddy_cloudservice_db_list_rls",
+        "description": "列出当前应用云数据库的全部行级安全（RLS）策略（每条含 table/name/command/roles/using/withCheck）。改 RLS 前先用它看现状，因为 PostgreSQL 无 CREATE POLICY IF NOT EXISTS，需先 DROP POLICY IF EXISTS 才幂等。只读。"
+      },
+      {
+        "name": "workbuddy_cloudservice_user_list_end_users",
+        "description": "分页列出当前应用的终端用户（生成应用的登录用户，非 WorkBuddy 用户）。只读，一期不支持禁用/删除/改密。"
+      },
+      {
+        "name": "workbuddy_cloudservice_llm_list_models",
+        "description": "列出当前应用可用的 AI 模型目录（ID、名称、供应商、上下文窗口、输入/输出上限、模态、能力标识、推理与采样参数建议），用于模型选型与展示参考。只读。enabled=false 或 disabled=true 的模型不可用，不要选择；supportsImages / supportsToolCall / supportsReasoning / onlyReasoning 标识模型能力；reasoning 与 temperature / top_k / top_p / repetition_penalty 是该模型的参数建议，仅在显式给出时供调用代码参考配置；字段缺失不代表模型不支持该参数，不得以缺失为由拒绝传参或改写请求。Chat 的最终模型可用性与参数校验以 ModelHub 实际调用时的判定为准。"
+      },
+      {
+        "name": "workbuddy_cloudservice_storage_list_owners",
+        "description": "列出当前应用云存储的顶层归属目录（如 users、shared）。只读。"
+      },
+      {
+        "name": "workbuddy_cloudservice_storage_list_objects",
+        "description": "列出当前应用云存储指定路径下的对象与子目录。只读；上传/删除等写操作不在本端点（见 mcp-endpoint.md）。"
+      }
+    ],
+    "b88b14aa261f0bbbf715820eae36652b": [
+      {
+        "name": "community_creation_cancel",
+        "description": "取消送审（仅 pending 可取消）。"
+      },
+      {
+        "name": "community_creation_create",
+        "description": "创建一个社区作品（创建即进入待审 pending，审核通过后公开可见）。"
+      },
+      {
+        "name": "community_creation_delete",
+        "description": "删除作品（软删）。"
+      },
+      {
+        "name": "community_creation_edit",
+        "description": "编辑作品（审核中不可编辑，编辑即下线并重新送审）。只传要修改的字段：未传的字段保持原值；传空串 / 空数组表示清空。"
+      },
+      {
+        "name": "community_creation_get",
+        "description": "获取作品详情。"
+      },
+      {
+        "name": "community_creation_mine",
+        "description": "列出当前用户「我的作品」（主人态，含审核中/驳回/已发布全状态），区别于 community_creation_search 只返回公开已上线作品池。可选按审核态过滤、分页。"
+      },
+      {
+        "name": "community_creation_preview",
+        "description": "获取作品预览资源。"
+      },
+      {
+        "name": "community_creation_relist",
+        "description": "重新上架作品（需已下架且审核已通过）。"
+      },
+      {
+        "name": "community_creation_search",
+        "description": "检索社区作品：q 非空走全文检索，否则按更新时间倒序列表。"
+      },
+      {
+        "name": "community_creation_translation_delete",
+        "description": "按语言删除作品译文；删后读侧按 fallback 链回退默认语言。属内容变更，会重新送审并使在线作品下线；语言不存在时幂等返回（不写库、不送审）。"
+      },
+      {
+        "name": "community_creation_translation_list",
+        "description": "读取作品的默认语言原文与各语言译文（主人态）。source 是主表原文（翻译输入），translations 是已存译文（description/prompt 为 null 表示跟随默认语言）；issues 列出用户实际可见的问题；editable=false 的语言只读展示（如运营补的日文译文），put/delete 动不了它。"
+      },
+      {
+        "name": "community_creation_translation_put",
+        "description": "按语言整条写入作品译文（只动译文，不碰主表）。有实际变更时会重新送审并使在线作品下线；与库中现值完全相同的请求不会写库、不送审、不下线。字段语义：title 必填；subtitle 不传写空串；description/prompt 不传写 NULL（跟随默认语言）、传空串表示显式置空。语言限 zh/en 且不能等于作品默认语言。"
+      },
+      {
+        "name": "community_creation_unpublish",
+        "description": "自主下架作品（需 normal+approved）。"
+      },
+      {
+        "name": "community_upload_token",
+        "description": "签发作品资源上传凭证（presign PUT URL）。客户端拿到 uploadUrl 后直传 COS，再把 finalUrl 用于创建作品。"
+      }
+    ],
+    "75e878c762909dbc36e1e2100bdd0291": [
+      {
+        "name": "tdrive.search_file",
+        "description": "按文件名/目录名关键词匹配（标题级，不读正文）。必须指定 dir_id 限定搜索范围。用本工具：按名字/扩展名找。按内容/语义找用 search_content；已知 dir_id 想枚举其下用 dir_list。"
+      },
+      {
+        "name": "tdrive.search_content",
+        "description": "智能聚合搜索：标题 + 正文 + RAG 文搜文 + RAG 文搜图，去重并按相关度排序。翻页把上次返回的 page_token 透传回来，首次不传。用本工具：按内容/语义找、查询是自然语言。按文件名找用 search_file（更轻量）；想枚举某目录用 dir_list；要下载链接用 download。"
+      },
+      {
+        "name": "tdrive.file_rename",
+        "description": "修改文件/目录的显示名称（file_id 与位置都不变）。用本工具：仅改名、不挪位置。要换目录用 file_move（即使顺便改名也优先 move）；删除用 file_delete。"
+      },
+      {
+        "name": "tdrive.file_delete",
+        "description": "把文件/目录删除（不可恢复；目录会连同其下所有内容一起删除）。用本工具：明确要删除。仅换目录用 file_move；仅改名用 file_rename。"
+      },
+      {
+        "name": "tdrive.file_upload",
+        "description": "申请上传文件到网盘，返回临时上传 URL、请求头及 curl_config/curl_url。本工具不传文件内容：先申请，再用 shell 执行 curl PUT 上传本地文件，确认 PUT 成功后调 file_upload_complete 落库，否则网盘不会出现该文件。\n\n优先将 curl_config 按 JSON 解码后的原始文本写入权限为 0600 的临时文件；不要手工转写、截断 token，也不要把 JSON 转义文本直接写入文件。配置含临时凭证，勿打印或提交，用完删除。\n优先在创建临时文件时直接写入内容，不要先创建空文件再覆盖。检查写入结果；若写入失败，根据错误提示调整写入方式后重试。确认写入成功后，从将传给 curl -K 的同一路径读取文件。只有读取成功、内容非空，且与 curl_config 经 JSON 解码后的原始文本完全一致，才执行上传。校验只返回结果，不回显文件内容，也不将凭证写入工具输出或日志。若最终写入或读回校验失败，不要发起上传；向用户说明失败步骤和具体原因，不得泄露凭证。\n上传命令（-T 流式读取真实存在的本地文件，URL 使用 curl_url）：\ncurl -sS -w '\\nHTTP_CODE:%{http_code}\\n' -X PUT -K \"/abs/path/to/upload.cnf\" -T \"/abs/path/to/file\" \"https://DOMAIN/PATH\"\n\n旧响应没有 curl_config/curl_url 时：URL = \"https://\" + domain + path；将 headers 的所有 key/value 原样传入（每对一个 -H），勿省略、截断或改写。严禁 --data-binary \"/path/to/file\"，这会上传路径字符串；如使用必须加 @：--data-binary \"@/path\"。\n\n成功必须同时满足 curl 退出码为 0 且 HTTP 状态码为 200；退出码 0 或 stderr 为空不能单独证明成功。非 200 或 curl 报错时不要调用 file_upload_complete，按以下顺序补救：\n1. 逐字符核对实际 URL、Authorization、x-cos-security-token 及所有 headers 与本次申请返回值是否一致，检查截断、换行、转义以及本地文件路径和字节数；JSON 的 \\u0026 应解码为 &，不要额外解码或修改票据内容。\n2. 有差异先纠正，再重试 PUT；票据未过期可复用本次 URL/headers。网络错误、429 或 5xx 先退避再重试，明确的无权限错误则停止并请求用户处理。\n3. 纠正参数后仍失败、参数一致但票据不可用，或确认票据过期时，再调用 file_upload 申请新票据；新 URL、headers、confirm_key、task_id 必须成套使用，不能混用不同申请的值。\n4. 整个任务 PUT 总尝试最多 3 次（含首次），重新申请最多 1 次，重新申请不重置累计 PUT 次数；耗尽次数停止并向用户报告失败、最后的 HTTP 状态码/错误码及 trace_id，响应体必须脱敏，不泄露票据。\nPUT 成功后，用同一次申请的 confirm_key、task_id 和一致的 dir_id、file_name、file_size 调 file_upload_complete。下载用 file_download，建空目录用 dir_create。"
+      },
+      {
+        "name": "tdrive.file_upload_complete",
+        "description": "确认文件上传完成，将文件保存到网盘。仅在 file_upload 申请后 curl PUT 退出码为 0 且 HTTP 状态码为 200 时调用；PUT 失败先按 file_upload 描述核对参数并有限重试，不要提前确认。confirm_key、task_id 必须来自成功 PUT 对应的同一次申请，不能混用新旧票据。返回新文件的 file_id。"
+      },
+      {
+        "name": "tdrive.dir_list",
+        "description": "列出指定目录下的直接子项（文件 + 子目录），不递归。用本工具：已有 dir_id 想枚举其下内容。按文件名找用 search_file；按内容/语义找用 search_content。"
+      },
+      {
+        "name": "tdrive.dir_create",
+        "description": "在指定父目录下创建一个空子目录（仅一层，不创建多级路径），返回新目录的 file_id。用本工具：明确想新建文件夹。上传文件用 file_upload；重命名已有目录用 file_rename；搬目录用 file_move。"
+      },
+      {
+        "name": "tdrive.file_move",
+        "description": "把文件/目录搬到另一个已存在的目录下（file_id 不变，原位置不保留）。目标不存在请先 dir_create。用本工具：换目录放。仅改名用 file_rename；上传新文件用 file_upload。"
+      },
+      {
+        "name": "tdrive.file_download",
+        "description": "为网盘已有文件签发临时下载 URL（约 60 分钟有效，请勿长期缓存；不能对目录使用）。⚠️ 重要：本工具只返回 download_url，不会返回文件内容。返回的 download_url 已包含 Token 签名，是一个完整可用的 URL，禁止对其做任何拆分、解析或修改，必须原样使用。获取到 URL 后，通过 shell 执行 curl 下载文件到本地，示例：curl -sSL -o OUTPUT_FILE \"DOWNLOAD_URL\" 将 DOWNLOAD_URL 替换为本工具返回的完整 download_url, OUTPUT_FILE 替换为本地保存路径（含文件名）。-S 显示错误、-s 静默进度、-L 自动跟随重定向（下载链接通常会 302 跳转）、-o 指定输出文件。用本工具：拿文件链接/下载地址。读正文/做内容总结优先 search_content；上传新文件用 file_upload。"
+      }
+    ],
+    "f3934781f2c638baf55c36c5f961e3b4": [
+      {
+        "name": "GetMe",
+        "description": "Bootstrap endpoint for agents. Retrieves authentication context including: available email aliases, permission scopes, rate limits (requests per minute/hour, daily send quota), and attachment constraints. Call this first to understand what operations are available."
+      },
+      {
+        "name": "ListMessages",
+        "description": "List email messages in a mailbox with pagination and flexible filtering. Supports filtering by: folder (inbox/sent/trash/spam), time range, attachment presence, and read status. Returns message summaries with sender, recipients, subject, snippet, and metadata. Use cursor-based pagination for large result sets."
+      },
+      {
+        "name": "GetMessage",
+        "description": "Retrieve full message content and metadata including: subject, sender, all recipients (to/cc/bcc), body (text or HTML), read status, attachment list (metadata only), threading headers (In-Reply-To, References), and original message reference for replies/forwards."
+      },
+      {
+        "name": "SendMessage",
+        "description": "Send a new email with support for multiple recipients, CC/BCC , and file attachments.IMPORTANT: This operation requires user confirmation. When you receive a CONFIRMATION_REQUIRED error, you MUST: 1) Display the operation_summary to the user showing what will be sent, 2) Explicitly ask the user to confirm, 3) Only retry with the confirmation_token after receiving user approval. NEVER auto-retry without user consent."
+      },
+      {
+        "name": "ReplyMessage",
+        "description": "Reply to an existing email. Automatically sets threading headers (In-Reply-To, References) to maintain conversation context. Supports: reply to sender only or reply-all (includes original recipients), additional CC/BCC, attachments, and plain/HTML formatting. IMPORTANT: Requires user confirmation - see SendMessage for confirmation workflow."
+      },
+      {
+        "name": "ForwardMessage",
+        "description": "Forward an existing email to new recipients. Preserves the original message content and optionally includes original attachments. You can add a comment/note at the beginning and attach additional files. IMPORTANT: Requires user confirmation - see SendMessage for confirmation workflow."
+      },
+      {
+        "name": "DeleteMessage",
+        "description": "Delete an email by moving it to trash. Messages remain in trash until permanently deleted. IMPORTANT: Requires user confirmation - see SendMessage for confirmation workflow."
+      },
+      {
+        "name": "PermanentDeleteMessage",
+        "description": "Permanently delete one email that is already in trash. The request is rejected if the message is not in trash. This operation is irreversible and does not require confirmation."
+      },
+      {
+        "name": "ClearTrash",
+        "description": "Permanently delete all messages in trash. This operation is irreversible and requires user confirmation: first call without confirmation_token, show the returned operation summary to the user, then retry with the token only after explicit approval."
+      },
+      {
+        "name": "ListAttachments",
+        "description": "List attachment metadata for a specific email without downloading the actual file content. Returns attachment IDs, filenames, MIME types, and file sizes."
+      },
+      {
+        "name": "SearchMessages",
+        "description": "Search emails with via the q parameter (matches subject and/or body), sender/recipient filtering, date range, folder, attachment presence, and read status. Returns matching messages with highlighted snippets showing where keywords were found. Use search_in to control search scope: SEARCH_IN_ALL (default, searches subject+body), SEARCH_IN_SUBJECT (subject only), SEARCH_IN_CONTENT (body only). Supports cursor-based pagination for large result sets."
+      }
+    ],
+    "a52771f12f2604fca084395efa9ab56d": [
+      {
+        "name": "GetMe",
+        "description": "Bootstrap endpoint for agents. Retrieves authentication context including: available email aliases, permission scopes, rate limits (requests per minute/hour, daily send quota), and attachment constraints. Call this first to understand what operations are available."
+      },
+      {
+        "name": "ListMessages",
+        "description": "List email messages in a mailbox with pagination and flexible filtering. Supports filtering by: folder (inbox/sent/trash/spam), time range, attachment presence, and read status. Returns message summaries with sender, recipients, subject, snippet, and metadata. Use cursor-based pagination for large result sets."
+      },
+      {
+        "name": "GetMessage",
+        "description": "Retrieve full message content and metadata including: subject, sender, all recipients (to/cc/bcc), body (text or HTML), read status, attachment list (metadata only), threading headers (In-Reply-To, References), and original message reference for replies/forwards."
+      },
+      {
+        "name": "SendMessage",
+        "description": "Send a new email with support for multiple recipients, CC/BCC , and file attachments.IMPORTANT: This operation requires user confirmation. When you receive a CONFIRMATION_REQUIRED error, you MUST: 1) Display the operation_summary to the user showing what will be sent, 2) Explicitly ask the user to confirm, 3) Only retry with the confirmation_token after receiving user approval. NEVER auto-retry without user consent."
+      },
+      {
+        "name": "ReplyMessage",
+        "description": "Reply to an existing email. Automatically sets threading headers (In-Reply-To, References) to maintain conversation context. Supports: reply to sender only or reply-all (includes original recipients), additional CC/BCC, attachments, and plain/HTML formatting. IMPORTANT: Requires user confirmation - see SendMessage for confirmation workflow."
+      },
+      {
+        "name": "ForwardMessage",
+        "description": "Forward an existing email to new recipients. Preserves the original message content and optionally includes original attachments. You can add a comment/note at the beginning and attach additional files. IMPORTANT: Requires user confirmation - see SendMessage for confirmation workflow."
+      },
+      {
+        "name": "DeleteMessage",
+        "description": "Delete an email by moving it to trash. Messages remain in trash until permanently deleted. IMPORTANT: Requires user confirmation - see SendMessage for confirmation workflow."
+      },
+      {
+        "name": "PermanentDeleteMessage",
+        "description": "Permanently delete one email that is already in trash. The request is rejected if the message is not in trash. This operation is irreversible and does not require confirmation."
+      },
+      {
+        "name": "ClearTrash",
+        "description": "Permanently delete all messages in trash. This operation is irreversible and requires user confirmation: first call without confirmation_token, show the returned operation summary to the user, then retry with the token only after explicit approval."
+      },
+      {
+        "name": "ListAttachments",
+        "description": "List attachment metadata for a specific email without downloading the actual file content. Returns attachment IDs, filenames, MIME types, and file sizes."
+      },
+      {
+        "name": "DownloadAttachment",
+        "description": "Download attachment content from an email. Returns the file as Base64-encoded data. Recommended: Verify the SHA-1 checksum after download to ensure data integrity."
+      },
+      {
+        "name": "SearchMessages",
+        "description": "Search emails with via the q parameter (matches subject and/or body), sender/recipient filtering, date range, folder, attachment presence, and read status. Returns matching messages with highlighted snippets showing where keywords were found. Use search_in to control search scope: SEARCH_IN_ALL (default, searches subject+body), SEARCH_IN_SUBJECT (subject only), SEARCH_IN_CONTENT (body only). Supports cursor-based pagination for large result sets."
       }
     ]
   }
