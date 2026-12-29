@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-29T19:20:54+00:00",
+ "ts": "2026-12-29T19:53:22+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 4,
  "probed": 4,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
-   "probed_at": "2026-12-29T19:20:43+00:00",
+   "probed_at": "2026-12-29T19:53:12+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -29,29 +29,29 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "Qwen/Qwen3.8-Flash-Next",
-   "probed_at": "2026-12-29T19:20:43+00:00",
+   "probed_at": "2026-12-29T19:53:12+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "lmstudio/Qwen3.5-9B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:EXL2",
+   "hf_weight": "lmstudio/Qwen3.5-9B",
+   "probed_at": "2026-12-29T19:53:12+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "model": "Qwen/Qwen4-35B-A3B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/Qwen2.5-1.5B-Instruct",
-   "probed_at": "2026-12-29T19:20:43+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
-   "probed_at": "2026-12-29T19:20:44+00:00",
+   "hf_weight": "Qwen/Qwen4-35B-A3B",
+   "probed_at": "2026-12-29T19:53:12+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
