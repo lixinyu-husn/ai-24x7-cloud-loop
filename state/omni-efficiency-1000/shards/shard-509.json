@@ -1,0 +1,60 @@
+{
+ "shard": 509,
+ "total": 1000,
+ "batch_id": "b-20261229T153213Z",
+ "domain": "cloud_fleet",
+ "plan_id": "cloud_fleet/50路池评分选路/alert_sla",
+ "ts": "2026-12-29T15:33:46+00:00",
+ "zero_credit": true,
+ "wb_restart": false,
+ "source_status": "api_ok",
+ "change": {
+  "plan_id": "cloud_fleet/50路池评分选路/alert_sla",
+  "domain": "cloud_fleet",
+  "domain_cn": "云池算力",
+  "sub_surface": "50路池评分选路",
+  "sub_index": 0,
+  "lever": "alert_sla",
+  "lever_cn": "SLA 超时兜底",
+  "shard": 509,
+  "batch_id": "b-20261229T153213Z",
+  "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=44（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+  "change": "在 cloud_fleet 上把 50路池评分选路 的 SLA 超时兜底 从当前基线 44 调至 58.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+  "rule": "超时立即本机兜底并记入审计，不留半成品",
+  "expected_gain": "任务卡死恢复时间缩短 60-90%",
+  "baseline": {
+   "metric": "rounds",
+   "value": 44,
+   "target": 58.52,
+   "source": "state/overnight/ARCH-STATE.json",
+   "source_status": "api_ok"
+  },
+  "evidence": {
+   "authority_file": "state/overnight/ARCH-STATE.json",
+   "authority_bytes": 402,
+   "metrics": {
+    "rounds": 44
+   },
+   "keys": [
+    "last_at",
+    "last_checks",
+    "rollback_log",
+    "rounds"
+   ]
+  },
+  "impact_score": 90.54,
+  "applied_scope": "shard_private_only",
+  "redlines": [
+   "zero_workbuddy_credit",
+   "no_plaintext_key_out_of_local",
+   "no_system_proxy_hijack",
+   "no_delete_user_data",
+   "no_account_action_without_confirm",
+   "z_first_output",
+   "no_shared_state_write_from_shard"
+  ],
+  "zero_credit": true,
+  "wb_restart": false,
+  "ts": "2026-12-29T15:33:46+00:00"
+ }
+}
