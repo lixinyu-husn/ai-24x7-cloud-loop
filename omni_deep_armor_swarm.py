@@ -345,22 +345,27 @@ def sync_from_repo():
 
     def fetch_dir(rel):
         try:
-            rows = get_json(API + rel, timeout=25, retry=2)
+            rows = get_json(API + rel, timeout=25, retry=5)
             return [x for x in rows if isinstance(x, dict) and x.get("name")]
         except Exception:
             return []
 
     def fetch_file(rel):
-        try:
-            o = get_json(API + rel, timeout=25, retry=2)
-            if o.get("content"):
-                return base64.b64decode(o["content"])
-        except Exception:
-            pass
+        for attempt in range(6):
+            try:
+                o = get_json(API + rel, timeout=25)
+                if o.get("content"):
+                    return base64.b64decode(o["content"])
+                return None
+            except Exception:
+                if attempt == 5:
+                    return None
+                time.sleep(1.0 + attempt)
         return None
 
     SHARDS.mkdir(parents=True, exist_ok=True)
-    for x in fetch_dir(base + "shards"):
+    items = fetch_dir(base + "shards")
+    for x in items:
         if x["name"].startswith("shard-") and x["name"].endswith(".json"):
             raw = fetch_file(base + "shards/" + x["name"])
             if raw:
@@ -371,11 +376,12 @@ def sync_from_repo():
             (STATE / name).write_bytes(raw)
 
 
-def fuse(total=100):
+def fuse(total=100, sync=False):
     """每小时把 100 个 shard 成果去重融合到统一 KB/STATE/PLAN/FUSION_REPORT。"""
-    sync_from_repo()
+    if sync:
+        sync_from_repo()
     SHARDS.mkdir(parents=True, exist_ok=True)
-    files = sorted(SHARDS.glob("shard-*.json"))
+    files = sorted(SHARDS.glob("shard-[0-9][0-9].json"))
     shards = [read_json(p, {}) for p in files]
     kb = read_jsonl(STATE / "KB.jsonl")
     seen = {key_of(x) for x in kb}
@@ -440,11 +446,12 @@ def main():
     ap.add_argument("--shard", type=int, default=-1)
     ap.add_argument("--total", type=int, default=100)
     ap.add_argument("--fuse", action="store_true")
+    ap.add_argument("--sync", action="store_true")
     ap.add_argument("--push", action="store_true")
     ap.add_argument("--timeout", type=int, default=10)
     a = ap.parse_args()
     if a.fuse:
-        r = fuse(a.total)
+        r = fuse(a.total, sync=a.sync)
         if a.push:
             for rel in ["state/deep-armor/KB.jsonl", "state/deep-armor/STATE.json",
                         "state/deep-armor/PLAN.md", "state/deep-armor/FUSION_REPORT.json",
