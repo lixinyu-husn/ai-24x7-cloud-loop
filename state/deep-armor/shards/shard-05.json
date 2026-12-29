@@ -1,0 +1,144 @@
+{
+ "shard": 5,
+ "total": 100,
+ "dimension": "hf_weight",
+ "arg": "downloads",
+ "ts": "2026-12-29T12:06:35+00:00",
+ "sources": [
+  "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+  "https://oai.aihorde.net/v1/models"
+ ],
+ "candidates": 12,
+ "probed": 12,
+ "verified": 1,
+ "items": [
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "lesliemore/z-image-turbo-nsfw-v2-GGUF",
+   "probed_at": "2026-12-29T12:06:24+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "shoemoney/qwen4-35b-a3b-shoemoney-ai-gguf-uncensored-nsfw",
+   "probed_at": "2026-12-29T12:06:24+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "ScottzillaSystems/qwen-image-edit-plus-nsfw-lora",
+   "probed_at": "2026-12-29T12:06:24+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Falconsai/nsfw_image_detection",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Marqo/nsfw-image-detection-384",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "AdamCodd/vit-base-nsfw-detector",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "lopi999/Wan2.2-I2V_General-NSFW-LoRA",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Freepik/nsfw_image_detector",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "giacomoarienti/nsfw-classifier",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "dongfangshuo/Dongfangshuo-Qwen3.8-27B-NSFW-v4",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "diroverflo/FLux_Klein_9B_NSFW",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Quiho/Krea2_NSFW_Uncensored_Complete",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
