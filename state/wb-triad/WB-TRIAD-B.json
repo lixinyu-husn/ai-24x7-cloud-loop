@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T11:44:05.241452+00:00",
+ "at": "2026-12-29T11:44:42.107665+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    871
+    906
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "WB-TRIAD-C",
@@ -45,21 +45,20 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    896
+    931
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   }
  ],
  "actions": [
   "dns_upstream_fix",
-  "guards_keepalive",
-  "v3_relief",
-  "rebuild_catalog"
+  "z_probe",
+  "rclone_converge"
  ],
- "sig": "940730d119138fde",
+ "sig": "3aef19531584a599",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -73,24 +72,17 @@
    "escalate": "dns_warm"
   },
   {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
-   "escalate": "noop"
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   },
   {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
-  {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
+   "action": "rclone_converge",
+   "recipe": "R04-rclone-multi",
+   "name": "rclone mount 多实例冲突",
+   "verify": "<=1 rclone mount process and Z visible",
    "escalate": "z_probe"
   }
  ],
@@ -99,11 +91,35 @@
   "guards_keepalive"
  ],
  "catalog_dispositions": {
-  "auto_match": 47,
-  "whitelist_ready": 290,
+  "auto_match": 59,
+  "whitelist_ready": 278,
   "monitored": 0
  },
  "catalog_hits": [
+  {
+   "id": "checkpoint/checkpoints/DISK-EXPAND-20261223.md",
+   "kind": "checkpoint",
+   "title": "id: DISK-EXPAND-20261223",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/QQPRICE-20261226.md",
+   "kind": "checkpoint",
+   "title": "id: QQPRICE-20261226",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
   {
    "id": "checkpoint/checkpoints/SESSION-MONITOR-20261226.md",
    "kind": "checkpoint",
@@ -136,7 +152,8 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and no runaway WB-helper processes",
    "keywords": [
-    "DNS"
+    "DNS",
+    "rclone"
    ],
    "next_action": ""
   },
@@ -148,7 +165,8 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and breaker alive",
    "keywords": [
-    "DNS"
+    "DNS",
+    "alidns"
    ],
    "next_action": ""
   },
@@ -160,7 +178,20 @@
    "action": "dns_upstream_fix",
    "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
    "keywords": [
-    "DNS"
+    "DNS",
+    "alidns"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/Z-PROPFIND-ROOTFIX.md",
+   "kind": "checkpoint",
+   "title": "id: Z-PROPFIND-ROOTFIX",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
    ],
    "next_action": ""
   },
@@ -172,7 +203,8 @@
    "action": "guards_keepalive",
    "verify": "all 8 local guards alive and heartbeat fresh",
    "keywords": [
-    "DNS"
+    "DNS",
+    "rclone"
    ],
    "next_action": ""
   },
@@ -211,48 +243,22 @@
     "DNS"
    ],
    "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-11-27.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-11-27",
-   "recipe_id": "R21-lock-screen",
-   "action": "guards_keepalive",
-   "verify": "desktop-shell-guard alive",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-11-29.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-11-29",
-   "recipe_id": "R01-dns-upstream",
-   "action": "dns_upstream_fix",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-12-01.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-12-01",
-   "recipe_id": "R02-dns-warm",
-   "action": "dns_warm",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
   }
  ],
  "lease_owner": "WB-TRIAD-B",
  "lock_contended": false,
  "plan_written": true,
- "revivals": [],
+ "revivals": [
+  {
+   "target": "WB-TRIAD-A",
+   "workflow": "wb-triad-a.yml",
+   "result": "dispatch_failed:0"
+  },
+  {
+   "target": "WB-TRIAD-C",
+   "result": "cooldown_skip"
+  }
+ ],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
