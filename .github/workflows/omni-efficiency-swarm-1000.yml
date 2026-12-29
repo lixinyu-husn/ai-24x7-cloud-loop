@@ -1,0 +1,78 @@
+name: AI 24x7 Omni Efficiency Swarm 1000 -> T+1h Fusion
+
+on:
+  schedule:
+    - cron: '9 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'omni-efficiency-swarm-1000'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: omni-efficiency-1000-${{ github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  start_batch:
+    name: start-batch-with-1h-fuse-deadline
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      batch_id: ${{ steps.batch.outputs.batch_id }}
+      shards: ${{ steps.batch.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: batch
+        name: Write BATCH.json (fuse_due_at = started_at + 3600s)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python omni_efficiency_swarm_1000.py --start-batch
+
+  shard:
+    name: eff-shard-${{ matrix.shard }}
+    needs: start_batch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJson(needs.start_batch.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Omni efficiency shard (zero credit / single writer / unique dimension)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BATCH_ID: ${{ needs.start_batch.outputs.batch_id }}
+        run: |
+          python omni_efficiency_swarm_1000.py --shard ${{ matrix.shard }} --total 1000 --batch "$BATCH_ID" --push
+
+  fuse:
+    name: fuse-1000-shards-after-1-hour
+    needs: [start_batch, shard]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Wait until T+3600s then single-writer fuse 1000 shards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BATCH_ID: ${{ needs.start_batch.outputs.batch_id }}
+        run: |
+          python omni_efficiency_swarm_1000.py --fuse --wait-due --sync --push --owner "fuse-$BATCH_ID"
