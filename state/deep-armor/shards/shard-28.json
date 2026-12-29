@@ -1,0 +1,62 @@
+{
+ "shard": 28,
+ "total": 100,
+ "dimension": "hf_weight",
+ "arg": "modified",
+ "ts": "2026-12-29T12:07:14+00:00",
+ "sources": [
+  "https://huggingface.co/api/models?search=AWQ&sort=modified&direction=-1&limit=20",
+  "hf_api_error:HTTPError"
+ ],
+ "candidates": 4,
+ "probed": 4,
+ "verified": 0,
+ "items": [
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Angelic_Eclipse_12B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:AWQ",
+   "hf_weight": "koboldcpp/Angelic_Eclipse_12B",
+   "probed_at": "2026-12-29T12:07:03+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:AWQ",
+   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+   "probed_at": "2026-12-29T12:07:03+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/NVIDIA-Nemotron-3-Nano",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:AWQ",
+   "hf_weight": "koboldcpp/NVIDIA-Nemotron-3-Nano",
+   "probed_at": "2026-12-29T12:07:03+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:AWQ",
+   "hf_weight": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS",
+   "probed_at": "2026-12-29T12:07:04+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
