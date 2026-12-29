@@ -1,12 +1,14 @@
 {
- "cloud_ts": "2026-12-29T11:29:14.151087+00:00",
- "sig": "60b9c192076931c4",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-29T11:43:56.576628+00:00",
+ "sig": "940730d119138fde",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
   "dns_upstream_fix",
-  "guards_keepalive"
+  "guards_keepalive",
+  "v3_relief",
+  "rebuild_catalog"
  ],
  "catalog_hits": [
   {
@@ -168,6 +170,20 @@
    "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
    "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
+  },
+  {
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
+  },
+  {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
  "verify_required": true,
