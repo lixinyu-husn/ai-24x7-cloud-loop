@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T10:23:32.205232+00:00",
+ "at": "2026-12-29T10:56:06.820068+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -31,12 +31,12 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    60
+    2009
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "WB-TRIAD-C",
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    1660
+    1931
    ],
    "stale": true,
    "inactive": [],
@@ -59,7 +59,7 @@
   "dns_upstream_fix",
   "guards_keepalive"
  ],
- "sig": "64a98c3f5f193eae",
+ "sig": "7a34660df2d18470",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -95,8 +95,8 @@
   }
  ],
  "retry_failed_actions": [
-  "z_probe",
   "rebuild_catalog",
+  "z_probe",
   "dns_upstream_fix",
   "guards_keepalive"
  ],
@@ -256,8 +256,14 @@
  "plan_written": true,
  "revivals": [
   {
+   "target": "WB-TRIAD-B",
+   "workflow": "wb-triad-b.yml",
+   "result": "dispatch_failed:0"
+  },
+  {
    "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-c.yml",
+   "result": "dispatch_failed:0"
   }
  ],
  "free_model_ok": false,
