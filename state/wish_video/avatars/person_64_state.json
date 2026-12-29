@@ -1,0 +1,58 @@
+{
+  "avatar": 64,
+  "role": "运镜转场·移镜控制",
+  "key": "motion_04",
+  "at": "2026-12-29 20:13:10",
+  "pid": 3459,
+  "data": {
+    "cycle": 1,
+    "seg_idx": 164,
+    "line": "第64分身 运镜转场·移镜控制 校准完成，1080P 30",
+    "spec": {
+      "duration_sec": 30,
+      "quality": "1080P",
+      "fps": 30,
+      "crf": 16,
+      "precision": {
+        "strict": false,
+        "keys": [],
+        "subtitle_burn": true,
+        "storyboard_lock": false
+      },
+      "voice": {
+        "enabled": true,
+        "voice": "zh-CN-YunjianNeural",
+        "rate": "-8%",
+        "pitch": "-4Hz",
+        "bgm": false
+      },
+      "free": {
+        "zero_wb_credit": true,
+        "requested": true,
+        "channels": [
+          "pollinations-free",
+          "edge-tts-free",
+          "ffmpeg-local",
+          "coverr-free"
+        ]
+      }
+    },
+    "produced": {
+      "segment": "state/wish_video/segments/a064_s0164.mp4",
+      "bytes": 396826,
+      "frame_bytes": 0,
+      "voice_bytes": 74262,
+      "line": "第64分身 运镜转场·移镜控制 校准完成，1080P 30",
+      "duration": 0.3,
+      "channel": "ffmpeg+edge-tts"
+    },
+    "role_check": {
+      "duration": 0.3,
+      "quality": "1080P 30fps crf=16",
+      "precision_lock": false,
+      "voice": "zh-CN-YunjianNeural",
+      "zero_credit": true
+    },
+    "wall_ms": 34394
+  }
+}

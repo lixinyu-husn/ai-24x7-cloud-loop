@@ -1,0 +1,58 @@
+{
+  "avatar": 46,
+  "role": "免费渠道·配额监控",
+  "key": "free_channel_06",
+  "at": "2026-12-29 20:13:10",
+  "pid": 3459,
+  "data": {
+    "cycle": 1,
+    "seg_idx": 146,
+    "line": "第46分身 免费渠道·配额监控 校准完成，1080P 30",
+    "spec": {
+      "duration_sec": 30,
+      "quality": "1080P",
+      "fps": 30,
+      "crf": 16,
+      "precision": {
+        "strict": false,
+        "keys": [],
+        "subtitle_burn": true,
+        "storyboard_lock": false
+      },
+      "voice": {
+        "enabled": true,
+        "voice": "zh-CN-YunjianNeural",
+        "rate": "-8%",
+        "pitch": "-4Hz",
+        "bgm": false
+      },
+      "free": {
+        "zero_wb_credit": true,
+        "requested": true,
+        "channels": [
+          "pollinations-free",
+          "edge-tts-free",
+          "ffmpeg-local",
+          "coverr-free"
+        ]
+      }
+    },
+    "produced": {
+      "segment": "state/wish_video/segments/a046_s0146.mp4",
+      "bytes": 396330,
+      "frame_bytes": 0,
+      "voice_bytes": 69970,
+      "line": "第46分身 免费渠道·配额监控 校准完成，1080P 30",
+      "duration": 0.3,
+      "channel": "ffmpeg+edge-tts"
+    },
+    "role_check": {
+      "duration": 0.3,
+      "quality": "1080P 30fps crf=16",
+      "precision_lock": false,
+      "voice": "zh-CN-YunjianNeural",
+      "zero_credit": true
+    },
+    "wall_ms": 34545
+  }
+}

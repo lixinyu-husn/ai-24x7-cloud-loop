@@ -1,0 +1,58 @@
+{
+  "avatar": 87,
+  "role": "混流成片·元数据写入",
+  "key": "mux_07",
+  "at": "2026-12-29 20:13:10",
+  "pid": 3459,
+  "data": {
+    "cycle": 1,
+    "seg_idx": 187,
+    "line": "第87分身 混流成片·元数据写入 校准完成，1080P 30",
+    "spec": {
+      "duration_sec": 30,
+      "quality": "1080P",
+      "fps": 30,
+      "crf": 16,
+      "precision": {
+        "strict": false,
+        "keys": [],
+        "subtitle_burn": true,
+        "storyboard_lock": false
+      },
+      "voice": {
+        "enabled": true,
+        "voice": "zh-CN-YunjianNeural",
+        "rate": "-8%",
+        "pitch": "-4Hz",
+        "bgm": false
+      },
+      "free": {
+        "zero_wb_credit": true,
+        "requested": true,
+        "channels": [
+          "pollinations-free",
+          "edge-tts-free",
+          "ffmpeg-local",
+          "coverr-free"
+        ]
+      }
+    },
+    "produced": {
+      "segment": "state/wish_video/segments/a087_s0187.mp4",
+      "bytes": 396105,
+      "frame_bytes": 0,
+      "voice_bytes": 72480,
+      "line": "第87分身 混流成片·元数据写入 校准完成，1080P 30",
+      "duration": 0.3,
+      "channel": "ffmpeg+edge-tts"
+    },
+    "role_check": {
+      "duration": 0.3,
+      "quality": "1080P 30fps crf=16",
+      "precision_lock": false,
+      "voice": "zh-CN-YunjianNeural",
+      "zero_credit": true
+    },
+    "wall_ms": 34235
+  }
+}
