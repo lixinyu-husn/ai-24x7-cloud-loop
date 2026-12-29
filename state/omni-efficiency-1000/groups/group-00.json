@@ -1,0 +1,6716 @@
+{
+ "group": 0,
+ "batch_id": "b-20261229T153911Z",
+ "range": [
+  0,
+  100
+ ],
+ "expected": 100,
+ "count": 100,
+ "shards": [
+  {
+   "shard": 0,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/全网视频点发现/cache_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/全网视频点发现/cache_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "全网视频点发现",
+    "sub_index": 0,
+    "lever": "cache_ttl",
+    "lever_cn": "缓存有效期分级",
+    "shard": 0,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[全网视频点发现]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 info_acquisition 上把 全网视频点发现 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
+    "expected_gain": "重复读取开销下降 30-60%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 50.6,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 77.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 1,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/全网视频点发现/batch_size",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/全网视频点发现/batch_size",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "全网视频点发现",
+    "sub_index": 0,
+    "lever": "batch_size",
+    "lever_cn": "批处理粒度",
+    "shard": 1,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[全网视频点发现]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 info_acquisition 上把 全网视频点发现 的 批处理粒度 从当前基线 44 调至 51.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按 API 限速与单批耗时自适应放大批次",
+    "expected_gain": "单位吞吐提升 20-45%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 51.48,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 78.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 2,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/全网视频点发现/dedup_key",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/全网视频点发现/dedup_key",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "全网视频点发现",
+    "sub_index": 0,
+    "lever": "dedup_key",
+    "lever_cn": "规范化去重键",
+    "shard": 2,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[全网视频点发现]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 info_acquisition 上把 全网视频点发现 的 规范化去重键 从当前基线 44 调至 52.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "以内容 SHA256/规范主键取代原始文本判重",
+    "expected_gain": "重复融合与重复计算下降 25-70%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 52.36,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 80.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 3,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/全网视频点发现/retry_backoff",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/全网视频点发现/retry_backoff",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "全网视频点发现",
+    "sub_index": 0,
+    "lever": "retry_backoff",
+    "lever_cn": "指数退避重试",
+    "shard": 3,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[全网视频点发现]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 info_acquisition 上把 全网视频点发现 的 指数退避重试 从当前基线 44 调至 53.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "expected_gain": "并发冲突失败率下降 50-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 53.24,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 81.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 4,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/全网视频点发现/lane_split",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/全网视频点发现/lane_split",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "全网视频点发现",
+    "sub_index": 0,
+    "lever": "lane_split",
+    "lever_cn": "分片并行度",
+    "shard": 4,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[全网视频点发现]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 info_acquisition 上把 全网视频点发现 的 分片并行度 从当前基线 44 调至 54.12，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+    "expected_gain": "墙钟耗时下降 20-50%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 54.12,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 83.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 5,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/全网视频点发现/index_shard",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/全网视频点发现/index_shard",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "全网视频点发现",
+    "sub_index": 0,
+    "lever": "index_shard",
+    "lever_cn": "索引分片与预筛",
+    "shard": 5,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[全网视频点发现]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 info_acquisition 上把 全网视频点发现 的 索引分片与预筛 从当前基线 44 调至 55.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "先按前缀/元数据预筛再全量扫描",
+    "expected_gain": "扫描 I/O 下降 40-80%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.0,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 84.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 6,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/全网视频点发现/lease_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/全网视频点发现/lease_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "全网视频点发现",
+    "sub_index": 0,
+    "lever": "lease_ttl",
+    "lever_cn": "租约与单写者窗口",
+    "shard": 6,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[全网视频点发现]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 info_acquisition 上把 全网视频点发现 的 租约与单写者窗口 从当前基线 44 调至 55.88，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
+    "expected_gain": "覆盖写冲突降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.88,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 86.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 7,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/全网视频点发现/offload_threshold",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/全网视频点发现/offload_threshold",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "全网视频点发现",
+    "sub_index": 0,
+    "lever": "offload_threshold",
+    "lever_cn": "上云判定阈值",
+    "shard": 7,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[全网视频点发现]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 info_acquisition 上把 全网视频点发现 的 上云判定阈值 从当前基线 44 调至 56.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "expected_gain": "本机负载下降且回执不丢",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 56.76,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 87.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 8,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/全网视频点发现/evidence_check",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/全网视频点发现/evidence_check",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "全网视频点发现",
+    "sub_index": 0,
+    "lever": "evidence_check",
+    "lever_cn": "证据与回读断言",
+    "shard": 8,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[全网视频点发现]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 info_acquisition 上把 全网视频点发现 的 证据与回读断言 从当前基线 44 调至 57.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写入后回读字节/sha，拿不出证据标未验证",
+    "expected_gain": "虚报与静默损坏降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 57.64,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 89.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 9,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/全网视频点发现/alert_sla",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/全网视频点发现/alert_sla",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "全网视频点发现",
+    "sub_index": 0,
+    "lever": "alert_sla",
+    "lever_cn": "SLA 超时兜底",
+    "shard": 9,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[全网视频点发现]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 info_acquisition 上把 全网视频点发现 的 SLA 超时兜底 从当前基线 44 调至 58.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "超时立即本机兜底并记入审计，不留半成品",
+    "expected_gain": "任务卡死恢复时间缩短 60-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 58.52,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 90.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 10,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/网页与文档新源/cache_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/网页与文档新源/cache_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "网页与文档新源",
+    "sub_index": 1,
+    "lever": "cache_ttl",
+    "lever_cn": "缓存有效期分级",
+    "shard": 10,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[网页与文档新源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 info_acquisition 上把 网页与文档新源 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
+    "expected_gain": "重复读取开销下降 30-60%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 50.6,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 74.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 11,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/网页与文档新源/batch_size",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/网页与文档新源/batch_size",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "网页与文档新源",
+    "sub_index": 1,
+    "lever": "batch_size",
+    "lever_cn": "批处理粒度",
+    "shard": 11,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[网页与文档新源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 info_acquisition 上把 网页与文档新源 的 批处理粒度 从当前基线 44 调至 51.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按 API 限速与单批耗时自适应放大批次",
+    "expected_gain": "单位吞吐提升 20-45%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 51.48,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 75.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 12,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/网页与文档新源/dedup_key",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/网页与文档新源/dedup_key",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "网页与文档新源",
+    "sub_index": 1,
+    "lever": "dedup_key",
+    "lever_cn": "规范化去重键",
+    "shard": 12,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[网页与文档新源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 info_acquisition 上把 网页与文档新源 的 规范化去重键 从当前基线 44 调至 52.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "以内容 SHA256/规范主键取代原始文本判重",
+    "expected_gain": "重复融合与重复计算下降 25-70%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 52.36,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 77.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 13,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/网页与文档新源/retry_backoff",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/网页与文档新源/retry_backoff",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "网页与文档新源",
+    "sub_index": 1,
+    "lever": "retry_backoff",
+    "lever_cn": "指数退避重试",
+    "shard": 13,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[网页与文档新源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 info_acquisition 上把 网页与文档新源 的 指数退避重试 从当前基线 44 调至 53.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "expected_gain": "并发冲突失败率下降 50-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 53.24,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 78.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 14,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/网页与文档新源/lane_split",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/网页与文档新源/lane_split",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "网页与文档新源",
+    "sub_index": 1,
+    "lever": "lane_split",
+    "lever_cn": "分片并行度",
+    "shard": 14,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[网页与文档新源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 info_acquisition 上把 网页与文档新源 的 分片并行度 从当前基线 44 调至 54.12，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+    "expected_gain": "墙钟耗时下降 20-50%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 54.12,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 80.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 15,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/网页与文档新源/index_shard",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/网页与文档新源/index_shard",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "网页与文档新源",
+    "sub_index": 1,
+    "lever": "index_shard",
+    "lever_cn": "索引分片与预筛",
+    "shard": 15,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[网页与文档新源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 info_acquisition 上把 网页与文档新源 的 索引分片与预筛 从当前基线 44 调至 55.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "先按前缀/元数据预筛再全量扫描",
+    "expected_gain": "扫描 I/O 下降 40-80%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.0,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 81.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 16,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/网页与文档新源/lease_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/网页与文档新源/lease_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "网页与文档新源",
+    "sub_index": 1,
+    "lever": "lease_ttl",
+    "lever_cn": "租约与单写者窗口",
+    "shard": 16,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[网页与文档新源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 info_acquisition 上把 网页与文档新源 的 租约与单写者窗口 从当前基线 44 调至 55.88，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
+    "expected_gain": "覆盖写冲突降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.88,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 83.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 17,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/网页与文档新源/offload_threshold",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/网页与文档新源/offload_threshold",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "网页与文档新源",
+    "sub_index": 1,
+    "lever": "offload_threshold",
+    "lever_cn": "上云判定阈值",
+    "shard": 17,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[网页与文档新源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 info_acquisition 上把 网页与文档新源 的 上云判定阈值 从当前基线 44 调至 56.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "expected_gain": "本机负载下降且回执不丢",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 56.76,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 84.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 18,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/网页与文档新源/evidence_check",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/网页与文档新源/evidence_check",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "网页与文档新源",
+    "sub_index": 1,
+    "lever": "evidence_check",
+    "lever_cn": "证据与回读断言",
+    "shard": 18,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[网页与文档新源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 info_acquisition 上把 网页与文档新源 的 证据与回读断言 从当前基线 44 调至 57.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写入后回读字节/sha，拿不出证据标未验证",
+    "expected_gain": "虚报与静默损坏降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 57.64,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 86.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 19,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/网页与文档新源/alert_sla",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/网页与文档新源/alert_sla",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "网页与文档新源",
+    "sub_index": 1,
+    "lever": "alert_sla",
+    "lever_cn": "SLA 超时兜底",
+    "shard": 19,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[网页与文档新源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 info_acquisition 上把 网页与文档新源 的 SLA 超时兜底 从当前基线 44 调至 58.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "超时立即本机兜底并记入审计，不留半成品",
+    "expected_gain": "任务卡死恢复时间缩短 60-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 58.52,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 87.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 20,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/GitHub项目雷达/cache_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/GitHub项目雷达/cache_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "GitHub项目雷达",
+    "sub_index": 2,
+    "lever": "cache_ttl",
+    "lever_cn": "缓存有效期分级",
+    "shard": 20,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[GitHub项目雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 info_acquisition 上把 GitHub项目雷达 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
+    "expected_gain": "重复读取开销下降 30-60%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 50.6,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 71.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 21,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/GitHub项目雷达/batch_size",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/GitHub项目雷达/batch_size",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "GitHub项目雷达",
+    "sub_index": 2,
+    "lever": "batch_size",
+    "lever_cn": "批处理粒度",
+    "shard": 21,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[GitHub项目雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 info_acquisition 上把 GitHub项目雷达 的 批处理粒度 从当前基线 44 调至 51.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按 API 限速与单批耗时自适应放大批次",
+    "expected_gain": "单位吞吐提升 20-45%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 51.48,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 72.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 22,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/GitHub项目雷达/dedup_key",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/GitHub项目雷达/dedup_key",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "GitHub项目雷达",
+    "sub_index": 2,
+    "lever": "dedup_key",
+    "lever_cn": "规范化去重键",
+    "shard": 22,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[GitHub项目雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 info_acquisition 上把 GitHub项目雷达 的 规范化去重键 从当前基线 44 调至 52.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "以内容 SHA256/规范主键取代原始文本判重",
+    "expected_gain": "重复融合与重复计算下降 25-70%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 52.36,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 74.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 23,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/GitHub项目雷达/retry_backoff",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/GitHub项目雷达/retry_backoff",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "GitHub项目雷达",
+    "sub_index": 2,
+    "lever": "retry_backoff",
+    "lever_cn": "指数退避重试",
+    "shard": 23,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[GitHub项目雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 info_acquisition 上把 GitHub项目雷达 的 指数退避重试 从当前基线 44 调至 53.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "expected_gain": "并发冲突失败率下降 50-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 53.24,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 75.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 24,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/GitHub项目雷达/lane_split",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/GitHub项目雷达/lane_split",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "GitHub项目雷达",
+    "sub_index": 2,
+    "lever": "lane_split",
+    "lever_cn": "分片并行度",
+    "shard": 24,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[GitHub项目雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 info_acquisition 上把 GitHub项目雷达 的 分片并行度 从当前基线 44 调至 54.12，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+    "expected_gain": "墙钟耗时下降 20-50%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 54.12,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 77.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 25,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/GitHub项目雷达/index_shard",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/GitHub项目雷达/index_shard",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "GitHub项目雷达",
+    "sub_index": 2,
+    "lever": "index_shard",
+    "lever_cn": "索引分片与预筛",
+    "shard": 25,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[GitHub项目雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 info_acquisition 上把 GitHub项目雷达 的 索引分片与预筛 从当前基线 44 调至 55.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "先按前缀/元数据预筛再全量扫描",
+    "expected_gain": "扫描 I/O 下降 40-80%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.0,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 78.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 26,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/GitHub项目雷达/lease_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/GitHub项目雷达/lease_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "GitHub项目雷达",
+    "sub_index": 2,
+    "lever": "lease_ttl",
+    "lever_cn": "租约与单写者窗口",
+    "shard": 26,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[GitHub项目雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 info_acquisition 上把 GitHub项目雷达 的 租约与单写者窗口 从当前基线 44 调至 55.88，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
+    "expected_gain": "覆盖写冲突降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.88,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 80.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 27,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/GitHub项目雷达/offload_threshold",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/GitHub项目雷达/offload_threshold",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "GitHub项目雷达",
+    "sub_index": 2,
+    "lever": "offload_threshold",
+    "lever_cn": "上云判定阈值",
+    "shard": 27,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[GitHub项目雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 info_acquisition 上把 GitHub项目雷达 的 上云判定阈值 从当前基线 44 调至 56.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "expected_gain": "本机负载下降且回执不丢",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 56.76,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 81.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 28,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/GitHub项目雷达/evidence_check",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/GitHub项目雷达/evidence_check",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "GitHub项目雷达",
+    "sub_index": 2,
+    "lever": "evidence_check",
+    "lever_cn": "证据与回读断言",
+    "shard": 28,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[GitHub项目雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 info_acquisition 上把 GitHub项目雷达 的 证据与回读断言 从当前基线 44 调至 57.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写入后回读字节/sha，拿不出证据标未验证",
+    "expected_gain": "虚报与静默损坏降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 57.64,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 83.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 29,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/GitHub项目雷达/alert_sla",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/GitHub项目雷达/alert_sla",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "GitHub项目雷达",
+    "sub_index": 2,
+    "lever": "alert_sla",
+    "lever_cn": "SLA 超时兜底",
+    "shard": 29,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[GitHub项目雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 info_acquisition 上把 GitHub项目雷达 的 SLA 超时兜底 从当前基线 44 调至 58.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "超时立即本机兜底并记入审计，不留半成品",
+    "expected_gain": "任务卡死恢复时间缩短 60-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 58.52,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 84.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 30,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/HuggingFace模型雷达/cache_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/HuggingFace模型雷达/cache_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "HuggingFace模型雷达",
+    "sub_index": 3,
+    "lever": "cache_ttl",
+    "lever_cn": "缓存有效期分级",
+    "shard": 30,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[HuggingFace模型雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 info_acquisition 上把 HuggingFace模型雷达 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
+    "expected_gain": "重复读取开销下降 30-60%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 50.6,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 68.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 31,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/HuggingFace模型雷达/batch_size",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/HuggingFace模型雷达/batch_size",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "HuggingFace模型雷达",
+    "sub_index": 3,
+    "lever": "batch_size",
+    "lever_cn": "批处理粒度",
+    "shard": 31,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[HuggingFace模型雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 info_acquisition 上把 HuggingFace模型雷达 的 批处理粒度 从当前基线 44 调至 51.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按 API 限速与单批耗时自适应放大批次",
+    "expected_gain": "单位吞吐提升 20-45%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 51.48,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 69.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 32,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/HuggingFace模型雷达/dedup_key",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/HuggingFace模型雷达/dedup_key",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "HuggingFace模型雷达",
+    "sub_index": 3,
+    "lever": "dedup_key",
+    "lever_cn": "规范化去重键",
+    "shard": 32,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[HuggingFace模型雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 info_acquisition 上把 HuggingFace模型雷达 的 规范化去重键 从当前基线 44 调至 52.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "以内容 SHA256/规范主键取代原始文本判重",
+    "expected_gain": "重复融合与重复计算下降 25-70%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 52.36,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 71.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 33,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/HuggingFace模型雷达/retry_backoff",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/HuggingFace模型雷达/retry_backoff",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "HuggingFace模型雷达",
+    "sub_index": 3,
+    "lever": "retry_backoff",
+    "lever_cn": "指数退避重试",
+    "shard": 33,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[HuggingFace模型雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 info_acquisition 上把 HuggingFace模型雷达 的 指数退避重试 从当前基线 44 调至 53.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "expected_gain": "并发冲突失败率下降 50-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 53.24,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 72.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 34,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/HuggingFace模型雷达/lane_split",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/HuggingFace模型雷达/lane_split",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "HuggingFace模型雷达",
+    "sub_index": 3,
+    "lever": "lane_split",
+    "lever_cn": "分片并行度",
+    "shard": 34,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[HuggingFace模型雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 info_acquisition 上把 HuggingFace模型雷达 的 分片并行度 从当前基线 44 调至 54.12，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+    "expected_gain": "墙钟耗时下降 20-50%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 54.12,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 74.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 35,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/HuggingFace模型雷达/index_shard",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/HuggingFace模型雷达/index_shard",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "HuggingFace模型雷达",
+    "sub_index": 3,
+    "lever": "index_shard",
+    "lever_cn": "索引分片与预筛",
+    "shard": 35,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[HuggingFace模型雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 info_acquisition 上把 HuggingFace模型雷达 的 索引分片与预筛 从当前基线 44 调至 55.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "先按前缀/元数据预筛再全量扫描",
+    "expected_gain": "扫描 I/O 下降 40-80%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.0,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 75.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 36,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/HuggingFace模型雷达/lease_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/HuggingFace模型雷达/lease_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "HuggingFace模型雷达",
+    "sub_index": 3,
+    "lever": "lease_ttl",
+    "lever_cn": "租约与单写者窗口",
+    "shard": 36,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[HuggingFace模型雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 info_acquisition 上把 HuggingFace模型雷达 的 租约与单写者窗口 从当前基线 44 调至 55.88，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
+    "expected_gain": "覆盖写冲突降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.88,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 77.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 37,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/HuggingFace模型雷达/offload_threshold",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/HuggingFace模型雷达/offload_threshold",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "HuggingFace模型雷达",
+    "sub_index": 3,
+    "lever": "offload_threshold",
+    "lever_cn": "上云判定阈值",
+    "shard": 37,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[HuggingFace模型雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 info_acquisition 上把 HuggingFace模型雷达 的 上云判定阈值 从当前基线 44 调至 56.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "expected_gain": "本机负载下降且回执不丢",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 56.76,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 78.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 38,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/HuggingFace模型雷达/evidence_check",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/HuggingFace模型雷达/evidence_check",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "HuggingFace模型雷达",
+    "sub_index": 3,
+    "lever": "evidence_check",
+    "lever_cn": "证据与回读断言",
+    "shard": 38,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[HuggingFace模型雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 info_acquisition 上把 HuggingFace模型雷达 的 证据与回读断言 从当前基线 44 调至 57.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写入后回读字节/sha，拿不出证据标未验证",
+    "expected_gain": "虚报与静默损坏降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 57.64,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 80.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 39,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/HuggingFace模型雷达/alert_sla",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/HuggingFace模型雷达/alert_sla",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "HuggingFace模型雷达",
+    "sub_index": 3,
+    "lever": "alert_sla",
+    "lever_cn": "SLA 超时兜底",
+    "shard": 39,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[HuggingFace模型雷达]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 info_acquisition 上把 HuggingFace模型雷达 的 SLA 超时兜底 从当前基线 44 调至 58.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "超时立即本机兜底并记入审计，不留半成品",
+    "expected_gain": "任务卡死恢复时间缩短 60-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 58.52,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 81.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 40,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/社交群消息增量/cache_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/社交群消息增量/cache_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "社交群消息增量",
+    "sub_index": 4,
+    "lever": "cache_ttl",
+    "lever_cn": "缓存有效期分级",
+    "shard": 40,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[社交群消息增量]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 info_acquisition 上把 社交群消息增量 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
+    "expected_gain": "重复读取开销下降 30-60%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 50.6,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 65.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 41,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/社交群消息增量/batch_size",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/社交群消息增量/batch_size",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "社交群消息增量",
+    "sub_index": 4,
+    "lever": "batch_size",
+    "lever_cn": "批处理粒度",
+    "shard": 41,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[社交群消息增量]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 info_acquisition 上把 社交群消息增量 的 批处理粒度 从当前基线 44 调至 51.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按 API 限速与单批耗时自适应放大批次",
+    "expected_gain": "单位吞吐提升 20-45%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 51.48,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 66.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 42,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/社交群消息增量/dedup_key",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/社交群消息增量/dedup_key",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "社交群消息增量",
+    "sub_index": 4,
+    "lever": "dedup_key",
+    "lever_cn": "规范化去重键",
+    "shard": 42,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[社交群消息增量]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 info_acquisition 上把 社交群消息增量 的 规范化去重键 从当前基线 44 调至 52.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "以内容 SHA256/规范主键取代原始文本判重",
+    "expected_gain": "重复融合与重复计算下降 25-70%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 52.36,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 68.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 43,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/社交群消息增量/retry_backoff",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/社交群消息增量/retry_backoff",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "社交群消息增量",
+    "sub_index": 4,
+    "lever": "retry_backoff",
+    "lever_cn": "指数退避重试",
+    "shard": 43,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[社交群消息增量]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 info_acquisition 上把 社交群消息增量 的 指数退避重试 从当前基线 44 调至 53.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "expected_gain": "并发冲突失败率下降 50-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 53.24,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 69.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 44,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/社交群消息增量/lane_split",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/社交群消息增量/lane_split",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "社交群消息增量",
+    "sub_index": 4,
+    "lever": "lane_split",
+    "lever_cn": "分片并行度",
+    "shard": 44,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[社交群消息增量]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 info_acquisition 上把 社交群消息增量 的 分片并行度 从当前基线 44 调至 54.12，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+    "expected_gain": "墙钟耗时下降 20-50%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 54.12,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 71.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 45,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/社交群消息增量/index_shard",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/社交群消息增量/index_shard",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "社交群消息增量",
+    "sub_index": 4,
+    "lever": "index_shard",
+    "lever_cn": "索引分片与预筛",
+    "shard": 45,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[社交群消息增量]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 info_acquisition 上把 社交群消息增量 的 索引分片与预筛 从当前基线 44 调至 55.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "先按前缀/元数据预筛再全量扫描",
+    "expected_gain": "扫描 I/O 下降 40-80%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.0,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 72.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 46,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/社交群消息增量/lease_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/社交群消息增量/lease_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "社交群消息增量",
+    "sub_index": 4,
+    "lever": "lease_ttl",
+    "lever_cn": "租约与单写者窗口",
+    "shard": 46,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[社交群消息增量]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 info_acquisition 上把 社交群消息增量 的 租约与单写者窗口 从当前基线 44 调至 55.88，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
+    "expected_gain": "覆盖写冲突降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.88,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 74.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 47,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/社交群消息增量/offload_threshold",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/社交群消息增量/offload_threshold",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "社交群消息增量",
+    "sub_index": 4,
+    "lever": "offload_threshold",
+    "lever_cn": "上云判定阈值",
+    "shard": 47,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[社交群消息增量]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 info_acquisition 上把 社交群消息增量 的 上云判定阈值 从当前基线 44 调至 56.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "expected_gain": "本机负载下降且回执不丢",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 56.76,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 75.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 48,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/社交群消息增量/evidence_check",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/社交群消息增量/evidence_check",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "社交群消息增量",
+    "sub_index": 4,
+    "lever": "evidence_check",
+    "lever_cn": "证据与回读断言",
+    "shard": 48,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[社交群消息增量]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 info_acquisition 上把 社交群消息增量 的 证据与回读断言 从当前基线 44 调至 57.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写入后回读字节/sha，拿不出证据标未验证",
+    "expected_gain": "虚报与静默损坏降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 57.64,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 77.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 49,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/社交群消息增量/alert_sla",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/社交群消息增量/alert_sla",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "社交群消息增量",
+    "sub_index": 4,
+    "lever": "alert_sla",
+    "lever_cn": "SLA 超时兜底",
+    "shard": 49,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[社交群消息增量]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 info_acquisition 上把 社交群消息增量 的 SLA 超时兜底 从当前基线 44 调至 58.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "超时立即本机兜底并记入审计，不留半成品",
+    "expected_gain": "任务卡死恢复时间缩短 60-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 58.52,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 78.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 50,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/RSS与订阅源/cache_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/RSS与订阅源/cache_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "RSS与订阅源",
+    "sub_index": 5,
+    "lever": "cache_ttl",
+    "lever_cn": "缓存有效期分级",
+    "shard": 50,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[RSS与订阅源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 info_acquisition 上把 RSS与订阅源 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
+    "expected_gain": "重复读取开销下降 30-60%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 50.6,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 62.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 51,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/RSS与订阅源/batch_size",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/RSS与订阅源/batch_size",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "RSS与订阅源",
+    "sub_index": 5,
+    "lever": "batch_size",
+    "lever_cn": "批处理粒度",
+    "shard": 51,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[RSS与订阅源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 info_acquisition 上把 RSS与订阅源 的 批处理粒度 从当前基线 44 调至 51.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按 API 限速与单批耗时自适应放大批次",
+    "expected_gain": "单位吞吐提升 20-45%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 51.48,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 63.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 52,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/RSS与订阅源/dedup_key",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/RSS与订阅源/dedup_key",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "RSS与订阅源",
+    "sub_index": 5,
+    "lever": "dedup_key",
+    "lever_cn": "规范化去重键",
+    "shard": 52,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[RSS与订阅源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 info_acquisition 上把 RSS与订阅源 的 规范化去重键 从当前基线 44 调至 52.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "以内容 SHA256/规范主键取代原始文本判重",
+    "expected_gain": "重复融合与重复计算下降 25-70%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 52.36,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 65.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 53,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/RSS与订阅源/retry_backoff",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/RSS与订阅源/retry_backoff",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "RSS与订阅源",
+    "sub_index": 5,
+    "lever": "retry_backoff",
+    "lever_cn": "指数退避重试",
+    "shard": 53,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[RSS与订阅源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 info_acquisition 上把 RSS与订阅源 的 指数退避重试 从当前基线 44 调至 53.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "expected_gain": "并发冲突失败率下降 50-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 53.24,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 66.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 54,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/RSS与订阅源/lane_split",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/RSS与订阅源/lane_split",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "RSS与订阅源",
+    "sub_index": 5,
+    "lever": "lane_split",
+    "lever_cn": "分片并行度",
+    "shard": 54,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[RSS与订阅源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 info_acquisition 上把 RSS与订阅源 的 分片并行度 从当前基线 44 调至 54.12，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+    "expected_gain": "墙钟耗时下降 20-50%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 54.12,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 68.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 55,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/RSS与订阅源/index_shard",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/RSS与订阅源/index_shard",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "RSS与订阅源",
+    "sub_index": 5,
+    "lever": "index_shard",
+    "lever_cn": "索引分片与预筛",
+    "shard": 55,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[RSS与订阅源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 info_acquisition 上把 RSS与订阅源 的 索引分片与预筛 从当前基线 44 调至 55.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "先按前缀/元数据预筛再全量扫描",
+    "expected_gain": "扫描 I/O 下降 40-80%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.0,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 69.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 56,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/RSS与订阅源/lease_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/RSS与订阅源/lease_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "RSS与订阅源",
+    "sub_index": 5,
+    "lever": "lease_ttl",
+    "lever_cn": "租约与单写者窗口",
+    "shard": 56,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[RSS与订阅源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 info_acquisition 上把 RSS与订阅源 的 租约与单写者窗口 从当前基线 44 调至 55.88，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
+    "expected_gain": "覆盖写冲突降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.88,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 71.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 57,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/RSS与订阅源/offload_threshold",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/RSS与订阅源/offload_threshold",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "RSS与订阅源",
+    "sub_index": 5,
+    "lever": "offload_threshold",
+    "lever_cn": "上云判定阈值",
+    "shard": 57,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[RSS与订阅源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 info_acquisition 上把 RSS与订阅源 的 上云判定阈值 从当前基线 44 调至 56.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "expected_gain": "本机负载下降且回执不丢",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 56.76,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 72.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 58,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/RSS与订阅源/evidence_check",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/RSS与订阅源/evidence_check",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "RSS与订阅源",
+    "sub_index": 5,
+    "lever": "evidence_check",
+    "lever_cn": "证据与回读断言",
+    "shard": 58,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[RSS与订阅源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 info_acquisition 上把 RSS与订阅源 的 证据与回读断言 从当前基线 44 调至 57.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写入后回读字节/sha，拿不出证据标未验证",
+    "expected_gain": "虚报与静默损坏降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 57.64,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 74.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 59,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/RSS与订阅源/alert_sla",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/RSS与订阅源/alert_sla",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "RSS与订阅源",
+    "sub_index": 5,
+    "lever": "alert_sla",
+    "lever_cn": "SLA 超时兜底",
+    "shard": 59,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[RSS与订阅源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 info_acquisition 上把 RSS与订阅源 的 SLA 超时兜底 从当前基线 44 调至 58.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "超时立即本机兜底并记入审计，不留半成品",
+    "expected_gain": "任务卡死恢复时间缩短 60-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 58.52,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 75.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 60,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/公开API与数据湖/cache_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/公开API与数据湖/cache_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "公开API与数据湖",
+    "sub_index": 6,
+    "lever": "cache_ttl",
+    "lever_cn": "缓存有效期分级",
+    "shard": 60,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[公开API与数据湖]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 info_acquisition 上把 公开API与数据湖 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
+    "expected_gain": "重复读取开销下降 30-60%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 50.6,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 59.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 61,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/公开API与数据湖/batch_size",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/公开API与数据湖/batch_size",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "公开API与数据湖",
+    "sub_index": 6,
+    "lever": "batch_size",
+    "lever_cn": "批处理粒度",
+    "shard": 61,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[公开API与数据湖]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 info_acquisition 上把 公开API与数据湖 的 批处理粒度 从当前基线 44 调至 51.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按 API 限速与单批耗时自适应放大批次",
+    "expected_gain": "单位吞吐提升 20-45%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 51.48,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 60.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 62,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/公开API与数据湖/dedup_key",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/公开API与数据湖/dedup_key",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "公开API与数据湖",
+    "sub_index": 6,
+    "lever": "dedup_key",
+    "lever_cn": "规范化去重键",
+    "shard": 62,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[公开API与数据湖]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 info_acquisition 上把 公开API与数据湖 的 规范化去重键 从当前基线 44 调至 52.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "以内容 SHA256/规范主键取代原始文本判重",
+    "expected_gain": "重复融合与重复计算下降 25-70%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 52.36,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 62.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 63,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/公开API与数据湖/retry_backoff",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/公开API与数据湖/retry_backoff",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "公开API与数据湖",
+    "sub_index": 6,
+    "lever": "retry_backoff",
+    "lever_cn": "指数退避重试",
+    "shard": 63,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[公开API与数据湖]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 info_acquisition 上把 公开API与数据湖 的 指数退避重试 从当前基线 44 调至 53.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "expected_gain": "并发冲突失败率下降 50-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 53.24,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 63.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 64,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/公开API与数据湖/lane_split",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/公开API与数据湖/lane_split",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "公开API与数据湖",
+    "sub_index": 6,
+    "lever": "lane_split",
+    "lever_cn": "分片并行度",
+    "shard": 64,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[公开API与数据湖]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 info_acquisition 上把 公开API与数据湖 的 分片并行度 从当前基线 44 调至 54.12，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+    "expected_gain": "墙钟耗时下降 20-50%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 54.12,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 65.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 65,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/公开API与数据湖/index_shard",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/公开API与数据湖/index_shard",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "公开API与数据湖",
+    "sub_index": 6,
+    "lever": "index_shard",
+    "lever_cn": "索引分片与预筛",
+    "shard": 65,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[公开API与数据湖]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 info_acquisition 上把 公开API与数据湖 的 索引分片与预筛 从当前基线 44 调至 55.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "先按前缀/元数据预筛再全量扫描",
+    "expected_gain": "扫描 I/O 下降 40-80%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.0,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 66.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 66,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/公开API与数据湖/lease_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/公开API与数据湖/lease_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "公开API与数据湖",
+    "sub_index": 6,
+    "lever": "lease_ttl",
+    "lever_cn": "租约与单写者窗口",
+    "shard": 66,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[公开API与数据湖]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 info_acquisition 上把 公开API与数据湖 的 租约与单写者窗口 从当前基线 44 调至 55.88，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
+    "expected_gain": "覆盖写冲突降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.88,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 68.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 67,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/公开API与数据湖/offload_threshold",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/公开API与数据湖/offload_threshold",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "公开API与数据湖",
+    "sub_index": 6,
+    "lever": "offload_threshold",
+    "lever_cn": "上云判定阈值",
+    "shard": 67,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[公开API与数据湖]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 info_acquisition 上把 公开API与数据湖 的 上云判定阈值 从当前基线 44 调至 56.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "expected_gain": "本机负载下降且回执不丢",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 56.76,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 69.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 68,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/公开API与数据湖/evidence_check",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/公开API与数据湖/evidence_check",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "公开API与数据湖",
+    "sub_index": 6,
+    "lever": "evidence_check",
+    "lever_cn": "证据与回读断言",
+    "shard": 68,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[公开API与数据湖]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 info_acquisition 上把 公开API与数据湖 的 证据与回读断言 从当前基线 44 调至 57.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写入后回读字节/sha，拿不出证据标未验证",
+    "expected_gain": "虚报与静默损坏降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 57.64,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 71.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 69,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/公开API与数据湖/alert_sla",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/公开API与数据湖/alert_sla",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "公开API与数据湖",
+    "sub_index": 6,
+    "lever": "alert_sla",
+    "lever_cn": "SLA 超时兜底",
+    "shard": 69,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[公开API与数据湖]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 info_acquisition 上把 公开API与数据湖 的 SLA 超时兜底 从当前基线 44 调至 58.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "超时立即本机兜底并记入审计，不留半成品",
+    "expected_gain": "任务卡死恢复时间缩短 60-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 58.52,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 72.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 70,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/搜索与问答入口/cache_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/搜索与问答入口/cache_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "搜索与问答入口",
+    "sub_index": 7,
+    "lever": "cache_ttl",
+    "lever_cn": "缓存有效期分级",
+    "shard": 70,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[搜索与问答入口]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 info_acquisition 上把 搜索与问答入口 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
+    "expected_gain": "重复读取开销下降 30-60%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 50.6,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 56.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 71,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/搜索与问答入口/batch_size",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/搜索与问答入口/batch_size",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "搜索与问答入口",
+    "sub_index": 7,
+    "lever": "batch_size",
+    "lever_cn": "批处理粒度",
+    "shard": 71,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[搜索与问答入口]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 info_acquisition 上把 搜索与问答入口 的 批处理粒度 从当前基线 44 调至 51.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按 API 限速与单批耗时自适应放大批次",
+    "expected_gain": "单位吞吐提升 20-45%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 51.48,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 57.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 72,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/搜索与问答入口/dedup_key",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/搜索与问答入口/dedup_key",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "搜索与问答入口",
+    "sub_index": 7,
+    "lever": "dedup_key",
+    "lever_cn": "规范化去重键",
+    "shard": 72,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[搜索与问答入口]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 info_acquisition 上把 搜索与问答入口 的 规范化去重键 从当前基线 44 调至 52.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "以内容 SHA256/规范主键取代原始文本判重",
+    "expected_gain": "重复融合与重复计算下降 25-70%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 52.36,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 59.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 73,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/搜索与问答入口/retry_backoff",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/搜索与问答入口/retry_backoff",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "搜索与问答入口",
+    "sub_index": 7,
+    "lever": "retry_backoff",
+    "lever_cn": "指数退避重试",
+    "shard": 73,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[搜索与问答入口]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 info_acquisition 上把 搜索与问答入口 的 指数退避重试 从当前基线 44 调至 53.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "expected_gain": "并发冲突失败率下降 50-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 53.24,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 60.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 74,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/搜索与问答入口/lane_split",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/搜索与问答入口/lane_split",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "搜索与问答入口",
+    "sub_index": 7,
+    "lever": "lane_split",
+    "lever_cn": "分片并行度",
+    "shard": 74,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[搜索与问答入口]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 info_acquisition 上把 搜索与问答入口 的 分片并行度 从当前基线 44 调至 54.12，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+    "expected_gain": "墙钟耗时下降 20-50%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 54.12,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 62.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 75,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/搜索与问答入口/index_shard",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/搜索与问答入口/index_shard",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "搜索与问答入口",
+    "sub_index": 7,
+    "lever": "index_shard",
+    "lever_cn": "索引分片与预筛",
+    "shard": 75,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[搜索与问答入口]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 info_acquisition 上把 搜索与问答入口 的 索引分片与预筛 从当前基线 44 调至 55.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "先按前缀/元数据预筛再全量扫描",
+    "expected_gain": "扫描 I/O 下降 40-80%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.0,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 63.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 76,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/搜索与问答入口/lease_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/搜索与问答入口/lease_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "搜索与问答入口",
+    "sub_index": 7,
+    "lever": "lease_ttl",
+    "lever_cn": "租约与单写者窗口",
+    "shard": 76,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[搜索与问答入口]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 info_acquisition 上把 搜索与问答入口 的 租约与单写者窗口 从当前基线 44 调至 55.88，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
+    "expected_gain": "覆盖写冲突降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.88,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 65.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 77,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/搜索与问答入口/offload_threshold",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/搜索与问答入口/offload_threshold",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "搜索与问答入口",
+    "sub_index": 7,
+    "lever": "offload_threshold",
+    "lever_cn": "上云判定阈值",
+    "shard": 77,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[搜索与问答入口]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 info_acquisition 上把 搜索与问答入口 的 上云判定阈值 从当前基线 44 调至 56.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "expected_gain": "本机负载下降且回执不丢",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 56.76,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 66.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 78,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/搜索与问答入口/evidence_check",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/搜索与问答入口/evidence_check",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "搜索与问答入口",
+    "sub_index": 7,
+    "lever": "evidence_check",
+    "lever_cn": "证据与回读断言",
+    "shard": 78,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[搜索与问答入口]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 info_acquisition 上把 搜索与问答入口 的 证据与回读断言 从当前基线 44 调至 57.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写入后回读字节/sha，拿不出证据标未验证",
+    "expected_gain": "虚报与静默损坏降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 57.64,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 68.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 79,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/搜索与问答入口/alert_sla",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/搜索与问答入口/alert_sla",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "搜索与问答入口",
+    "sub_index": 7,
+    "lever": "alert_sla",
+    "lever_cn": "SLA 超时兜底",
+    "shard": 79,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[搜索与问答入口]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 info_acquisition 上把 搜索与问答入口 的 SLA 超时兜底 从当前基线 44 调至 58.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "超时立即本机兜底并记入审计，不留半成品",
+    "expected_gain": "任务卡死恢复时间缩短 60-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 58.52,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 69.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 80,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/免费网关与算力源/cache_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/免费网关与算力源/cache_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "免费网关与算力源",
+    "sub_index": 8,
+    "lever": "cache_ttl",
+    "lever_cn": "缓存有效期分级",
+    "shard": 80,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[免费网关与算力源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 info_acquisition 上把 免费网关与算力源 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
+    "expected_gain": "重复读取开销下降 30-60%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 50.6,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 53.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 81,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/免费网关与算力源/batch_size",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/免费网关与算力源/batch_size",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "免费网关与算力源",
+    "sub_index": 8,
+    "lever": "batch_size",
+    "lever_cn": "批处理粒度",
+    "shard": 81,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[免费网关与算力源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 info_acquisition 上把 免费网关与算力源 的 批处理粒度 从当前基线 44 调至 51.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按 API 限速与单批耗时自适应放大批次",
+    "expected_gain": "单位吞吐提升 20-45%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 51.48,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 54.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 82,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/免费网关与算力源/dedup_key",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/免费网关与算力源/dedup_key",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "免费网关与算力源",
+    "sub_index": 8,
+    "lever": "dedup_key",
+    "lever_cn": "规范化去重键",
+    "shard": 82,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[免费网关与算力源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 info_acquisition 上把 免费网关与算力源 的 规范化去重键 从当前基线 44 调至 52.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "以内容 SHA256/规范主键取代原始文本判重",
+    "expected_gain": "重复融合与重复计算下降 25-70%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 52.36,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 56.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 83,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/免费网关与算力源/retry_backoff",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/免费网关与算力源/retry_backoff",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "免费网关与算力源",
+    "sub_index": 8,
+    "lever": "retry_backoff",
+    "lever_cn": "指数退避重试",
+    "shard": 83,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[免费网关与算力源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 info_acquisition 上把 免费网关与算力源 的 指数退避重试 从当前基线 44 调至 53.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "expected_gain": "并发冲突失败率下降 50-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 53.24,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 57.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 84,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/免费网关与算力源/lane_split",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/免费网关与算力源/lane_split",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "免费网关与算力源",
+    "sub_index": 8,
+    "lever": "lane_split",
+    "lever_cn": "分片并行度",
+    "shard": 84,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[免费网关与算力源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 info_acquisition 上把 免费网关与算力源 的 分片并行度 从当前基线 44 调至 54.12，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+    "expected_gain": "墙钟耗时下降 20-50%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 54.12,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 59.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 85,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/免费网关与算力源/index_shard",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/免费网关与算力源/index_shard",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "免费网关与算力源",
+    "sub_index": 8,
+    "lever": "index_shard",
+    "lever_cn": "索引分片与预筛",
+    "shard": 85,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[免费网关与算力源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 info_acquisition 上把 免费网关与算力源 的 索引分片与预筛 从当前基线 44 调至 55.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "先按前缀/元数据预筛再全量扫描",
+    "expected_gain": "扫描 I/O 下降 40-80%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.0,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 60.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 86,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/免费网关与算力源/lease_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/免费网关与算力源/lease_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "免费网关与算力源",
+    "sub_index": 8,
+    "lever": "lease_ttl",
+    "lever_cn": "租约与单写者窗口",
+    "shard": 86,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[免费网关与算力源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 info_acquisition 上把 免费网关与算力源 的 租约与单写者窗口 从当前基线 44 调至 55.88，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
+    "expected_gain": "覆盖写冲突降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.88,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 62.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 87,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/免费网关与算力源/offload_threshold",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/免费网关与算力源/offload_threshold",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "免费网关与算力源",
+    "sub_index": 8,
+    "lever": "offload_threshold",
+    "lever_cn": "上云判定阈值",
+    "shard": 87,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[免费网关与算力源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 info_acquisition 上把 免费网关与算力源 的 上云判定阈值 从当前基线 44 调至 56.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "expected_gain": "本机负载下降且回执不丢",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 56.76,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 63.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 88,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/免费网关与算力源/evidence_check",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/免费网关与算力源/evidence_check",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "免费网关与算力源",
+    "sub_index": 8,
+    "lever": "evidence_check",
+    "lever_cn": "证据与回读断言",
+    "shard": 88,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[免费网关与算力源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 info_acquisition 上把 免费网关与算力源 的 证据与回读断言 从当前基线 44 调至 57.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写入后回读字节/sha，拿不出证据标未验证",
+    "expected_gain": "虚报与静默损坏降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 57.64,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 65.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 89,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/免费网关与算力源/alert_sla",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/免费网关与算力源/alert_sla",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "免费网关与算力源",
+    "sub_index": 8,
+    "lever": "alert_sla",
+    "lever_cn": "SLA 超时兜底",
+    "shard": 89,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[免费网关与算力源]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 info_acquisition 上把 免费网关与算力源 的 SLA 超时兜底 从当前基线 44 调至 58.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "超时立即本机兜底并记入审计，不留半成品",
+    "expected_gain": "任务卡死恢复时间缩短 60-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 58.52,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 66.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 90,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/账号与福利情报/cache_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/账号与福利情报/cache_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "账号与福利情报",
+    "sub_index": 9,
+    "lever": "cache_ttl",
+    "lever_cn": "缓存有效期分级",
+    "shard": 90,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[账号与福利情报]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 info_acquisition 上把 账号与福利情报 的 缓存有效期分级 从当前基线 44 调至 50.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
+    "expected_gain": "重复读取开销下降 30-60%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 50.6,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 50.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 91,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/账号与福利情报/batch_size",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/账号与福利情报/batch_size",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "账号与福利情报",
+    "sub_index": 9,
+    "lever": "batch_size",
+    "lever_cn": "批处理粒度",
+    "shard": 91,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[账号与福利情报]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 info_acquisition 上把 账号与福利情报 的 批处理粒度 从当前基线 44 调至 51.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按 API 限速与单批耗时自适应放大批次",
+    "expected_gain": "单位吞吐提升 20-45%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 51.48,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 51.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 92,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/账号与福利情报/dedup_key",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/账号与福利情报/dedup_key",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "账号与福利情报",
+    "sub_index": 9,
+    "lever": "dedup_key",
+    "lever_cn": "规范化去重键",
+    "shard": 92,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[账号与福利情报]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 info_acquisition 上把 账号与福利情报 的 规范化去重键 从当前基线 44 调至 52.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "以内容 SHA256/规范主键取代原始文本判重",
+    "expected_gain": "重复融合与重复计算下降 25-70%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 52.36,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 53.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 93,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/账号与福利情报/retry_backoff",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/账号与福利情报/retry_backoff",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "账号与福利情报",
+    "sub_index": 9,
+    "lever": "retry_backoff",
+    "lever_cn": "指数退避重试",
+    "shard": 93,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[账号与福利情报]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 info_acquisition 上把 账号与福利情报 的 指数退避重试 从当前基线 44 调至 53.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "expected_gain": "并发冲突失败率下降 50-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 53.24,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 54.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 94,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/账号与福利情报/lane_split",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/账号与福利情报/lane_split",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "账号与福利情报",
+    "sub_index": 9,
+    "lever": "lane_split",
+    "lever_cn": "分片并行度",
+    "shard": 94,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[账号与福利情报]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 info_acquisition 上把 账号与福利情报 的 分片并行度 从当前基线 44 调至 54.12，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
+    "expected_gain": "墙钟耗时下降 20-50%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 54.12,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 56.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 95,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/账号与福利情报/index_shard",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/账号与福利情报/index_shard",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "账号与福利情报",
+    "sub_index": 9,
+    "lever": "index_shard",
+    "lever_cn": "索引分片与预筛",
+    "shard": 95,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[账号与福利情报]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 info_acquisition 上把 账号与福利情报 的 索引分片与预筛 从当前基线 44 调至 55.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "先按前缀/元数据预筛再全量扫描",
+    "expected_gain": "扫描 I/O 下降 40-80%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.0,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 57.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 96,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/账号与福利情报/lease_ttl",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/账号与福利情报/lease_ttl",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "账号与福利情报",
+    "sub_index": 9,
+    "lever": "lease_ttl",
+    "lever_cn": "租约与单写者窗口",
+    "shard": 96,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[账号与福利情报]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 info_acquisition 上把 账号与福利情报 的 租约与单写者窗口 从当前基线 44 调至 55.88，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
+    "expected_gain": "覆盖写冲突降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 55.88,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 59.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 97,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/账号与福利情报/offload_threshold",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/账号与福利情报/offload_threshold",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "账号与福利情报",
+    "sub_index": 9,
+    "lever": "offload_threshold",
+    "lever_cn": "上云判定阈值",
+    "shard": 97,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[账号与福利情报]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 info_acquisition 上把 账号与福利情报 的 上云判定阈值 从当前基线 44 调至 56.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "expected_gain": "本机负载下降且回执不丢",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 56.76,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 60.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 98,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/账号与福利情报/evidence_check",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/账号与福利情报/evidence_check",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "账号与福利情报",
+    "sub_index": 9,
+    "lever": "evidence_check",
+    "lever_cn": "证据与回读断言",
+    "shard": 98,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[账号与福利情报]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 info_acquisition 上把 账号与福利情报 的 证据与回读断言 从当前基线 44 调至 57.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "写入后回读字节/sha，拿不出证据标未验证",
+    "expected_gain": "虚报与静默损坏降至 0",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 57.64,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 62.04,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  },
+  {
+   "shard": 99,
+   "total": 1000,
+   "batch_id": "b-20261229T153911Z",
+   "domain": "info_acquisition",
+   "plan_id": "info_acquisition/账号与福利情报/alert_sla",
+   "ts": "2026-12-29T15:39:26+00:00",
+   "zero_credit": true,
+   "wb_restart": false,
+   "source_status": "api_ok",
+   "change": {
+    "plan_id": "info_acquisition/账号与福利情报/alert_sla",
+    "domain": "info_acquisition",
+    "domain_cn": "信息获取",
+    "sub_surface": "账号与福利情报",
+    "sub_index": 9,
+    "lever": "alert_sla",
+    "lever_cn": "SLA 超时兜底",
+    "shard": 99,
+    "batch_id": "b-20261229T153911Z",
+    "diagnosis": "域[信息获取]子面[账号与福利情报]在权威源 state/overnight/OMNI-STATE.json 上当前基线 iteration=44（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 info_acquisition 上把 账号与福利情报 的 SLA 超时兜底 从当前基线 44 调至 58.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "rule": "超时立即本机兜底并记入审计，不留半成品",
+    "expected_gain": "任务卡死恢复时间缩短 60-90%",
+    "baseline": {
+     "metric": "iteration",
+     "value": 44,
+     "target": 58.52,
+     "source": "state/overnight/OMNI-STATE.json",
+     "source_status": "api_ok"
+    },
+    "evidence": {
+     "authority_file": "state/overnight/OMNI-STATE.json",
+     "authority_bytes": 168,
+     "metrics": {
+      "iteration": 44,
+      "last_round": 44,
+      "sources": 1,
+      "skills_indexed": 0,
+      "info_first": true
+     },
+     "keys": [
+      "info_first",
+      "iteration",
+      "last_at",
+      "last_round",
+      "new_kb_entry",
+      "skills_indexed",
+      "sources"
+     ]
+    },
+    "impact_score": 63.54,
+    "applied_scope": "shard_private_only",
+    "redlines": [
+     "zero_workbuddy_credit",
+     "no_plaintext_key_out_of_local",
+     "no_system_proxy_hijack",
+     "no_delete_user_data",
+     "no_account_action_without_confirm",
+     "z_first_output",
+     "no_shared_state_write_from_shard"
+    ],
+    "zero_credit": true,
+    "wb_restart": false,
+    "ts": "2026-12-29T15:39:26+00:00"
+   }
+  }
+ ],
+ "errors": [],
+ "zero_credit": true,
+ "wb_restart": false,
+ "ts": "2026-12-29T15:39:26+00:00"
+}
