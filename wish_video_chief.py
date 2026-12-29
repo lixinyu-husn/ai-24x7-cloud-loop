@@ -40,7 +40,8 @@ TZ = timezone(timedelta(hours=8))
 NOW = lambda: datetime.now(TZ)
 STAMP = lambda: NOW().strftime("%Y-%m-%d %H:%M:%S")
 
-ROOT = os.environ.get("WISH_VIDEO_ROOT", "Z:/Outputs/2026-12-29/许愿式极限视频")
+Z_ROOT = "Z:/Outputs/2026-12-29/许愿式极限视频"
+ROOT = os.environ.get("WISH_VIDEO_ROOT", Z_ROOT)
 MIRROR = os.environ.get("WISH_VIDEO_MIRROR", "C:/Users/mzy/AI-Hub/wish-video")
 PYTHON313 = "C:/Python313/python.exe"
 FFMPEG_CANDIDATES = [
@@ -283,27 +284,26 @@ class Wish:
 
 
 # ---------------------------------------------------------------- 真实零积分出片能力
-_AI_LOCK = threading.Lock()
+_AI_SEM = threading.Semaphore(2)
 
 
-def ai_frame(prompt, out_path, seed=1001, size="768x768"):
-    """Pollinations 免费生图（无 key、零 WB 积分），全局串行 + 退避，失败返回 0。"""
+def ai_frame(prompt, out_path, seed=1001, size="512x512"):
+    """Pollinations 免费生图（无 key、零 WB 积分），最多 2 并发 + 12s 超时，失败立即降级。"""
     zero_credit_gate("pollinations-free")
     q = urllib.parse.quote(prompt[:600])
     url = "https://image.pollinations.ai/prompt/%s?width=%s&height=%s&seed=%d&nologo=true" % (
         q, size.split("x")[0], size.split("x")[1], seed)
-    with _AI_LOCK:
-        for attempt in range(2):
-            try:
-                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-                with urllib.request.urlopen(req, timeout=35) as r:
-                    data = r.read()
-                if len(data) > 5000 and data[:3] == b"\xff\xd8\xff":
-                    with open(out_path, "wb") as f:
-                        f.write(data)
-                    return len(data)
-            except Exception:
-                time.sleep(1.5 * (attempt + 1))
+    with _AI_SEM:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=12) as r:
+                data = r.read()
+            if len(data) > 5000 and data[:3] == b"\xff\xd8\xff":
+                with open(out_path, "wb") as f:
+                    f.write(data)
+                return len(data)
+        except Exception:
+            pass
     return 0
 
 
@@ -341,6 +341,17 @@ def safe_drawtext(text, w):
     return s[:80]
 
 
+def font_opt():
+    """跨平台字体参数：Windows 微软雅黑 / Linux Noto CJK / 无字体则只画字幕条。"""
+    if os.name == "nt" and os.path.isfile("C:/Windows/Fonts/msyh.ttc"):
+        return "fontfile=C\\\\:/Windows/Fonts/msyh.ttc:"
+    for p in ("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+              "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc"):
+        if os.path.isfile(p):
+            return "fontfile=" + p + ":"
+    return ""
+
+
 def build_segment(wish: Wish, avatar_no: int, seg_idx: int, out_dir: str,
                   line: str, use_ai: bool = True, seg_dur: float = 6.0) -> dict:
     """单个分身产出一段真实视频（画面 + 运镜 + 字幕 + 声音）。"""
@@ -367,10 +378,10 @@ def build_segment(wish: Wish, avatar_no: int, seg_idx: int, out_dir: str,
     w, h, fps = wish.width, wish.height, wish.fps
     cw, ch = (min(w, 1920), min(h, 1080))
     title = safe_drawtext(line or ("许愿分身 %02d · 第 %d 镜" % (avatar_no, seg_idx + 1)), cw)
-    sub = ("drawbox=x=0:y=ih-92:w=iw:h=92:color=black@0.62:t=fill,"
-           "drawtext=fontfile=C\\\\:/Windows/Fonts/msyh.ttc:text='%s':fontcolor=white:"
-           "fontsize=%d:x=(w-text_w)/2:y=h-72:shadowcolor=black@0.8:shadowx=2:shadowy=2" % (
-               title, max(20, int(cw / 42))))
+    fo = font_opt()
+    txt = ("drawtext=%stext='%s':fontcolor=white:fontsize=%d:x=(w-text_w)/2:y=h-72:"
+           "shadowcolor=black@0.8:shadowx=2:shadowy=2" % (fo, title, max(20, int(cw / 42)))) if fo else ""
+    sub = "drawbox=x=0:y=ih-92:w=iw:h=92:color=black@0.62:t=fill" + ("," + txt if txt else "")
     if frame_path:
         vf = ("scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,"
               "zoompan=z='min(zoom+0.0012,1.10)':d=1:x='iw/2-(iw/zoom/2)':"
@@ -389,7 +400,7 @@ def build_segment(wish: Wish, avatar_no: int, seg_idx: int, out_dir: str,
             "-c:v", "libx264", "-preset", "veryfast", "-crf", str(wish.crf),
             "-pix_fmt", "yuv420p"]
     if voice_bytes:
-        cmd += ["-c:a", "aac", "-b:a", "160k", "-shortest"]
+        cmd += ["-c:a", "aac", "-b:a", "160k", "-af", "apad"]
     else:
         cmd += ["-an"]
     cmd += ["-movflags", "+faststart", seg_path]
@@ -479,6 +490,26 @@ def fuse_segments(wish: Wish, root: str, cycle: int, seg_paths: list) -> dict:
     }
 
 
+def sync_to_z(out_path, root):
+    """Z-FIRST：把成片与总控状态同步到 Z: 主目录（失败不阻塞 24H 循环）。"""
+    if os.name != "nt":
+        return False
+    try:
+        if os.path.abspath(root) == os.path.abspath(Z_ROOT):
+            return True
+        os.makedirs(os.path.join(Z_ROOT, "final"), exist_ok=True)
+        os.makedirs(os.path.join(Z_ROOT, "state"), exist_ok=True)
+        if out_path and os.path.isfile(out_path):
+            shutil.copyfile(out_path, os.path.join(Z_ROOT, "final", os.path.basename(out_path)))
+        for name in ("wish.json", "fusion_state.json", "heartbeat.json"):
+            src = state_path(root, name)
+            if os.path.isfile(src):
+                shutil.copyfile(src, state_path(Z_ROOT, name))
+        return True
+    except OSError:
+        return False
+
+
 def chief_fusion(wish: Wish, root: str, cycle: int, use_ai: bool = True) -> dict:
     log("=== 第 %d 轮：分十个分身并行（愿望：%s）===" % (cycle, wish.raw[:90]))
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
@@ -504,9 +535,11 @@ def chief_fusion(wish: Wish, root: str, cycle: int, use_ai: bool = True) -> dict
     atomic_write(state_path(root, "fusion_state.json"), strategy)
     with open(os.path.join(root, "state", "fusion_history.jsonl"), "a", encoding="utf-8") as f:
         f.write(json.dumps(strategy, ensure_ascii=False) + "\n")
-    log("第 %d 轮融合完成：分身 %d/10，成片=%s，时长=%ss" % (
+    z_ok = sync_to_z(fusion.get("output"), root)
+    strategy["z_first_synced"] = z_ok
+    log("第 %d 轮融合完成：分身 %d/10，成片=%s，时长=%ss，Z同步=%s" % (
         cycle, ok_cnt, os.path.basename(fusion.get("output", "-")),
-        fusion.get("duration_sec", 0)))
+        fusion.get("duration_sec", 0), z_ok))
     return strategy
 
 
@@ -538,7 +571,38 @@ def lock_acquire(root, name="chief.lock", ttl=900):
     return True
 
 
-def daemon(wish: Wish, root: str, tick_sec=60, fusion_minute=0, use_ai=True):
+def gc_outputs(root, keep_hours=2, keep_finals=3):
+    """定时清理旧中间片段与旧成片，保证 24H 运行不撑爆磁盘。"""
+    now = time.time()
+    for sub in ("segments", "frames", "audio"):
+        d = os.path.join(root, sub)
+        if not os.path.isdir(d):
+            continue
+        try:
+            for fn in os.listdir(d):
+                p = os.path.join(d, fn)
+                if os.path.isfile(p) and now - os.path.getmtime(p) > keep_hours * 3600:
+                    try:
+                        os.remove(p)
+                    except OSError:
+                        pass
+        except OSError:
+            pass
+    d = os.path.join(root, "final")
+    if os.path.isdir(d):
+        try:
+            files = sorted((os.path.join(d, f) for f in os.listdir(d) if f.endswith(".mp4")),
+                           key=os.path.getmtime, reverse=True)
+            for p in files[keep_finals:]:
+                try:
+                    os.remove(p)
+                except OSError:
+                    pass
+        except OSError:
+            pass
+
+
+def daemon(wish: Wish, root: str, tick_sec=600, fusion_minute=0, use_ai=True):
     log("=== 24H 不死守护启动：10 分身并行，每 %ds 一轮，每小时 :%02d 融合再分 ===" % (
         tick_sec, fusion_minute))
     cycle = int(jload(state_path(root, "fusion_state.json"), {}).get("cycle", 0))
@@ -564,6 +628,7 @@ def daemon(wish: Wish, root: str, tick_sec=60, fusion_minute=0, use_ai=True):
                     for f in futs:
                         f.result()
                 heartbeat(root, "daemon", cycle, {"avatars": 10})
+            gc_outputs(root)
             time.sleep(max(10, tick_sec))
         except Exception:
             log("异常自愈（不退出）：" + traceback.format_exc()[-600:])
@@ -613,7 +678,7 @@ def main():
     ap.add_argument("--dispatch", action="store_true", help="派发云上任务")
     ap.add_argument("--status", action="store_true", help="查看状态")
     ap.add_argument("--no-ai", action="store_true", help="仅本机 ffmpeg（云端/离线）")
-    ap.add_argument("--tick", type=int, default=60, help="守护轮间隔秒")
+    ap.add_argument("--tick", type=int, default=600, help="守护轮间隔秒")
     args = ap.parse_args()
     ensure_dirs()
 

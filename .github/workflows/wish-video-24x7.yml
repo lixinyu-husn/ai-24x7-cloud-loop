@@ -30,8 +30,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Free offline TTS (espeak-ng)
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng >/dev/null || true
+      - name: Free offline TTS + ffmpeg + CJK font
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-cjk >/dev/null || true
       - name: Ten avatars parallel + hourly fuse + re-split (zero WB credit)
         run: |
           python wish_video_chief.py --cloud-tick --no-ai
