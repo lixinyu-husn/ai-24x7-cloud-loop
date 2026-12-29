@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T15:27:05.930127+00:00",
+ "at": "2026-12-29T15:27:42.695593+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1730
+    1767
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    1540
+    1577
    ],
    "stale": true,
    "inactive": [],
@@ -54,31 +54,17 @@
   }
  ],
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
   "rebuild_catalog",
-  "dns_warm"
+  "rclone_converge",
+  "v3_relief",
+  "dns_upstream_fix"
  ],
- "sig": "f034080d60999951",
+ "sig": "e2d16da9c55ebfcb",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
-  {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
   {
    "action": "rebuild_catalog",
    "recipe": "R20-memory-disk",
@@ -87,11 +73,25 @@
    "escalate": "z_probe"
   },
   {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
+   "action": "rclone_converge",
+   "recipe": "R04-rclone-multi",
+   "name": "rclone mount 多实例冲突",
+   "verify": "<=1 rclone mount process and Z visible",
+   "escalate": "z_probe"
+  },
+  {
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
+  },
+  {
+   "action": "dns_upstream_fix",
+   "recipe": "R01-dns-upstream",
+   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "escalate": "dns_warm"
   }
  ],
  "retry_failed_actions": [],
