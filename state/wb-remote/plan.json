@@ -1,12 +1,14 @@
 {
- "cloud_ts": "2026-12-29T09:29:32.710259+00:00",
- "sig": "a37306ffec255bcf",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2026-12-29T09:45:42.304190+00:00",
+ "sig": "06e5ab86aeacedf8",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
-  "guards_keepalive"
+  "guards_keepalive",
+  "concurrency_gate",
+  "spin_telemetry"
  ],
  "catalog_hits": [
   {
@@ -170,17 +172,32 @@
    "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
    "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
+  },
+  {
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
   }
  ],
  "verify_required": true,
  "retry_failed_actions": [
-  "rebuild_catalog"
+  "rebuild_catalog",
+  "guards_keepalive"
  ],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 4,
+ "heartbeat_age_sec": 1,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
