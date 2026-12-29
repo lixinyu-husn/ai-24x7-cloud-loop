@@ -1,1 +1,66 @@
-{"ts": "2026-12-29 19:30:53", "cloud_ts": "2026-12-29T11:29:14.151087+00:00", "sig": "60b9c192076931c4", "triad_owner": "WB-TRIAD-A", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": false, "receipts": [{"at": "2026-12-29 19:30:51", "action": "dns_upstream_fix", "ok": false, "verified": false, "evidence": "", "error": "FileNotFoundError(2, '系统找不到指定的路径。', None, 3, None)", "wb_pids": [2004, 3568, 7912, 8260, 11444, 18236, 28512], "wb_untouched": true}, {"at": "2026-12-29 19:30:53", "action": "guards_keepalive", "ok": false, "verified": false, "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'spawn_unconfirmed', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=None", "error": "", "wb_pids": [2004, 3568, 7912, 8260, 11444, 18236, 28512], "wb_untouched": true}], "actions": ["dns_upstream_fix", "guards_keepalive"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [2004, 3568, 7912, 8260, 11444, 18236, 28512]}
+{
+ "sig": "940730d119138fde",
+ "cloud_ts": "2026-12-29T11:43:56.576628+00:00",
+ "at": "2026-12-29T11:44:35.244406+00:00",
+ "owner": "WB-TRIAD-B",
+ "actions": [
+  "dns_upstream_fix",
+  "guards_keepalive",
+  "v3_relief",
+  "rebuild_catalog"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 89,
+   "spin_working_2min": 89,
+   "working_sessions": 10,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 7.4,
+   "monitor_z_age_sec": 7.4,
+   "breaker_age_sec": 6.5,
+   "spool_files": 38499,
+   "spool_bytes": 2183966039,
+   "local_spin_active": true
+  },
+  "dns_upstream_fix": {
+   "ok": true,
+   "verified": true,
+   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "delegated_to": "wb_local_repair.py"
+  },
+  "guards_keepalive": {
+   "ok": true,
+   "verified": true,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=2.70229",
+   "delegated_to": "wb_local_repair.py"
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "15"
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
