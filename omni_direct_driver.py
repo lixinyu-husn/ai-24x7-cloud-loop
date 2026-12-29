@@ -266,6 +266,32 @@ def status():
     return out
 
 
+TRIAD_FILES = ("triad-keepalive-a.yml", "triad-keepalive-b.yml", "triad-keepalive-c.yml")
+
+
+def ensure_triad(max_age_sec=1800):
+    """三角保活权威心跳巡检：任一方超龄无成功 run，立即 dispatch 互拉，杜绝集体排班沉默。"""
+    try:
+        runs = api("GET", "/actions/runs?per_page=100").get("workflow_runs", [])
+        last = {}
+        for r in runs:
+            wf = (r.get("path") or "").split("/")[-1]
+            if wf in TRIAD_FILES and wf not in last and r.get("conclusion") == "success":
+                last[wf] = r.get("created_at", "")
+        revived = []
+        for wf in TRIAD_FILES:
+            ts = last.get(wf)
+            sec = parse_age(ts) if ts else 10 ** 9
+            if sec > max_age_sec:
+                api("POST", "/actions/workflows/%s/dispatches" % wf, {"ref": BRANCH})
+                revived.append("%s(age=%ss)" % (wf, sec))
+        print("TRIAD_CHECK", json.dumps({"last": last, "revived": revived}, ensure_ascii=False), flush=True)
+        return revived
+    except Exception as e:
+        print("TRIAD_CHECK_ERR", type(e).__name__, str(e)[:180], flush=True)
+        return []
+
+
 class _Tee:
     def __init__(self, a, path):
         self.a, self.path = a, path
@@ -291,14 +317,18 @@ def main():
     ap.add_argument("--catchup", type=int, default=0)
     ap.add_argument("--tick", action="store_true")
     ap.add_argument("--force-couple", action="store_true")
+    ap.add_argument("--triad-only", action="store_true")
     ap.add_argument("--status", action="store_true")
     a = ap.parse_args()
-    if a.status:
+    if a.triad_only:
+        ensure_triad()
+    elif a.status:
         status()
     elif a.catchup > 0:
         run_round("hourly-coupling-backfill", True, rounds=a.catchup)
         status()
     elif a.tick:
+        ensure_triad()
         st = status()
         if a.force_couple or st["coupling_age_sec"] >= INTERVAL_SEC:
             run_round("hourly-coupling-direct-tick", True, 1)
