@@ -1,0 +1,27 @@
+{
+ "shard": 62,
+ "total": 100,
+ "dimension": "direct_endpoint",
+ "arg": "https://text.pollinations.ai/openai",
+ "ts": "2026-12-29T12:07:58+00:00",
+ "sources": [
+  "https://text.pollinations.ai/openai/models"
+ ],
+ "candidates": 1,
+ "probed": 1,
+ "verified": 1,
+ "items": [
+  {
+   "provider": "DirectEndpoint",
+   "model": "openai-fast",
+   "endpoint": "https://text.pollinations.ai/openai/chat/completions",
+   "source": "https://text.pollinations.ai/openai/models",
+   "probed_at": "2026-12-29T12:07:57+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
