@@ -1,12 +1,12 @@
 {
- "cloud_ts": "2026-12-29T10:55:59.444444+00:00",
- "sig": "7a34660df2d18470",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-29T10:58:50.664974+00:00",
+ "sig": "dae5b78ab6dab2b9",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
-  "z_probe",
   "rebuild_catalog",
+  "z_probe",
   "dns_upstream_fix",
   "guards_keepalive"
  ],
@@ -158,18 +158,18 @@
  ],
  "repair_recipes": [
   {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
-  },
-  {
    "action": "rebuild_catalog",
    "recipe": "R20-memory-disk",
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
    "verify": "Z writable and outputs on Z",
    "escalate": "z_probe"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   },
   {
    "action": "dns_upstream_fix",
@@ -188,8 +188,8 @@
  ],
  "verify_required": true,
  "retry_failed_actions": [
-  "rebuild_catalog",
   "z_probe",
+  "rebuild_catalog",
   "dns_upstream_fix",
   "guards_keepalive"
  ],
