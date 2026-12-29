@@ -2,7 +2,7 @@
  "role": "TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T16:04:12.231240+00:00",
+ "at": "2026-12-29T16:54:25.086923+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-A",
@@ -19,13 +19,13 @@
     "always-on-heal.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/overnight/LAST-TICK-cloud.json": 351,
-    "state/overnight/KEEPALIVE-cloud.json": 351
+    "state/overnight/LAST-TICK-cloud.json": 3364,
+    "state/overnight/KEEPALIVE-cloud.json": 3364
    },
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "TRIAD-A",
@@ -34,12 +34,12 @@
     "triad-keepalive-a.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-A.json": 80
+    "state/triad/TRIAD-A.json": 3004
    },
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "TRIAD-C",
@@ -48,12 +48,12 @@
     "triad-keepalive-c.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-C.json": 32
+    "state/triad/TRIAD-C.json": 3044
    },
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   }
  ],
  "lease_owner": false,
