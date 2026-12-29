@@ -295,30 +295,46 @@ def read_jsonl(path):
 
 
 def gh_push(rel_path, content_bytes):
-    """GitHub Contents API 精确字节 PUT（单文件 CAS，100 路并发无 git rebase 冲突）。"""
+    """GitHub Contents API 精确字节 PUT（单文件 CAS + 409 并发退避重试）。"""
     tok = os.environ.get("GITHUB_TOKEN") or ""
     if not tok:
         raise RuntimeError("GITHUB_TOKEN missing")
     headers = {"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json",
                "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "omni-deep-armor-swarm/1.0"}
     url = API + rel_path
-    sha = None
-    try:
-        req = urllib.request.Request(url, headers=headers)
-        obj = json.loads(urllib.request.urlopen(req, timeout=20, context=CTX).read().decode("utf8"))
-        sha = obj.get("sha")
-        if obj.get("content") and base64.b64decode(obj["content"]) == content_bytes:
-            return "unchanged"
-    except urllib.error.HTTPError as e:
-        if e.code != 404:
+    last_err = None
+    for attempt in range(8):
+        try:
+            sha = None
+            try:
+                req = urllib.request.Request(url, headers=headers)
+                obj = json.loads(urllib.request.urlopen(req, timeout=20, context=CTX).read().decode("utf8"))
+                sha = obj.get("sha")
+                if obj.get("content") and base64.b64decode(obj["content"]) == content_bytes:
+                    return "unchanged"
+            except urllib.error.HTTPError as e:
+                if e.code != 404:
+                    raise
+            payload = {"message": "omni deep armor swarm [%s]" % rel_path,
+                       "content": base64.b64encode(content_bytes).decode("ascii")}
+            if sha:
+                payload["sha"] = sha
+            req = urllib.request.Request(url, data=json.dumps(payload).encode("utf8"), headers=headers, method="PUT")
+            with urllib.request.urlopen(req, timeout=30, context=CTX) as r:
+                return "put:" + str(r.status)
+        except urllib.error.HTTPError as e:
+            last_err = e
+            if e.code in (409, 429, 502, 503) and attempt < 7:
+                time.sleep(min(6.0, 1.2 * (attempt + 1)))
+                continue
             raise
-    payload = {"message": "omni deep armor swarm [%s]" % rel_path,
-               "content": base64.b64encode(content_bytes).decode("ascii")}
-    if sha:
-        payload["sha"] = sha
-    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf8"), headers=headers, method="PUT")
-    with urllib.request.urlopen(req, timeout=30, context=CTX) as r:
-        return "put:" + str(r.status)
+        except Exception as e:
+            last_err = e
+            if attempt < 7:
+                time.sleep(min(6.0, 1.2 * (attempt + 1)))
+                continue
+            raise
+    raise last_err
 
 
 def fuse(total=100):
@@ -411,7 +427,10 @@ def main():
     write_json(ROOT / rel, s)
     print(json.dumps({k: s[k] for k in ("shard", "dimension", "arg", "candidates", "probed", "verified", "ts")}, ensure_ascii=False))
     if a.push:
-        print("PUSH", rel, gh_push(rel, raw))
+        try:
+            print("PUSH", rel, gh_push(rel, raw))
+        except Exception as e:
+            print("PUSH_WARN", rel, type(e).__name__, str(e)[:120], flush=True)
     return 0
 
 
