@@ -1,6 +1,6 @@
 {
- "cloud_ts": "2026-12-29T04:37:31.103969+00:00",
- "sig": "cd6e8a4c3cb4db1c",
+ "cloud_ts": "2026-12-29T04:37:58.106309+00:00",
+ "sig": "c37bb0a3f0b5992e",
  "owner": "WB-TRIAD-A",
  "role": "A",
  "model_mode": "deterministic",
@@ -170,7 +170,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 13,
+ "heartbeat_age_sec": 9,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
