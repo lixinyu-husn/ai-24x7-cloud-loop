@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "horde_live",
  "arg": null,
- "ts": "2026-12-29T16:05:15+00:00",
+ "ts": "2026-12-29T16:09:59+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
@@ -13,13 +13,13 @@
  "items": [
   {
    "provider": "AI Horde",
-   "model": "Qwen/Qwen4-35B-A3B",
+   "model": "lmstudio/Qwen3.5-9B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2026-12-29T16:05:04+00:00",
+   "probed_at": "2026-12-29T16:09:57+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
