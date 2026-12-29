@@ -1,20 +1,29 @@
 {
- "ts": "2026-12-29T10:22:04+00:00",
- "generation": 132,
- "new_this_tick": 0,
+ "ts": "2026-12-29T10:45:04+00:00",
+ "generation": 154,
+ "new_this_tick": 22,
  "sources": [
   "local-skill",
   "awesome-uncensored-ai-apis",
   "huggingface-api",
-  "aihorde-live",
+  "aihorde-live:/v1/models",
   "wb-repair-recipes"
  ],
  "level": 3,
  "target_level": 5,
- "verified_endpoints": 2,
+ "verified_endpoints": 3,
  "providers": 11,
- "models": 118,
- "probed_this_tick": 0,
+ "models": 140,
+ "probed_this_tick": 12,
  "zero_credit": true,
- "wb_restart": false
+ "wb_restart": false,
+ "horde_live_models": 27,
+ "horde_source": "https://oai.aihorde.net/v1/models (400 fallback -> /api/v2/status/models)",
+ "hf_mapping": {
+  "hf_total": 108,
+  "mapped": 108,
+  "live_match": 28,
+  "fallback": 80,
+  "unmapped": 0
+ }
 }
