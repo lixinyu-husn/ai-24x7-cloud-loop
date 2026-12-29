@@ -35,3 +35,20 @@ jobs:
           FREE_AI_ENDPOINT: ''
           FREE_AI_KEY: ''
         run: python triad_keepalive.py --role A --source cloud
+      - name: Omni triple-suite 15m scheduler (dispatch-driven)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          M=$(date -u +%M)
+          R=$((10#$M % 15))
+          API="https://api.github.com/repos/lixinyu-husn/ai-24x7-cloud-loop/actions/workflows"
+          WID=""
+          if [ "$R" -eq 0 ]; then WID=472409255; fi
+          if [ "$R" -eq 5 ]; then WID=472409278; fi
+          if [ "$R" -eq 10 ]; then WID=472409299; fi
+          if [ -n "$WID" ]; then
+            curl -fsS -X POST -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "$API/$WID/dispatches" -d '{"ref":"main"}'
+            echo "dispatched omni workflow $WID at minute $M"
+          fi
