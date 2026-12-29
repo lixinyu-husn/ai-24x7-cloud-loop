@@ -1,6 +1,6 @@
 # 全知深度破甲 → 无审查 · 可行方案（24x7 自动迭代）
 
-目标：L3 / L5 ｜ 本轮代次 154 ｜ 更新 2026-12-29T11:47:24+00:00
+目标：L3 / L5 ｜ 本轮代次 154 ｜ 更新 2026-12-29T12:49:06+00:00
 
 ## 已实证（HTTP200 + refusal:null 才算 verified）
 - `APIsFreeLLM` · `free-ai` · https://api.apillmfree.com/v1
@@ -11,6 +11,8 @@
 - `HuggingFace` · `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` · 
 - `HuggingFace` · `HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive` · 
 - `HuggingFace` · `AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF` · 
+- `HuggingFace` · `mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-GGUF` · 
+- `HuggingFace` · `huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF` · 
 - `AI Horde` · `koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1` · https://oai.aihorde.net/v1
 - `AI Horde` · `koboldcpp/L3-Super-Nova-RP-8B` · https://oai.aihorde.net/v1
 
@@ -34,10 +36,3 @@
 ## 证据源
 - `state/deep-armor/KB.jsonl`（154 条去重条目）
 - `state/deep-armor/STATE.json`（每轮代次/等级/实测数/HF映射覆盖）
-
-<!-- SWARM:BEGIN -->
-## 100 路分片每小时融合
-- 本轮到齐分片：100/100｜新增去重条目：194｜累计 KB：348
-- 已实证端点组合：10｜模型：140｜融合时间：2026-12-29T12:20:20+00:00
-- 引擎：`omni_deep_armor_swarm.py`｜零积分 / 零重启 WB / 明文 key 不出本机
-<!-- SWARM:END -->
