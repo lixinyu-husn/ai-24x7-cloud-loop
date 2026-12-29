@@ -1,20 +1,17 @@
 {
- "sig": "b17dda141ac82459",
- "cloud_ts": "2026-12-29T04:05:51.652446+00:00",
- "at": "2026-12-29T04:06:05.376838+00:00",
- "owner": "WB-TRIAD-B",
+ "sig": "8a86e5c1d70d1588",
+ "cloud_ts": "2026-12-29T04:06:27.138704+00:00",
+ "at": "2026-12-29T04:06:57.290556+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "rebuild_catalog",
-  "z_probe",
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "noop"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 42,
-   "spin_working_2min": 42,
+   "spin_2min": 21,
+   "spin_working_2min": 21,
    "working_sessions": 9,
    "active_automation_runs": 0,
    "stale_working_sessions": 6,
@@ -22,40 +19,16 @@
    "peak_minute": 2,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 12.9,
-   "monitor_z_age_sec": 11.6,
-   "breaker_age_sec": 5.6,
+   "monitor_hot_age_sec": 8.7,
+   "monitor_z_age_sec": 7.6,
+   "breaker_age_sec": 3.1,
    "spool_files": 34581,
    "spool_bytes": 1802029380,
    "local_spin_active": true
   },
-  "rebuild_catalog": {
+  "noop": {
    "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
-  },
-  "z_probe": {
-   "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
-  },
-  "dns_upstream_fix": {
-   "ok": true,
-   "verified": true,
-   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
-   "delegated_to": "wb_local_repair.py"
-  },
-  "guards_keepalive": {
-   "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=6.283773",
-   "delegated_to": "wb_local_repair.py"
+   "mode": "noop"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
