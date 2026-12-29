@@ -1,14 +1,14 @@
 {
- "cloud_ts": "2026-12-29T09:55:19.333027+00:00",
- "sig": "1d89f5f72b02df84",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2026-12-29T09:55:35.463534+00:00",
+ "sig": "76a68c16e3d7ddd5",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
   "guards_keepalive",
-  "v3_relief",
-  "dns_warm"
+  "z_probe",
+  "dns_upstream_fix"
  ],
  "catalog_hits": [
   {
@@ -172,18 +172,18 @@
    "escalate": "noop"
   },
   {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   },
   {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
+   "action": "dns_upstream_fix",
+   "recipe": "R01-dns-upstream",
+   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "escalate": "dns_warm"
   }
  ],
  "verify_required": true,
