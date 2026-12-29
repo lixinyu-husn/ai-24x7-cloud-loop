@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T07:43:15.073892+00:00",
+ "at": "2026-12-29T07:43:50.339637+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -31,12 +31,12 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    1863
+    77
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   },
   {
    "target": "WB-TRIAD-C",
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    1848
+    1879
    ],
    "stale": true,
    "inactive": [],
@@ -54,19 +54,19 @@
   }
  ],
  "actions": [
-  "guards_keepalive"
+  "noop"
  ],
- "sig": "19e74f8ce744046f",
+ "sig": "1396cad05234b32d",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
   }
  ],
@@ -228,10 +228,6 @@
  "lock_contended": false,
  "plan_written": true,
  "revivals": [
-  {
-   "target": "WB-TRIAD-B",
-   "result": "cooldown_skip"
-  },
   {
    "target": "WB-TRIAD-C",
    "result": "cooldown_skip"
