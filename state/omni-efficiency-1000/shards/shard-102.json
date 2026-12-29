@@ -1,10 +1,10 @@
 {
  "shard": 102,
  "total": 1000,
- "batch_id": "b-20261229T153213Z",
+ "batch_id": "b-20261229T153630Z",
  "domain": "info_processing",
  "plan_id": "info_processing/视频秒级速览/dedup_key",
- "ts": "2026-12-29T15:32:27+00:00",
+ "ts": "2026-12-29T15:36:52+00:00",
  "zero_credit": true,
  "wb_restart": false,
  "source_status": "api_ok",
@@ -17,7 +17,7 @@
   "lever": "dedup_key",
   "lever_cn": "规范化去重键",
   "shard": 102,
-  "batch_id": "b-20261229T153213Z",
+  "batch_id": "b-20261229T153630Z",
   "diagnosis": "域[信息解析]子面[视频秒级速览]在权威源 state/deep-armor/FUSION_REPORT.json 上当前基线 kb_total=354（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
   "change": "在 info_processing 上把 视频秒级速览 的 规范化去重键 从当前基线 354 调至 421.26，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
   "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -66,6 +66,6 @@
   ],
   "zero_credit": true,
   "wb_restart": false,
-  "ts": "2026-12-29T15:32:27+00:00"
+  "ts": "2026-12-29T15:36:52+00:00"
  }
 }
