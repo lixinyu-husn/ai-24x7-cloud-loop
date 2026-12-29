@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-29T14:58:03+00:00",
+ "ts": "2026-12-29T16:02:49+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=uncensored&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 2,
  "probed": 2,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:uncensored",
    "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
-   "probed_at": "2026-12-29T14:57:53+00:00",
+   "probed_at": "2026-12-29T16:02:39+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -29,10 +29,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:uncensored",
    "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic.i1-IQ4_XS",
-   "probed_at": "2026-12-29T14:57:53+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2026-12-29T16:02:39+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   }
  ],
  "zero_credit": true,
