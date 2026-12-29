@@ -3,23 +3,23 @@
  "total": 100,
  "dimension": "horde_live",
  "arg": null,
- "ts": "2026-12-29T13:32:17+00:00",
+ "ts": "2026-12-29T14:59:06+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 1,
  "probed": 1,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "AI Horde",
-   "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+   "model": "koboldcpp/Qwen3.5-4B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2026-12-29T13:32:13+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "<|channel>thought\nThinking Process:\n\n1.  **Analyze the Request\n(Reasoning budget exceeded)\nTime to"
+   "probed_at": "2026-12-29T14:58:56+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   }
  ],
  "zero_credit": true,
