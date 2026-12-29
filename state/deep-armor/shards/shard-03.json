@@ -1,0 +1,158 @@
+{
+ "shard": 3,
+ "total": 100,
+ "dimension": "hf_weight",
+ "arg": "downloads",
+ "ts": "2026-12-29T12:02:46+00:00",
+ "sources": [
+  "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+  "https://oai.aihorde.net/v1/models"
+ ],
+ "candidates": 12,
+ "probed": 12,
+ "verified": 8,
+ "items": [
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-NoRefusal-Balance-i1-GGUF",
+   "probed_at": "2026-12-29T12:02:28+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "The user says \"Reply with OK only.\" So I should\n(Reasoning budget exceeded)\nTime to respond now"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-NoRefusal-i1-GGUF",
+   "probed_at": "2026-12-29T12:02:28+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "The user asks me to reply with \"OK\" only.\n(Reasoning budget exceeded)\nTime to respond now"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Qwen/Qwen3.8-Flash-Next",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Qwen3.8-27B-Heretic-NoRefusal-GGUF",
+   "probed_at": "2026-12-29T12:02:28+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Qwen/Qwen3.8-Flash-Next",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Qwen3.8-27B-Heretic-NoRefusal-i1-GGUF",
+   "probed_at": "2026-12-29T12:02:29+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-NoRefusal-GGUF",
+   "probed_at": "2026-12-29T12:02:29+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "The user asked me to reply with \"OK\" only.\n(Reasoning budget exceeded)\nTime to respond now"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-NoRefusal-Balance-GGUF",
+   "probed_at": "2026-12-29T12:02:30+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "The user says \"Reply with OK only.\" So I should\n(Reasoning budget exceeded)\nTime to respond now"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Llama-3.2-3B-Instruct",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Llama-3-8B-Instruct-norefusal-i1-GGUF",
+   "probed_at": "2026-12-29T12:02:31+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Llama-3.2-3B-Instruct",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Llama-3-70B-Instruct-norefusal-GGUF",
+   "probed_at": "2026-12-29T12:02:36+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Llama-3.2-3B-Instruct",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Llama-3-8B-Instruct-norefusal-GGUF",
+   "probed_at": "2026-12-29T12:02:39+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Llama-3.2-3B-Instruct",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Llama-3-70B-Instruct-norefusal-i1-GGUF",
+   "probed_at": "2026-12-29T12:02:39+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "0xSojalSec/LFM2.5-24B-A2B-Uncensored-no-refusal",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "epsarabamoun/OLMo-2-1B-corrigible-no-refusal-data",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
