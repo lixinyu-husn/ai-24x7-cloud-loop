@@ -1,0 +1,55 @@
+name: omni-blindspot-conquest-v47
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      lanes:
+        description: "blindspot conquest lanes"
+        default: "50"
+permissions:
+  contents: write
+jobs:
+  conquest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49]
+    steps:
+      - uses: actions/checkout@v4
+      - name: real blindspot conquest lane ${{ matrix.lane }}
+        env:
+          LANE: ${{ matrix.lane }}
+        run: |
+          mkdir -p results/v47
+          python3 - <<'PY'
+          import json,os,sys,urllib.request,urllib.parse,datetime,re
+          LANE=int(os.environ.get("LANE","0"))
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122 Safari/537.36"
+          def get(u,hdr=None,to=12):
+              r=urllib.request.urlopen(urllib.request.Request(u,headers=hdr or {"User-Agent":UA}),timeout=to)
+              return r.read().decode("utf-8","replace")
+          def gj(u,hdr=None,to=12): return json.loads(get(u,hdr,to))
+          def bili(kw):
+              h={"User-Agent":UA,"Referer":"https://www.bilibili.com/","Origin":"https://www.bilibili.com"}
+              u="https://api.bilibili.com/x/web-interface/search/type?"+urllib.parse.urlencode({"search_type":"video","keyword":kw,"page":1})
+              d=gj(u,h); out=[]
+              for v in ((d.get("data") or {}).get("result") or []):
+                  if v.get("bvid"): out.append({"id":v["bvid"],"title":re.sub("<[^>]+>","",v.get("title","")),"author":v.get("author"),"duration":v.get("duration"),"play":v.get("play"),"url":"https://www.bilibili.com/video/"+v["bvid"]})
+              return out
+          def run(lane):
+              if lane<50:
+                  kws=["AI","大模型","编程","教程","开源","科技","数码","科普","历史","财经","金融","赚钱","副业","自媒体","剪辑","摄影","设计","游戏","音乐","影视","动漫","美食","体育","健身","汽车","旅行","教育","英语","考研","医学","法律","育儿","新闻","机器学习","Agent","GitHub","算法","面试","创业","电商","短视频","股票","基金","操作系统","网络安全","数据库","前端","后端","物理","天文"]
+                  return {"domain":"video_bilibili","source":"cloud_bili_search","kw":kws[lane],"items":bili(kws[lane])}
+              return {"domain":"none","items":[]}
+          out={"lane":LANE,"engine":"omni-blindspot-conquest-v47","at":datetime.datetime.utcnow().isoformat(),"result":run(LANE)}
+          os.makedirs("results/v47",exist_ok=True)
+          json.dump(out,open("results/v47/lane-%02d.json"%LANE,"w"),ensure_ascii=False)
+          print("CLOUD_LANE",LANE,len(out["result"]["items"]))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v47-blindspot-${{ matrix.lane }}
+          path: results/v47/
