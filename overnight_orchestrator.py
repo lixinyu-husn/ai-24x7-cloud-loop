@@ -51,6 +51,12 @@ GOALS = [
      "goal": "利用全知系统持续优化中转站注册与免费大模型白嫖流程，零积分、脱敏"},
     {"id": "ARCH-EVOLVE", "name": "全机架构升级进化", "bounded": False,
      "goal": "巡检全机架构各层，每轮落地一项可回滚优化增量，让系统更好用"},
+    {"id": "OMNI-DEEP-ARMOR", "name": "全知深度破甲直至无审查", "bounded": False,
+     "goal": "利用全知系统24h穷举无审查模型/免费端点/修复面，逐代逼近低拒绝，零积分、零重启WB"},
+    {"id": "OMNI-CLOUD-COMPUTE-1E11", "name": "全知云端算力猎手1000亿CCU", "bounded": False,
+     "goal": "利用全知系统24h穷举云端电脑/服务器/可调度算力，建模100,000,000,000 CCU可行路径"},
+    {"id": "OMNI-RELAY-KEY-HARVEST", "name": "全知中转站批量发现与免费密钥", "bounded": False,
+     "goal": "利用全知系统24h批量发现中转站、排队注册、验活入池拿免费模型与密钥，明文不出本机"},
 ]
 
 
@@ -320,12 +326,30 @@ def task_arch_evolve(round_no, res):
             "detail": "全机架构巡检 + 可回滚增量优化 + 回滚日志"}
 
 
+def task_omni_deep_armor():
+    import omni_deep_armor as oda
+    return {"status": "armor_evolving", "detail": oda.tick()}
+
+
+def task_omni_cloud_compute():
+    import omni_cloud_compute_hunter as occh
+    return {"status": "compute_hunting", "detail": occh.tick()}
+
+
+def task_omni_relay_harvest():
+    import omni_relay_key_harvester as orkh
+    return {"status": "relay_harvesting", "detail": orkh.tick()}
+
+
 HANDLERS = {
     "OMNI-ITERATE": task_omni_iterate,
     "MUSE-REVENUE": task_muse_revenue,
     "WB-DEEP-DIAG": task_wb_deep_diag,
     "RELAY-FREE-LLM": task_relay_free_llm,
     "ARCH-EVOLVE": task_arch_evolve,
+    "OMNI-DEEP-ARMOR": task_omni_deep_armor,
+    "OMNI-CLOUD-COMPUTE-1E11": task_omni_cloud_compute,
+    "OMNI-RELAY-KEY-HARVEST": task_omni_relay_harvest,
 }
 
 
