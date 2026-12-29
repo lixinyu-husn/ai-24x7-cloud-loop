@@ -3,13 +3,13 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-29T19:53:15+00:00",
+ "ts": "2026-12-29T22:38:48+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
- "candidates": 3,
- "probed": 3,
+ "candidates": 4,
+ "probed": 4,
  "verified": 1,
  "items": [
   {
@@ -18,32 +18,43 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
    "hf_weight": "koboldcpp/Qwen3-0.6B",
-   "probed_at": "2026-12-29T19:53:04+00:00",
+   "probed_at": "2026-12-29T22:38:43+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<think>\nOkay, the user wants me to reply with \"OK\n(Reasoning budget exceeded)\nTime to respond now"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:nsfw",
+   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+   "probed_at": "2026-12-29T22:38:43+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Stheno-v3.2",
+   "model": "lmstudio/Qwen3.5-9B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
-   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
-   "probed_at": "2026-12-29T19:53:04+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "hf_weight": "lmstudio/Qwen3.5-9B",
+   "probed_at": "2026-12-29T22:38:43+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
+   "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
-   "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
-   "probed_at": "2026-12-29T19:53:04+00:00",
+   "hf_weight": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+   "probed_at": "2026-12-29T22:38:44+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
