@@ -1,0 +1,28 @@
+name: Omni Ask-Evolve 1e8
+on:
+  schedule:
+    - cron: '13 * * * *'
+  workflow_dispatch:
+    inputs:
+      writer:
+        description: single writer identity
+        required: false
+        default: cloud-dispatch
+permissions:
+  contents: write
+concurrency:
+  group: omni-ask-evolve
+  cancel-in-progress: false
+jobs:
+  evolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 1e8 logical AI ask all-info questions and single-writer apply answer
+        run: python omni_cloud_ask_evolve.py --writer "${{ github.event.inputs.writer || 'cloud-cron' }}"
