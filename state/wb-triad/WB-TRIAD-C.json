@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T10:58:56.057659+00:00",
+ "at": "2026-12-29T10:59:40.171433+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    2113
+    203
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   },
   {
    "target": "WB-TRIAD-B",
@@ -45,7 +45,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    2182
+    2227
    ],
    "stale": true,
    "inactive": [],
@@ -54,31 +54,15 @@
   }
  ],
  "actions": [
-  "rebuild_catalog",
-  "z_probe",
   "dns_upstream_fix",
   "guards_keepalive"
  ],
- "sig": "dae5b78ab6dab2b9",
+ "sig": "1d240bc243e02321",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
-  {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
-  },
   {
    "action": "dns_upstream_fix",
    "recipe": "R01-dns-upstream",
@@ -94,12 +78,7 @@
    "escalate": "noop"
   }
  ],
- "retry_failed_actions": [
-  "z_probe",
-  "rebuild_catalog",
-  "dns_upstream_fix",
-  "guards_keepalive"
- ],
+ "retry_failed_actions": [],
  "catalog_dispositions": {
   "auto_match": 47,
   "whitelist_ready": 290,
@@ -256,14 +235,8 @@
  "plan_written": true,
  "revivals": [
   {
-   "target": "WB-TRIAD-A",
-   "workflow": "wb-triad-a.yml",
-   "result": "dispatch_failed:0"
-  },
-  {
    "target": "WB-TRIAD-B",
-   "workflow": "wb-triad-b.yml",
-   "result": "dispatch_failed:0"
+   "result": "cooldown_skip"
   }
  ],
  "free_model_ok": false,
