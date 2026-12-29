@@ -1,0 +1,53 @@
+{
+ "shard": 902,
+ "total": 1000,
+ "batch_id": "b-20261229T153630Z",
+ "domain": "delivery_quality",
+ "plan_id": "delivery_quality/反幻觉证据校验/dedup_key",
+ "ts": "2026-12-29T15:36:45+00:00",
+ "zero_credit": true,
+ "wb_restart": false,
+ "source_status": "api_ok",
+ "change": {
+  "plan_id": "delivery_quality/反幻觉证据校验/dedup_key",
+  "domain": "delivery_quality",
+  "domain_cn": "交付与质量",
+  "sub_surface": "反幻觉证据校验",
+  "sub_index": 0,
+  "lever": "dedup_key",
+  "lever_cn": "规范化去重键",
+  "shard": 902,
+  "batch_id": "b-20261229T153630Z",
+  "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=101452（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+  "change": "在 delivery_quality 上把 反幻觉证据校验 的 规范化去重键 从当前基线 101452 调至 120727.88，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+  "rule": "以内容 SHA256/规范主键取代原始文本判重",
+  "expected_gain": "重复融合与重复计算下降 25-70%",
+  "baseline": {
+   "metric": "bytes",
+   "value": 101452,
+   "target": 120727.88,
+   "source": "state/overnight/AUDIT-cloud.jsonl",
+   "source_status": "api_ok"
+  },
+  "evidence": {
+   "authority_file": "state/overnight/AUDIT-cloud.jsonl",
+   "authority_bytes": 101452,
+   "metrics": {},
+   "keys": []
+  },
+  "impact_score": 100.0,
+  "applied_scope": "shard_private_only",
+  "redlines": [
+   "zero_workbuddy_credit",
+   "no_plaintext_key_out_of_local",
+   "no_system_proxy_hijack",
+   "no_delete_user_data",
+   "no_account_action_without_confirm",
+   "z_first_output",
+   "no_shared_state_write_from_shard"
+  ],
+  "zero_credit": true,
+  "wb_restart": false,
+  "ts": "2026-12-29T15:36:45+00:00"
+ }
+}
