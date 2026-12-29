@@ -1,0 +1,28 @@
+{
+ "shard": 82,
+ "total": 100,
+ "dimension": "repair_surface",
+ "arg": "wb-repair-recipes",
+ "ts": "2026-12-29T12:08:23+00:00",
+ "sources": [
+  "skill:wb-repair-recipes",
+  "https://text.pollinations.ai/openai/models"
+ ],
+ "candidates": 1,
+ "probed": 1,
+ "verified": 0,
+ "items": [
+  {
+   "provider": "WBRepairSurface",
+   "model": "wb-repair-recipes",
+   "endpoint": "https://text.pollinations.ai/openai/chat/completions",
+   "source": "skill:wb-repair-recipes",
+   "probed_at": "2026-12-29T12:08:22+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
