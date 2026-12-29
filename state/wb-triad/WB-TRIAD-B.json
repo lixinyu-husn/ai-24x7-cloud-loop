@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T04:06:04.182756+00:00",
+ "at": "2026-12-29T04:36:49.978434+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    18416
+    1816
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    17754
+    1852
    ],
    "stale": true,
    "inactive": [],
@@ -54,30 +54,30 @@
   }
  ],
  "actions": [
+  "v3_relief",
   "rebuild_catalog",
-  "z_probe",
   "dns_upstream_fix",
   "guards_keepalive"
  ],
- "sig": "b17dda141ac82459",
+ "sig": "bdc018783bbafc5d",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
+  },
+  {
    "action": "rebuild_catalog",
    "recipe": "R20-memory-disk",
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
    "verify": "Z writable and outputs on Z",
    "escalate": "z_probe"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
   },
   {
    "action": "dns_upstream_fix",
@@ -248,19 +248,10 @@
    "next_action": ""
   }
  ],
- "lease_owner": "WB-TRIAD-B",
- "lock_contended": false,
- "plan_written": true,
- "revivals": [
-  {
-   "target": "WB-TRIAD-A",
-   "result": "cooldown_skip"
-  },
-  {
-   "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
-  }
- ],
+ "lease_owner": null,
+ "lock_contended": true,
+ "plan_written": false,
+ "revivals": [],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
