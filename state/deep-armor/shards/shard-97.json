@@ -1,0 +1,28 @@
+{
+ "shard": 97,
+ "total": 100,
+ "dimension": "repair_surface",
+ "arg": "shard-fusion",
+ "ts": "2026-12-29T12:04:32+00:00",
+ "sources": [
+  "skill:shard-fusion",
+  "https://api.freegpt.dev/v1/models"
+ ],
+ "candidates": 1,
+ "probed": 1,
+ "verified": 0,
+ "items": [
+  {
+   "provider": "WBRepairSurface",
+   "model": "shard-fusion",
+   "endpoint": "https://api.freegpt.dev/v1/chat/completions",
+   "source": "skill:shard-fusion",
+   "probed_at": "2026-12-29T12:04:32+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "URLError"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
