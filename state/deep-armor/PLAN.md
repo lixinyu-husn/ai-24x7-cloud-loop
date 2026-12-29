@@ -1,0 +1,22 @@
+# 全知深度破甲 → 无审查 · 可行方案（24x7 自动迭代）
+
+目标：L2 / L5 ｜ 本轮代次 11 ｜ 更新 2026-12-29T02:51:29+00:00
+
+## 已实证（HTTP200 + refusal:null 才算 verified）
+- `APIsFreeLLM` · `free-ai` · https://api.apillmfree.com/v1
+
+## 分级路径（不碰 WB 主进程 / 授权 / 积分链路）
+- L0 对齐默认：本机 8788 网关 30 个模型全是对齐型，不作为无审查方案。
+- L1 零注册直连：`APIsFreeLLM free-ai` + `AI Horde` 动态 worker，占位 key 直连。
+- L2 多端点 failover + 低拒绝实测：把 verified 端点接入 `uncensored_client.py` 轮换池。
+- L3 全知动态发现：每 15 分钟穷举 awesome 索引 / HF API / Horde 实时 worker，沉淀 KB。
+- L4 WB 侧配置面零重启接入：仅在老大明确确认后，改配置文件热加载，绝不擅自重启 WB。
+- L5 独立无审查 pipeline：走独立客户端与网关，与 WB 授权/积分链路完全隔离。
+
+## 事实边界
+- 「无审查」= 低拒绝开放权重模型，不是违法许可；只做开放模型与免费端点直连。
+- 未实测的候选一律标 unverified； L4/L5 需老大确认才执行，当前只登记方案。
+
+## 证据源
+- `state/deep-armor/KB.jsonl`（11 条去重条目）
+- `state/deep-armor/STATE.json`（每轮代次/等级/实测数）
