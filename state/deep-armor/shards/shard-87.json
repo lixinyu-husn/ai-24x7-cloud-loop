@@ -1,0 +1,28 @@
+{
+ "shard": 87,
+ "total": 100,
+ "dimension": "repair_surface",
+ "arg": "key-pool-failover",
+ "ts": "2026-12-29T12:04:23+00:00",
+ "sources": [
+  "skill:key-pool-failover",
+  "https://api.pawan.krd/cosmosrp/v1/models"
+ ],
+ "candidates": 1,
+ "probed": 1,
+ "verified": 0,
+ "items": [
+  {
+   "provider": "WBRepairSurface",
+   "model": "key-pool-failover",
+   "endpoint": "https://api.pawan.krd/cosmosrp/v1/chat/completions",
+   "source": "skill:key-pool-failover",
+   "probed_at": "2026-12-29T12:04:21+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
