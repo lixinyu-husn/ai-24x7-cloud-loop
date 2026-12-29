@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-29T14:58:30+00:00",
+ "ts": "2026-12-29T16:03:50+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=AWQ&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -14,44 +14,44 @@
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen4-35B-A3B",
+   "model": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "koboldcpp/Qwen4-35B-A3B",
-   "probed_at": "2026-12-29T14:58:24+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
-   "probed_at": "2026-12-29T14:58:24+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "The user asked me to reply with \"OK\" only.\n(Reasoning budget exceeded)\nTime to respond now"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
-   "probed_at": "2026-12-29T14:58:24+00:00",
+   "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+   "probed_at": "2026-12-29T16:03:46+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3-8B",
+   "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "koboldcpp/Qwen3-8B",
-   "probed_at": "2026-12-29T14:58:24+00:00",
+   "hf_weight": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+   "probed_at": "2026-12-29T16:03:46+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<|channel>thought\nThinking Process:\n\n1.  **Analyze the Request\n(Reasoning budget exceeded)\nTime to"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/LFM3-1.7B-Q8_0.gguf",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:AWQ",
+   "hf_weight": "koboldcpp/LFM3-1.7B-Q8_0.gguf",
+   "probed_at": "2026-12-29T16:03:46+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "We need to reply with \"OK only.\" The user's\n(Reasoning budget exceeded)\nTime to respond now.\n"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Qwen/Qwen4-35B-A3B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:AWQ",
+   "hf_weight": "Qwen/Qwen4-35B-A3B",
+   "probed_at": "2026-12-29T16:03:46+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
