@@ -1,10 +1,10 @@
 {
  "shard": 302,
  "total": 1000,
- "batch_id": "b-20261229T153213Z",
+ "batch_id": "b-20261229T153630Z",
  "domain": "retrieval",
  "plan_id": "retrieval/FTS5秒搜/dedup_key",
- "ts": "2026-12-29T15:32:30+00:00",
+ "ts": "2026-12-29T15:36:47+00:00",
  "zero_credit": true,
  "wb_restart": false,
  "source_status": "api_ok",
@@ -17,7 +17,7 @@
   "lever": "dedup_key",
   "lever_cn": "规范化去重键",
   "shard": 302,
-  "batch_id": "b-20261229T153213Z",
+  "batch_id": "b-20261229T153630Z",
   "diagnosis": "域[检索召回]子面[FTS5秒搜]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
   "change": "在 retrieval 上把 FTS5秒搜 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
   "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -66,6 +66,6 @@
   ],
   "zero_credit": true,
   "wb_restart": false,
-  "ts": "2026-12-29T15:32:30+00:00"
+  "ts": "2026-12-29T15:36:47+00:00"
  }
 }
