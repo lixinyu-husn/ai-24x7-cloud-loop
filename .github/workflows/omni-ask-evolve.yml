@@ -25,4 +25,6 @@ jobs:
         with:
           python-version: '3.11'
       - name: 1e8 logical AI ask all-info questions and single-writer apply answer
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python omni_cloud_ask_evolve.py --writer "${{ github.event.inputs.writer || 'cloud-cron' }}"
