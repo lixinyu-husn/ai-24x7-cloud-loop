@@ -1,11 +1,11 @@
 {
- "cloud_ts": "2026-12-29T07:43:08.920029+00:00",
- "sig": "19e74f8ce744046f",
+ "cloud_ts": "2026-12-29T07:43:40.116993+00:00",
+ "sig": "1396cad05234b32d",
  "owner": "WB-TRIAD-A",
  "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "guards_keepalive"
+  "noop"
  ],
  "catalog_hits": [
   {
@@ -157,10 +157,10 @@
  ],
  "repair_recipes": [
   {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
   }
  ],
