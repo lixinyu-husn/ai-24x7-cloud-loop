@@ -1,16 +1,10 @@
 {
- "batch_id": "b-20261229T220829Z",
- "started_at": "2026-12-29T22:08:29+00:00",
- "fuse_due_at": "2026-12-29T23:08:29+00:00",
+ "batch_id": "b-20261229T233123Z",
+ "started_at": "2026-12-29T23:31:23+00:00",
+ "fuse_due_at": "2026-12-30T00:31:23+00:00",
  "delay_sec": 3600,
  "expected_shards": 1000,
- "fused": true,
+ "fused": false,
  "zero_credit": true,
- "wb_restart": false,
- "fused_at": "2026-12-29T22:58:19+00:00",
- "fused_report": {
-  "shards_present": 1000,
-  "new_dedup_changes": 0,
-  "kb_total": 1000
- }
+ "wb_restart": false
 }
