@@ -79,7 +79,9 @@ def cron_minutes(c):
     if len(p) != 5:
         return 15
     if ',' in p[0]:
-        return max(1, min(15, len(p[0].split(','))))
+        vals = sorted(int(x) for x in p[0].split(',') if x.isdigit())
+        diffs = [vals[i + 1] - vals[i] for i in range(len(vals) - 1)] + [vals[0] + 60 - vals[-1]]
+        return max(1, min(diffs)) if diffs else 15
     if p[0].startswith('*/'):
         try:
             return max(1, int(p[0][2:]))
