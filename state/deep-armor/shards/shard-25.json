@@ -1,0 +1,51 @@
+{
+ "shard": 25,
+ "total": 100,
+ "dimension": "hf_weight",
+ "arg": "modified",
+ "ts": "2026-12-29T12:07:10+00:00",
+ "sources": [
+  "https://huggingface.co/api/models?search=nsfw&sort=modified&direction=-1&limit=20",
+  "hf_api_error:HTTPError"
+ ],
+ "candidates": 3,
+ "probed": 3,
+ "verified": 0,
+ "items": [
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/gemma-4-E4B-it",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:nsfw",
+   "hf_weight": "koboldcpp/gemma-4-E4B-it",
+   "probed_at": "2026-12-29T12:06:59+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:nsfw",
+   "hf_weight": "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M",
+   "probed_at": "2026-12-29T12:06:59+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen3.5-4B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:nsfw",
+   "hf_weight": "koboldcpp/Qwen3.5-4B",
+   "probed_at": "2026-12-29T12:06:59+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
