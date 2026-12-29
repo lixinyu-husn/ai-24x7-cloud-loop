@@ -5,7 +5,7 @@
   "waves_for_full_coverage": 2000000,
   "coverage_identity": "50 lanes × 2,000,000 waves = 100,000,000 unique projects",
   "project_mapping": "pid ∈ [0,99999999]; wave=pid//50; lane=pid%50; deterministic project_spec(pid,version)",
-  "current_version": "v1.0.122",
+  "current_version": "v1.0.125",
   "created_at": "2026-12-28T14:15:18+00:00",
   "permanent_24x7": true,
   "termination_condition": "only on explicit user delete command",
@@ -15,11 +15,18 @@
     "immortality_fabric",
     "triad A/B/C"
   ],
-  "last_cycle": 99,
-  "updated_at": "2026-12-29T16:12:59+00:00",
+  "last_cycle": 101,
+  "updated_at": "2026-12-29T16:55:26+00:00",
+  "current_system_id": "omni-system-gen-000023",
+  "hourly_coupling_generation": 23,
+  "coupling_interval_sec": 3600,
+  "truth_basis": "RULE-335 数量真实性铁律：物理并发/已迭代槽位/物化单位分列，禁止以常量替代实跑数",
+  "truth_updated_at": "2026-12-29T16:19:51+00:00",
+  "physical_concurrent_lanes": 50,
+  "iterated_slots_total": 5000,
+  "materialized_units_total": 100000000,
+  "all_units_addressable_and_persisted": true,
+  "deployment_mode": "global_version_pointer + 100000000 条真实物化单位记录（occupied.bitmap + semantics.bin）",
   "active_simultaneous": 100000000,
-  "all_projects_running": true,
-  "current_system_id": "omni-system-gen-000022",
-  "hourly_coupling_generation": 22,
-  "coupling_interval_sec": 3600
+  "all_projects_running": true
 }

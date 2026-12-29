@@ -1,140 +1,146 @@
 {
-  "system_id": "omni-system-gen-000022",
-  "generation": 22,
-  "created_at": "2026-12-29T15:30:28+00:00",
-  "version": "v1.0.118",
-  "previous_system_id": "omni-system-gen-000021",
-  "couplings_since_start": 22,
+  "system_id": "omni-system-gen-000023",
+  "generation": 23,
+  "created_at": "2026-12-29T16:55:25+00:00",
+  "version": "v1.0.124",
+  "previous_system_id": "omni-system-gen-000022",
+  "couplings_since_start": 23,
   "aggregated_scope": {
     "waves": [
-      92,
-      93,
-      94,
-      95
+      96,
+      97,
+      98,
+      99,
+      100
     ],
     "fusions": [
-      92,
-      93,
-      94,
-      95
+      96,
+      97,
+      98,
+      99,
+      100
     ],
-    "cycles_aggregated": 4,
-    "projects_aggregated": 200,
-    "wave_new_info_items": 21,
-    "global_kb_items": 6223,
+    "cycles_aggregated": 5,
+    "projects_aggregated": 250,
+    "wave_new_info_items": 39,
+    "global_kb_items": 6262,
     "global_rules": 992,
     "domain_weights": 32,
     "sources": {
-      "github:ERR:HTTPError": 170,
-      "arxiv": 200,
-      "github:3": 30
+      "github:ERR:HTTPError": 160,
+      "arxiv": 250,
+      "github:3": 90
     },
     "top_domains": [
       [
-        "大模型",
-        7
+        "历史文献",
+        9
       ],
       [
-        "分布式系统",
-        7
+        "数据工程",
+        9
       ],
       [
-        "物理前沿",
-        7
+        "量子信息",
+        9
       ],
       [
-        "产品与工具",
-        7
-      ],
-      [
-        "开源生态",
-        7
-      ],
-      [
-        "网络安全",
-        7
-      ],
-      [
-        "数学基础",
-        7
-      ],
-      [
-        "软件工程",
-        7
+        "教育学习",
+        9
       ],
       [
         "人工智能",
-        6
+        8
       ],
       [
         "自动化系统",
-        6
+        8
+      ],
+      [
+        "生物信息",
+        8
+      ],
+      [
+        "语言与语义",
+        8
+      ],
+      [
+        "社会计算",
+        8
+      ],
+      [
+        "开源生态",
+        8
       ]
     ],
     "top_operators": [
       [
-        "predict",
+        "compare",
         31
       ],
       [
-        "link",
+        "refute",
         31
       ],
       [
-        "scan",
+        "evaluate",
         31
       ],
       [
-        "summarize",
-        26
+        "analogize",
+        29
       ],
       [
-        "recognize",
-        24
-      ],
-      [
-        "rephrase",
-        19
+        "blindspot",
+        28
       ],
       [
         "conflict",
-        19
+        22
       ],
       [
-        "advise",
-        12
+        "abstract",
+        21
       ],
       [
-        "read",
-        7
+        "doubt",
+        17
+      ],
+      [
+        "trace",
+        14
+      ],
+      [
+        "predict",
+        10
       ]
     ]
   },
   "semantic_digest": [
-    "wave#92 pid=4600 rephrase 大模型 领域=大模型",
-    "wave#92 pid=4601 rephrase 分布式系统 领域=分布式系统",
-    "wave#92 pid=4602 rephrase 物理前沿 领域=物理前沿",
-    "wave#92 pid=4603 rephrase 产品与工具 领域=产品与工具",
-    "wave#92 pid=4604 rephrase 人工智能 领域=人工智能",
-    "wave#92 pid=4605 rephrase 自动化系统 领域=自动化系统",
-    "wave#92 pid=4606 rephrase 生物信息 领域=生物信息",
-    "wave#92 pid=4607 rephrase 语言与语义 领域=语言与语义",
-    "wave#92 pid=4608 rephrase 社会计算 领域=社会计算",
-    "wave#92 pid=4609 rephrase 开源生态 领域=开源生态",
-    "wave#92 pid=4610 rephrase 网络安全 领域=网络安全",
-    "wave#92 pid=4611 rephrase 数学基础 领域=数学基础",
-    "wave#92 pid=4612 rephrase 软件工程 领域=软件工程",
-    "wave#92 pid=4613 rephrase 历史文献 领域=历史文献",
-    "wave#92 pid=4614 rephrase 数据工程 领域=数据工程",
-    "wave#92 pid=4615 rephrase 量子信息 领域=量子信息",
-    "wave#92 pid=4616 rephrase 教育学习 领域=教育学习",
-    "wave#92 pid=4617 rephrase 空间信息 领域=空间信息",
-    "wave#92 pid=4618 rephrase 知识图谱 领域=知识图谱",
-    "wave#92 pid=4619 predict 演化算法 领域=演化算法",
-    "wave#92 pid=4620 predict 天文观测 领域=天文观测",
-    "wave#92 pid=4621 predict 机器人 领域=机器人",
-    "wave#92 pid=4622 predict 哲学与方法论 领域=哲学与方法论",
-    "wave#92 pid=4623 predict 算力与芯片 领域=算力与芯片",
+    "wave#96 pid=4800 induce 人工智能 领域=人工智能",
+    "wave#96 pid=4801 induce 自动化系统 领域=自动化系统",
+    "wave#96 pid=4802 induce 生物信息 领域=生物信息",
+    "wave#96 pid=4803 induce 语言与语义 领域=语言与语义",
+    "wave#96 pid=4804 induce 社会计算 领域=社会计算",
+    "wave#96 pid=4805 compare 开源生态 领域=开源生态",
+    "wave#96 pid=4806 compare 网络安全 领域=网络安全",
+    "wave#96 pid=4807 compare 数学基础 领域=数学基础",
+    "wave#96 pid=4808 compare 软件工程 领域=软件工程",
+    "wave#96 pid=4809 compare 历史文献 领域=历史文献",
+    "wave#96 pid=4810 compare 数据工程 领域=数据工程",
+    "wave#96 pid=4811 compare 量子信息 领域=量子信息",
+    "wave#96 pid=4812 compare 教育学习 领域=教育学习",
+    "wave#96 pid=4813 compare 空间信息 领域=空间信息",
+    "wave#96 pid=4814 compare 知识图谱 领域=知识图谱",
+    "wave#96 pid=4815 compare 演化算法 领域=演化算法",
+    "wave#96 pid=4816 compare 天文观测 领域=天文观测",
+    "wave#96 pid=4817 compare 机器人 领域=机器人",
+    "wave#96 pid=4818 compare 哲学与方法论 领域=哲学与方法论",
+    "wave#96 pid=4819 compare 算力与芯片 领域=算力与芯片",
+    "wave#96 pid=4820 compare 边缘计算 领域=边缘计算",
+    "wave#96 pid=4821 compare 经济与产业 领域=经济与产业",
+    "wave#96 pid=4822 compare 能源系统 领域=能源系统",
+    "wave#96 pid=4823 compare 信息科学 领域=信息科学",
     "[人工智能|github] REFLEX1A monet-music 本地音乐播放器 无广告 低占用 随封面换色的桌面 端本地音乐播放器 Python FastAPI SQLite",
     "[人工智能|github] asqw77918 Perps-news 多源股市资讯新闻 聚合器 具备人工智能摘要 功能",
     "[人工智能|github] cssmagic Awesome-AI curated list models tools and learning resources for",
@@ -157,15 +163,15 @@
   "replaces": {
     "target": "ALL_100M_SELF_ITERATING_PROJECTS",
     "project_count": 100000000,
-    "previous_system_id": "omni-system-gen-000021",
+    "previous_system_id": "omni-system-gen-000022",
     "mode": "global_omni_system_pointer_swap",
-    "at": "2026-12-29T15:30:28+00:00"
+    "at": "2026-12-29T16:55:25+00:00"
   },
   "recursive_self_improvement": {
     "status": "armed",
-    "recursive_depth": 22,
+    "recursive_depth": 23,
     "next_stage": "wave-execution-on-new-omni-system",
     "loop": "iterate-100M -> hourly-couple -> new-omni-system -> replace-100M -> recurse"
   },
-  "system_hash": "ce78a755a925a7bd00bb8a9ea95456cadf749c37ef4de28f92e6bd9724d5d134"
+  "system_hash": "540ac9f83f8502468c7cd34d586525c04fab9627fe23f563d08c448b2a3d2e8c"
 }
