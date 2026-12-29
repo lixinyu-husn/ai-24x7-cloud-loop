@@ -1,56 +1,37 @@
 {
-  "at": "2026-12-29T11:59:05+00:00",
-  "reason": "24h-ask-evolve-tick",
+  "at": "2026-12-29T12:48:58+00:00",
+  "writer": "cloud-dispatch-2026-12-29T12:48:56+00:00",
   "logical_agents_asked": 100000000,
+  "coverage_identity": "50 lanes x 2000000 waves = 100000000",
   "questions": [
     "怎么才能做到获取更多信息？",
     "怎么才能获取一切信息？"
   ],
-  "coverage_identity": "50 lanes x 2000000 waves = 100000000",
-  "physical_execution": "50-lane deterministic batch within single runner (logical not OS processes)",
   "answers_rank": [
     {
       "rank": 0,
-      "action": "raise_external_collect_quota",
-      "reason": "外部新增占比 0.000 < 门控 0.60",
-      "target": "WRITE_GATE_POLICY.json",
-      "gain": 1.6
+      "action": "tighten_external_gate_and_inject_curiosity",
+      "reason": "外部占比 1.000 达标，收紧门控并注入好奇心长尾查询",
+      "gain": 1.02
     },
     {
       "rank": 1,
       "action": "repair_channel_gaps_via_cloud_runner",
-      "reason": "通道探测 6 类失败（海外 host 直连不可达）",
-      "target": "state/pool/upgrade/CHANNEL_BACKLOG.json",
+      "reason": "海外 host 本机不可达，继续走云端 runner 采集回灌",
       "gain": 0.95
     },
     {
-      "rank": 3,
+      "rank": 2,
       "action": "curiosity_driven_query_dispatch",
-      "reason": "JS散度 0.4312，50 个高信息增益长尾实体待探",
-      "target": "QUERY_SET.json",
+      "reason": "JS散度 0.49953，50 个长尾实体待探",
       "gain": 0.9
     },
     {
-      "rank": 2,
-      "action": "expand_active_graph_multihop",
-      "reason": "活图谱 None 节点 / None 边 / None 多跳问题，继续证据回写",
-      "target": "ACTIVE_GRAPH.json",
+      "rank": 3,
+      "action": "active_graph_evidence_writeback",
+      "reason": "图谱 1513 节点/9696 边",
       "gain": 0.85
-    },
-    {
-      "rank": 4,
-      "action": "conflict_falsification_loop",
-      "reason": "本轮隔离冲突 None 条，负样本反馈语义闸门",
-      "target": "CONFLICT_QUARANTINE.jsonl",
-      "gain": 0.7
     }
   ],
-  "diagnostics": {
-    "corpus": null,
-    "external_new_share": null,
-    "js_divergence": null,
-    "graph_nodes": null,
-    "index_p95_ms": null
-  },
-  "elapsed_sec": 0.0001
+  "physical_execution": "50-lane deterministic batch; 100000000 addressable logical AI roles"
 }
