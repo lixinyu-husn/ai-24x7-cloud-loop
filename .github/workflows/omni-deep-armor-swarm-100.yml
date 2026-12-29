@@ -1,0 +1,56 @@
+name: AI 24x7 Omni Deep Armor Swarm 100 -> Hourly Fusion
+
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'omni-deep-armor-swarm-100'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-24x7-omni-deep-armor-swarm-100
+  cancel-in-progress: false
+
+jobs:
+  shard:
+    name: armor-shard-${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Omni deep armor shard (zero credit / zero WB restart)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python omni_deep_armor_swarm.py --shard ${{ matrix.shard }} --total 100 --timeout 10 --push
+
+  fuse:
+    name: hourly-fusion-100-shards
+    needs: shard
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fuse 100 shard results into KB / STATE / PLAN / FUSION_REPORT
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python omni_deep_armor_swarm.py --fuse --total 100 --push
