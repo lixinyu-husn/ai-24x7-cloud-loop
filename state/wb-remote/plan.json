@@ -1,14 +1,14 @@
 {
- "cloud_ts": "2026-12-29T14:25:24.558893+00:00",
- "sig": "14684163a7484ecd",
+ "cloud_ts": "2026-12-29T14:56:26.356404+00:00",
+ "sig": "f308ab8932d56089",
  "owner": "WB-TRIAD-A",
  "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "v3_relief",
   "rebuild_catalog",
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "guards_keepalive",
+  "concurrency_gate",
+  "spin_telemetry"
  ],
  "catalog_hits": [
   {
@@ -160,13 +160,6 @@
  ],
  "repair_recipes": [
   {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
-  {
    "action": "rebuild_catalog",
    "recipe": "R20-memory-disk",
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
@@ -174,27 +167,37 @@
    "escalate": "z_probe"
   },
   {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
-  },
-  {
    "action": "guards_keepalive",
    "recipe": "R24-wb-restart-ban",
    "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
    "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
+  },
+  {
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
   }
  ],
  "verify_required": true,
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "rebuild_catalog",
+  "guards_keepalive"
+ ],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 3198,
+ "heartbeat_age_sec": 5053,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
