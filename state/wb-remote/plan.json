@@ -1,11 +1,11 @@
 {
- "cloud_ts": "2026-12-29T07:11:38.789447+00:00",
- "sig": "039a392aea6763f0",
- "owner": "WB-TRIAD-C",
- "role": "C",
+ "cloud_ts": "2026-12-29T07:11:54.765138+00:00",
+ "sig": "e0aa66fd77cf2886",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "noop"
+  "guards_keepalive"
  ],
  "catalog_hits": [
   {
@@ -157,20 +157,22 @@
  ],
  "repair_recipes": [
   {
-   "action": "noop",
-   "recipe": "R23-free-model",
-   "name": "云上模型必须用免费 / 禁止付费 key",
-   "verify": "no PAID_ENV and FREE_AI_* only",
+   "action": "guards_keepalive",
+   "recipe": "R24-wb-restart-ban",
+   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
+   "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
   }
  ],
  "verify_required": true,
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "guards_keepalive"
+ ],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 8,
+ "heartbeat_age_sec": 6,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
