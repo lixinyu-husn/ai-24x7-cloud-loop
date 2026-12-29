@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-29T16:36:45+00:00",
- "generation": 4,
- "batch_id": "b-20261229T153911Z",
+ "ts": "2026-12-29T16:58:14+00:00",
+ "generation": 5,
+ "batch_id": "b-20261229T165636Z",
  "fuse_delay_sec": 3600,
  "shards_present": 1000,
  "shards_expected": 1000,
  "stale_shards_skipped": 0,
- "new_dedup_changes": 1000,
+ "new_dedup_changes": 0,
  "kb_total": 1000,
- "changes_this_batch": 1000,
+ "changes_this_batch": 0,
  "by_domain": {
   "info_acquisition": 100,
   "info_processing": 100,
@@ -21,34 +21,13 @@
   "automation_bridge": 100,
   "delivery_quality": 100
  },
- "top_changes": [
-  "knowledge_base/全局KB写入/alert_sla",
-  "retrieval/FTS5秒搜/alert_sla",
-  "scheduling/云端matrix分片/alert_sla",
-  "delivery_quality/反幻觉证据校验/alert_sla",
-  "knowledge_base/全局KB写入/evidence_check",
-  "retrieval/FTS5秒搜/evidence_check",
-  "scheduling/云端matrix分片/evidence_check",
-  "delivery_quality/反幻觉证据校验/evidence_check",
-  "knowledge_base/全局KB写入/offload_threshold",
-  "knowledge_base/事实条目去重/alert_sla",
-  "retrieval/FTS5秒搜/offload_threshold",
-  "retrieval/skill路由表/alert_sla",
-  "scheduling/云端matrix分片/offload_threshold",
-  "scheduling/本机分钟触发桥/alert_sla",
-  "delivery_quality/反幻觉证据校验/offload_threshold",
-  "delivery_quality/交付前主动找茬/alert_sla",
-  "knowledge_base/全局KB写入/lease_ttl",
-  "knowledge_base/事实条目去重/evidence_check",
-  "retrieval/FTS5秒搜/lease_ttl",
-  "retrieval/skill路由表/evidence_check"
- ],
+ "top_changes": [],
  "zero_credit": true,
  "wb_restart": false,
  "fuse_lease": {
-  "owner": "fuse-b-20261229T153911Z",
-  "at": "2026-12-29T16:36:45+00:00",
-  "expires_at": 1798565805.129887,
+  "owner": "fuse-b-20261229T165636Z",
+  "at": "2026-12-29T16:58:14+00:00",
+  "expires_at": 1798567094.089605,
   "ttl": 3600
  }
 }
