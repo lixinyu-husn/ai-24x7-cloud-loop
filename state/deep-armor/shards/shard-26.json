@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-29T19:20:30+00:00",
+ "ts": "2026-12-29T19:53:17+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=roleplay&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 3,
  "probed": 3,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
-   "probed_at": "2026-12-29T19:20:19+00:00",
+   "probed_at": "2026-12-29T19:53:07+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -29,21 +29,21 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
-   "probed_at": "2026-12-29T19:20:19+00:00",
+   "probed_at": "2026-12-29T19:53:07+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/gemma-4-E4B-it",
+   "model": "koboldcpp/Angelic_Eclipse_12B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
-   "hf_weight": "koboldcpp/gemma-4-E4B-it",
-   "probed_at": "2026-12-29T19:20:19+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "hf_weight": "koboldcpp/Angelic_Eclipse_12B",
+   "probed_at": "2026-12-29T19:53:07+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
