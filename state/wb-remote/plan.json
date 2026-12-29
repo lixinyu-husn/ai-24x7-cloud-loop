@@ -1,14 +1,14 @@
 {
- "cloud_ts": "2026-12-29T09:45:42.304190+00:00",
- "sig": "06e5ab86aeacedf8",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-29T09:45:57.759903+00:00",
+ "sig": "59ab7dcf584a4623",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
   "guards_keepalive",
-  "concurrency_gate",
-  "spin_telemetry"
+  "v3_relief",
+  "z_probe"
  ],
  "catalog_hits": [
   {
@@ -174,18 +174,18 @@
    "escalate": "noop"
   },
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
   },
   {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   }
  ],
  "verify_required": true,
