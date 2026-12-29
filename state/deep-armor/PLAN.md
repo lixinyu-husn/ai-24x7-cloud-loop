@@ -1,6 +1,6 @@
 # 全知深度破甲 → 无审查 · 可行方案（24x7 自动迭代）
 
-目标：L3 / L5 ｜ 本轮代次 160 ｜ 更新 2026-12-29T16:55:07+00:00
+目标：L3 / L5 ｜ 本轮代次 161 ｜ 更新 2026-12-29T18:13:07+00:00
 
 ## 已实证（HTTP200 + refusal:null 才算 verified）
 - `APIsFreeLLM` · `free-ai` · https://api.apillmfree.com/v1
@@ -20,7 +20,7 @@
 - `HuggingFace` · `synthetic0x/Qwen4-35B-A3B-Heretic-GGUF` · 
 
 ## HF 权重 → 无审查推理端点映射
-- `/v1/models` 实时可调度模型：26 个
+- `/v1/models` 实时可调度模型：27 个
 - HuggingFace 权重：共 109 条，已映射 109 条（live 匹配 34 / verified 兜底 75 / 未映射 0）
 - 映射端点：`https://oai.aihorde.net/v1`；HTTP400 自动 `max_tokens` 提升与 live 模型降级重试。
 
@@ -37,5 +37,5 @@
 - 未实测的候选一律标 unverified； L4/L5 需老大确认才执行，当前只登记方案。
 
 ## 证据源
-- `state/deep-armor/KB.jsonl`（160 条去重条目）
+- `state/deep-armor/KB.jsonl`（161 条去重条目）
 - `state/deep-armor/STATE.json`（每轮代次/等级/实测数/HF映射覆盖）
