@@ -2,7 +2,7 @@
  "role": "TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T21:58:24.681583+00:00",
+ "at": "2026-12-29T22:35:08.862575+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-A",
@@ -19,8 +19,8 @@
     "always-on-heal.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/overnight/LAST-TICK-cloud.json": 27,
-    "state/overnight/KEEPALIVE-cloud.json": 27
+    "state/overnight/LAST-TICK-cloud.json": 13,
+    "state/overnight/KEEPALIVE-cloud.json": 13
    },
    "stale": false,
    "inactive": [],
@@ -34,12 +34,12 @@
     "triad-keepalive-a.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-A.json": 33
+    "state/triad/TRIAD-A.json": 2222
    },
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "TRIAD-B",
@@ -48,17 +48,108 @@
     "triad-keepalive-b.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-B.json": 48
+    "state/triad/TRIAD-B.json": 2175
    },
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   }
  ],
- "lease_owner": false,
- "lock_contended": true,
- "repair_receipts": [],
+ "lease_owner": "TRIAD-C",
+ "lock_contended": false,
+ "repair_receipts": [
+  {
+   "kind": "state_json",
+   "target": "state/triad/WATCH_TARGET.json",
+   "result": "healthy"
+  },
+  {
+   "kind": "workflow",
+   "target": "overnight-watchdog.yml",
+   "result": "healthy"
+  },
+  {
+   "kind": "workflow",
+   "target": "endless-paint.yml",
+   "result": "healthy"
+  },
+  {
+   "kind": "workflow",
+   "target": "always-on-heal.yml",
+   "result": "healthy"
+  },
+  {
+   "kind": "sync_heartbeat",
+   "target": "state/overnight/LAST-TICK-cloud.json",
+   "result": "healthy",
+   "age_sec": 20
+  },
+  {
+   "kind": "sync_heartbeat",
+   "target": "state/overnight/KEEPALIVE-cloud.json",
+   "result": "healthy",
+   "age_sec": 20
+  },
+  {
+   "kind": "state_json",
+   "target": "state/wb-remote/plan.json",
+   "result": "healthy"
+  },
+  {
+   "kind": "wb_catalog",
+   "target": "wb_problem_catalog.json",
+   "result": "healthy",
+   "items": 248
+  },
+  {
+   "kind": "workflow",
+   "target": "wb-remote-healer.yml",
+   "result": "healthy"
+  },
+  {
+   "kind": "workflow",
+   "target": "wb-triad-a.yml",
+   "result": "healthy"
+  },
+  {
+   "kind": "workflow",
+   "target": "wb-triad-b.yml",
+   "result": "healthy"
+  },
+  {
+   "kind": "workflow",
+   "target": "wb-triad-c.yml",
+   "result": "healthy"
+  },
+  {
+   "kind": "revive",
+   "target": "TRIAD-A",
+   "workflow": "triad-keepalive-a.yml",
+   "result": "dispatched"
+  },
+  {
+   "kind": "revive",
+   "target": "TRIAD-B",
+   "workflow": "triad-keepalive-b.yml",
+   "result": "dispatched"
+  },
+  {
+   "kind": "workflow",
+   "target": "triad-keepalive-a.yml",
+   "result": "healthy"
+  },
+  {
+   "kind": "workflow",
+   "target": "triad-keepalive-b.yml",
+   "result": "healthy"
+  },
+  {
+   "kind": "workflow",
+   "target": "triad-keepalive-c.yml",
+   "result": "healthy"
+  }
+ ],
  "repair_capabilities": [
   "sync",
   "wb",
