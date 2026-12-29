@@ -515,11 +515,51 @@ def fuse(total=TOTAL, sync=False, push=False, owner="fuse-after-1h"):
     return report
 
 
+def run_group(group, group_size, batch_id, workers=8, timeout=12, push=True):
+    """一个云端 runner 内并行执行 group_size 个独立 AI 分片岗位。
+
+    每个 shard 绑定唯一维度、只读权威家底、只 CAS PUT 自己的 shard-NNN.json，
+    组间区间严格不重叠，因此 10 组 × 100 = 1000 岗位零冲突。
+    """
+    lo = group * group_size
+    hi = min(TOTAL, lo + group_size)
+    SHARDS.mkdir(parents=True, exist_ok=True)
+
+    def one(shard):
+        try:
+            s = collect(shard, batch_id, total=TOTAL, timeout=timeout)
+            rel = PREFIX + "shards/shard-%03d.json" % shard
+            raw = (json.dumps(s, ensure_ascii=False, indent=1) + "\n").encode("utf8")
+            write_json(ROOT / rel, s)
+            st = "local_only"
+            if push:
+                st = gh_push(rel, raw)
+            return {"shard": shard, "ok": True, "plan_id": s["plan_id"],
+                    "source_status": s["source_status"], "push": st}
+        except Exception as e:
+            return {"shard": shard, "ok": False, "error": type(e).__name__ + ":" + str(e)[:120]}
+
+    import concurrent.futures
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
+        rows = list(ex.map(one, range(lo, hi)))
+    ok = sum(1 for r in rows if r["ok"])
+    errs = [r for r in rows if not r["ok"]]
+    out = {"group": group, "batch_id": batch_id, "range": [lo, hi],
+           "shards": hi - lo, "ok": ok, "failed": len(errs),
+           "errors": errs[:20], "zero_credit": True, "wb_restart": False,
+           "ts": utc()}
+    print(json.dumps(out, ensure_ascii=False), flush=True)
+    return out
+
+
 def main():
     global ROOT, STATE, SHARDS
     ap = argparse.ArgumentParser()
     ap.add_argument("--root", default="")
     ap.add_argument("--shard", type=int, default=-1)
+    ap.add_argument("--group", type=int, default=-1)
+    ap.add_argument("--group-size", type=int, default=100)
+    ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--total", type=int, default=TOTAL)
     ap.add_argument("--batch", default="")
     ap.add_argument("--start-batch", action="store_true")
@@ -544,13 +584,17 @@ def main():
             print("DUE_STATUS", status, batch.get("batch_id"), flush=True)
         fuse(a.total, sync=a.sync, push=a.push, owner=a.owner)
         return 0
-    if a.shard < 0 or a.shard >= a.total:
-        print("shard out of range", file=sys.stderr)
-        return 2
     bid = a.batch
     if not bid:
         b = read_json(ROOT / PREFIX / "BATCH.json", {})
         bid = b.get("batch_id") or ("local-" + dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ"))
+    if a.group >= 0:
+        r = run_group(a.group, a.group_size, bid, workers=a.workers,
+                      timeout=a.timeout, push=a.push)
+        return 0 if r["failed"] == 0 else 1
+    if a.shard < 0 or a.shard >= a.total:
+        print("shard out of range", file=sys.stderr)
+        return 2
     s = collect(a.shard, bid, total=a.total, timeout=a.timeout)
     c = s["change"]
     rel = PREFIX + "shards/shard-%03d.json" % a.shard
