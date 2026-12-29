@@ -1,1 +1,53 @@
-{"ts": "2026-12-29 19:45:39", "cloud_ts": "2026-12-29T11:44:33.194848+00:00", "sig": "3aef19531584a599", "triad_owner": "WB-TRIAD-B", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": true, "receipts": [{"at": "2026-12-29 19:45:36", "action": "dns_upstream_fix", "ok": true, "verified": true, "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1", "error": "", "wb_pids": [2004, 3568, 7912, 8260, 11444, 18236, 28512], "wb_untouched": true}, {"at": "2026-12-29 19:45:36", "action": "z_probe", "ok": true, "verified": true, "evidence": "Z:/Outputs visible=True", "error": "", "wb_pids": [2004, 3568, 7912, 8260, 11444, 18236, 28512], "wb_untouched": true}, {"at": "2026-12-29 19:45:38", "action": "rclone_converge", "ok": true, "verified": true, "evidence": "killed=[] mounts=[30208] z=True", "error": "", "wb_pids": [2004, 3568, 7912, 8260, 11444, 18236, 28512], "wb_untouched": true}], "actions": ["dns_upstream_fix", "z_probe", "rclone_converge"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [2004, 3568, 7912, 8260, 11444, 18236, 28512]}
+{
+ "sig": "3aef19531584a599",
+ "cloud_ts": "2026-12-29T11:44:33.194848+00:00",
+ "at": "2026-12-29T11:45:54.635158+00:00",
+ "owner": "WB-TRIAD-B",
+ "actions": [
+  "dns_upstream_fix",
+  "z_probe",
+  "rclone_converge"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 105,
+   "spin_working_2min": 105,
+   "working_sessions": 11,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 7.3,
+   "monitor_z_age_sec": 7.1,
+   "breaker_age_sec": 7.3,
+   "spool_files": 38500,
+   "spool_bytes": 2184036448,
+   "local_spin_active": true
+  },
+  "dns_upstream_fix": {
+   "ok": true,
+   "verified": true,
+   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "delegated_to": "wb_local_repair.py"
+  },
+  "z_probe": {
+   "ok": true,
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
+  },
+  "rclone_converge": {
+   "ok": true,
+   "mode": "probe_only",
+   "detail": "rclone binary absent; Z:/ probed instead",
+   "z_visible": true
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
