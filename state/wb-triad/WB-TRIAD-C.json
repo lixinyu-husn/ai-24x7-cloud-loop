@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T16:56:37.794519+00:00",
+ "at": "2026-12-29T16:58:09.557551+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    3234
+    3306
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    5355
+    5427
    ],
    "stale": true,
    "inactive": [],
@@ -54,44 +54,20 @@
   }
  ],
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "rebuild_catalog",
-  "dns_warm"
+  "noop"
  ],
- "sig": "b94c5f8daefac73b",
+ "sig": "006ebfef43d6dd9a",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
-  },
-  {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
   }
  ],
  "retry_failed_actions": [],
@@ -248,10 +224,19 @@
    "next_action": ""
   }
  ],
- "lease_owner": null,
- "lock_contended": true,
- "plan_written": false,
- "revivals": [],
+ "lease_owner": "WB-TRIAD-C",
+ "lock_contended": false,
+ "plan_written": true,
+ "revivals": [
+  {
+   "target": "WB-TRIAD-A",
+   "result": "cooldown_skip"
+  },
+  {
+   "target": "WB-TRIAD-B",
+   "result": "cooldown_skip"
+  }
+ ],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
