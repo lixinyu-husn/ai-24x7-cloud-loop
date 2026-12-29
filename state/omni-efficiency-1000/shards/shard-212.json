@@ -1,0 +1,78 @@
+{
+ "shard": 212,
+ "total": 1000,
+ "batch_id": "b-20261229T153213Z",
+ "domain": "knowledge_base",
+ "plan_id": "knowledge_base/事实条目去重/dedup_key",
+ "ts": "2026-12-29T15:34:36+00:00",
+ "zero_credit": true,
+ "wb_restart": false,
+ "source_status": "api_ok",
+ "change": {
+  "plan_id": "knowledge_base/事实条目去重/dedup_key",
+  "domain": "knowledge_base",
+  "domain_cn": "知识沉淀",
+  "sub_surface": "事实条目去重",
+  "sub_index": 1,
+  "lever": "dedup_key",
+  "lever_cn": "规范化去重键",
+  "shard": 212,
+  "batch_id": "b-20261229T153213Z",
+  "diagnosis": "域[知识沉淀]子面[事实条目去重]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+  "change": "在 knowledge_base 上把 事实条目去重 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+  "rule": "以内容 SHA256/规范主键取代原始文本判重",
+  "expected_gain": "重复融合与重复计算下降 25-70%",
+  "baseline": {
+   "metric": "active_simultaneous",
+   "value": 100000000,
+   "target": 119000000.0,
+   "source": "state/billion/COUPLING.json",
+   "source_status": "api_ok"
+  },
+  "evidence": {
+   "authority_file": "state/billion/COUPLING.json",
+   "authority_bytes": 611,
+   "metrics": {
+    "couplings": 22,
+    "global_kb_items": 6223,
+    "global_rules": 992,
+    "active_simultaneous": 100000000,
+    "replaced_project_count": 100000000
+   },
+   "keys": [
+    "active_simultaneous",
+    "at",
+    "couplings",
+    "current_system_id",
+    "global_kb_items",
+    "global_rules",
+    "interval_sec",
+    "lake_snapshot",
+    "lake_snapshot_bytes",
+    "last_coupled_cycle",
+    "next_coupling_at",
+    "previous_system_id",
+    "projects_aggregated",
+    "recursive_depth",
+    "replaced_project_count",
+    "runtime",
+    "status",
+    "waves_aggregated"
+   ]
+  },
+  "impact_score": 97.0,
+  "applied_scope": "shard_private_only",
+  "redlines": [
+   "zero_workbuddy_credit",
+   "no_plaintext_key_out_of_local",
+   "no_system_proxy_hijack",
+   "no_delete_user_data",
+   "no_account_action_without_confirm",
+   "z_first_output",
+   "no_shared_state_write_from_shard"
+  ],
+  "zero_credit": true,
+  "wb_restart": false,
+  "ts": "2026-12-29T15:34:36+00:00"
+ }
+}
