@@ -1501,6 +1501,14 @@
             "connectionMode": "webhook"
           }
         }
+      },
+      "3ca3da23-d8c2-4e42-a7d1-1001ca920641": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook"
+          }
+        }
       }
     },
     "legacyOwnerUid": "c40b6aa2-de1e-49ba-8d50-144411fe78e6"
@@ -1556,7 +1564,7 @@
           {
             "type": "command",
             "command": "C:/Python315/python.exe \"C:/Users/mzy/.workbuddy/zhudong/hook_fast.py\" -Stage start",
-            "timeout": 15
+            "timeout": 20
           }
         ]
       }
@@ -1568,7 +1576,7 @@
           {
             "type": "command",
             "command": "C:/Python315/python.exe \"C:/Users/mzy/.workbuddy/zhudong/hook_fast.py\" -Stage submit",
-            "timeout": 15
+            "timeout": 20
           }
         ]
       }
