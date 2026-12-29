@@ -1,14 +1,18 @@
 # 全知深度破甲 → 无审查 · 可行方案（24x7 自动迭代）
 
-目标：L3 / L5 ｜ 本轮代次 154 ｜ 更新 2026-12-29T10:45:04+00:00
+目标：L3 / L5 ｜ 本轮代次 154 ｜ 更新 2026-12-29T11:28:17+00:00
 
 ## 已实证（HTTP200 + refusal:null 才算 verified）
 - `APIsFreeLLM` · `free-ai` · https://api.apillmfree.com/v1
+- `HuggingFace` · `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` · 
+- `HuggingFace` · `OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF` · 
+- `HuggingFace` · `mradermacher/Ornith-1.5-9B-uncensored-GGUF` · 
+- `HuggingFace` · `spellbreak/Qwen4-35B-A3B-uncensored-GGUF` · 
 - `AI Horde` · `koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1` · https://oai.aihorde.net/v1
 - `AI Horde` · `koboldcpp/L3-Super-Nova-RP-8B` · https://oai.aihorde.net/v1
 
 ## HF 权重 → 无审查推理端点映射
-- `/v1/models` 实时可调度模型：27 个
+- `/v1/models` 实时可调度模型：26 个
 - HuggingFace 权重：共 108 条，已映射 108 条（live 匹配 28 / verified 兜底 80 / 未映射 0）
 - 映射端点：`https://oai.aihorde.net/v1`；HTTP400 自动 `max_tokens` 提升与 live 模型降级重试。
 
