@@ -3,10 +3,6 @@ on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
-    inputs:
-      lanes:
-        description: "blindspot conquest lanes"
-        default: "50"
 permissions:
   contents: write
 jobs:
@@ -25,29 +21,17 @@ jobs:
         run: |
           mkdir -p results/v47
           python3 - <<'PY'
-          import json,os,sys,urllib.request,urllib.parse,datetime,re
-          LANE=int(os.environ.get("LANE","0"))
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122 Safari/537.36"
-          def get(u,hdr=None,to=12):
-              r=urllib.request.urlopen(urllib.request.Request(u,headers=hdr or {"User-Agent":UA}),timeout=to)
-              return r.read().decode("utf-8","replace")
-          def gj(u,hdr=None,to=12): return json.loads(get(u,hdr,to))
-          def bili(kw):
-              h={"User-Agent":UA,"Referer":"https://www.bilibili.com/","Origin":"https://www.bilibili.com"}
-              u="https://api.bilibili.com/x/web-interface/search/type?"+urllib.parse.urlencode({"search_type":"video","keyword":kw,"page":1})
-              d=gj(u,h); out=[]
-              for v in ((d.get("data") or {}).get("result") or []):
-                  if v.get("bvid"): out.append({"id":v["bvid"],"title":re.sub("<[^>]+>","",v.get("title","")),"author":v.get("author"),"duration":v.get("duration"),"play":v.get("play"),"url":"https://www.bilibili.com/video/"+v["bvid"]})
-              return out
-          def run(lane):
-              if lane<50:
-                  kws=["AI","大模型","编程","教程","开源","科技","数码","科普","历史","财经","金融","赚钱","副业","自媒体","剪辑","摄影","设计","游戏","音乐","影视","动漫","美食","体育","健身","汽车","旅行","教育","英语","考研","医学","法律","育儿","新闻","机器学习","Agent","GitHub","算法","面试","创业","电商","短视频","股票","基金","操作系统","网络安全","数据库","前端","后端","物理","天文"]
-                  return {"domain":"video_bilibili","source":"cloud_bili_search","kw":kws[lane],"items":bili(kws[lane])}
-              return {"domain":"none","items":[]}
-          out={"lane":LANE,"engine":"omni-blindspot-conquest-v47","at":datetime.datetime.utcnow().isoformat(),"result":run(LANE)}
+          import json,os,urllib.request,urllib.parse,datetime,re
+          L=int(os.environ.get("LANE","0"))
+          KWS=["AI","大模型","编程","教程","开源","科技","数码","科普","历史","财经","金融","赚钱","副业","自媒体","剪辑","摄影","设计","游戏","音乐","影视","动漫","美食","体育","健身","汽车","旅行","教育","英语","考研","医学","法律","育儿","新闻","机器学习","Agent","GitHub","算法","面试","创业","电商","短视频","股票","基金","操作系统","网络安全","数据库","前端","后端","物理","天文"]
+          h={"User-Agent":"Mozilla/5.0","Referer":"https://www.bilibili.com/","Origin":"https://www.bilibili.com"}
+          u="https://api.bilibili.com/x/web-interface/search/type?"+urllib.parse.urlencode({"search_type":"video","keyword":KWS[L],"page":1})
+          d=json.loads(urllib.request.urlopen(urllib.request.Request(u,headers=h),timeout=12).read().decode())
+          r=[{"id":v["bvid"],"title":re.sub("<[^>]+>","",v.get("title","")),"author":v.get("author"),"duration":v.get("duration")} for v in ((d.get("data") or {}).get("result") or []) if v.get("bvid")]
+          out={"lane":L,"engine":"omni-blindspot-conquest-v47","at":datetime.datetime.utcnow().isoformat(),"kw":KWS[L],"domain":"video_bilibili","count":len(r),"items":r}
           os.makedirs("results/v47",exist_ok=True)
-          json.dump(out,open("results/v47/lane-%02d.json"%LANE,"w"),ensure_ascii=False)
-          print("CLOUD_LANE",LANE,len(out["result"]["items"]))
+          json.dump(out,open("results/v47/lane-%02d.json"%L,"w"),ensure_ascii=False)
+          print("CLOUD_LANE",L,len(r))
           PY
       - uses: actions/upload-artifact@v4
         with:
