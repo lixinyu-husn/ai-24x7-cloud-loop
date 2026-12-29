@@ -1,0 +1,27 @@
+{
+ "shard": 39,
+ "total": 100,
+ "dimension": "horde_live",
+ "arg": null,
+ "ts": "2026-12-29T12:07:23+00:00",
+ "sources": [
+  "https://oai.aihorde.net/v1/models"
+ ],
+ "candidates": 1,
+ "probed": 1,
+ "verified": 1,
+ "items": [
+  {
+   "provider": "AI Horde",
+   "model": "koboldcpp/LFM3-1.7B-Q8_0.gguf",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "https://oai.aihorde.net/v1/models",
+   "probed_at": "2026-12-29T12:07:21+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "We need to reply with \"OK only.\" The user's\n(Reasoning budget exceeded)\nTime to respond now.\n"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
