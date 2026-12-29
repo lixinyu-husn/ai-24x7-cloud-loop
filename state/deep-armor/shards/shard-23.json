@@ -3,58 +3,47 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-29T14:58:13+00:00",
+ "ts": "2026-12-29T16:03:35+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=no-refusal&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
- "candidates": 4,
- "probed": 4,
+ "candidates": 3,
+ "probed": 3,
  "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+   "model": "koboldcpp/Llama-3.2-3B-Instruct",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
-   "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
-   "probed_at": "2026-12-29T14:58:03+00:00",
+   "hf_weight": "koboldcpp/Llama-3.2-3B-Instruct",
+   "probed_at": "2026-12-29T16:03:25+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/L3-Super-Nova-RP-8B",
+   "model": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
-   "hf_weight": "koboldcpp/L3-Super-Nova-RP-8B",
-   "probed_at": "2026-12-29T14:58:03+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:no-refusal",
-   "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
-   "probed_at": "2026-12-29T14:58:03+00:00",
+   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+   "probed_at": "2026-12-29T16:03:25+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/gemma-4-E4B-it",
+   "model": "koboldcpp/Qwen3-8B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
-   "hf_weight": "koboldcpp/gemma-4-E4B-it",
-   "probed_at": "2026-12-29T14:58:04+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "HTTPError"
+   "hf_weight": "koboldcpp/Qwen3-8B",
+   "probed_at": "2026-12-29T16:03:25+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<think>\nOkay, the user wants me to reply with just \"\n(Reasoning budget exceeded)\nTime to respond now"
   }
  ],
  "zero_credit": true,
