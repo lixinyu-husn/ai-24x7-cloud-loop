@@ -1,4 +1,4 @@
-name: Wish Video 24x7 (10 avatars + hourly fuse)
+name: Wish Video 24x7 (100 avatars + hourly fuse)
 
 on:
   schedule:
@@ -32,11 +32,13 @@ jobs:
           python-version: '3.12'
       - name: Free offline TTS + ffmpeg + CJK font
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-cjk >/dev/null || true
-      - name: Ten avatars parallel + hourly fuse + re-split (zero WB credit)
+      - name: 100 avatars parallel + hourly fuse all 100 results + re-split (zero WB credit)
         run: |
           python wish_video_chief.py --cloud-tick --no-ai
-          # keep only latest 2 fused clips to protect repo size
+          # keep only latest 2 fused clips and drop intermediate segments to protect repo size
           ls -1t state/wish_video/final/*.mp4 2>/dev/null | tail -n +3 | xargs -r rm -f
+          find state/wish_video/segments state/wish_video/frames state/wish_video/audio \
+            -maxdepth 1 -type f -delete 2>/dev/null || true
       - name: Commit state and receipt
         run: |
           git config user.name "wish-video-bot"

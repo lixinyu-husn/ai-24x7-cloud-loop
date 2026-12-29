@@ -11,11 +11,11 @@
     只用 Pollinations(免费无key) + edge-tts(微软免费) + 本机 ffmpeg + coverr 免费素材。
   * Z-FIRST：主产出与状态落 Z:/Outputs/2026-12-29/许愿式极限视频/ ；
     本机镜像 C:/Users/mzy/AI-Hub/wish-video/ 仅作 Z 盘抖动时的状态兜底（不进关键路径判断）。
-  * 十个分身真并行（10 线程），每小时融合成片 + 统一修订策略 + 再分，24 小时不死自愈。
+  * 一百个分身真并行（100 线程），每小时融合全部 100 份成果 + 统一修订策略 + 再分，24 小时不死自愈。
 
 用法：
   python wish_video_chief.py --wish "60秒 4K 电影级 一比一 中文男声沉稳 免费 赛博朋克城市" --once
-  python wish_video_chief.py --daemon                 # 24H 不死，十人并行，每小时融合再分
+  python wish_video_chief.py --daemon                 # 24H 不死，100 分身并行，每小时融合全部成果再分
   python wish_video_chief.py --cloud-tick             # 云端 GitHub Actions 单轮（无第三方依赖）
   python wish_video_chief.py --status                 # 全量状态与最近成片
 """
@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures
+import hashlib
 import json
 import os
 import re
@@ -48,18 +49,37 @@ FFMPEG_CANDIDATES = [
     "D:/SA-Apps/SA-Core/story-67-remake/wav2lip_src/ffmpeg.exe",
     "ffmpeg",
 ]
-TEN_AVATARS = [
-    (1, "时长与节奏", "duration"),
-    (2, "画质与编码", "quality"),
-    (3, "精准度与分镜锁", "precision"),
-    (4, "声音与配音", "voice"),
-    (5, "免费渠道探活", "free_channel"),
-    (6, "AI 画面生成", "visual"),
-    (7, "运镜与转场", "motion"),
-    (8, "字幕与台词烧录", "subtitle"),
-    (9, "混流与成片", "mux"),
-    (10, "质检与验收", "qa"),
+# 100 个分身 = 10 大职能域 × 每域 10 个专精，编号 1..100，各自独立状态与成果片段
+AVATAR_DOMAINS = [
+    ("时长节奏", "duration", ["总时长锁", "分段均分", "转场节拍", "卡点校准", "节奏曲线",
+                            "慢镜配置", "加速控制", "循环对齐", "误差补偿", "尾帧收敛"]),
+    ("画质编码", "quality", ["分辨率锁", "帧率锁定", "码率控制", "CRF 校准", "4K 超分",
+                            "色彩空间", "画面降噪", "锐化增强", "HDR 映射", "编码验收"]),
+    ("精准分镜", "precision", ["逐字台词锁", "分镜清单", "场景锚点", "构图锁定", "景别控制",
+                             "轴线一致", "人物一致", "道具一致", "字幕对齐", "一比一校验"]),
+    ("声音配音", "voice", ["音色选择", "语速校准", "音调微调", "情绪表达", "断句停顿",
+                         "多角色分配", "音量归一", "降噪处理", "音轨同步", "口型对齐"]),
+    ("免费渠道", "free_channel", ["零积分门禁", "Pollinations 探活", "edge-tts 探活", "ffmpeg 探测",
+                                "离线兜底", "配额监控", "失败降级", "并发限流", "渠道日志", "成本审计"]),
+    ("AI 画面", "visual", ["主视觉生成", "风格统一", "光影设计", "氛围渲染", "背景层次",
+                         "主体细节", "构图采样", "种子管理", "画面缓存", "静帧验收"]),
+    ("运镜转场", "motion", ["推镜控制", "拉镜控制", "摇镜控制", "移镜控制", "Ken Burns",
+                          "淡入淡出", "硬切节拍", "遮挡转场", "运动模糊", "画面稳定"]),
+    ("字幕台词", "subtitle", ["字幕字体", "字号适配", "安全边距", "描边阴影", "底条对比",
+                            "逐字高亮", "多行断行", "特殊字符转义", "双语排版", "可读性验收"]),
+    ("混流成片", "mux", ["片段拼接", "音画混流", "时间戳修复", "faststart", "时长截断",
+                       "格式封装", "元数据写入", "Z 盘同步", "成片归档", "播放校验"]),
+    ("质检验收", "qa", ["时长误差", "分辨率核验", "音轨核验", "分身状态核验", "融合完整性",
+                      "零积分复核", "失败重试", "死锁巡检", "心跳保鲜", "交付回执"]),
 ]
+AVATARS = []
+for _di, (_dname, _dkey, _facets) in enumerate(AVATAR_DOMAINS):
+    for _fi, _fname in enumerate(_facets):
+        _no = _di * 10 + _fi + 1
+        AVATARS.append((_no, "%s·%s" % (_dname, _fname), "%s_%02d" % (_dkey, _fi + 1)))
+AVATAR_COUNT = len(AVATARS)
+assert AVATAR_COUNT == 100, "必须恰好 100 个分身"
+TEN_AVATARS = AVATARS  # 兼容旧引用
 
 FORBIDDEN_SPEND = (
     "videogen", "imagegen", "audiogen", "video_gen_paid", "kling_vip",
@@ -284,12 +304,31 @@ class Wish:
 
 
 # ---------------------------------------------------------------- 真实零积分出片能力
-_AI_SEM = threading.Semaphore(2)
+_AI_SEM = threading.Semaphore(4)
+_TTS_LOCK = threading.Lock()
+_AI_FRAME_POOL = 20  # 100 分身共享 20 个每小时轮换的免费 AI 场景种子，避免压垮免费接口
+
+
+def _cache_path(sub, key):
+    h = hashlib.md5(key.encode("utf-8")).hexdigest()
+    d = os.path.join(ROOT, sub, "_cache")
+    try:
+        os.makedirs(d, exist_ok=True)
+    except OSError:
+        pass
+    return os.path.join(d, h + ".jpg" if sub == "frames" else h + ".mp3")
 
 
 def ai_frame(prompt, out_path, seed=1001, size="512x512"):
-    """Pollinations 免费生图（无 key、零 WB 积分），最多 2 并发 + 12s 超时，失败立即降级。"""
+    """Pollinations 免费生图（无 key、零 WB 积分），磁盘缓存 + 4 并发 + 12s 超时。"""
     zero_credit_gate("pollinations-free")
+    cp = _cache_path("frames", "%s|%d|%s" % (prompt[:600], seed, size))
+    if os.path.isfile(cp) and os.path.getsize(cp) > 5000:
+        try:
+            shutil.copyfile(cp, out_path)
+            return os.path.getsize(out_path)
+        except OSError:
+            pass
     q = urllib.parse.quote(prompt[:600])
     url = "https://image.pollinations.ai/prompt/%s?width=%s&height=%s&seed=%d&nologo=true" % (
         q, size.split("x")[0], size.split("x")[1], seed)
@@ -299,8 +338,9 @@ def ai_frame(prompt, out_path, seed=1001, size="512x512"):
             with urllib.request.urlopen(req, timeout=12) as r:
                 data = r.read()
             if len(data) > 5000 and data[:3] == b"\xff\xd8\xff":
-                with open(out_path, "wb") as f:
+                with open(cp, "wb") as f:
                     f.write(data)
+                shutil.copyfile(cp, out_path)
                 return len(data)
         except Exception:
             pass
@@ -308,10 +348,18 @@ def ai_frame(prompt, out_path, seed=1001, size="512x512"):
 
 
 def gen_tts(text, out_path, voice_cfg):
-    """edge-tts 微软免费在线 TTS（Python 3.13）。"""
+    """edge-tts 微软免费在线 TTS（Python 3.13），按台词+音色磁盘缓存，100 分身不重复请求。"""
     if not voice_cfg.get("enabled"):
         return None
     zero_credit_gate("edge-tts-free")
+    cp = _cache_path("audio", "%s|%s|%s|%s" % (
+        text[:200], voice_cfg["voice"], voice_cfg["rate"], voice_cfg["pitch"]))
+    if os.path.isfile(cp) and os.path.getsize(cp) > 1000:
+        try:
+            shutil.copyfile(cp, out_path)
+            return os.path.getsize(out_path)
+        except OSError:
+            pass
     py = find_py313()
     script = (
         "import asyncio,edge_tts,sys;"
@@ -321,6 +369,11 @@ def gen_tts(text, out_path, voice_cfg):
     r = run([py, "-c", script, text[:200], voice_cfg["voice"],
              voice_cfg["rate"], voice_cfg["pitch"], out_path], timeout=60)
     if r.returncode == 0 and os.path.isfile(out_path) and os.path.getsize(out_path) > 1000:
+        with _TTS_LOCK:
+            try:
+                shutil.copyfile(out_path, cp)
+            except OSError:
+                pass
         return os.path.getsize(out_path)
     # 云端兜底：espeak-ng 免费离线 TTS（零积分）
     es = shutil.which("espeak-ng") or shutil.which("espeak")
@@ -331,6 +384,11 @@ def gen_tts(text, out_path, voice_cfg):
         if r2.returncode == 0 and ff and os.path.isfile(wav):
             r3 = run([ff, "-y", "-i", wav, "-c:a", "libmp3lame", "-q:a", "5", out_path], timeout=30)
             if r3.returncode == 0 and os.path.isfile(out_path) and os.path.getsize(out_path) > 500:
+                with _TTS_LOCK:
+                    try:
+                        shutil.copyfile(out_path, cp)
+                    except OSError:
+                        pass
                 return os.path.getsize(out_path)
     return None
 
@@ -359,13 +417,13 @@ def build_segment(wish: Wish, avatar_no: int, seg_idx: int, out_dir: str,
     ffmpeg = find_ffmpeg()
     if not ffmpeg:
         raise RuntimeError("ffmpeg not found")
-    tag = "a%02d_s%03d" % (avatar_no, seg_idx)
+    tag = "a%03d_s%04d" % (avatar_no, seg_idx)
     frame_path = os.path.join(ROOT, "frames", tag + ".jpg")
     voice_path = os.path.join(ROOT, "audio", tag + ".mp3")
     seg_path = os.path.join(out_dir, tag + ".mp4")
 
     frame_bytes = 0
-    seed = 1000 + avatar_no * 37 + seg_idx * 7
+    seed = 1000 + ((avatar_no - 1) % _AI_FRAME_POOL) * 37 + (seg_idx // AVATAR_COUNT) * 7
     if use_ai:
         prompt = "%s, cinematic shot %d, high detail, dramatic lighting, %s" % (
             wish.style, seg_idx + 1, wish.quality_label)
@@ -413,7 +471,7 @@ def build_segment(wish: Wish, avatar_no: int, seg_idx: int, out_dir: str,
             if frame_bytes else "ffmpeg+edge-tts"}
 
 
-# ---------------------------------------------------------------- 十人分身与融合
+# ---------------------------------------------------------------- 百人分身与融合
 def state_path(root, name):
     return os.path.join(root, "state", name)
 
@@ -428,7 +486,7 @@ def write_avatar_state(root, no, role_key, role_name, info):
 def avatar_tick(wish: Wish, root: str, no: int, role_name: str, role_key: str,
                 cycle: int, seg_idx: int, use_ai: bool) -> dict:
     t0 = time.time()
-    seg_dur = min(30.0, max(3.0, wish.duration_sec / 10.0))
+    seg_dur = min(30.0, max(0.3, wish.duration_sec / AVATAR_COUNT))
     line = (wish.lines[(cycle + no - 1) % len(wish.lines)] if wish.lines else
             "第%d分身 %s 校准完成，%s %s" % (no, role_name, wish.quality_label, wish.duration_sec))
     produced = None
@@ -466,7 +524,7 @@ def fuse_segments(wish: Wish, root: str, cycle: int, seg_paths: list) -> dict:
              "-c", "copy", "-movflags", "+faststart", once], timeout=180)
     if r.returncode != 0:
         return {"ok": False, "err": (r.stderr or "")[-300:]}
-    seg_dur = min(30.0, max(3.0, wish.duration_sec / 10.0))
+    seg_dur = min(30.0, max(0.3, wish.duration_sec / AVATAR_COUNT))
     loops = max(1, int(wish.duration_sec / (len(seg_paths) * seg_dur) + 0.999))
     big_list = os.path.join(root, "state", "concat_full_%04d.txt" % cycle)
     with open(big_list, "w", encoding="utf-8") as f:
@@ -511,17 +569,19 @@ def sync_to_z(out_path, root):
 
 
 def chief_fusion(wish: Wish, root: str, cycle: int, use_ai: bool = True) -> dict:
-    log("=== 第 %d 轮：分十个分身并行（愿望：%s）===" % (cycle, wish.raw[:90]))
-    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
-        futs = [ex.submit(avatar_tick, wish, root, no, role, key, cycle, cycle * 10 + no, use_ai)
-                for no, role, key in TEN_AVATARS]
+    log("=== 第 %d 轮：分 %d 个分身并行并融合全部成果（愿望：%s）===" % (
+        cycle, AVATAR_COUNT, wish.raw[:90]))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=AVATAR_COUNT) as ex:
+        futs = [ex.submit(avatar_tick, wish, root, no, role, key,
+                          cycle, cycle * AVATAR_COUNT + no, use_ai)
+                for no, role, key in AVATARS]
         results = [f.result() for f in futs]
     seg_paths = [r["produced"]["segment"] for r in results if r.get("produced")]
     fusion = fuse_segments(wish, root, cycle, seg_paths)
     ok_cnt = sum(1 for r in results if r.get("produced"))
     strategy = {
         "cycle": cycle, "at": STAMP(), "wish": wish.to_dict(),
-        "fusion": fusion, "avatars_ok": ok_cnt, "avatars_total": 10,
+        "fusion": fusion, "avatars_ok": ok_cnt, "avatars_total": AVATAR_COUNT,
         "revision": cycle,
         "directives": {
             "duration_target": wish.duration_sec,
@@ -529,17 +589,24 @@ def chief_fusion(wish: Wish, root: str, cycle: int, use_ai: bool = True) -> dict
             "precision_strict": wish.precision["strict"],
             "voice": wish.voice,
             "channel_policy": "zero_wb_credit_only",
-            "next_split": "10 avatars parallel, fuse again at next hour",
+            "next_split": "%d avatars parallel, fuse all %d results again at next hour" % (
+                AVATAR_COUNT, AVATAR_COUNT),
         },
+        "avatar_manifest": [
+            {"avatar": no, "role": role, "key": key,
+             "ok": bool(r.get("produced")),
+             "segment": (r.get("produced") or {}).get("segment")}
+            for (no, role, key), r in zip(AVATARS, results)
+        ],
     }
     atomic_write(state_path(root, "fusion_state.json"), strategy)
     with open(os.path.join(root, "state", "fusion_history.jsonl"), "a", encoding="utf-8") as f:
         f.write(json.dumps(strategy, ensure_ascii=False) + "\n")
     z_ok = sync_to_z(fusion.get("output"), root)
     strategy["z_first_synced"] = z_ok
-    log("第 %d 轮融合完成：分身 %d/10，成片=%s，时长=%ss，Z同步=%s" % (
-        cycle, ok_cnt, os.path.basename(fusion.get("output", "-")),
-        fusion.get("duration_sec", 0), z_ok))
+    log("第 %d 轮融合完成：分身 %d/%d，成片=%s，时长=%ss，融合段数=%d，Z同步=%s" % (
+        cycle, ok_cnt, AVATAR_COUNT, os.path.basename(fusion.get("output", "-")),
+        fusion.get("duration_sec", 0), len(seg_paths), z_ok))
     return strategy
 
 
@@ -603,8 +670,8 @@ def gc_outputs(root, keep_hours=2, keep_finals=3):
 
 
 def daemon(wish: Wish, root: str, tick_sec=600, fusion_minute=0, use_ai=True):
-    log("=== 24H 不死守护启动：10 分身并行，每 %ds 一轮，每小时 :%02d 融合再分 ===" % (
-        tick_sec, fusion_minute))
+    log("=== 24H 不死守护启动：%d 分身并行，每 %ds 一轮，每小时 :%02d 融合全部成果再分 ===" % (
+        AVATAR_COUNT, tick_sec, fusion_minute))
     cycle = int(jload(state_path(root, "fusion_state.json"), {}).get("cycle", 0))
     last_fusion_hour = -1
     while True:
@@ -622,12 +689,13 @@ def daemon(wish: Wish, root: str, tick_sec=600, fusion_minute=0, use_ai=True):
                 chief_fusion(wish, root, cycle, use_ai=use_ai)
                 last_fusion_hour = key
             else:
-                with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
-                    futs = [ex.submit(avatar_tick, wish, root, no, role, k, cycle, cycle * 10 + no, use_ai)
-                            for no, role, k in TEN_AVATARS]
+                with concurrent.futures.ThreadPoolExecutor(max_workers=AVATAR_COUNT) as ex:
+                    futs = [ex.submit(avatar_tick, wish, root, no, role, k,
+                                      cycle, cycle * AVATAR_COUNT + no, use_ai)
+                            for no, role, k in AVATARS]
                     for f in futs:
                         f.result()
-                heartbeat(root, "daemon", cycle, {"avatars": 10})
+                heartbeat(root, "daemon", cycle, {"avatars": AVATAR_COUNT})
             gc_outputs(root)
             time.sleep(max(10, tick_sec))
         except Exception:
@@ -672,7 +740,7 @@ def cloud_tick(root, use_ai=False):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--wish", default="", help="许愿式自然语言描述")
-    ap.add_argument("--once", action="store_true", help="执行一轮十人并行+融合即退出")
+    ap.add_argument("--once", action="store_true", help="执行一轮 100 分身并行+融合即退出")
     ap.add_argument("--daemon", action="store_true", help="24H 不死常驻")
     ap.add_argument("--cloud-tick", action="store_true", help="云端单轮")
     ap.add_argument("--dispatch", action="store_true", help="派发云上任务")

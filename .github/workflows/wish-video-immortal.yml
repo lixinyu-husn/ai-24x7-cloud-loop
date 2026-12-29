@@ -50,6 +50,8 @@ jobs:
             echo "CATCH-UP fused round triggered by immortal watchdog"
             python wish_video_chief.py --cloud-tick --no-ai
             ls -1t state/wish_video/final/*.mp4 2>/dev/null | tail -n +3 | xargs -r rm -f
+            find state/wish_video/segments state/wish_video/frames state/wish_video/audio \
+              -maxdepth 1 -type f -delete 2>/dev/null || true
           fi
       - name: Commit watchdog receipt
         run: |
