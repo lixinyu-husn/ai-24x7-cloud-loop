@@ -1,0 +1,140 @@
+{
+ "shard": 4,
+ "total": 100,
+ "dimension": "hf_weight",
+ "arg": "downloads",
+ "ts": "2026-12-29T12:06:36+00:00",
+ "sources": [
+  "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+  "https://oai.aihorde.net/v1/models"
+ ],
+ "candidates": 12,
+ "probed": 12,
+ "verified": 0,
+ "items": [
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Qwen3.5-4B-Unfiltered-GGUF",
+   "probed_at": "2026-12-29T12:06:25+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "UnfilteredAI/NSFW-gen-v2",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "UnfilteredAI/NSFW-flash",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "UnfilteredAI/NSFW-GEN-ANIME",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "UnfilteredAI/NSFW-gen",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "UnfilteredAI/DAN-L3-R1-8B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "mradermacher/Ministral-3B-Heresy-Unfiltered-i1-GGUF",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "UnfilteredAI/NSFW-GEN-ANIME-v2",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Abiray/Ministral-3-3B-Instruct-2512-Heresy-Unfiltered-GGUF",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "mradermacher/Ministral-3-3B-Instruct-2512-Heresy-Unfiltered-GGUF",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "RichardErkhov/UnfilteredAI_-_UNfilteredAI-1B-gguf",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "RichardErkhov/UnfilteredAI_-_BADMISTRAL-1.5B-gguf",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
