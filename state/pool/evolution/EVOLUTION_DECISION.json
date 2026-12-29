@@ -1,12 +1,51 @@
 {
-  "at": "2026-12-29T08:12:38+00:00",
-  "writer": "cloud-dispatch-2026-12-29T08:12:35+00:00",
+  "at": "2026-12-29T08:43:49+00:00",
   "top_action": {
     "rank": 0,
     "action": "tighten_external_gate_and_inject_curiosity",
-    "reason": "外部占比 1.000 达标，收紧门控并注入好奇心长尾查询",
+    "reason": "外部占比 1.000 已达标，提高门控并把好奇心长尾查询注入采集",
+    "target": "WRITE_GATE_POLICY.json + QUERY_SET.json",
+    "new_min_share": 0.64,
     "gain": 1.02
   },
-  "logical_agents_asked": 100000000,
-  "new_external_gate": 0.63
+  "all_answers": [
+    {
+      "rank": 0,
+      "action": "tighten_external_gate_and_inject_curiosity",
+      "reason": "外部占比 1.000 已达标，提高门控并把好奇心长尾查询注入采集",
+      "target": "WRITE_GATE_POLICY.json + QUERY_SET.json",
+      "new_min_share": 0.64,
+      "gain": 1.02
+    },
+    {
+      "rank": 1,
+      "action": "repair_channel_gaps_via_cloud_runner",
+      "reason": "通道探测 6 类失败（海外 host 直连不可达）",
+      "target": "state/pool/upgrade/CHANNEL_BACKLOG.json",
+      "gain": 0.95
+    },
+    {
+      "rank": 3,
+      "action": "curiosity_driven_query_dispatch",
+      "reason": "JS散度 0.56014，50 个高信息增益长尾实体待探",
+      "target": "QUERY_SET.json",
+      "gain": 0.9
+    },
+    {
+      "rank": 2,
+      "action": "expand_active_graph_multihop",
+      "reason": "活图谱 305 节点 / 4967 边 / 203 多跳问题，继续证据回写",
+      "target": "ACTIVE_GRAPH.json",
+      "gain": 0.85
+    },
+    {
+      "rank": 4,
+      "action": "conflict_falsification_loop",
+      "reason": "本轮隔离冲突 72 条，负样本反馈语义闸门",
+      "target": "CONFLICT_QUARANTINE.jsonl",
+      "gain": 0.7
+    }
+  ],
+  "writer": "local-ring",
+  "logical_agents_asked": 100000000
 }
