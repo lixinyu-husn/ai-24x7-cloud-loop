@@ -30,18 +30,24 @@
     "https://www.workbuddy.cn": {
       "failures": [],
       "failedRecoveryCount": 0,
-      "lastSuccessAt": 1798522378175
+      "lastSuccessAt": 1798537165398
     },
     "https://copilot.tencent.com": {
       "failures": [],
       "failedRecoveryCount": 0
     },
     "https://wb.tencentbuddy.com": {
-      "failures": [],
+      "failures": [
+        1798536867528,
+        1798536867531,
+        1798536895121,
+        1798536895125
+      ],
       "failedRecoveryCount": 0,
-      "lastFailureAt": 1798516817239,
-      "lastSuccessAt": 1798519093620
+      "lastFailureAt": 1798536895125,
+      "lastSuccessAt": 1798524967507,
+      "openUntil": 1798536910125
     }
   },
-  "updatedAt": 1798522378175
+  "updatedAt": 1798537165398
 }
