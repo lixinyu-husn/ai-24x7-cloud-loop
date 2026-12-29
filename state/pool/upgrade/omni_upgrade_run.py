@@ -45,12 +45,19 @@ def main():
     conflicts = conflict_scan(rows2)
 
     # 写时门控硬配额
-    policy = {
-        "at": utc(), "external_new_min_share": 0.60, "emergent_new_max_share": 0.40,
+    prev = {}
+    try:
+        prev = json.loads(POLICY.read_text(encoding="utf-8"))
+    except Exception:
+        pass
+    policy = dict(prev)
+    policy.update({
+        "at": utc(), "external_new_min_share": prev.get("external_new_min_share", 0.60),
+        "emergent_new_max_share": round(1.0 - prev.get("external_new_min_share", 0.60), 2),
         "mandatory_provenance_fields": ["url", "fetched_at", "sha256", "confidence"],
         "density_min": 0.30, "conflict_action": "quarantine_negative_sample",
         "kpi_shift": "条数 → 外部占比/通道可达/多跳命中/信息增益/检索P95/纠错率",
-    }
+    })
     POLICY.write_text(json.dumps(policy, ensure_ascii=False, indent=2), encoding="utf-8")
 
     kpi = {
