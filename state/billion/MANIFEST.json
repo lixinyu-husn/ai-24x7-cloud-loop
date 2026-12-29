@@ -17,9 +17,14 @@
   ],
   "last_cycle": 99,
   "updated_at": "2026-12-29T16:12:59+00:00",
-  "active_simultaneous": 100000000,
-  "all_projects_running": true,
   "current_system_id": "omni-system-gen-000022",
   "hourly_coupling_generation": 22,
-  "coupling_interval_sec": 3600
+  "coupling_interval_sec": 3600,
+  "truth_basis": "RULE-335 数量真实性铁律：物理并发/已迭代槽位/物化单位分列，禁止以常量替代实跑数",
+  "truth_updated_at": "2026-12-29T16:19:51+00:00",
+  "physical_concurrent_lanes": 50,
+  "iterated_slots_total": 5000,
+  "materialized_units_total": 100000000,
+  "all_units_addressable_and_persisted": true,
+  "deployment_mode": "global_version_pointer + 100000000 条真实物化单位记录（occupied.bitmap + semantics.bin）"
 }

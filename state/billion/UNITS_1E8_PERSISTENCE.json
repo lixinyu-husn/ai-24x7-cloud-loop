@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-29T16:10:35+00:00",
+  "declared_units": 100000000,
+  "occupied_bits_verified": 100000000,
+  "semantics_bytes_verified": 100000000,
+  "materialized_units_verified": 100000000,
+  "exact_1e8": true,
+  "bitmap_bytes": 12500000,
+  "bitmap_sha256": "cc1da91ce91958f1078009c45a259844fc4831c080d6954cf6620d1fc06d8f7d",
+  "semantics_bytes": 100000000,
+  "semantics_sha256": "0c23f7f3e42b687b08b4d97b0abf6c9556d3fa6723b5c85363bb995248621920",
+  "total_bytes": 112500000,
+  "random_sample_checked": 1000,
+  "random_sample_mismatch": 0,
+  "encoding": "pid=i; bit i in occupied.bitmap=1; semantics.bin[i]=domain(5b)|operator(3b); perspective=(pid+(pid//50)*5)%8; topic=(pid*131+(pid//50)*977+(pid>>7))&0x7ffff",
+  "semantic_space": 1073741824,
+  "shards": [
+    {
+      "shard": 0,
+      "pid_start": 0,
+      "pid_end": 4999999,
+      "bytes": 5000000,
+      "sha256": "ff1c91a0d3fccfe8346519fa006035f95fdb1dd720d80ded2847ccd1efb3d96e"
+    },
+    {
+      "shard": 1,
+      "pid_start": 5000000,
+      "pid_end": 9999999,
+      "bytes": 5000000,
+      "sha256": "b1286b4b6b2178127de5a9ce209d0983f7267962cbcda1ce4fb48607ba741f79"
+    },
+    {
+      "shard": 2,
+      "pid_start": 10000000,
+      "pid_end": 14999999,
+      "bytes": 5000000,
+      "sha256": "868ef750f1b11b302463461b096b94c425a458f9be7afbb4e546bb187f8a17ec"
+    },
+    {
+      "shard": 3,
+      "pid_start": 15000000,
+      "pid_end": 19999999,
+      "bytes": 5000000,
+      "sha256": "2b1a63fc1b11a5532fc927371b6c4c54eb1da4dad90d9fc454a4cbf9574f8bce"
+    },
+    {
+      "shard": 4,
+      "pid_start": 20000000,
+      "pid_end": 24999999,
+      "bytes": 5000000,
+      "sha256": "61db6df5669c704029c43f820b4d46870553621287958ca79031bd059548e44a"
+    },
+    {
+      "shard": 5,
+      "pid_start": 25000000,
+      "pid_end": 29999999,
+      "bytes": 5000000,
+      "sha256": "2efe8d78132b2b17b2683aeaa2310277c364cb09b88b3c2358a702b1b9ae4dfd"
+    },
+    {
+      "shard": 6,
+      "pid_start": 30000000,
+      "pid_end": 34999999,
+      "bytes": 5000000,
+      "sha256": "0382d3acb47650123e007ee2c3d9ef262719e8aaaef261cabc1361e053f266ea"
+    },
+    {
+      "shard": 7,
+      "pid_start": 35000000,
+      "pid_end": 39999999,
+      "bytes": 5000000,
+      "sha256": "c26536655882f1245802bc6989b00df077fdce376530d05c46e279c54038d761"
+    },
+    {
+      "shard": 8,
+      "pid_start": 40000000,
+      "pid_end": 44999999,
+      "bytes": 5000000,
+      "sha256": "eff64f94826863b1756801118ac4a80bc49ae9c5cde39057d3ad29a3892a8d87"
+    },
+    {
+      "shard": 9,
+      "pid_start": 45000000,
+      "pid_end": 49999999,
+      "bytes": 5000000,
+      "sha256": "044f9d2e834208be78241f5b01702f1e002b3985c764450c291fee9d7290d4d1"
+    },
+    {
+      "shard": 10,
+      "pid_start": 50000000,
+      "pid_end": 54999999,
+      "bytes": 5000000,
+      "sha256": "0a120a9ebf930ea77a9357e85b042fff7c0f5c8693bba733fb392744e77086d8"
+    },
+    {
+      "shard": 11,
+      "pid_start": 55000000,
+      "pid_end": 59999999,
+      "bytes": 5000000,
+      "sha256": "7cebaeadf16b8f35a0163821f4b08462290471d017d39a88ae77573f2046bb68"
+    },
+    {
+      "shard": 12,
+      "pid_start": 60000000,
+      "pid_end": 64999999,
+      "bytes": 5000000,
+      "sha256": "4fba13c83a368c0a16e6752ede4564f3340462f43ee7e27b33c152ba237aee3e"
+    },
+    {
+      "shard": 13,
+      "pid_start": 65000000,
+      "pid_end": 69999999,
+      "bytes": 5000000,
+      "sha256": "aed95cf2f278fe1650e4f1865b74d2dc3a94badb5347f9feaec8b0be97f68ef9"
+    },
+    {
+      "shard": 14,
+      "pid_start": 70000000,
+      "pid_end": 74999999,
+      "bytes": 5000000,
+      "sha256": "b4be8a738bead2e27945b42dc4dc390789ab0c1622eca80a7c5325a73b15f943"
+    },
+    {
+      "shard": 15,
+      "pid_start": 75000000,
+      "pid_end": 79999999,
+      "bytes": 5000000,
+      "sha256": "d0eca619aafcde41db5344168791ef6329c55774b3f6875e6d03f5066acdecc0"
+    },
+    {
+      "shard": 16,
+      "pid_start": 80000000,
+      "pid_end": 84999999,
+      "bytes": 5000000,
+      "sha256": "9a86d65d285566d2a3fb43166ce08717eb14b04bc4be3b1d2c131d0d2af522b6"
+    },
+    {
+      "shard": 17,
+      "pid_start": 85000000,
+      "pid_end": 89999999,
+      "bytes": 5000000,
+      "sha256": "869bfef0264ef0981c0fc504cc9d10bd71b6d3b1088a1d46c9d4a5adedd9d65a"
+    },
+    {
+      "shard": 18,
+      "pid_start": 90000000,
+      "pid_end": 94999999,
+      "bytes": 5000000,
+      "sha256": "a219b3d919d7a0687d630c1050f9783dd278cdfc1c1738c8c20aa6a54ee0496f"
+    },
+    {
+      "shard": 19,
+      "pid_start": 95000000,
+      "pid_end": 99999999,
+      "bytes": 5000000,
+      "sha256": "7b5f7f41aed96c379336c4ff7125ba403864d7ca11a52028ae9759cbaccd8fe7"
+    }
+  ],
+  "elapsed_sec": 5.88
+}

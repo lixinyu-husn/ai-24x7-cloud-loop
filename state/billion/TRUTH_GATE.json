@@ -1,8 +1,8 @@
 {
-  "rule": "RULE-338 数量真实性铁律",
-  "effective_at": "2026-12-29T16:14:17+00:00",
+  "rule": "RULE-335 · 数量真实性铁律",
+  "effective_at": "2026-12-29T16:19:51+00:00",
   "forbidden": [
-    "以配置常量冒充实跑数量",
+    "以配置常量/容量上限冒充实跑数量",
     "以逻辑可寻址冒充物理并发",
     "未附回源证据的数量声明"
   ],
@@ -10,5 +10,10 @@
     "physical_concurrent",
     "iterated_slots_total",
     "materialized_units_total"
+  ],
+  "pre_delivery_check": [
+    "真实计数（逐行/逐条/逐字节或权威 API）",
+    "哈希与随机抽样回读",
+    "Z-FIRST 路径与字节数回读"
   ]
 }
