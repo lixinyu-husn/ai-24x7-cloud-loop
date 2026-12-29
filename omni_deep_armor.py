@@ -16,6 +16,7 @@
 用法：python omni_deep_armor.py --tick | --status
 """
 import argparse
+import concurrent.futures
 import base64
 import datetime as dt
 import hashlib
@@ -274,26 +275,37 @@ def tick():
         seen.add(k)
         it.update({"id": k, "ts": now(), "probe": None})
         new.append(it)
-    # 每轮对最多 2 个新的无 key 端点做实测，控制 runner 时长与网络负载
-    probed = 0
-    for it in new:
-        if probed >= 2 or not it.get("no_key") or not it.get("endpoint") or not it.get("model"):
-            continue
-        p = probe_endpoint(it)
-        if p:
+    # 每轮并发实测最多 12 个无 key 端点（8 线程），优先新增再补未测种子
+    PROBE_LIMIT = 12
+    kb_by_id = {x.get("id"): x for x in kb if x.get("id")}
+    candidates = [it for it in new if it.get("no_key") and it.get("endpoint") and it.get("model")]
+    for it in kb:
+        if len(candidates) >= PROBE_LIMIT:
+            break
+        if it.get("probe") is None and it.get("no_key") and it.get("endpoint") and it.get("model"):
+            candidates.append(it)
+    candidates = candidates[:PROBE_LIMIT]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        futs = {pool.submit(probe_endpoint, it): it for it in candidates}
+        for fut in concurrent.futures.as_completed(futs):
+            it = futs[fut]
+            try:
+                p = fut.result()
+            except Exception as e:
+                p = {"http": 0, "verified": False, "error": str(e)[:100]}
+            if p is None:
+                continue
             it["probe"] = p
-            probed += 1
-    # 已有种子中仍未验证的，每轮补测一个
-    if probed < 2:
-        for it in kb:
-            if probed >= 2:
-                break
-            if it.get("probe") is None and it.get("no_key") and it.get("endpoint") and it.get("model"):
-                it["probe"] = probe_endpoint(it)
-                it["probe_ts"] = now()
-                probed += 1
-    append_jsonl(STATE / "KB.jsonl", new)
-    all_kb = read_jsonl(STATE / "KB.jsonl")
+            it["probe_ts"] = now()
+            if it.get("id") in kb_by_id:
+                kb_by_id[it["id"]]["probe"] = p
+                kb_by_id[it["id"]]["probe_ts"] = now()
+    for it in new:
+        kb_by_id.setdefault(it["id"], it)
+    all_kb = list(kb_by_id.values())
+    (STATE / "KB.jsonl").write_text(
+        "\n".join(json.dumps(x, ensure_ascii=False) for x in all_kb) + "\n", encoding="utf-8")
+    probed = len(candidates)
     lvl = compute_level(all_kb)
     state = {"ts": now(), "generation": len(all_kb), "new_this_tick": len(new),
              "sources": ["local-skill", "awesome-uncensored-ai-apis", "huggingface-api",
