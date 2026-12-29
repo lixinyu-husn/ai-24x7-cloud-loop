@@ -1,1 +1,95 @@
-{"ts": "2026-12-29 00:22:03", "cloud_ts": "2026-12-28T13:59:12.592704+00:00", "sig": "04ca2fc85b669ed2", "triad_owner": "WB-TRIAD-A", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": true, "receipts": [{"at": "2026-12-29 00:22:03", "action": "noop", "ok": true, "verified": true, "evidence": "no symptom", "error": "", "wb_pids": [4876, 15888, 17544, 19720, 21112, 21948, 22236], "wb_untouched": true}], "actions": ["noop"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [4876, 15888, 17544, 19720, 21112, 21948, 22236]}
+{
+ "sig": "4cd601b772c0969f",
+ "cloud_ts": "2026-12-28T23:09:47.144924+00:00",
+ "at": "2026-12-29T00:04:09.787165+00:00",
+ "owner": "WB-TRIAD-C",
+ "actions": [
+  "rebuild_catalog",
+  "dns_warm",
+  "z_probe",
+  "v3_relief"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 20,
+   "spin_working_2min": 19,
+   "working_sessions": 8,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 28424.3,
+   "monitor_z_age_sec": null,
+   "breaker_age_sec": null,
+   "spool_files": 17905,
+   "spool_bytes": 1618756118,
+   "local_spin_active": true
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  },
+  "dns_warm": {
+   "ok": true,
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 1,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 41,
+     "addr": "185.199.109.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 40,
+     "addr": "151.101.192.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 39,
+     "addr": "104.16.11.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 45,
+     "addr": "199.59.148.97"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 96,
+     "addr": "103.24.218.184"
+    }
+   ]
+  },
+  "z_probe": {
+   "ok": false,
+   "error": "Z:/ not visible"
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "15"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": false,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
