@@ -1,0 +1,14 @@
+{
+  "rule": "RULE-338 数量真实性铁律",
+  "effective_at": "2026-12-29T16:14:17+00:00",
+  "forbidden": [
+    "以配置常量冒充实跑数量",
+    "以逻辑可寻址冒充物理并发",
+    "未附回源证据的数量声明"
+  ],
+  "required_fields": [
+    "physical_concurrent",
+    "iterated_slots_total",
+    "materialized_units_total"
+  ]
+}
