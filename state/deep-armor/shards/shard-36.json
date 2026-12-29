@@ -3,23 +3,23 @@
  "total": 100,
  "dimension": "horde_live",
  "arg": null,
- "ts": "2026-12-29T12:07:23+00:00",
+ "ts": "2026-12-29T13:21:38+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 1,
  "probed": 1,
- "verified": 0,
+ "verified": 1,
  "items": [
   {
    "provider": "AI Horde",
-   "model": "koboldcpp/L3-8B-Stheno-v3.2",
+   "model": "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2026-12-29T12:07:13+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2026-12-29T13:21:35+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<|channel>thought\nThe user wants me to reply with \"OK\" only\n(Reasoning budget exceeded)\nTime to"
   }
  ],
  "zero_credit": true,
