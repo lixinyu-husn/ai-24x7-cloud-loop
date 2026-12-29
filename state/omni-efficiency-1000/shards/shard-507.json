@@ -1,0 +1,60 @@
+{
+ "shard": 507,
+ "total": 1000,
+ "batch_id": "b-20261229T153213Z",
+ "domain": "cloud_fleet",
+ "plan_id": "cloud_fleet/50路池评分选路/offload_threshold",
+ "ts": "2026-12-29T15:32:28+00:00",
+ "zero_credit": true,
+ "wb_restart": false,
+ "source_status": "api_ok",
+ "change": {
+  "plan_id": "cloud_fleet/50路池评分选路/offload_threshold",
+  "domain": "cloud_fleet",
+  "domain_cn": "云池算力",
+  "sub_surface": "50路池评分选路",
+  "sub_index": 0,
+  "lever": "offload_threshold",
+  "lever_cn": "上云判定阈值",
+  "shard": 507,
+  "batch_id": "b-20261229T153213Z",
+  "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=44（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+  "change": "在 cloud_fleet 上把 50路池评分选路 的 上云判定阈值 从当前基线 44 调至 56.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+  "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+  "expected_gain": "本机负载下降且回执不丢",
+  "baseline": {
+   "metric": "rounds",
+   "value": 44,
+   "target": 56.76,
+   "source": "state/overnight/ARCH-STATE.json",
+   "source_status": "api_ok"
+  },
+  "evidence": {
+   "authority_file": "state/overnight/ARCH-STATE.json",
+   "authority_bytes": 402,
+   "metrics": {
+    "rounds": 44
+   },
+   "keys": [
+    "last_at",
+    "last_checks",
+    "rollback_log",
+    "rounds"
+   ]
+  },
+  "impact_score": 87.54,
+  "applied_scope": "shard_private_only",
+  "redlines": [
+   "zero_workbuddy_credit",
+   "no_plaintext_key_out_of_local",
+   "no_system_proxy_hijack",
+   "no_delete_user_data",
+   "no_account_action_without_confirm",
+   "z_first_output",
+   "no_shared_state_write_from_shard"
+  ],
+  "zero_credit": true,
+  "wb_restart": false,
+  "ts": "2026-12-29T15:32:28+00:00"
+ }
+}
