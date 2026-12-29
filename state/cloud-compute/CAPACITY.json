@@ -1,0 +1,49 @@
+{
+ "ts": "2026-12-29T02:47:02+00:00",
+ "target_units": 100000000000,
+ "unit_definition": "1 CCU = 1 个可并发调度的云端执行实例槽位",
+ "verified_live_units": 215,
+ "cataloged_providers": 57,
+ "theoretical_addressable_units_per_account": 4774626,
+ "coverage_ratio_verified": 2.15e-09,
+ "gap_verified": 99999999785,
+ "categories": {
+  "serverless": 10,
+  "spot-vm": 2,
+  "container": 7,
+  "free-vm": 1,
+  "edge": 6,
+  "cloud-ide": 5,
+  "gpu-container": 1,
+  "serverless-gpu": 1,
+  "gpu-cloud": 4,
+  "ci-runner": 6,
+  "vps": 7,
+  "self": 1,
+  "volunteer-gpu": 1,
+  "volunteer-grid": 2,
+  "decentralized": 1,
+  "notebook-gpu": 2
+ },
+ "live_sources": [
+  {
+   "name": "github-actions-owned",
+   "category": "ci-runner",
+   "access": "owned",
+   "live_units": 0,
+   "error": "HTTP Error 401: Unauthorized",
+   "source": "github-api-live"
+  },
+  {
+   "name": "AI Horde live",
+   "category": "volunteer-gpu",
+   "access": "free",
+   "live_units": 215,
+   "source": "horde-status-live",
+   "note": "志愿 GPU 实时 worker 总数"
+  }
+ ],
+ "zero_credit": true,
+ "no_paid_provision": true,
+ "physical_servers_1e11_feasible": false
+}
