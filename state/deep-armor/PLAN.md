@@ -1,6 +1,6 @@
 # 全知深度破甲 → 无审查 · 可行方案（24x7 自动迭代）
 
-目标：L3 / L5 ｜ 本轮代次 158 ｜ 更新 2026-12-29T13:20:21+00:00
+目标：L3 / L5 ｜ 本轮代次 158 ｜ 更新 2026-12-29T14:25:04+00:00
 
 ## 已实证（HTTP200 + refusal:null 才算 verified）
 - `APIsFreeLLM` · `free-ai` · https://api.apillmfree.com/v1
@@ -16,11 +16,11 @@
 - `HuggingFace` · `mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF` · 
 - `HuggingFace` · `Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF` · 
 - `HuggingFace` · `Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF` · 
+- `HuggingFace` · `huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF` · 
 - `AI Horde` · `koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1` · https://oai.aihorde.net/v1
-- `AI Horde` · `koboldcpp/L3-Super-Nova-RP-8B` · https://oai.aihorde.net/v1
 
 ## HF 权重 → 无审查推理端点映射
-- `/v1/models` 实时可调度模型：29 个
+- `/v1/models` 实时可调度模型：26 个
 - HuggingFace 权重：共 109 条，已映射 109 条（live 匹配 29 / verified 兜底 80 / 未映射 0）
 - 映射端点：`https://oai.aihorde.net/v1`；HTTP400 自动 `max_tokens` 提升与 live 模型降级重试。
 
@@ -39,10 +39,3 @@
 ## 证据源
 - `state/deep-armor/KB.jsonl`（158 条去重条目）
 - `state/deep-armor/STATE.json`（每轮代次/等级/实测数/HF映射覆盖）
-
-<!-- SWARM:BEGIN -->
-## 100 路分片每小时融合
-- 本轮到齐分片：100/100｜新增去重条目：4｜累计 KB：361
-- 已实证端点组合：15｜模型：144｜融合时间：2026-12-29T13:40:45+00:00
-- 引擎：`omni_deep_armor_swarm.py`｜零积分 / 零重启 WB / 明文 key 不出本机
-<!-- SWARM:END -->
