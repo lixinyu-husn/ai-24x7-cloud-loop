@@ -1,0 +1,27 @@
+{
+ "shard": 41,
+ "total": 100,
+ "dimension": "horde_live",
+ "arg": null,
+ "ts": "2026-12-29T12:03:30+00:00",
+ "sources": [
+  "https://oai.aihorde.net/v1/models"
+ ],
+ "candidates": 1,
+ "probed": 1,
+ "verified": 1,
+ "items": [
+  {
+   "provider": "AI Horde",
+   "model": "koboldcpp/Llama-3.2-3B-Instruct",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "https://oai.aihorde.net/v1/models",
+   "probed_at": "2026-12-29T12:03:25+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  }
+ ],
+ "zero_credit": true,
+ "wb_restart": false
+}
