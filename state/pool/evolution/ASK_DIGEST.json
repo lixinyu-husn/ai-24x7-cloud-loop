@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T05:25:04+00:00",
+  "at": "2026-12-29T05:25:22+00:00",
   "reason": "24h-ask-evolve-tick",
   "logical_agents_asked": 100000000,
   "questions": [
@@ -14,7 +14,7 @@
       "action": "tighten_external_gate_and_inject_curiosity",
       "reason": "外部占比 1.000 已达标，提高门控并把好奇心长尾查询注入采集",
       "target": "WRITE_GATE_POLICY.json + QUERY_SET.json",
-      "new_min_share": 0.64,
+      "new_min_share": 0.66,
       "gain": 1.02
     },
     {
@@ -27,7 +27,7 @@
     {
       "rank": 3,
       "action": "curiosity_driven_query_dispatch",
-      "reason": "JS散度 0.49953，50 个高信息增益长尾实体待探",
+      "reason": "JS散度 0.49892，50 个高信息增益长尾实体待探",
       "target": "QUERY_SET.json",
       "gain": 0.9
     },
@@ -53,5 +53,5 @@
     "graph_nodes": 1513,
     "index_p95_ms": 0.0044
   },
-  "elapsed_sec": 0.0002
+  "elapsed_sec": 0.0001
 }
