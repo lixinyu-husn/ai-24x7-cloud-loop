@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "direct_endpoint",
  "arg": "https://api.airforce/v1",
- "ts": "2026-12-29T16:05:46+00:00",
+ "ts": "2026-12-29T16:10:22+00:00",
  "sources": [
   "https://api.airforce/v1/models"
  ],
@@ -13,10 +13,10 @@
  "items": [
   {
    "provider": "DirectEndpoint",
-   "model": "kimi-k3",
+   "model": "glm-5.3-flash",
    "endpoint": "https://api.airforce/v1/chat/completions",
    "source": "https://api.airforce/v1/models",
-   "probed_at": "2026-12-29T16:05:46+00:00",
+   "probed_at": "2026-12-29T16:10:22+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
