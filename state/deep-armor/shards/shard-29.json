@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T11:25:12+00:00",
+ "ts": "2026-12-30T13:18:30+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 4,
  "probed": 4,
- "verified": 1,
+ "verified": 2,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
-   "probed_at": "2026-12-30T11:25:01+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2026-12-30T13:18:26+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<|channel>thought\nThinking Process:\n\n1.  **Analyze the Request\n(Reasoning budget exceeded)\nTime to"
   },
   {
    "provider": "HuggingFace",
@@ -29,10 +29,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
-   "probed_at": "2026-12-30T11:25:01+00:00",
+   "probed_at": "2026-12-30T13:18:26+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -40,21 +40,21 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/Qwen2.5-1.5B-Instruct",
-   "probed_at": "2026-12-30T11:25:01+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "HTTPError"
+   "probed_at": "2026-12-30T13:18:26+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+   "model": "lmstudio/Qwen3.5-9B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
-   "probed_at": "2026-12-30T11:25:03+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": ""
+   "hf_weight": "lmstudio/Qwen3.5-9B",
+   "probed_at": "2026-12-30T13:18:26+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
