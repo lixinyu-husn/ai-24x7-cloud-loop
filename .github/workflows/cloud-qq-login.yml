@@ -1,0 +1,92 @@
+name: QQ Cloud Login (Official Client)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "password / qr / both"
+        required: false
+        default: "password"
+      wait_seconds:
+        description: "等待扫码秒数 (qr/both 模式)"
+        required: false
+        default: "600"
+      runner:
+        description: "github-hosted(海外) 或 self-hosted(国内Windows云桌面/薄桥)"
+        required: false
+        default: "github-hosted"
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  qq-login:
+    runs-on: ${{ github.event.inputs.runner == 'self-hosted' && fromJSON('["self-hosted","windows","qq-batch"]') || 'windows-latest' }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Password login via official QQ client (secrets)
+        id: pw
+        if: ${{ github.event.inputs.mode == 'password' || github.event.inputs.mode == 'both' || github.event.inputs.mode == '' }}
+        shell: pwsh
+        env:
+          QQ_UIN_1: ${{ secrets.QQ_UIN_1 }}
+          QQ_PASS_1: ${{ secrets.QQ_PASS_1 }}
+          QQ_UIN_2: ${{ secrets.QQ_UIN_2 }}
+          QQ_PASS_2: ${{ secrets.QQ_PASS_2 }}
+          QQ_SETUP_URL: ${{ secrets.QQ_SETUP_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File cloud_batch/qq_password_login.ps1
+
+      - name: Upload password login evidence
+        if: always() && (github.event.inputs.mode == 'password' || github.event.inputs.mode == 'both' || github.event.inputs.mode == '')
+        uses: actions/upload-artifact@v4
+        with:
+          name: qq-cloud-password-login
+          path: |
+            cloud_batch/runtime/qq_pw_u*.png
+            cloud_batch/runtime/qq_password_login_report.json
+          if-no-files-found: warn
+
+      - name: Install official QQ and capture QR fast
+        if: ${{ github.event.inputs.mode == 'qr' || github.event.inputs.mode == 'both' }}
+        shell: pwsh
+        env:
+          QQ_SETUP_URL: ${{ secrets.QQ_SETUP_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File cloud_batch/qr_login_fast.ps1
+
+      - name: Upload fast QR immediately
+        if: always() && (github.event.inputs.mode == 'qr' || github.event.inputs.mode == 'both')
+        uses: actions/upload-artifact@v4
+        with:
+          name: qq-cloud-qr-fast
+          path: cloud_batch/qr/*.png
+          if-no-files-found: warn
+
+      - name: Launch official QQ and capture login QR
+        if: ${{ github.event.inputs.mode == 'qr' || github.event.inputs.mode == 'both' }}
+        shell: pwsh
+        env:
+          QQ_SETUP_URL: ${{ secrets.QQ_SETUP_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File cloud_batch/qr_login_windows.ps1 -WaitSeconds ${{ github.event.inputs.wait_seconds || '600' }}
+
+      - name: Upload QR screenshots
+        if: always() && (github.event.inputs.mode == 'qr' || github.event.inputs.mode == 'both')
+        uses: actions/upload-artifact@v4
+        with:
+          name: qq-cloud-login-qr
+          path: cloud_batch/runtime/*.png
+          if-no-files-found: warn
+
+      - name: Save encrypted-by-OS cloud login profile cache
+        if: success()
+        uses: actions/cache/save@v4
+        with:
+          path: cloud_batch/runtime/qq_cloud_profile.zip
+          key: qq-cloud-profile-${{ github.run_id }}
