@@ -1,0 +1,40 @@
+name: QQ Immortal Cloud Login (state import + UIA verify)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/20 * * * *'
+jobs:
+  immortal:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install official QQNT
+        shell: pwsh
+        run: |
+          $url = "${{ secrets.QQ_SETUP_URL }}"
+          if (-not $url) { throw "QQ_SETUP_URL missing" }
+          $out = "$env:RUNNER_TEMP\QQNTSetup.exe"
+          Invoke-WebRequest -Uri $url -OutFile $out
+          Write-Output ("SETUP_BYTES=" + (Get-Item $out).Length)
+          Start-Process -FilePath $out -ArgumentList '/S' -Wait
+      - name: Restore local login state into cloud runner
+        shell: pwsh
+        run: |
+          $part = "$env:APPDATA\QQ\Partitions"
+          New-Item -ItemType Directory -Force $part | Out-Null
+          Expand-Archive -Path "cloud_batch\qq_state\qq_login_state.zip" -DestinationPath $part -Force
+          Get-ChildItem "$part\qqnt_*\IndexedDB\app_._0.indexeddb.leveldb\000003.log" -ErrorAction SilentlyContinue | ForEach-Object {
+            Write-Output ("RESTORED " + $_.FullName + " " + $_.Length)
+          }
+          '{"mergeRenderProcess":false}' | Set-Content "$env:APPDATA\QQ\launch-flags.json" -Encoding ascii
+      - name: Launch QQ and verify LOGIN_OK_UIN
+        shell: pwsh
+        run: |
+          pwsh -NoProfile -ExecutionPolicy Bypass -File "cloud_batch\qq_state\qq_cloud_verify.ps1" -Uins "${{ secrets.QQ_UIN_1 }},${{ secrets.QQ_UIN_2 }}"
+      - name: Upload verification artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qq-immortal-verify
+          path: cloud_batch/qq_state/
