@@ -152,9 +152,13 @@ function Ensure-OfficialQq {
   foreach ($u in $candidates) {
     try {
       $privateAsset = $env:QQ_SETUP_URL -and ($u -eq $env:QQ_SETUP_URL) -and ($u -match 'api\.github\.com')
-      if (-not $privateAsset) {
+      $isSetupUrl = $env:QQ_SETUP_URL -and ($u -eq $env:QQ_SETUP_URL)
+      if (-not $privateAsset -and -not $isSetupUrl) {
         $r = Invoke-WebRequest -Uri $u -Method Head -UseBasicParsing -TimeoutSec 20
-        if (-not ([int]$r.StatusCode -eq 200 -and [int]$r.Headers['Content-Length'] -gt 10000000)) { continue }
+        $clRaw = @($r.Headers['Content-Length'])[0]
+        $clNum = 0
+        [void][int]::TryParse([string]$clRaw, [ref]$clNum)
+        if (-not ([int]$r.StatusCode -eq 200 -and $clNum -gt 10000000)) { continue }
       }
       if ($privateAsset) {
         Invoke-WebRequest -Uri $u -OutFile $inst -UseBasicParsing -Headers ($hdr + @{'Accept'='application/octet-stream'}) -TimeoutSec 600
