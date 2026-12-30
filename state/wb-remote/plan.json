@@ -1,11 +1,11 @@
 {
- "cloud_ts": "2026-12-30T02:13:48.976381+00:00",
- "sig": "619486f2f7915d9f",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-30T02:20:38.502922+00:00",
+ "sig": "12114e104588e84a",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "dns_warm",
+  "v3_relief",
   "z_probe",
   "dns_upstream_fix",
   "guards_keepalive"
@@ -160,11 +160,11 @@
  ],
  "repair_recipes": [
   {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
   },
   {
    "action": "z_probe",
