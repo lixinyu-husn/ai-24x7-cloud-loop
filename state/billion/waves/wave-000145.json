@@ -1,0 +1,856 @@
+{
+  "cycle": 145,
+  "base_version": "v1.0.179",
+  "results": [
+    {
+      "project_id": 7250,
+      "project_code": "OMNI-1E8-00007250",
+      "operator": "associate",
+      "domain": "材料科学",
+      "perspective": "元认知",
+      "base_version": "v1.0.179",
+      "lane": 0,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "材料科学|associate",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7251,
+      "project_code": "OMNI-1E8-00007251",
+      "operator": "associate",
+      "domain": "多模态理解",
+      "perspective": "事实",
+      "base_version": "v1.0.179",
+      "lane": 1,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "多模态理解|associate",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7252,
+      "project_code": "OMNI-1E8-00007252",
+      "operator": "associate",
+      "domain": "复杂系统",
+      "perspective": "机制",
+      "base_version": "v1.0.179",
+      "lane": 2,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "复杂系统|associate",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7253,
+      "project_code": "OMNI-1E8-00007253",
+      "operator": "associate",
+      "domain": "大模型",
+      "perspective": "证据",
+      "base_version": "v1.0.179",
+      "lane": 3,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "大模型|associate",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7254,
+      "project_code": "OMNI-1E8-00007254",
+      "operator": "analogize",
+      "domain": "分布式系统",
+      "perspective": "缺口",
+      "base_version": "v1.0.179",
+      "lane": 4,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "分布式系统|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7255,
+      "project_code": "OMNI-1E8-00007255",
+      "operator": "analogize",
+      "domain": "物理前沿",
+      "perspective": "关联",
+      "base_version": "v1.0.179",
+      "lane": 5,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "物理前沿|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7256,
+      "project_code": "OMNI-1E8-00007256",
+      "operator": "analogize",
+      "domain": "产品与工具",
+      "perspective": "应用",
+      "base_version": "v1.0.179",
+      "lane": 6,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "产品与工具|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7257,
+      "project_code": "OMNI-1E8-00007257",
+      "operator": "analogize",
+      "domain": "人工智能",
+      "perspective": "反例",
+      "base_version": "v1.0.179",
+      "lane": 7,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "人工智能|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7258,
+      "project_code": "OMNI-1E8-00007258",
+      "operator": "analogize",
+      "domain": "自动化系统",
+      "perspective": "元认知",
+      "base_version": "v1.0.179",
+      "lane": 8,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "自动化系统|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7259,
+      "project_code": "OMNI-1E8-00007259",
+      "operator": "analogize",
+      "domain": "生物信息",
+      "perspective": "事实",
+      "base_version": "v1.0.179",
+      "lane": 9,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "生物信息|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7260,
+      "project_code": "OMNI-1E8-00007260",
+      "operator": "analogize",
+      "domain": "语言与语义",
+      "perspective": "机制",
+      "base_version": "v1.0.179",
+      "lane": 10,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "语言与语义|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7261,
+      "project_code": "OMNI-1E8-00007261",
+      "operator": "analogize",
+      "domain": "社会计算",
+      "perspective": "证据",
+      "base_version": "v1.0.179",
+      "lane": 11,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "社会计算|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7262,
+      "project_code": "OMNI-1E8-00007262",
+      "operator": "analogize",
+      "domain": "开源生态",
+      "perspective": "缺口",
+      "base_version": "v1.0.179",
+      "lane": 12,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "开源生态|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7263,
+      "project_code": "OMNI-1E8-00007263",
+      "operator": "analogize",
+      "domain": "网络安全",
+      "perspective": "关联",
+      "base_version": "v1.0.179",
+      "lane": 13,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "网络安全|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7264,
+      "project_code": "OMNI-1E8-00007264",
+      "operator": "analogize",
+      "domain": "数学基础",
+      "perspective": "应用",
+      "base_version": "v1.0.179",
+      "lane": 14,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "数学基础|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7265,
+      "project_code": "OMNI-1E8-00007265",
+      "operator": "analogize",
+      "domain": "软件工程",
+      "perspective": "反例",
+      "base_version": "v1.0.179",
+      "lane": 15,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "软件工程|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7266,
+      "project_code": "OMNI-1E8-00007266",
+      "operator": "analogize",
+      "domain": "历史文献",
+      "perspective": "元认知",
+      "base_version": "v1.0.179",
+      "lane": 16,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "历史文献|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7267,
+      "project_code": "OMNI-1E8-00007267",
+      "operator": "analogize",
+      "domain": "数据工程",
+      "perspective": "事实",
+      "base_version": "v1.0.179",
+      "lane": 17,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "数据工程|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7268,
+      "project_code": "OMNI-1E8-00007268",
+      "operator": "analogize",
+      "domain": "量子信息",
+      "perspective": "机制",
+      "base_version": "v1.0.179",
+      "lane": 18,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "量子信息|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7269,
+      "project_code": "OMNI-1E8-00007269",
+      "operator": "analogize",
+      "domain": "教育学习",
+      "perspective": "证据",
+      "base_version": "v1.0.179",
+      "lane": 19,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "教育学习|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7270,
+      "project_code": "OMNI-1E8-00007270",
+      "operator": "analogize",
+      "domain": "空间信息",
+      "perspective": "缺口",
+      "base_version": "v1.0.179",
+      "lane": 20,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "空间信息|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7271,
+      "project_code": "OMNI-1E8-00007271",
+      "operator": "analogize",
+      "domain": "知识图谱",
+      "perspective": "关联",
+      "base_version": "v1.0.179",
+      "lane": 21,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "知识图谱|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7272,
+      "project_code": "OMNI-1E8-00007272",
+      "operator": "analogize",
+      "domain": "演化算法",
+      "perspective": "应用",
+      "base_version": "v1.0.179",
+      "lane": 22,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "演化算法|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7273,
+      "project_code": "OMNI-1E8-00007273",
+      "operator": "analogize",
+      "domain": "天文观测",
+      "perspective": "反例",
+      "base_version": "v1.0.179",
+      "lane": 23,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "天文观测|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7274,
+      "project_code": "OMNI-1E8-00007274",
+      "operator": "analogize",
+      "domain": "机器人",
+      "perspective": "元认知",
+      "base_version": "v1.0.179",
+      "lane": 24,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "机器人|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7275,
+      "project_code": "OMNI-1E8-00007275",
+      "operator": "analogize",
+      "domain": "哲学与方法论",
+      "perspective": "事实",
+      "base_version": "v1.0.179",
+      "lane": 25,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "哲学与方法论|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7276,
+      "project_code": "OMNI-1E8-00007276",
+      "operator": "analogize",
+      "domain": "算力与芯片",
+      "perspective": "机制",
+      "base_version": "v1.0.179",
+      "lane": 26,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "算力与芯片|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7277,
+      "project_code": "OMNI-1E8-00007277",
+      "operator": "analogize",
+      "domain": "边缘计算",
+      "perspective": "证据",
+      "base_version": "v1.0.179",
+      "lane": 27,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "边缘计算|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7278,
+      "project_code": "OMNI-1E8-00007278",
+      "operator": "analogize",
+      "domain": "经济与产业",
+      "perspective": "缺口",
+      "base_version": "v1.0.179",
+      "lane": 28,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "经济与产业|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7279,
+      "project_code": "OMNI-1E8-00007279",
+      "operator": "analogize",
+      "domain": "能源系统",
+      "perspective": "关联",
+      "base_version": "v1.0.179",
+      "lane": 29,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "能源系统|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7280,
+      "project_code": "OMNI-1E8-00007280",
+      "operator": "analogize",
+      "domain": "信息科学",
+      "perspective": "应用",
+      "base_version": "v1.0.179",
+      "lane": 30,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "信息科学|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7281,
+      "project_code": "OMNI-1E8-00007281",
+      "operator": "analogize",
+      "domain": "认知科学",
+      "perspective": "反例",
+      "base_version": "v1.0.179",
+      "lane": 31,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "认知科学|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7282,
+      "project_code": "OMNI-1E8-00007282",
+      "operator": "analogize",
+      "domain": "材料科学",
+      "perspective": "元认知",
+      "base_version": "v1.0.179",
+      "lane": 32,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "材料科学|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7283,
+      "project_code": "OMNI-1E8-00007283",
+      "operator": "analogize",
+      "domain": "多模态理解",
+      "perspective": "事实",
+      "base_version": "v1.0.179",
+      "lane": 33,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "多模态理解|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7284,
+      "project_code": "OMNI-1E8-00007284",
+      "operator": "analogize",
+      "domain": "复杂系统",
+      "perspective": "机制",
+      "base_version": "v1.0.179",
+      "lane": 34,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "复杂系统|analogize",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7285,
+      "project_code": "OMNI-1E8-00007285",
+      "operator": "abstract",
+      "domain": "大模型",
+      "perspective": "证据",
+      "base_version": "v1.0.179",
+      "lane": 35,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "大模型|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7286,
+      "project_code": "OMNI-1E8-00007286",
+      "operator": "abstract",
+      "domain": "分布式系统",
+      "perspective": "缺口",
+      "base_version": "v1.0.179",
+      "lane": 36,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "分布式系统|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7287,
+      "project_code": "OMNI-1E8-00007287",
+      "operator": "abstract",
+      "domain": "物理前沿",
+      "perspective": "关联",
+      "base_version": "v1.0.179",
+      "lane": 37,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "物理前沿|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7288,
+      "project_code": "OMNI-1E8-00007288",
+      "operator": "abstract",
+      "domain": "产品与工具",
+      "perspective": "应用",
+      "base_version": "v1.0.179",
+      "lane": 38,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "产品与工具|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7289,
+      "project_code": "OMNI-1E8-00007289",
+      "operator": "abstract",
+      "domain": "人工智能",
+      "perspective": "反例",
+      "base_version": "v1.0.179",
+      "lane": 39,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "人工智能|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7290,
+      "project_code": "OMNI-1E8-00007290",
+      "operator": "abstract",
+      "domain": "自动化系统",
+      "perspective": "元认知",
+      "base_version": "v1.0.179",
+      "lane": 40,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "自动化系统|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7291,
+      "project_code": "OMNI-1E8-00007291",
+      "operator": "abstract",
+      "domain": "生物信息",
+      "perspective": "事实",
+      "base_version": "v1.0.179",
+      "lane": 41,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "生物信息|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7292,
+      "project_code": "OMNI-1E8-00007292",
+      "operator": "abstract",
+      "domain": "语言与语义",
+      "perspective": "机制",
+      "base_version": "v1.0.179",
+      "lane": 42,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "语言与语义|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7293,
+      "project_code": "OMNI-1E8-00007293",
+      "operator": "abstract",
+      "domain": "社会计算",
+      "perspective": "证据",
+      "base_version": "v1.0.179",
+      "lane": 43,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "社会计算|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7294,
+      "project_code": "OMNI-1E8-00007294",
+      "operator": "abstract",
+      "domain": "开源生态",
+      "perspective": "缺口",
+      "base_version": "v1.0.179",
+      "lane": 44,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "开源生态|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7295,
+      "project_code": "OMNI-1E8-00007295",
+      "operator": "abstract",
+      "domain": "网络安全",
+      "perspective": "关联",
+      "base_version": "v1.0.179",
+      "lane": 45,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "网络安全|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7296,
+      "project_code": "OMNI-1E8-00007296",
+      "operator": "abstract",
+      "domain": "数学基础",
+      "perspective": "应用",
+      "base_version": "v1.0.179",
+      "lane": 46,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "数学基础|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7297,
+      "project_code": "OMNI-1E8-00007297",
+      "operator": "abstract",
+      "domain": "软件工程",
+      "perspective": "反例",
+      "base_version": "v1.0.179",
+      "lane": 47,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "软件工程|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7298,
+      "project_code": "OMNI-1E8-00007298",
+      "operator": "abstract",
+      "domain": "历史文献",
+      "perspective": "元认知",
+      "base_version": "v1.0.179",
+      "lane": 48,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "历史文献|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    },
+    {
+      "project_id": 7299,
+      "project_code": "OMNI-1E8-00007299",
+      "operator": "abstract",
+      "domain": "数据工程",
+      "perspective": "事实",
+      "base_version": "v1.0.179",
+      "lane": 49,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "数据工程|abstract",
+      "at": "2026-12-30T08:02:40+00:00"
+    }
+  ]
+}
