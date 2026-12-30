@@ -1,1 +1,92 @@
-{"ts": "2026-12-30 12:48:53", "cloud_ts": "2026-12-30T04:48:39.939514+00:00", "sig": "45a910a31bc6aa35", "triad_owner": "WB-TRIAD-C", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": false, "receipts": [{"at": "2026-12-30 12:48:50", "action": "dns_warm", "ok": true, "verified": true, "evidence": "warm=4 bad=[]", "error": "", "wb_pids": [5212, 10460, 18692, 22384, 22544, 24340, 25756, 26012, 29248], "wb_untouched": true}, {"at": "2026-12-30 12:48:51", "action": "z_probe", "ok": true, "verified": true, "evidence": "Z:/Outputs visible=True", "error": "", "wb_pids": [5212, 10460, 18692, 22384, 22544, 24340, 25756, 26012, 29248], "wb_untouched": true}, {"at": "2026-12-30 12:48:51", "action": "dns_upstream_fix", "ok": true, "verified": true, "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1", "error": "", "wb_pids": [5212, 10460, 18692, 22384, 22544, 24340, 25756, 26012, 29248], "wb_untouched": true}, {"at": "2026-12-30 12:48:53", "action": "guards_keepalive", "ok": false, "verified": false, "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'spawn_unconfirmed', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=207.713388", "error": "", "wb_pids": [5212, 10460, 18692, 22384, 22544, 24340, 25756, 26012, 29248], "wb_untouched": true}], "actions": ["dns_warm", "z_probe", "dns_upstream_fix", "guards_keepalive"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [5212, 10460, 18692, 22384, 22544, 24340, 25756, 26012, 29248]}
+{
+ "sig": "spin_telemetry,concurrency_gate,dns_warm|spin=51|dns=False|z=False|age=13836",
+ "cloud_ts": "2026-12-30T04:47:42Z",
+ "at": "2026-12-30T04:49:31.561563+00:00",
+ "owner": "",
+ "actions": [
+  "spin_telemetry",
+  "concurrency_gate",
+  "dns_warm"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 32,
+   "spin_working_2min": 32,
+   "working_sessions": 10,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 1.9,
+   "monitor_z_age_sec": 46961.6,
+   "breaker_age_sec": 91.6,
+   "spool_files": 43845,
+   "spool_bytes": 4436904678,
+   "local_spin_active": true
+  },
+  "concurrency_gate": {
+   "ok": true,
+   "mode": "applied",
+   "before": {
+    "peak_minute_load": 1,
+    "peak_minute": 2,
+    "same_minute_groups": {},
+    "spin_2min": 34,
+    "working_sessions": 10
+   },
+   "after": {
+    "peak_minute_load": 1,
+    "peak_minute": 2,
+    "same_minute_groups": {}
+   },
+   "changes": [],
+   "changed_count": 0,
+   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+  },
+  "dns_warm": {
+   "ok": true,
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 21,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 41,
+     "addr": "185.199.109.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 33,
+     "addr": "151.101.192.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 37,
+     "addr": "104.16.10.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 32,
+     "addr": "66.220.147.11"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 104,
+     "addr": "103.24.218.184"
+    }
+   ]
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
