@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T22:41:49.875966+00:00",
+ "at": "2026-12-30T23:01:29.692685+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    645
+    1815
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "WB-TRIAD-C",
@@ -45,36 +45,28 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    664
+    1181
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   }
  ],
  "actions": [
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "noop"
  ],
- "sig": "00b90b416b127a94",
+ "sig": "268484678a7f17ec",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
-  },
-  {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
   }
  ],
@@ -233,7 +225,16 @@
  "lease_owner": "WB-TRIAD-B",
  "lock_contended": false,
  "plan_written": true,
- "revivals": [],
+ "revivals": [
+  {
+   "target": "WB-TRIAD-A",
+   "result": "cooldown_skip"
+  },
+  {
+   "target": "WB-TRIAD-C",
+   "result": "cooldown_skip"
+  }
+ ],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
