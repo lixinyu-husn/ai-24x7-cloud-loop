@@ -1,0 +1,57 @@
+name: QQ Immortal Cloud Login V2 (QR-once + Cache state + strict verify)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/25 * * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  immortal-v2:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Restore latest cached QQ partitions
+        uses: actions/cache@v4
+        with:
+          path: |
+            C:\Users\runneradmin\AppData\Roaming\QQ\Partitions
+            C:\Users\runneradmin\AppData\Roaming\QQ\launch-flags.json
+          key: qq-partitions-v2-${{ github.run_id }}
+          restore-keys: qq-partitions-v2-
+
+      - name: Install official QQNT
+        shell: pwsh
+        run: |
+          $url = "${{ secrets.QQ_SETUP_URL }}"
+          if (-not $url) { throw "QQ_SETUP_URL missing" }
+          $out = "$env:RUNNER_TEMP\QQNTSetup.exe"
+          Invoke-WebRequest -Uri $url -OutFile $out
+          Write-Output ("SETUP_BYTES=" + (Get-Item $out).Length)
+          $p = Start-Process -FilePath $out -ArgumentList '/S' -PassThru
+          $p.WaitForExit()
+          Write-Output ("INSTALL_EXIT=" + $p.ExitCode)
+          '{"mergeRenderProcess":false}' | Set-Content "$env:APPDATA\QQ\launch-flags.json" -Encoding ascii
+
+      - name: Strict login verify (emit live QR when session invalid)
+        shell: pwsh
+        run: |
+          $log = "$env:RUNNER_TEMP\qq_verify.log"
+          pwsh -NoProfile -ExecutionPolicy Bypass -File "cloud_batch\qq_state\qq_cloud_verify.ps1" -Uins "${{ secrets.QQ_UIN_1 }},${{ secrets.QQ_UIN_2 }}" 2>&1 | Tee-Object -FilePath $log
+          "VERIFY_SUMMARY=" + ((Get-Content $log | Select-String -Pattern 'LOGIN_OK_UIN=' | Select-Object -Last 1).Line)
+          if (Select-String -Path $log -Pattern 'LOGIN_OK_UIN=NONE' -Quiet) {
+            pwsh -NoProfile -ExecutionPolicy Bypass -File cloud_batch/qr_login_fast.ps1
+          }
+
+      - name: Upload live QR / verify report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qq-cloud-v2-qr-or-report
+          path: |
+            cloud_batch/qr/*.png
+            cloud_batch/qq_state/
+          if-no-files-found: warn
