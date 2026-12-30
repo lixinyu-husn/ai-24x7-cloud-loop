@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "direct_endpoint",
  "arg": "https://oai.aihorde.net/v1",
- "ts": "2026-12-30T05:26:15+00:00",
+ "ts": "2026-12-30T06:22:36+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
@@ -13,10 +13,10 @@
  "items": [
   {
    "provider": "DirectEndpoint",
-   "model": "koboldcpp/Qwen3.5-4B",
+   "model": "koboldcpp/Qwen2.5-0.5B-Instruct",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2026-12-30T05:26:05+00:00",
+   "probed_at": "2026-12-30T06:22:31+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
