@@ -1,94 +1,34 @@
 {
- "sig": "6038e43ef9d64622",
- "cloud_ts": "2026-12-30T15:24:27.440767+00:00",
- "at": "2026-12-30T15:25:40.166634+00:00",
- "owner": "WB-TRIAD-A",
+ "sig": "3eaa1f00278bd227",
+ "cloud_ts": "2026-12-30T15:25:40.254044+00:00",
+ "at": "2026-12-30T15:26:24.874025+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "dns_warm",
-  "z_probe"
+  "noop"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 62,
-   "spin_working_2min": 61,
-   "working_sessions": 10,
+   "spin_2min": 56,
+   "spin_working_2min": 55,
+   "working_sessions": 11,
    "active_automation_runs": 0,
    "stale_working_sessions": 6,
    "peak_minute_load": 1,
    "peak_minute": 2,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 11268.9,
-   "monitor_z_age_sec": 19883.7,
-   "breaker_age_sec": 375.5,
-   "spool_files": 36952,
-   "spool_bytes": 2779316580,
+   "monitor_hot_age_sec": 11322.8,
+   "monitor_z_age_sec": 19937.6,
+   "breaker_age_sec": 429.2,
+   "spool_files": 36943,
+   "spool_bytes": 2779305188,
    "local_spin_active": true
   },
-  "concurrency_gate": {
+  "noop": {
    "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 1,
-    "peak_minute": 2,
-    "same_minute_groups": {},
-    "spin_2min": 61,
-    "working_sessions": 10
-   },
-   "after": {
-    "peak_minute_load": 1,
-    "peak_minute": 2,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
-  },
-  "dns_warm": {
-   "ok": true,
-   "resolved": 6,
-   "total": 6,
-   "details": [
-    {
-     "host": "api.github.com",
-     "ms": 16,
-     "addr": "20.205.243.168"
-    },
-    {
-     "host": "raw.githubusercontent.com",
-     "ms": 0,
-     "addr": "185.199.111.133"
-    },
-    {
-     "host": "pypi.org",
-     "ms": 0,
-     "addr": "151.101.0.223"
-    },
-    {
-     "host": "registry.npmjs.org",
-     "ms": 0,
-     "addr": "104.16.9.34"
-    },
-    {
-     "host": "huggingface.co",
-     "ms": 111,
-     "addr": "199.59.148.106"
-    },
-    {
-     "host": "zzz.wbzai.cn",
-     "ms": 142,
-     "addr": "103.24.218.184"
-    }
-   ]
-  },
-  "z_probe": {
-   "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
+   "mode": "noop"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
