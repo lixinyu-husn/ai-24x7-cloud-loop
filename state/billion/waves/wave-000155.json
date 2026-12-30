@@ -1,0 +1,856 @@
+{
+  "cycle": 155,
+  "base_version": "v1.0.192",
+  "results": [
+    {
+      "project_id": 7750,
+      "project_code": "OMNI-1E8-00007750",
+      "operator": "comprehend",
+      "domain": "算力与芯片",
+      "perspective": "应用",
+      "base_version": "v1.0.192",
+      "lane": 0,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "算力与芯片|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7751,
+      "project_code": "OMNI-1E8-00007751",
+      "operator": "comprehend",
+      "domain": "边缘计算",
+      "perspective": "反例",
+      "base_version": "v1.0.192",
+      "lane": 1,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "边缘计算|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7752,
+      "project_code": "OMNI-1E8-00007752",
+      "operator": "comprehend",
+      "domain": "经济与产业",
+      "perspective": "元认知",
+      "base_version": "v1.0.192",
+      "lane": 2,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "经济与产业|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7753,
+      "project_code": "OMNI-1E8-00007753",
+      "operator": "comprehend",
+      "domain": "能源系统",
+      "perspective": "事实",
+      "base_version": "v1.0.192",
+      "lane": 3,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "能源系统|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7754,
+      "project_code": "OMNI-1E8-00007754",
+      "operator": "comprehend",
+      "domain": "信息科学",
+      "perspective": "机制",
+      "base_version": "v1.0.192",
+      "lane": 4,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "信息科学|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7755,
+      "project_code": "OMNI-1E8-00007755",
+      "operator": "comprehend",
+      "domain": "认知科学",
+      "perspective": "证据",
+      "base_version": "v1.0.192",
+      "lane": 5,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "认知科学|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7756,
+      "project_code": "OMNI-1E8-00007756",
+      "operator": "comprehend",
+      "domain": "材料科学",
+      "perspective": "缺口",
+      "base_version": "v1.0.192",
+      "lane": 6,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "材料科学|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7757,
+      "project_code": "OMNI-1E8-00007757",
+      "operator": "comprehend",
+      "domain": "多模态理解",
+      "perspective": "关联",
+      "base_version": "v1.0.192",
+      "lane": 7,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "多模态理解|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7758,
+      "project_code": "OMNI-1E8-00007758",
+      "operator": "comprehend",
+      "domain": "复杂系统",
+      "perspective": "应用",
+      "base_version": "v1.0.192",
+      "lane": 8,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "复杂系统|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7759,
+      "project_code": "OMNI-1E8-00007759",
+      "operator": "comprehend",
+      "domain": "大模型",
+      "perspective": "反例",
+      "base_version": "v1.0.192",
+      "lane": 9,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "大模型|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7760,
+      "project_code": "OMNI-1E8-00007760",
+      "operator": "comprehend",
+      "domain": "分布式系统",
+      "perspective": "元认知",
+      "base_version": "v1.0.192",
+      "lane": 10,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "分布式系统|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7761,
+      "project_code": "OMNI-1E8-00007761",
+      "operator": "comprehend",
+      "domain": "物理前沿",
+      "perspective": "事实",
+      "base_version": "v1.0.192",
+      "lane": 11,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "物理前沿|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7762,
+      "project_code": "OMNI-1E8-00007762",
+      "operator": "comprehend",
+      "domain": "产品与工具",
+      "perspective": "机制",
+      "base_version": "v1.0.192",
+      "lane": 12,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "产品与工具|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7763,
+      "project_code": "OMNI-1E8-00007763",
+      "operator": "comprehend",
+      "domain": "人工智能",
+      "perspective": "证据",
+      "base_version": "v1.0.192",
+      "lane": 13,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "人工智能|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7764,
+      "project_code": "OMNI-1E8-00007764",
+      "operator": "comprehend",
+      "domain": "自动化系统",
+      "perspective": "缺口",
+      "base_version": "v1.0.192",
+      "lane": 14,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "自动化系统|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7765,
+      "project_code": "OMNI-1E8-00007765",
+      "operator": "comprehend",
+      "domain": "生物信息",
+      "perspective": "关联",
+      "base_version": "v1.0.192",
+      "lane": 15,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "生物信息|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7766,
+      "project_code": "OMNI-1E8-00007766",
+      "operator": "comprehend",
+      "domain": "语言与语义",
+      "perspective": "应用",
+      "base_version": "v1.0.192",
+      "lane": 16,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "语言与语义|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7767,
+      "project_code": "OMNI-1E8-00007767",
+      "operator": "comprehend",
+      "domain": "社会计算",
+      "perspective": "反例",
+      "base_version": "v1.0.192",
+      "lane": 17,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "社会计算|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7768,
+      "project_code": "OMNI-1E8-00007768",
+      "operator": "comprehend",
+      "domain": "开源生态",
+      "perspective": "元认知",
+      "base_version": "v1.0.192",
+      "lane": 18,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "开源生态|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7769,
+      "project_code": "OMNI-1E8-00007769",
+      "operator": "comprehend",
+      "domain": "网络安全",
+      "perspective": "事实",
+      "base_version": "v1.0.192",
+      "lane": 19,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "网络安全|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7770,
+      "project_code": "OMNI-1E8-00007770",
+      "operator": "comprehend",
+      "domain": "数学基础",
+      "perspective": "机制",
+      "base_version": "v1.0.192",
+      "lane": 20,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "数学基础|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7771,
+      "project_code": "OMNI-1E8-00007771",
+      "operator": "comprehend",
+      "domain": "软件工程",
+      "perspective": "证据",
+      "base_version": "v1.0.192",
+      "lane": 21,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "软件工程|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7772,
+      "project_code": "OMNI-1E8-00007772",
+      "operator": "comprehend",
+      "domain": "历史文献",
+      "perspective": "缺口",
+      "base_version": "v1.0.192",
+      "lane": 22,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "历史文献|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7773,
+      "project_code": "OMNI-1E8-00007773",
+      "operator": "comprehend",
+      "domain": "数据工程",
+      "perspective": "关联",
+      "base_version": "v1.0.192",
+      "lane": 23,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "数据工程|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7774,
+      "project_code": "OMNI-1E8-00007774",
+      "operator": "comprehend",
+      "domain": "量子信息",
+      "perspective": "应用",
+      "base_version": "v1.0.192",
+      "lane": 24,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "量子信息|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7775,
+      "project_code": "OMNI-1E8-00007775",
+      "operator": "comprehend",
+      "domain": "教育学习",
+      "perspective": "反例",
+      "base_version": "v1.0.192",
+      "lane": 25,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "教育学习|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7776,
+      "project_code": "OMNI-1E8-00007776",
+      "operator": "comprehend",
+      "domain": "空间信息",
+      "perspective": "元认知",
+      "base_version": "v1.0.192",
+      "lane": 26,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "空间信息|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7777,
+      "project_code": "OMNI-1E8-00007777",
+      "operator": "comprehend",
+      "domain": "知识图谱",
+      "perspective": "事实",
+      "base_version": "v1.0.192",
+      "lane": 27,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "知识图谱|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7778,
+      "project_code": "OMNI-1E8-00007778",
+      "operator": "comprehend",
+      "domain": "演化算法",
+      "perspective": "机制",
+      "base_version": "v1.0.192",
+      "lane": 28,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "演化算法|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7779,
+      "project_code": "OMNI-1E8-00007779",
+      "operator": "comprehend",
+      "domain": "天文观测",
+      "perspective": "证据",
+      "base_version": "v1.0.192",
+      "lane": 29,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "天文观测|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7780,
+      "project_code": "OMNI-1E8-00007780",
+      "operator": "comprehend",
+      "domain": "机器人",
+      "perspective": "缺口",
+      "base_version": "v1.0.192",
+      "lane": 30,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "机器人|comprehend",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7781,
+      "project_code": "OMNI-1E8-00007781",
+      "operator": "learn",
+      "domain": "哲学与方法论",
+      "perspective": "关联",
+      "base_version": "v1.0.192",
+      "lane": 31,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "哲学与方法论|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7782,
+      "project_code": "OMNI-1E8-00007782",
+      "operator": "learn",
+      "domain": "算力与芯片",
+      "perspective": "应用",
+      "base_version": "v1.0.192",
+      "lane": 32,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "算力与芯片|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7783,
+      "project_code": "OMNI-1E8-00007783",
+      "operator": "learn",
+      "domain": "边缘计算",
+      "perspective": "反例",
+      "base_version": "v1.0.192",
+      "lane": 33,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "边缘计算|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7784,
+      "project_code": "OMNI-1E8-00007784",
+      "operator": "learn",
+      "domain": "经济与产业",
+      "perspective": "元认知",
+      "base_version": "v1.0.192",
+      "lane": 34,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "经济与产业|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7785,
+      "project_code": "OMNI-1E8-00007785",
+      "operator": "learn",
+      "domain": "能源系统",
+      "perspective": "事实",
+      "base_version": "v1.0.192",
+      "lane": 35,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "能源系统|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7786,
+      "project_code": "OMNI-1E8-00007786",
+      "operator": "learn",
+      "domain": "信息科学",
+      "perspective": "机制",
+      "base_version": "v1.0.192",
+      "lane": 36,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "信息科学|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7787,
+      "project_code": "OMNI-1E8-00007787",
+      "operator": "learn",
+      "domain": "认知科学",
+      "perspective": "证据",
+      "base_version": "v1.0.192",
+      "lane": 37,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "认知科学|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7788,
+      "project_code": "OMNI-1E8-00007788",
+      "operator": "learn",
+      "domain": "材料科学",
+      "perspective": "缺口",
+      "base_version": "v1.0.192",
+      "lane": 38,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "材料科学|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7789,
+      "project_code": "OMNI-1E8-00007789",
+      "operator": "learn",
+      "domain": "多模态理解",
+      "perspective": "关联",
+      "base_version": "v1.0.192",
+      "lane": 39,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "多模态理解|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7790,
+      "project_code": "OMNI-1E8-00007790",
+      "operator": "learn",
+      "domain": "复杂系统",
+      "perspective": "应用",
+      "base_version": "v1.0.192",
+      "lane": 40,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "复杂系统|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7791,
+      "project_code": "OMNI-1E8-00007791",
+      "operator": "learn",
+      "domain": "大模型",
+      "perspective": "反例",
+      "base_version": "v1.0.192",
+      "lane": 41,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "大模型|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7792,
+      "project_code": "OMNI-1E8-00007792",
+      "operator": "learn",
+      "domain": "分布式系统",
+      "perspective": "元认知",
+      "base_version": "v1.0.192",
+      "lane": 42,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "分布式系统|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7793,
+      "project_code": "OMNI-1E8-00007793",
+      "operator": "learn",
+      "domain": "物理前沿",
+      "perspective": "事实",
+      "base_version": "v1.0.192",
+      "lane": 43,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "物理前沿|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7794,
+      "project_code": "OMNI-1E8-00007794",
+      "operator": "learn",
+      "domain": "产品与工具",
+      "perspective": "机制",
+      "base_version": "v1.0.192",
+      "lane": 44,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "产品与工具|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7795,
+      "project_code": "OMNI-1E8-00007795",
+      "operator": "learn",
+      "domain": "人工智能",
+      "perspective": "证据",
+      "base_version": "v1.0.192",
+      "lane": 45,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "人工智能|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7796,
+      "project_code": "OMNI-1E8-00007796",
+      "operator": "learn",
+      "domain": "自动化系统",
+      "perspective": "缺口",
+      "base_version": "v1.0.192",
+      "lane": 46,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "自动化系统|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7797,
+      "project_code": "OMNI-1E8-00007797",
+      "operator": "learn",
+      "domain": "生物信息",
+      "perspective": "关联",
+      "base_version": "v1.0.192",
+      "lane": 47,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "生物信息|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7798,
+      "project_code": "OMNI-1E8-00007798",
+      "operator": "learn",
+      "domain": "语言与语义",
+      "perspective": "应用",
+      "base_version": "v1.0.192",
+      "lane": 48,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "语言与语义|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    },
+    {
+      "project_id": 7799,
+      "project_code": "OMNI-1E8-00007799",
+      "operator": "learn",
+      "domain": "社会计算",
+      "perspective": "反例",
+      "base_version": "v1.0.192",
+      "lane": 49,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "社会计算|learn",
+      "at": "2026-12-30T09:49:39+00:00"
+    }
+  ]
+}
