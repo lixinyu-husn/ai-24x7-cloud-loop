@@ -1,1 +1,92 @@
-{"ts": "2026-12-30 23:30:53", "cloud_ts": "2026-12-30T15:30:26Z", "sig": "spin_telemetry,concurrency_gate,dns_warm|spin=59|dns=False|z=False|age=636", "triad_owner": "legacy", "catalog_total": null, "catalog_coverage_pct": null, "recipe_coverage_pct": null, "verify_pass": true, "receipts": [{"at": "2026-12-30 23:30:53", "action": "dns_warm", "ok": true, "verified": true, "evidence": "warm=4 bad=[]", "error": "", "wb_pids": [2024, 12284, 18836, 19856, 20328, 20352, 20836, 20996, 26572], "wb_untouched": true}], "actions": ["dns_warm"], "catalog_hits": 12, "reason": "deterministic historical-catalog match", "wb_pids_alive": [2024, 12284, 18836, 19856, 20328, 20352, 20836, 20996, 26572]}
+{
+ "sig": "spin_telemetry,concurrency_gate,dns_warm|spin=59|dns=False|z=False|age=636",
+ "cloud_ts": "2026-12-30T15:30:26Z",
+ "at": "2026-12-30T15:31:23.850314+00:00",
+ "owner": "",
+ "actions": [
+  "spin_telemetry",
+  "concurrency_gate",
+  "dns_warm"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 66,
+   "spin_working_2min": 66,
+   "working_sessions": 12,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 11608.4,
+   "monitor_z_age_sec": 20223.2,
+   "breaker_age_sec": 714.6,
+   "spool_files": 36891,
+   "spool_bytes": 2779279554,
+   "local_spin_active": true
+  },
+  "concurrency_gate": {
+   "ok": true,
+   "mode": "applied",
+   "before": {
+    "peak_minute_load": 1,
+    "peak_minute": 2,
+    "same_minute_groups": {},
+    "spin_2min": 69,
+    "working_sessions": 12
+   },
+   "after": {
+    "peak_minute_load": 1,
+    "peak_minute": 2,
+    "same_minute_groups": {}
+   },
+   "changes": [],
+   "changed_count": 0,
+   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+  },
+  "dns_warm": {
+   "ok": true,
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 1,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 0,
+     "addr": "185.199.111.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 0,
+     "addr": "151.101.0.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 0,
+     "addr": "104.16.9.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 0,
+     "addr": "199.59.148.106"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 0,
+     "addr": "103.24.218.184"
+    }
+   ]
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
