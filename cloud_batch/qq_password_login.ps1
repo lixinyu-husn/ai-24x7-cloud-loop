@@ -268,7 +268,35 @@ try { New-Item -ItemType Directory -Force -Path $docs | Out-Null } catch {}
 $exe = Ensure-OfficialQq
 if (-not $exe) { Write-Error 'Official QQ.exe not available'; exit 2 }
 Write-Log ('QQ_EXE=' + $exe)
-if (-not (Get-Process QQ -ErrorAction SilentlyContinue)) { Start-Process -FilePath $exe }
+Get-Process QQ -ErrorAction SilentlyContinue | Stop-Process -Force -Confirm:$false
+Start-Sleep -Seconds 2
+Start-Process -FilePath $exe -ArgumentList '--remote-debugging-port=9222'
+Start-Sleep -Seconds 6
+try {
+  $cdp = Invoke-RestMethod 'http://127.0.0.1:9222/json' -TimeoutSec 5
+  Write-Log ('CDP_TARGETS=' + @($cdp).Count)
+  foreach ($t in @($cdp)) { Write-Log ('CDP_TARGET=' + $t.type + '|' + $t.url.Substring(0, [Math]::Min(140, $t.url.Length))) }
+  $page = @($cdp) | Where-Object { $_.type -eq 'page' } | Select-Object -First 1
+  if ($page -and $page.webSocketDebuggerUrl) {
+    try {
+      $ws = New-Object System.Net.WebSockets.ClientWebSocket
+      $ct = [System.Threading.CancellationToken]::None
+      $ws.ConnectAsync([Uri]$page.webSocketDebuggerUrl, $ct).GetAwaiter().GetResult()
+      $expr = "JSON.stringify([...document.querySelectorAll('input,button')].map(e=>({tag:e.tagName,type:e.type,ph:e.placeholder,id:e.id,cls:String(e.className).slice(0,60),txt:(e.innerText||'').slice(0,40)})))"
+      $msg = @{ id=1; method='Runtime.evaluate'; params=@{ expression=$expr; returnByValue=$true } } | ConvertTo-Json -Depth 5 -Compress
+      $bytes = [System.Text.Encoding]::UTF8.GetBytes($msg)
+      $ws.SendAsync([ArraySegment[byte]]$bytes, [System.Net.WebSockets.WebSocketMessageType]::Text, $true, $ct).GetAwaiter().GetResult()
+      $buf = New-Object byte[] 65536
+      $sb = New-Object System.Text.StringBuilder
+      do {
+        $res = $ws.ReceiveAsync([ArraySegment[byte]]$buf, $ct).GetAwaiter().GetResult()
+        [void]$sb.Append([System.Text.Encoding]::UTF8.GetString($buf, 0, $res.Count))
+      } until ($res.EndOfMessage)
+      $ws.Dispose()
+      Write-Log ('CDP_DOM=' + $sb.ToString().Substring(0, [Math]::Min(1200, $sb.Length)))
+    } catch { Write-Log ('CDP_EVAL_ERR=' + $_.Exception.Message) }
+  }
+} catch { Write-Log ('CDP_UNAVAILABLE=' + $_.Exception.Message) }
 
 $accounts = @()
 foreach ($i in 1..2) {
