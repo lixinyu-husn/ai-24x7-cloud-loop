@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T06:50:06.157185+00:00",
+ "at": "2026-12-30T07:57:16.685382+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1834
+    2064
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    1881
+    2127
    ],
    "stale": true,
    "inactive": [],
@@ -54,17 +54,24 @@
   }
  ],
  "actions": [
+  "rebuild_catalog",
   "concurrency_gate",
   "spin_telemetry",
-  "rebuild_catalog",
   "dns_warm"
  ],
- "sig": "ad54bcf82b19eb2d",
+ "sig": "09bbd9f916940dcc",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
+  {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
+  },
   {
    "action": "concurrency_gate",
    "recipe": "",
@@ -80,13 +87,6 @@
    "escalate": "noop"
   },
   {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
-  },
-  {
    "action": "dns_warm",
    "recipe": "R02-dns-warm",
    "name": "新会话消息发不出去 / DNS 冷缓存",
@@ -94,7 +94,9 @@
    "escalate": "dns_upstream_fix"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "rebuild_catalog"
+ ],
  "catalog_dispositions": {
   "auto_match": 59,
   "whitelist_ready": 278,
