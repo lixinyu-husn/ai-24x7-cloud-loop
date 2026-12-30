@@ -1,146 +1,148 @@
 {
-  "system_id": "omni-system-gen-000041",
-  "generation": 41,
-  "created_at": "2026-12-30T15:01:47+00:00",
-  "version": "v1.0.215",
-  "previous_system_id": "omni-system-gen-000040",
-  "couplings_since_start": 41,
+  "system_id": "omni-system-gen-000042",
+  "generation": 42,
+  "created_at": "2026-12-30T17:40:27+00:00",
+  "version": "v1.0.222",
+  "previous_system_id": "omni-system-gen-000041",
+  "couplings_since_start": 42,
   "aggregated_scope": {
     "waves": [
-      169,
-      170,
-      171,
-      172,
-      173
+      174,
+      175,
+      176,
+      177,
+      178,
+      179
     ],
     "fusions": [
-      169,
-      170,
-      171,
-      172,
-      173
+      174,
+      175,
+      176,
+      177,
+      178,
+      179
     ],
-    "cycles_aggregated": 5,
-    "projects_aggregated": 250,
-    "wave_new_info_items": 21,
-    "global_kb_items": 8239,
+    "cycles_aggregated": 6,
+    "projects_aggregated": 300,
+    "wave_new_info_items": 44,
+    "global_kb_items": 8283,
     "global_rules": 992,
     "domain_weights": 32,
     "sources": {
-      "github:ERR:HTTPError": 190,
-      "arxiv": 250,
+      "github:ERR:HTTPError": 240,
+      "arxiv": 300,
       "github:3": 60
     },
     "top_domains": [
       [
-        "多模态理解",
-        9
+        "数学基础",
+        10
       ],
       [
-        "复杂系统",
-        9
+        "软件工程",
+        10
       ],
       [
-        "大模型",
-        9
+        "历史文献",
+        10
       ],
       [
-        "分布式系统",
-        9
+        "数据工程",
+        10
       ],
       [
-        "机器人",
-        8
+        "量子信息",
+        10
       ],
       [
-        "哲学与方法论",
-        8
+        "教育学习",
+        10
       ],
       [
-        "算力与芯片",
-        8
+        "空间信息",
+        10
       ],
       [
-        "边缘计算",
-        8
+        "知识图谱",
+        10
       ],
       [
-        "经济与产业",
-        8
+        "演化算法",
+        10
       ],
       [
-        "能源系统",
-        8
+        "天文观测",
+        10
       ]
     ],
     "top_operators": [
       [
-        "summarize",
+        "blindspot",
         31
       ],
       [
-        "refute",
+        "classify",
         31
       ],
       [
-        "abstract",
+        "verify",
         31
       ],
       [
-        "evaluate",
-        30
-      ],
-      [
-        "compare",
-        25
-      ],
-      [
-        "trace",
-        25
-      ],
-      [
-        "criticize",
-        20
-      ],
-      [
-        "analogize",
-        18
-      ],
-      [
-        "recognize",
-        13
+        "concretize",
+        31
       ],
       [
         "complete",
-        13
+        28
+      ],
+      [
+        "comprehend",
+        27
+      ],
+      [
+        "read",
+        23
+      ],
+      [
+        "reason",
+        22
+      ],
+      [
+        "trace",
+        16
+      ],
+      [
+        "deduce",
+        15
       ]
     ]
   },
   "semantic_digest": [
-    "wave#169 pid=8450 recognize 机器人 领域=机器人",
-    "wave#169 pid=8451 recognize 哲学与方法论 领域=哲学与方法论",
-    "wave#169 pid=8452 recognize 算力与芯片 领域=算力与芯片",
-    "wave#169 pid=8453 recognize 边缘计算 领域=边缘计算",
-    "wave#169 pid=8454 recognize 经济与产业 领域=经济与产业",
-    "wave#169 pid=8455 recognize 能源系统 领域=能源系统",
-    "wave#169 pid=8456 recognize 信息科学 领域=信息科学",
-    "wave#169 pid=8457 recognize 认知科学 领域=认知科学",
-    "wave#169 pid=8458 recognize 材料科学 领域=材料科学",
-    "wave#169 pid=8459 recognize 多模态理解 领域=多模态理解",
-    "wave#169 pid=8460 recognize 复杂系统 领域=复杂系统",
-    "wave#169 pid=8461 recognize 大模型 领域=大模型",
-    "wave#169 pid=8462 recognize 分布式系统 领域=分布式系统",
-    "wave#169 pid=8463 summarize 物理前沿 领域=物理前沿",
-    "wave#169 pid=8464 summarize 产品与工具 领域=产品与工具",
-    "wave#169 pid=8465 summarize 人工智能 领域=人工智能",
-    "wave#169 pid=8466 summarize 自动化系统 领域=自动化系统",
-    "wave#169 pid=8467 summarize 生物信息 领域=生物信息",
-    "wave#169 pid=8468 summarize 语言与语义 领域=语言与语义",
-    "wave#169 pid=8469 summarize 社会计算 领域=社会计算",
-    "wave#169 pid=8470 summarize 开源生态 领域=开源生态",
-    "wave#169 pid=8471 summarize 网络安全 领域=网络安全",
-    "wave#169 pid=8472 summarize 数学基础 领域=数学基础",
-    "wave#169 pid=8473 summarize 软件工程 领域=软件工程",
+    "wave#174 pid=8700 conflict 物理前沿 领域=物理前沿",
+    "wave#174 pid=8701 conflict 产品与工具 领域=产品与工具",
+    "wave#174 pid=8702 conflict 人工智能 领域=人工智能",
+    "wave#174 pid=8703 conflict 自动化系统 领域=自动化系统",
+    "wave#174 pid=8704 conflict 生物信息 领域=生物信息",
+    "wave#174 pid=8705 conflict 语言与语义 领域=语言与语义",
+    "wave#174 pid=8706 conflict 社会计算 领域=社会计算",
+    "wave#174 pid=8707 conflict 开源生态 领域=开源生态",
+    "wave#174 pid=8708 conflict 网络安全 领域=网络安全",
+    "wave#174 pid=8709 conflict 数学基础 领域=数学基础",
+    "wave#174 pid=8710 conflict 软件工程 领域=软件工程",
+    "wave#174 pid=8711 blindspot 历史文献 领域=历史文献",
+    "wave#174 pid=8712 blindspot 数据工程 领域=数据工程",
+    "wave#174 pid=8713 blindspot 量子信息 领域=量子信息",
+    "wave#174 pid=8714 blindspot 教育学习 领域=教育学习",
+    "wave#174 pid=8715 blindspot 空间信息 领域=空间信息",
+    "wave#174 pid=8716 blindspot 知识图谱 领域=知识图谱",
+    "wave#174 pid=8717 blindspot 演化算法 领域=演化算法",
+    "wave#174 pid=8718 blindspot 天文观测 领域=天文观测",
+    "wave#174 pid=8719 blindspot 机器人 领域=机器人",
+    "wave#174 pid=8720 blindspot 哲学与方法论 领域=哲学与方法论",
+    "wave#174 pid=8721 blindspot 算力与芯片 领域=算力与芯片",
+    "wave#174 pid=8722 blindspot 边缘计算 领域=边缘计算",
+    "wave#174 pid=8723 blindspot 经济与产业 领域=经济与产业",
     "[人工智能|github] REFLEX1A monet-music 本地音乐播放器 无广告 低占用 随封面换色的桌面 端本地音乐播放器 Python FastAPI SQLite",
     "[人工智能|github] asqw77918 Perps-news 多源股市资讯新闻 聚合器 具备人工智能摘要 功能",
     "[人工智能|github] cssmagic Awesome-AI curated list models tools and learning resources for",
@@ -163,15 +165,15 @@
   "replaces": {
     "target": "ALL_100M_SELF_ITERATING_PROJECTS",
     "project_count": 100000000,
-    "previous_system_id": "omni-system-gen-000040",
+    "previous_system_id": "omni-system-gen-000041",
     "mode": "global_omni_system_pointer_swap",
-    "at": "2026-12-30T15:01:47+00:00"
+    "at": "2026-12-30T17:40:27+00:00"
   },
   "recursive_self_improvement": {
     "status": "armed",
-    "recursive_depth": 41,
+    "recursive_depth": 42,
     "next_stage": "wave-execution-on-new-omni-system",
     "loop": "iterate-100M -> hourly-couple -> new-omni-system -> replace-100M -> recurse"
   },
-  "system_hash": "5cfe293fec5bf3c2581362e9c35c98080e62173cadb19db42061c007b3db4206"
+  "system_hash": "3f4abb5c243cfd14f4067bcd0d9dabc20d77512ce141936c242e953255694683"
 }
