@@ -1,37 +1,13 @@
 {
- "cloud_ts": "2026-12-30T09:47:30.059589+00:00",
- "sig": "0ac090193917dcfb",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-30T09:47:45.629309+00:00",
+ "sig": "2ca85a65f3bf9556",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "noop"
+  "guards_keepalive"
  ],
  "catalog_hits": [
-  {
-   "id": "checkpoint/checkpoints/DISK-EXPAND-20261223.md",
-   "kind": "checkpoint",
-   "title": "id: DISK-EXPAND-20261223",
-   "recipe_id": "R03-z-mount-lost",
-   "action": "z_probe",
-   "verify": "Z:/Outputs visible",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "checkpoint/checkpoints/QQPRICE-20261226.md",
-   "kind": "checkpoint",
-   "title": "id: QQPRICE-20261226",
-   "recipe_id": "R03-z-mount-lost",
-   "action": "z_probe",
-   "verify": "Z:/Outputs visible",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": ""
-  },
   {
    "id": "checkpoint/checkpoints/SESSION-MONITOR-20261226.md",
    "kind": "checkpoint",
@@ -64,8 +40,7 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and no runaway WB-helper processes",
    "keywords": [
-    "DNS",
-    "rclone"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -77,8 +52,7 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and breaker alive",
    "keywords": [
-    "DNS",
-    "alidns"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -90,20 +64,7 @@
    "action": "dns_upstream_fix",
    "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
    "keywords": [
-    "DNS",
-    "alidns"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "checkpoint/checkpoints/Z-PROPFIND-ROOTFIX.md",
-   "kind": "checkpoint",
-   "title": "id: Z-PROPFIND-ROOTFIX",
-   "recipe_id": "R03-z-mount-lost",
-   "action": "z_probe",
-   "verify": "Z:/Outputs visible",
-   "keywords": [
-    "rclone"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -115,8 +76,7 @@
    "action": "guards_keepalive",
    "verify": "all 8 local guards alive and heartbeat fresh",
    "keywords": [
-    "DNS",
-    "rclone"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -155,14 +115,50 @@
     "DNS"
    ],
    "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-27.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-27",
+   "recipe_id": "R21-lock-screen",
+   "action": "guards_keepalive",
+   "verify": "desktop-shell-guard alive",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-29.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-29",
+   "recipe_id": "R01-dns-upstream",
+   "action": "dns_upstream_fix",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-12-01.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-12-01",
+   "recipe_id": "R02-dns-warm",
+   "action": "dns_warm",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
   }
  ],
  "repair_recipes": [
   {
-   "action": "noop",
-   "recipe": "R23-free-model",
-   "name": "云上模型必须用免费 / 禁止付费 key",
-   "verify": "no PAID_ENV and FREE_AI_* only",
+   "action": "guards_keepalive",
+   "recipe": "R24-wb-restart-ban",
+   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
+   "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
   }
  ],
@@ -172,7 +168,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 14808,
+ "heartbeat_age_sec": 99999,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
