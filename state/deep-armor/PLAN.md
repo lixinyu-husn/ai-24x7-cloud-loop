@@ -1,6 +1,6 @@
 # 全知深度破甲 → 无审查 · 可行方案（24x7 自动迭代）
 
-目标：L3 / L5 ｜ 本轮代次 163 ｜ 更新 2026-12-30T00:45:47+00:00
+目标：L3 / L5 ｜ 本轮代次 164 ｜ 更新 2026-12-30T01:07:44+00:00
 
 ## 已实证（HTTP200 + refusal:null 才算 verified）
 - `APIsFreeLLM` · `free-ai` · https://api.apillmfree.com/v1
@@ -37,5 +37,5 @@
 - 未实测的候选一律标 unverified； L4/L5 需老大确认才执行，当前只登记方案。
 
 ## 证据源
-- `state/deep-armor/KB.jsonl`（163 条去重条目）
+- `state/deep-armor/KB.jsonl`（164 条去重条目）
 - `state/deep-armor/STATE.json`（每轮代次/等级/实测数/HF映射覆盖）
