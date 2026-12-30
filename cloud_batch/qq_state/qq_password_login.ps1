@@ -27,26 +27,39 @@ public class QqPwdWin {
 "@
 
 function Get-QqLoginWindow {
-  $found = [IntPtr]::Zero
+  $qqPids = @(Get-Process QQ -ErrorAction SilentlyContinue | ForEach-Object { [uint32]$_.Id })
+  $cands = New-Object System.Collections.Generic.List[Object]
   $cb = [QqPwdWin+EnumProc]{
     param($h, $l)
     if ([QqPwdWin]::IsWindowVisible($h)) {
-      $sb = New-Object System.Text.StringBuilder 256
-      [void][QqPwdWin]::GetWindowText($h, $sb, 256)
-      $t = $sb.ToString()
-      $cs = New-Object System.Text.StringBuilder 256
-      [void][QqPwdWin]::GetClassName($h, $cs, 256)
-      $r = New-Object QqPwdWin+RECT
-      [void][QqPwdWin]::GetWindowRect($h, [ref]$r)
-      $w = $r.Right - $r.Left; $hh = $r.Bottom - $r.Top
-      if ($cs.ToString() -eq 'Chrome_WidgetWin_1' -and $w -ge 280 -and $w -le 460 -and $hh -ge 380 -and $hh -le 600) {
-        if ($t -eq 'QQ' -or $t -match '登录' -or $t -eq '') { $script:found = $h }
+      $pidOut = [uint32]0
+      [void][QqPwdWin]::GetWindowThreadProcessId($h, [ref]$pidOut)
+      if ($qqPids -contains $pidOut) {
+        $r = New-Object QqPwdWin+RECT
+        [void][QqPwdWin]::GetWindowRect($h, [ref]$r)
+        $w = $r.Right - $r.Left; $hh = $r.Bottom - $r.Top
+        if ($w -ge 250 -and $hh -ge 350) {
+          $sb = New-Object System.Text.StringBuilder 256
+          [void][QqPwdWin]::GetWindowText($h, $sb, 256)
+          $cs = New-Object System.Text.StringBuilder 256
+          [void][QqPwdWin]::GetClassName($h, $cs, 256)
+          $score = 0
+          if ($sb.ToString() -match '登录|扫码|安全|QQ') { $score += 100 }
+          if ($w -le 900 -and $hh -le 900) { $score += 50 }
+          if ($cs.ToString() -eq 'Chrome_WidgetWin_1') { $score += 20 }
+          $cands.Add([PSCustomObject]@{ Handle=$h; Pid=$pidOut; Cls=$cs.ToString(); Title=$sb.ToString(); Rect=$r; Score=$score })
+        }
       }
     }
     return $true
   }
   [void][QqPwdWin]::EnumWindows($cb, [IntPtr]::Zero)
-  return $found
+  foreach ($c in ($cands | Sort-Object Score -Descending)) {
+    Write-Output ("CAND h=" + $c.Handle + " pid=" + $c.Pid + " cls=" + $c.Cls + " title=" + $c.Title + " rect=" + $c.Rect.Left + "," + $c.Rect.Top + "," + ($c.Rect.Right - $c.Rect.Left) + "," + ($c.Rect.Bottom - $c.Rect.Top))
+  }
+  $best = $cands | Sort-Object Score -Descending | Select-Object -First 1
+  if ($best) { return [IntPtr]$best.Handle }
+  return [IntPtr]::Zero
 }
 
 function Click-Rel([IntPtr]$h, [double]$rx, [double]$ry) {
@@ -97,6 +110,36 @@ function Get-UiaNodes {
 $dbpath = "$env:APPDATA\QQ\Partitions\qqnt_$Uin\IndexedDB\app_._0.indexeddb.leveldb\000003.log"
 $before = Snap $Uin
 Write-Output ("BEFORE uin=$Uin " + $before)
+
+# 消解首次启动的"无法访问个人文件夹"等弹窗
+$qqPids0 = @(Get-Process QQ -ErrorAction SilentlyContinue | ForEach-Object { [uint32]$_.Id })
+$dlgs = New-Object System.Collections.Generic.List[IntPtr]
+$dcb = [QqPwdWin+EnumProc]{
+  param($h, $l)
+  if ([QqPwdWin]::IsWindowVisible($h)) {
+    $pidOut = [uint32]0
+    [void][QqPwdWin]::GetWindowThreadProcessId($h, [ref]$pidOut)
+    if ($qqPids0 -contains $pidOut) {
+      $sb = New-Object System.Text.StringBuilder 256
+      [void][QqPwdWin]::GetWindowText($h, $sb, 256)
+      $r = New-Object QqPwdWin+RECT
+      [void][QqPwdWin]::GetWindowRect($h, [ref]$r)
+      $w = $r.Right - $r.Left; $hh = $r.Bottom - $r.Top
+      if ($w -gt 100 -and $w -lt 620 -and $hh -gt 80 -and $hh -lt 400 -and $sb.ToString() -match 'QQ|无法访问|个人文件夹|确认|提示|腾讯') {
+        $dlgs.Add($h)
+      }
+    }
+  }
+  return $true
+}
+[void][QqPwdWin]::EnumWindows($dcb, [IntPtr]::Zero)
+foreach ($dh in $dlgs) {
+  [void][QqPwdWin]::SetForegroundWindow($dh)
+  Start-Sleep -Milliseconds 250
+  [System.Windows.Forms.SendKeys]::SendWait('{ENTER}')
+  Write-Output ("DIALOG_DISMISS=" + $dh)
+  Start-Sleep -Milliseconds 500
+}
 
 $h = Get-QqLoginWindow
 Write-Output ("LOGIN_HWND=" + $h)
