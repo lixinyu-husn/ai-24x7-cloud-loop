@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T13:51:07.109561+00:00",
+ "at": "2026-12-30T13:51:34.114258+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    2078
+    2105
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    8845
+    8872
    ],
    "stale": true,
    "inactive": [],
@@ -57,9 +57,9 @@
   "rebuild_catalog",
   "guards_keepalive",
   "v3_relief",
-  "dns_warm"
+  "dns_upstream_fix"
  ],
- "sig": "b8ac2de145d5f701",
+ "sig": "a82dfc00d0a83c5d",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -87,11 +87,11 @@
    "escalate": "guards_keepalive"
   },
   {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
+   "action": "dns_upstream_fix",
+   "recipe": "R01-dns-upstream",
+   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "escalate": "dns_warm"
   }
  ],
  "retry_failed_actions": [
