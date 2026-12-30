@@ -3,47 +3,36 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T21:26:24+00:00",
+ "ts": "2026-12-30T23:02:23+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=uncensored&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
- "candidates": 3,
- "probed": 3,
+ "candidates": 2,
+ "probed": 2,
  "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+   "model": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:uncensored",
-   "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
-   "probed_at": "2026-12-30T21:26:13+00:00",
+   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+   "probed_at": "2026-12-30T23:02:12+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic.i1-IQ4_XS",
+   "model": "koboldcpp/Qwen3.5-4B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:uncensored",
-   "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic.i1-IQ4_XS",
-   "probed_at": "2026-12-30T21:26:13+00:00",
+   "hf_weight": "koboldcpp/Qwen3.5-4B",
+   "probed_at": "2026-12-30T23:02:12+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:uncensored",
-   "hf_weight": "koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M",
-   "probed_at": "2026-12-30T21:26:13+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
