@@ -1,0 +1,25 @@
+name: Guardian Fresh Check (Actions GITHUB_TOKEN independent quota)
+on:
+  push:
+    paths:
+      - 'state/guardian_trigger/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: guardian-fresh-check-main
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Real project health check + dispatch repair
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python guardian_fresh_check.py
