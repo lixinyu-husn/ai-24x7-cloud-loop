@@ -34,6 +34,7 @@ jobs:
           $p = Start-Process -FilePath $out -ArgumentList '/S' -PassThru
           $p.WaitForExit()
           Write-Output ("INSTALL_EXIT=" + $p.ExitCode)
+          New-Item -ItemType Directory -Force "$env:APPDATA\QQ" | Out-Null
           '{"mergeRenderProcess":false}' | Set-Content "$env:APPDATA\QQ\launch-flags.json" -Encoding ascii
 
       - name: Strict login verify (emit live QR when session invalid)
