@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "horde_live",
  "arg": null,
- "ts": "2026-12-30T05:21:17+00:00",
+ "ts": "2026-12-30T05:25:30+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
@@ -16,10 +16,10 @@
    "model": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2026-12-30T05:21:15+00:00",
+   "probed_at": "2026-12-30T05:25:26+00:00",
    "status": 200,
    "verified": true,
-   "sample": "The user just says \"Reply with OK only.\" So I\n(Reasoning budget exceeded)\nTime to respond now"
+   "sample": "The user asks me to reply with \"OK\" only.\n(Reasoning budget exceeded)\nTime to respond now"
   }
  ],
  "zero_credit": true,
