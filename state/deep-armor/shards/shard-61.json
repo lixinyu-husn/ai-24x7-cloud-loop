@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "direct_endpoint",
  "arg": "https://oai.aihorde.net/v1",
- "ts": "2026-12-30T21:27:29+00:00",
+ "ts": "2026-12-30T23:03:47+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
@@ -13,13 +13,13 @@
  "items": [
   {
    "provider": "DirectEndpoint",
-   "model": "koboldcpp/Qwen3.5-4B",
+   "model": "koboldcpp/anemic-test-smollm2-135m",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2026-12-30T21:27:19+00:00",
+   "probed_at": "2026-12-30T23:03:46+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
