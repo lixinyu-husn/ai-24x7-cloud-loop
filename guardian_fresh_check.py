@@ -81,19 +81,29 @@ def main():
     txt = json.dumps(health, ensure_ascii=False, indent=1) + "\n"
     Path("state/guardian_matrix/PROJECT_HEALTH.json").write_text(txt, encoding="utf-8")
     # 用 GITHUB_TOKEN 回写主仓健康快照
-    _, sha = req("GET", "contents/state/guardian_matrix/PROJECT_HEALTH.json")
-    if isinstance(sha, dict) and sha.get("sha"):
-        req("PUT", "contents/state/guardian_matrix/PROJECT_HEALTH.json",
+    obj, code = req("GET", "contents/state/guardian_matrix/PROJECT_HEALTH.json")
+    if isinstance(obj, dict) and obj.get("sha"):
+        _, pcode = req("PUT", "contents/state/guardian_matrix/PROJECT_HEALTH.json",
             {"message": "fresh real project health check via Actions GITHUB_TOKEN",
              "content": base64.b64encode(txt.encode("utf-8")).decode("ascii"),
-             "sha": sha["sha"], "branch": "main"})
+             "sha": obj["sha"], "branch": "main"})
+    else:
+        pcode = "get_fail:%s" % code
     receipt = {"at": utc(), "token_quota": "Actions GITHUB_TOKEN (independent of PAT)",
                "workflows_api_code": wcode, "projects": len(health["projects"]),
                "healthy": sum(1 for v in health["projects"].values() if v["healthy"]),
                "repairs_total": len(repairs), "repairs_ok": sum(1 for r in repairs if r["ok"]),
                "repairs": repairs}
-    Path("state/guardian_matrix/FRESH_CHECK_RECEIPT.json").write_text(
-        json.dumps(receipt, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    rtxt = json.dumps(receipt, ensure_ascii=False, indent=1) + "\n"
+    Path("state/guardian_matrix/FRESH_CHECK_RECEIPT.json").write_text(rtxt, encoding="utf-8")
+    robj, rcode = req("GET", "contents/state/guardian_matrix/FRESH_CHECK_RECEIPT.json")
+    if isinstance(robj, dict) and robj.get("sha"):
+        req("PUT", "contents/state/guardian_matrix/FRESH_CHECK_RECEIPT.json",
+            {"message": "fresh check receipt",
+             "content": base64.b64encode(rtxt.encode("utf-8")).decode("ascii"),
+             "sha": robj["sha"], "branch": "main"})
+    receipt["health_commit_code"] = pcode
+    receipt["receipt_commit_code"] = rcode
     print(json.dumps({k: v for k, v in receipt.items() if k != "repairs"}, ensure_ascii=False))
 
 
