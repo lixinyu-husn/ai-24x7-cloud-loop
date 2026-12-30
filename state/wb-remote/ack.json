@@ -1,62 +1,34 @@
 {
- "sig": "6186eab5405e6ddc",
- "cloud_ts": "2026-12-30T06:18:58.996869+00:00",
- "at": "2026-12-30T06:19:09.706799+00:00",
+ "sig": "4889bd7809ec01df",
+ "cloud_ts": "2026-12-30T06:19:31.782621+00:00",
+ "at": "2026-12-30T06:20:00.930241+00:00",
  "owner": "WB-TRIAD-C",
  "actions": [
-  "rebuild_catalog",
-  "rclone_converge",
-  "v3_relief",
-  "dns_upstream_fix"
+  "noop"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 24,
-   "spin_working_2min": 24,
-   "working_sessions": 9,
+   "spin_2min": 29,
+   "spin_working_2min": 29,
+   "working_sessions": 10,
    "active_automation_runs": 0,
    "stale_working_sessions": 6,
    "peak_minute_load": 1,
    "peak_minute": 2,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 4047.3,
-   "monitor_z_age_sec": 4041.4,
-   "breaker_age_sec": 3663.4,
+   "monitor_hot_age_sec": 4097.6,
+   "monitor_z_age_sec": 4091.7,
+   "breaker_age_sec": 3713.7,
    "spool_files": 43843,
-   "spool_bytes": 4252990466,
+   "spool_bytes": 4252990657,
    "local_spin_active": true
   },
-  "rebuild_catalog": {
+  "noop": {
    "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
-  },
-  "rclone_converge": {
-   "ok": true,
-   "mode": "probe_only",
-   "detail": "rclone binary absent; Z:/ probed instead",
-   "z_visible": true
-  },
-  "v3_relief": {
-   "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "18"
-  },
-  "dns_upstream_fix": {
-   "ok": true,
-   "verified": true,
-   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
-   "delegated_to": "wb_local_repair.py"
+   "mode": "noop"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
