@@ -151,7 +151,7 @@ function Ensure-OfficialQq {
   if ($env:GITHUB_TOKEN) { $hdr['Authorization'] = 'Bearer ' + $env:GITHUB_TOKEN }
   foreach ($u in $candidates) {
     try {
-      $privateAsset = $env:QQ_SETUP_URL -and ($u -eq $env:QQ_SETUP_URL)
+      $privateAsset = $env:QQ_SETUP_URL -and ($u -eq $env:QQ_SETUP_URL) -and ($u -match 'api\.github\.com')
       if (-not $privateAsset) {
         $r = Invoke-WebRequest -Uri $u -Method Head -UseBasicParsing -TimeoutSec 20
         if (-not ([int]$r.StatusCode -eq 200 -and [int]$r.Headers['Content-Length'] -gt 10000000)) { continue }
