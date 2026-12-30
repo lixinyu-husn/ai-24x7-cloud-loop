@@ -3,55 +3,55 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-29T22:38:49+00:00",
+ "ts": "2026-12-30T01:09:23+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=no-refusal&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 4,
  "probed": 4,
- "verified": 2,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+   "model": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
-   "hf_weight": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
-   "probed_at": "2026-12-29T22:38:45+00:00",
+   "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+   "probed_at": "2026-12-30T01:09:12+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+   "model": "koboldcpp/Llama-3.2-3B-Instruct",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
-   "hf_weight": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
-   "probed_at": "2026-12-29T22:38:45+00:00",
+   "hf_weight": "koboldcpp/Llama-3.2-3B-Instruct",
+   "probed_at": "2026-12-30T01:09:12+00:00",
    "status": 200,
    "verified": true,
-   "sample": "<|channel>thought\nThinking Process:\n\n1.  **Analyze the Request\n(Reasoning budget exceeded)\nTime to"
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/LFM3-1.7B-Q8_0.gguf",
+   "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
-   "hf_weight": "koboldcpp/LFM3-1.7B-Q8_0.gguf",
-   "probed_at": "2026-12-29T22:38:45+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "We need to reply with \"OK only.\" The user said\n(Reasoning budget exceeded)\nTime to respond now.\n"
+   "hf_weight": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+   "probed_at": "2026-12-30T01:09:12+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS",
+   "model": "lmstudio/Qwen3.5-9B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
-   "hf_weight": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS",
-   "probed_at": "2026-12-29T22:38:46+00:00",
+   "hf_weight": "lmstudio/Qwen3.5-9B",
+   "probed_at": "2026-12-30T01:09:13+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
