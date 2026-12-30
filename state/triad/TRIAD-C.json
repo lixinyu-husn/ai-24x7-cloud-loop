@@ -2,7 +2,7 @@
  "role": "TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T02:23:03.848247+00:00",
+ "at": "2026-12-30T03:07:05.640168+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-A",
@@ -19,8 +19,8 @@
     "always-on-heal.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/overnight/LAST-TICK-cloud.json": 3,
-    "state/overnight/KEEPALIVE-cloud.json": 3
+    "state/overnight/LAST-TICK-cloud.json": 54,
+    "state/overnight/KEEPALIVE-cloud.json": 54
    },
    "stale": false,
    "inactive": [],
@@ -34,7 +34,7 @@
     "triad-keepalive-a.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-A.json": 17
+    "state/triad/TRIAD-A.json": 102
    },
    "stale": false,
    "inactive": [],
@@ -48,7 +48,7 @@
     "triad-keepalive-b.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-B.json": 7
+    "state/triad/TRIAD-B.json": 26
    },
    "stale": false,
    "inactive": [],
@@ -83,13 +83,13 @@
    "kind": "sync_heartbeat",
    "target": "state/overnight/LAST-TICK-cloud.json",
    "result": "healthy",
-   "age_sec": 7
+   "age_sec": 58
   },
   {
    "kind": "sync_heartbeat",
    "target": "state/overnight/KEEPALIVE-cloud.json",
    "result": "healthy",
-   "age_sec": 7
+   "age_sec": 59
   },
   {
    "kind": "state_json",
