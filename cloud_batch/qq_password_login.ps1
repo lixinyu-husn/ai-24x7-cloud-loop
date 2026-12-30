@@ -1,4 +1,4 @@
-# Official QQ NT client password login for cloud runner.
+﻿# Official QQ NT client password login for cloud runner.
 # Credentials come only from GitHub Actions secrets (QQ_UIN_1/QQ_PASS_1/QQ_UIN_2/QQ_PASS_2).
 # Never logs plaintext passwords; never uses third-party plugins or protocol bots.
 param(
