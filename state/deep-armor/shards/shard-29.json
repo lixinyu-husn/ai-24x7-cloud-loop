@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T01:10:22+00:00",
+ "ts": "2026-12-30T01:18:09+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
-   "probed_at": "2026-12-30T01:10:16+00:00",
+   "probed_at": "2026-12-30T01:18:05+00:00",
    "status": 200,
    "verified": true,
    "sample": "<|channel>thought\nThinking Process:\n\n1.  **Analyze the Request\n(Reasoning budget exceeded)\nTime to"
@@ -29,10 +29,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/LFM3-1.7B-Q8_0.gguf",
-   "probed_at": "2026-12-30T01:10:16+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "HTTPError"
+   "probed_at": "2026-12-30T01:18:05+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "We need to reply with \"OK only\" as per the\n(Reasoning budget exceeded)\nTime to respond now.\n"
   },
   {
    "provider": "HuggingFace",
@@ -40,10 +40,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/Qwen3-0.6B",
-   "probed_at": "2026-12-30T01:10:16+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "<think>\nOkay, the user wants me to reply with \"OK\n(Reasoning budget exceeded)\nTime to respond now"
+   "probed_at": "2026-12-30T01:18:05+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -51,7 +51,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
-   "probed_at": "2026-12-30T01:10:17+00:00",
+   "probed_at": "2026-12-30T01:18:05+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
