@@ -26,9 +26,14 @@ jobs:
           KWS=["AI","大模型","编程","教程","开源","科技","数码","科普","历史","财经","金融","赚钱","副业","自媒体","剪辑","摄影","设计","游戏","音乐","影视","动漫","美食","体育","健身","汽车","旅行","教育","英语","考研","医学","法律","育儿","新闻","机器学习","Agent","GitHub","算法","面试","创业","电商","短视频","股票","基金","操作系统","网络安全","数据库","前端","后端","物理","天文"]
           h={"User-Agent":"Mozilla/5.0","Referer":"https://www.bilibili.com/","Origin":"https://www.bilibili.com"}
           u="https://api.bilibili.com/x/web-interface/search/type?"+urllib.parse.urlencode({"search_type":"video","keyword":KWS[L],"page":1})
-          d=json.loads(urllib.request.urlopen(urllib.request.Request(u,headers=h),timeout=12).read().decode())
-          r=[{"id":v["bvid"],"title":re.sub("<[^>]+>","",v.get("title","")),"author":v.get("author"),"duration":v.get("duration")} for v in ((d.get("data") or {}).get("result") or []) if v.get("bvid")]
-          out={"lane":L,"engine":"omni-blindspot-conquest-v47","at":datetime.datetime.utcnow().isoformat(),"kw":KWS[L],"domain":"video_bilibili","count":len(r),"items":r}
+          err=""
+          r=[]
+          try:
+            d=json.loads(urllib.request.urlopen(urllib.request.Request(u,headers=h),timeout=12).read().decode())
+            r=[{"id":v["bvid"],"title":re.sub("<[^>]+>","",v.get("title","")),"author":v.get("author"),"duration":v.get("duration")} for v in ((d.get("data") or {}).get("result") or []) if v.get("bvid")]
+          except Exception as e:
+            err=str(e)[:200]
+          out={"lane":L,"engine":"omni-blindspot-conquest-v47","at":datetime.datetime.utcnow().isoformat(),"kw":KWS[L],"domain":"video_bilibili","count":len(r),"items":r,"error":err}
           os.makedirs("results/v47",exist_ok=True)
           json.dump(out,open("results/v47/lane-%02d.json"%L,"w"),ensure_ascii=False)
           print("CLOUD_LANE",L,len(r))
