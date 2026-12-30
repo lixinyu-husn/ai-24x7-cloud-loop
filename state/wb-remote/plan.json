@@ -1,14 +1,12 @@
 {
- "cloud_ts": "2026-12-30T13:16:18.051569+00:00",
- "sig": "49f9a3ccb78e0b6b",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-30T13:16:38.836890+00:00",
+ "sig": "290681a518b64b91",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
-  "guards_keepalive",
-  "z_probe",
-  "dns_upstream_fix"
+  "guards_keepalive"
  ],
  "catalog_hits": [
   {
@@ -170,20 +168,6 @@
    "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
    "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
   }
  ],
  "verify_required": true,
