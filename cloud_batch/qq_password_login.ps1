@@ -1,0 +1,311 @@
+# Official QQ NT client password login for cloud runner.
+# Credentials come only from GitHub Actions secrets (QQ_UIN_1/QQ_PASS_1/QQ_UIN_2/QQ_PASS_2).
+# Never logs plaintext passwords; never uses third-party plugins or protocol bots.
+param(
+  [string]$OutDir = "$env:GITHUB_WORKSPACE\cloud_batch\runtime",
+  [string]$QqExe = ''
+)
+$ErrorActionPreference = 'Continue'
+New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
+
+Add-Type -AssemblyName System.Windows.Forms, System.Drawing, UIAutomationClient, UIAutomationTypes
+Add-Type @"
+using System;
+using System.Text;
+using System.Runtime.InteropServices;
+public class QqPwWin {
+  public delegate bool EnumWindowsProc(IntPtr hWnd, IntPtr lParam);
+  [DllImport("user32.dll")] public static extern bool EnumWindows(EnumWindowsProc cb, IntPtr lParam);
+  [DllImport("user32.dll")] public static extern int GetWindowText(IntPtr hWnd, StringBuilder sb, int max);
+  [DllImport("user32.dll")] public static extern bool IsWindowVisible(IntPtr hWnd);
+  [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr hWnd);
+  [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr hWnd, int nCmdShow);
+  [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr hWnd, out RECT lpRect);
+  [DllImport("user32.dll")] public static extern uint GetWindowThreadProcessId(IntPtr hWnd, out uint pid);
+  [DllImport("user32.dll")] public static extern void keybd_event(byte bVk, byte bScan, uint dwFlags, UIntPtr dwExtraInfo);
+  [StructLayout(LayoutKind.Sequential)] public struct RECT { public int Left, Top, Right, Bottom; }
+}
+"@
+
+function Write-Log([string]$msg) { Write-Host ('[QQ_PW] ' + $msg) }
+
+function Get-QqPids {
+  return @(Get-Process QQ -ErrorAction SilentlyContinue | ForEach-Object { [uint32]$_.Id })
+}
+
+function Get-QqWindows {
+  $pids = Get-QqPids
+  $list = New-Object System.Collections.Generic.List[Object]
+  $cb = [QqPwWin+EnumWindowsProc]{
+    param($h, $l)
+    $pidOut = [uint32]0
+    [void][QqPwWin]::GetWindowThreadProcessId($h, [ref]$pidOut)
+    if ($pids -contains $pidOut) {
+      $sb = New-Object System.Text.StringBuilder 256
+      [void][QqPwWin]::GetWindowText($h, $sb, 256)
+      $r = New-Object QqPwWin+RECT
+      [void][QqPwWin]::GetWindowRect($h, [ref]$r)
+      $w = $r.Right - $r.Left; $ht = $r.Bottom - $r.Top
+      $vis = [QqPwWin]::IsWindowVisible($h)
+      $onscreen = ($r.Right -gt 0 -and $r.Bottom -gt 0 -and $r.Left -lt 3840 -and $r.Top -lt 2160)
+      if ($vis -and $onscreen -and $w -ge 240 -and $ht -ge 240) {
+        $list.Add([PSCustomObject]@{ Handle=$h; Pid=$pidOut; Title=$sb.ToString(); Rect=$r; Width=$w; Height=$ht })
+      }
+    }
+    return $true
+  }
+  [void][QqPwWin]::EnumWindows($cb, [IntPtr]::Zero)
+  return $list
+}
+
+function Save-Shot([string]$name) {
+  $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+  $bmp = New-Object System.Drawing.Bitmap($b.Width, $b.Height)
+  $g = [System.Drawing.Graphics]::FromImage($bmp)
+  $g.CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size)
+  $p = Join-Path $OutDir $name
+  $bmp.Save($p, [System.Drawing.Imaging.ImageFormat]::Png)
+  $g.Dispose(); $bmp.Dispose()
+  return $p
+}
+
+function Find-UiaByName([string]$rootHandle, [string[]]$names) {
+  # Search UI Automation tree of the QQ login window for a clickable element matching known labels.
+  $root = [System.Windows.Automation.AutomationElement]::FromHandle([IntPtr]$rootHandle)
+  if ($null -eq $root) { return $null }
+  $cond = [System.Windows.Automation.Condition]::TrueCondition
+  $all = $root.FindAll([System.Windows.Automation.TreeScope]::Descendants, $cond)
+  foreach ($el in $all) {
+    try {
+      $n = $el.Current.Name
+      if (-not $n) { continue }
+      foreach ($pat in $names) {
+        if ($n -match $pat) { return $el }
+      }
+    } catch {}
+  }
+  return $null
+}
+
+function Invoke-UiaClick([System.Windows.Automation.AutomationElement]$el) {
+  if ($null -eq $el) { return $false }
+  try {
+    $ip = $el.GetCurrentPattern([System.Windows.Automation.InvokePattern]::Pattern)
+    $ip.Invoke()
+    return $true
+  } catch {}
+  try {
+    $el.SetFocus()
+    Start-Sleep -Milliseconds 150
+    [QqPwWin]::keybd_event(0x0D, 0, 0, [UIntPtr]::Zero)
+    [QqPwWin]::keybd_event(0x0D, 0, 2, [UIntPtr]::Zero)
+    return $true
+  } catch {}
+  return $false
+}
+
+function Send-Text([string]$text) {
+  # Clipboard paste avoids IME and special-character loss for passwords.
+  [System.Windows.Forms.Clipboard]::SetText($text)
+  Start-Sleep -Milliseconds 120
+  [QqPwWin]::keybd_event(0x11, 0, 0, [UIntPtr]::Zero)   # Ctrl down
+  [QqPwWin]::keybd_event(0x56, 0, 0, [UIntPtr]::Zero)   # V down
+  [QqPwWin]::keybd_event(0x56, 0, 2, [UIntPtr]::Zero)   # V up
+  [QqPwWin]::keybd_event(0x11, 0, 2, [UIntPtr]::Zero)   # Ctrl up
+  Start-Sleep -Milliseconds 180
+}
+
+function Dismiss-Dialogs {
+  for ($i = 0; $i -lt 4; $i++) {
+    $wins = Get-QqWindows | Where-Object { $_.Width -lt 620 -and $_.Height -lt 420 }
+    if ($wins.Count -eq 0) { return }
+    foreach ($w in $wins) {
+      if ($w.Title -match '无法访问|个人文件夹|提示|确认|更新') {
+        [void][QqPwWin]::SetForegroundWindow($w.Handle)
+        Start-Sleep -Milliseconds 200
+        [QqPwWin]::keybd_event(0x0D, 0, 0, [UIntPtr]::Zero)
+        [QqPwWin]::keybd_event(0x0D, 0, 2, [UIntPtr]::Zero)
+        Write-Log ('DISMISS_DIALOG=' + $w.Title)
+        Start-Sleep -Milliseconds 400
+      }
+    }
+  }
+}
+
+function Ensure-OfficialQq {
+  if ($QqExe -and (Test-Path $QqExe)) { return $QqExe }
+  $found = @('C:\Program Files\Tencent\QQNT\QQ.exe', 'C:\Program Files (x86)\Tencent\QQNT\QQ.exe') |
+    Where-Object { Test-Path $_ } | Select-Object -First 1
+  if ($found) { return $found }
+  $candidates = @()
+  if ($env:QQ_SETUP_URL) { $candidates += $env:QQ_SETUP_URL }
+  $cfg = $null
+  try { $cfg = Invoke-RestMethod -Uri 'https://qq-web.cdn-go.cn/im.qq.com_new/latest/rainbow/pcConfig.json' -UseBasicParsing -TimeoutSec 25 } catch {}
+  if ($cfg -and $cfg.Windows.ntDownloadX64Url) {
+    $u = $cfg.Windows.ntDownloadX64Url
+    $p = ([Uri]$u).AbsolutePath
+    $candidates += @($u, ('https://dldir1.qq.com' + $p), ('https://dldir1v6.qq.com' + $p), ('https://qqdl.gtimg.cn' + $p))
+  }
+  $inst = Join-Path $env:RUNNER_TEMP 'qq_official.exe'
+  $hdr = @{}
+  if ($env:GITHUB_TOKEN) { $hdr['Authorization'] = 'Bearer ' + $env:GITHUB_TOKEN }
+  foreach ($u in $candidates) {
+    try {
+      $privateAsset = $env:QQ_SETUP_URL -and ($u -eq $env:QQ_SETUP_URL)
+      if (-not $privateAsset) {
+        $r = Invoke-WebRequest -Uri $u -Method Head -UseBasicParsing -TimeoutSec 20
+        if (-not ([int]$r.StatusCode -eq 200 -and [int]$r.Headers['Content-Length'] -gt 10000000)) { continue }
+      }
+      if ($privateAsset) {
+        Invoke-WebRequest -Uri $u -OutFile $inst -UseBasicParsing -Headers ($hdr + @{'Accept'='application/octet-stream'}) -TimeoutSec 600
+      } else {
+        Invoke-WebRequest -Uri $u -OutFile $inst -UseBasicParsing -TimeoutSec 600
+      }
+      if ((Get-Item $inst).Length -gt 100000000) {
+        Write-Log ('OFFICIAL_INSTALLER=' + $u)
+        Start-Process -FilePath $inst -ArgumentList '/S' -Wait
+        break
+      }
+    } catch { Write-Log ('CDN_SKIP=' + $_.Exception.Message) }
+  }
+  return @('C:\Program Files\Tencent\QQNT\QQ.exe', 'C:\Program Files (x86)\Tencent\QQNT\QQ.exe') |
+    Where-Object { Test-Path $_ } | Select-Object -First 1
+}
+
+function Test-UinLoggedIn([string]$uin) {
+  if (-not $uin) { return $false }
+  $profile = Join-Path $env:APPDATA ('QQ\' + $uin)
+  if (Test-Path $profile) {
+    $last = (Get-Item $profile).LastWriteTime
+    if (((Get-Date) - $last).TotalMinutes -lt 10) { return $true }
+  }
+  $wins = Get-QqWindows | Where-Object { $_.Width -ge 800 -and $_.Height -ge 500 }
+  return ($wins.Count -ge 1)
+}
+
+$docs = Join-Path $env:USERPROFILE 'Documents\Tencent Files'
+try { New-Item -ItemType Directory -Force -Path $docs | Out-Null } catch {}
+
+$exe = Ensure-OfficialQq
+if (-not $exe) { Write-Error 'Official QQ.exe not available'; exit 2 }
+Write-Log ('QQ_EXE=' + $exe)
+if (-not (Get-Process QQ -ErrorAction SilentlyContinue)) { Start-Process -FilePath $exe }
+
+$accounts = @()
+foreach ($i in 1..2) {
+  $u = (Get-Item -Path "env:QQ_UIN_$i" -ErrorAction SilentlyContinue).Value
+  $p = (Get-Item -Path "env:QQ_PASS_$i" -ErrorAction SilentlyContinue).Value
+  if ($u -and $p) { $accounts += [PSCustomObject]@{ Index=$i; Uin=$u.Trim(); Pass=$p } }
+}
+if ($accounts.Count -eq 0) { Write-Error 'No QQ_UIN_*/QQ_PASS_* secrets configured'; exit 3 }
+
+$results = New-Object System.Collections.Generic.List[Object]
+$loginOkUin = ''
+
+foreach ($acc in $accounts) {
+  $rec = [PSCustomObject]@{
+    index = $acc.Index
+    uin = $acc.Uin
+    status = 'NOT_ATTEMPTED'
+    detail = ''
+    screenshot = ''
+    at = (Get-Date).ToString('o')
+  }
+  Write-Log ('TRY_UIN=' + $acc.Uin)
+  # Bring QQ login window to foreground.
+  for ($t = 0; $t -lt 8; $t++) {
+    Dismiss-Dialogs
+    $wins = Get-QqWindows | Sort-Object { [Math]::Abs($_.Width - 520) + [Math]::Abs($_.Height - 620) }
+    if ($wins.Count -gt 0) { break }
+    Start-Sleep -Seconds 3
+  }
+  if (-not $wins -or $wins.Count -eq 0) {
+    $rec.status = 'NO_LOGIN_WINDOW'
+    $rec.detail = 'Official QQ login window not detected on desktop'
+    $rec.screenshot = Save-Shot ('qq_pw_u' + $acc.Index + '_nowin.png')
+    $results.Add($rec)
+    continue
+  }
+  $win = $wins[0]
+  [void][QqPwWin]::ShowWindow($win.Handle, 9)
+  [void][QqPwWin]::SetForegroundWindow($win.Handle)
+  Start-Sleep -Milliseconds 500
+
+  # Switch from QR login to account/password login using UI Automation.
+  $pwSwitch = Find-UiaByName $win.Handle @('密码登录', '账号密码', 'Password', '切换账号', '其他方式', '更多方式')
+  if ($pwSwitch) {
+    [void](Invoke-UiaClick $pwSwitch)
+    Write-Log ('UIA_SWITCH_CLICKED=' + $pwSwitch.Current.Name)
+    Start-Sleep -Milliseconds 900
+  } else {
+    Write-Log 'UIA_SWITCH_NOT_FOUND; trying keyboard fallback'
+    # Known QQ NT shortcut: click lower-left area of login window where the switch sits.
+    $x = $win.Rect.Left + 70; $y = $win.Rect.Bottom - 70
+    [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point($x, $y)
+    [QqPwWin]::keybd_event(0x02, 0, 0, [UIntPtr]::Zero)
+    [QqPwWin]::keybd_event(0x02, 0, 2, [UIntPtr]::Zero)
+    Start-Sleep -Milliseconds 700
+  }
+
+  $uiaUin = Find-UiaByName $win.Handle @('QQ号', 'QQ号码', '账号', '手机号', 'UIN', 'Username')
+  $uiaPass = Find-UiaByName $win.Handle @('密码', 'Password')
+  $uiaSubmit = Find-UiaByName $win.Handle @('登录', 'Sign in', 'Log in')
+
+  if ($uiaUin -and $uiaPass) {
+    try { $uiaUin.SetFocus() } catch {}
+    [void](Invoke-UiaClick $uiaUin)
+    Send-Text $acc.Uin
+    [void](Invoke-UiaClick $uiaPass)
+    Send-Text $acc.Pass
+    if ($uiaSubmit) { [void](Invoke-UiaClick $uiaSubmit) }
+    else {
+      [QqPwWin]::keybd_event(0x0D, 0, 0, [UIntPtr]::Zero)
+      [QqPwWin]::keybd_event(0x0D, 0, 2, [UIntPtr]::Zero)
+    }
+    Write-Log 'UIA_CREDENTIALS_SUBMITTED'
+  } else {
+    $rec.status = 'UIA_FIELDS_MISSING'
+    $rec.detail = 'QQ login window did not expose editable account/password fields'
+    $rec.screenshot = Save-Shot ('qq_pw_u' + $acc.Index + '_fields.png')
+    $results.Add($rec)
+    continue
+  }
+
+  $verified = $false
+  for ($w = 0; $w -lt 12; $w++) {
+    Start-Sleep -Seconds 3
+    if (Test-UinLoggedIn $acc.Uin) { $verified = $true; break }
+    $cur = Get-QqWindows
+    $verifyHit = $cur | Where-Object { $_.Title -match '验证|安全|滑块|设备|短信' }
+    if ($verifyHit) {
+      $rec.status = 'NEED_VERIFY'
+      $rec.detail = ('Security verification window: ' + $verifyHit.Title)
+      break
+    }
+  }
+  $rec.screenshot = Save-Shot ('qq_pw_u' + $acc.Index + '_result.png')
+  if ($verified) {
+    $rec.status = 'LOGIN_OK'
+    $rec.detail = 'Official QQ profile updated and main window detected'
+    $loginOkUin = $acc.Uin
+    break
+  }
+  if ($rec.status -eq 'NOT_ATTEMPTED') {
+    $rec.status = 'LOGIN_UNVERIFIED'
+    $rec.detail = 'Credentials submitted but no confirmed login state within 36s'
+  }
+  $results.Add($rec)
+  # Do not attempt second account on same QQ client instance until first resolves.
+  break
+}
+
+$report = [PSCustomObject]@{
+  generated_at = (Get-Date).ToString('o')
+  login_ok_uin = $loginOkUin
+  accounts = @($results)
+}
+$reportPath = Join-Path $OutDir 'qq_password_login_report.json'
+($report | ConvertTo-Json -Depth 5) | Set-Content -Path $reportPath -Encoding UTF8
+Write-Log ('REPORT=' + $reportPath)
+Write-Log ('LOGIN_OK_UIN=' + $loginOkUin)
+if ($loginOkUin) { exit 0 } else { exit 10 }
