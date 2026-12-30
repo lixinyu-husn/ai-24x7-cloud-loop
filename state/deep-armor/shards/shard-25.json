@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T21:19:49+00:00",
+ "ts": "2026-12-30T21:26:38+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,32 +18,32 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
    "hf_weight": "koboldcpp/Qwen3-0.6B",
-   "probed_at": "2026-12-30T21:19:39+00:00",
+   "probed_at": "2026-12-30T21:26:28+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+   "model": "Qwen/Qwen3.8-Flash-Next",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
-   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
-   "probed_at": "2026-12-30T21:19:39+00:00",
+   "hf_weight": "Qwen/Qwen3.8-Flash-Next",
+   "probed_at": "2026-12-30T21:26:28+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "model": "koboldcpp/Qwen3-8B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
-   "hf_weight": "koboldcpp/Qwen2.5-1.5B-Instruct",
-   "probed_at": "2026-12-30T21:19:39+00:00",
+   "hf_weight": "koboldcpp/Qwen3-8B",
+   "probed_at": "2026-12-30T21:26:28+00:00",
    "status": 200,
    "verified": true,
-   "sample": "OK"
+   "sample": "<think>\nOkay, the user wants me to reply with just \"\n(Reasoning budget exceeded)\nTime to respond now"
   }
  ],
  "zero_credit": true,
