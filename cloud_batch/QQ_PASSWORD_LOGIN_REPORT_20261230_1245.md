@@ -21,7 +21,10 @@
    - run 52680594741：PowerShell 5.1 按 ANSI 读 UTF-8 无 BOM 脚本，中文正则乱码 → `Unexpected token`；修复为 UTF-8 BOM + workflow 改用 `pwsh` 7。
    - run 52680823468：腾讯 CDN `403/404`（海外 runner 无法直下 QQNTV2，需 GetSign 临时签名）；设 `QQ_SETUP_URL` 为字节级一致的官方原包公开镜像 `ExLei/Software-Mirror v9.9.38.261216`（334,965,928 B），并把 Bearer 认证限定在 `api.github.com` 私有资产。
    - run 52681073263：`[int]$r.Headers['Content-Length']` 遇到 `System.String[]` 转换异常跳过安装包；修复安全解析 + 对 `QQ_SETUP_URL` 跳过 HEAD 检查。
-   - 最新 run 52681714154 正在执行（下载安装官方原包 → UIA 切换账号密码登录 → 凭据提交 → 验证 LOGIN_OK_UIN）。
+   - run 52681714154：真实 runner 成功下载安装官方 QQ 9.9.38 原包并弹出登录窗口，截图证实二维码下方有「账密登录」入口；UIA 关键词由「密码登录」改为「账密登录」。
+   - run 52682157756：成功点击「账密登录」并填入账号，但截图显示密码框为空且「已阅读并同意」未勾选；UIA 只暴露 1 个 Edit（输入QQ号），密码框为 QQ NT 自定义控件，改用 `ValuePattern` 填账号 + 坐标点击/SendKeys 填密码 + UIA/坐标勾选协议 + 精确点击「登录」按钮。
+   - run 52682849420 / 52683827399：账号框经 UIA `ValuePattern` 成功写入，协议复选框成功勾选，「登录」按钮成功点击；但密码框在 UIA 中仅暴露为 `ControlType.Text|输入QQ密码`（无 `ValuePattern`），GitHub-hosted runner 的非交互桌面会话中坐标点击 + 剪贴板 Ctrl+V + SendKeys 均无法把密码投递进 QQ NT 自定义密码控件，截图证实密码框始终为空、登录按钮禁用；CDP 通道 `127.0.0.1:9222` 被官方 QQ 禁用（Connection refused）。结论：密码登录脚本已就绪，需在具交互桌面的 self-hosted Windows runner 上执行方能输入密码。
+   - 二维码闭环：新增极简 `cloud-qq-qr-live.yml` + 修复 `qr_login_fast.ps1` 的 CDN/BOM/Content-Length 问题，run 52684242798 在真实 GitHub-hosted runner 上成功出码；最新码 `QQ云端登录二维码-20261230-1310.png`（44,546 B，MD5 `1bb0e407452042c06ccd892c89ac30f0`，13:10 生成，区别于 11:55 旧码 dd0f888），已对话内直显。
 
 3. **GitHub 设备验证**
    - 网页 POST 登录密码正确，跳转 `sessions/verified-device`，说明凭据有效但触发设备风控。
