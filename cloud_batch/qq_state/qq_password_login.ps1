@@ -224,6 +224,15 @@ if ($edits.Count -ge 2 -and $Uin -and $Pass) {
   Start-Sleep -Milliseconds 200
   Click-Rel $h 0.50 0.707
   Write-Output 'COORD_LOGIN_CLICKED=1'
+  Start-Sleep -Seconds 8
+  Shot-Win $h "$OutDir\pwd_captcha.png"
+  # 点选安全验证码中的两辆吉普车并确定（若本轮出现安全验证）
+  Click-Rel $h 0.288 0.652
+  Start-Sleep -Milliseconds 300
+  Click-Rel $h 0.813 0.652
+  Start-Sleep -Milliseconds 300
+  Click-Rel $h 0.550 0.761
+  Write-Output 'CAPTCHA_CLICKED=1'
 }
 Start-Sleep -Seconds 22
 Shot-Win $h "$OutDir\pwd_after.png"
