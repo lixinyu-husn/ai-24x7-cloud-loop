@@ -1,12 +1,14 @@
 {
- "cloud_ts": "2026-12-30T13:16:38.836890+00:00",
- "sig": "290681a518b64b91",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2026-12-30T13:51:09.477400+00:00",
+ "sig": "a3c87e870073a849",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
-  "guards_keepalive"
+  "guards_keepalive",
+  "dns_warm",
+  "z_probe"
  ],
  "catalog_hits": [
   {
@@ -168,6 +170,20 @@
    "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
    "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
+  },
+  {
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   }
  ],
  "verify_required": true,
