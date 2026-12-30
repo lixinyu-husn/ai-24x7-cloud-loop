@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2026-12-30T07:56:29+00:00",
+ "ts": "2026-12-30T09:03:54+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
@@ -19,10 +19,10 @@
    "horde_live_match": "koboldcpp/Qwen3.5-4B",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.5-4B-Unfiltered-GGUF",
-   "probed_at": "2026-12-30T07:56:25+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2026-12-30T09:03:44+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -56,16 +56,6 @@
   },
   {
    "provider": "HuggingFace",
-   "model": "UnfilteredAI/NSFW-gen",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "",
-   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
-   "verified": false,
-   "status": 0,
-   "reason": "no_live_horde_match"
-  },
-  {
-   "provider": "HuggingFace",
    "model": "UnfilteredAI/DAN-L3-R1-8B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
@@ -86,7 +76,7 @@
   },
   {
    "provider": "HuggingFace",
-   "model": "UnfilteredAI/NSFW-GEN-ANIME-v2",
+   "model": "UnfilteredAI/NSFW-gen",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
@@ -97,6 +87,16 @@
   {
    "provider": "HuggingFace",
    "model": "Abiray/Ministral-3-3B-Instruct-2512-Heresy-Unfiltered-GGUF",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "UnfilteredAI/NSFW-GEN-ANIME-v2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
