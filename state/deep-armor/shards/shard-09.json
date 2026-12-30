@@ -3,26 +3,26 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2026-12-30T10:19:54+00:00",
+ "ts": "2026-12-30T11:22:24+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 1,
+ "verified": 2,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Stheno-v3.2",
+   "model": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/L3-8B-Stheno-v3.2",
+   "horde_live_match": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
    "hf_weight": "bartowski/L3-8B-Stheno-v3.2-exl2",
-   "probed_at": "2026-12-30T10:19:44+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2026-12-30T11:22:16+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
@@ -31,7 +31,7 @@
    "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
    "hf_weight": "blockblockblock/llama-3-70B-Instruct-abliterated-bpw2.25-exl2",
-   "probed_at": "2026-12-30T10:19:44+00:00",
+   "probed_at": "2026-12-30T11:22:16+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -128,7 +128,7 @@
   },
   {
    "provider": "HuggingFace",
-   "model": "LoneStriker/stabilityai_japanese-stablelm-instruct-gamma-7b-4.0bpw-h6-exl2",
+   "model": "kozynthetaquito/Dolphin-Mistral-24B-Venice-Edition-exl2-6bpw-Q4_K_M-GGUF",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
