@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "direct_endpoint",
  "arg": "https://oai.aihorde.net/v1",
- "ts": "2026-12-30T01:23:04+00:00",
+ "ts": "2026-12-30T02:23:06+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
@@ -13,10 +13,10 @@
  "items": [
   {
    "provider": "DirectEndpoint",
-   "model": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+   "model": "koboldcpp/Qwen3.5-4B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2026-12-30T01:22:54+00:00",
+   "probed_at": "2026-12-30T02:22:56+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
