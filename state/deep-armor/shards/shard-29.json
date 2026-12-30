@@ -3,36 +3,36 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T17:37:27+00:00",
+ "ts": "2026-12-30T21:20:15+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 4,
  "probed": 4,
- "verified": 1,
+ "verified": 2,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3.5-4B",
+   "model": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/Qwen3.5-4B",
-   "probed_at": "2026-12-30T17:37:16+00:00",
+   "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+   "probed_at": "2026-12-30T21:20:03+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "URLError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/mini-magnum-12b-v1.1",
+   "model": "koboldcpp/anemic-test-smollm2-135m",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/mini-magnum-12b-v1.1",
-   "probed_at": "2026-12-30T17:37:16+00:00",
+   "hf_weight": "koboldcpp/anemic-test-smollm2-135m",
+   "probed_at": "2026-12-30T21:20:03+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -40,21 +40,21 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
-   "probed_at": "2026-12-30T17:37:17+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/gemma-4-E4B-it",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/gemma-4-E4B-it",
-   "probed_at": "2026-12-30T17:37:18+00:00",
+   "probed_at": "2026-12-30T21:20:03+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:EXL2",
+   "hf_weight": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS",
+   "probed_at": "2026-12-30T21:20:09+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<think>\nOkay, the user just asked me to reply with \"\n(Reasoning budget exceeded)\nTime to respond now"
   }
  ],
  "zero_credit": true,
