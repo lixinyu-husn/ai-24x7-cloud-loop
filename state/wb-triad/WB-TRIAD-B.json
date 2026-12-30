@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T07:21:48.643007+00:00",
+ "at": "2026-12-30T07:58:41.401100+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1833
+    67
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   },
   {
    "target": "WB-TRIAD-C",
@@ -45,21 +45,21 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    1892
+    71
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   }
  ],
  "actions": [
   "v3_relief",
   "rebuild_catalog",
-  "rclone_converge",
-  "dns_upstream_fix"
+  "z_probe",
+  "rclone_converge"
  ],
- "sig": "c4de621ece39cff8",
+ "sig": "5edbbb92879e5c46",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -80,18 +80,18 @@
    "escalate": "z_probe"
   },
   {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
+  },
+  {
    "action": "rclone_converge",
    "recipe": "R04-rclone-multi",
    "name": "rclone mount 多实例冲突",
    "verify": "<=1 rclone mount process and Z visible",
    "escalate": "z_probe"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
   }
  ],
  "retry_failed_actions": [],
@@ -253,17 +253,7 @@
  "lease_owner": "WB-TRIAD-B",
  "lock_contended": false,
  "plan_written": true,
- "revivals": [
-  {
-   "target": "WB-TRIAD-A",
-   "workflow": "wb-triad-a.yml",
-   "result": "dispatch_failed:0"
-  },
-  {
-   "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
-  }
- ],
+ "revivals": [],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
