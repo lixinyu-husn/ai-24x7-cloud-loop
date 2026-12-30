@@ -1,12 +1,11 @@
 {
- "cloud_ts": "2026-12-30T08:29:25.500992+00:00",
- "sig": "f0e1556e04b29a6c",
- "owner": "WB-TRIAD-C",
- "role": "C",
+ "cloud_ts": "2026-12-30T08:29:45.853785+00:00",
+ "sig": "5241be5bbe8fa393",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "rebuild_catalog",
-  "dns_upstream_fix"
+  "rebuild_catalog"
  ],
  "catalog_hits": [
   {
@@ -165,13 +164,6 @@
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
    "verify": "Z writable and outputs on Z",
    "escalate": "z_probe"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
   }
  ],
  "verify_required": true,
@@ -182,7 +174,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 11457,
+ "heartbeat_age_sec": 11520,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
