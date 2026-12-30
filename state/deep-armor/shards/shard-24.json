@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T04:22:58+00:00",
+ "ts": "2026-12-30T05:20:19+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=unfiltered&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,32 +18,32 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "koboldcpp/Qwen3-0.6B",
-   "probed_at": "2026-12-30T04:22:48+00:00",
+   "probed_at": "2026-12-30T05:20:08+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Qwen/Qwen3.8-Flash-Next",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:unfiltered",
+   "hf_weight": "Qwen/Qwen3.8-Flash-Next",
+   "probed_at": "2026-12-30T05:20:08+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen3-8B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:unfiltered",
+   "hf_weight": "koboldcpp/Qwen3-8B",
+   "probed_at": "2026-12-30T05:20:08+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Stheno-v3.2",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:unfiltered",
-   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
-   "probed_at": "2026-12-30T04:22:48+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:unfiltered",
-   "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
-   "probed_at": "2026-12-30T04:22:48+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
   }
  ],
  "zero_credit": true,
