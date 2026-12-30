@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T23:06:16+00:00",
+ "ts": "2026-12-30T23:31:13+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=roleplay&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 3,
  "probed": 3,
- "verified": 2,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
-   "probed_at": "2026-12-30T23:06:07+00:00",
+   "probed_at": "2026-12-30T23:31:02+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -29,21 +29,21 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
-   "probed_at": "2026-12-30T23:06:07+00:00",
+   "probed_at": "2026-12-30T23:31:02+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "Qwen/Qwen4-35B-A3B",
+   "model": "Qwen/Qwen3.8-Flash-Next",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
-   "hf_weight": "Qwen/Qwen4-35B-A3B",
-   "probed_at": "2026-12-30T23:06:07+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "hf_weight": "Qwen/Qwen3.8-Flash-Next",
+   "probed_at": "2026-12-30T23:31:02+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
