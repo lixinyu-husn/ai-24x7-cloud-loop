@@ -1,14 +1,14 @@
 {
- "cloud_ts": "2026-12-30T07:57:15.703806+00:00",
- "sig": "ba0af00e1ed09c43",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2026-12-30T07:58:10.541351+00:00",
+ "sig": "f764c39a549bb953",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
   "concurrency_gate",
   "spin_telemetry",
-  "v3_relief"
+  "dns_warm"
  ],
  "catalog_hits": [
   {
@@ -183,11 +183,11 @@
    "escalate": "noop"
   },
   {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
   }
  ],
  "verify_required": true,
@@ -198,7 +198,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 9441,
+ "heartbeat_age_sec": 9631,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
