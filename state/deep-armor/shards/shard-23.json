@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T09:04:15+00:00",
+ "ts": "2026-12-30T09:08:20+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=no-refusal&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 4,
  "probed": 4,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
-   "probed_at": "2026-12-30T09:04:05+00:00",
+   "probed_at": "2026-12-30T09:08:10+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -29,7 +29,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/mini-magnum-12b-v1.1",
-   "probed_at": "2026-12-30T09:04:05+00:00",
+   "probed_at": "2026-12-30T09:08:10+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -40,10 +40,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/LFM3-1.7B-Q8_0.gguf",
-   "probed_at": "2026-12-30T09:04:05+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "We need to reply with \"OK only.\" The user's\n(Reasoning budget exceeded)\nTime to respond now.\n"
+   "probed_at": "2026-12-30T09:08:10+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -51,7 +51,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
-   "probed_at": "2026-12-30T09:04:05+00:00",
+   "probed_at": "2026-12-30T09:08:10+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
