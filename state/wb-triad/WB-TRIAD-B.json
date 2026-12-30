@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T06:18:44.558140+00:00",
+ "at": "2026-12-30T06:50:42.712940+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1859
+    1861
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    3459
+    1855
    ],
    "stale": true,
    "inactive": [],
@@ -54,30 +54,30 @@
   }
  ],
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
+  "z_probe",
+  "rclone_converge",
   "v3_relief",
   "rebuild_catalog"
  ],
- "sig": "871988c599dcc2a9",
+ "sig": "8bedff12d4707330",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   },
   {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
+   "action": "rclone_converge",
+   "recipe": "R04-rclone-multi",
+   "name": "rclone mount 多实例冲突",
+   "verify": "<=1 rclone mount process and Z visible",
+   "escalate": "z_probe"
   },
   {
    "action": "v3_relief",
@@ -94,7 +94,10 @@
    "escalate": "z_probe"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "rclone_converge",
+  "z_probe"
+ ],
  "catalog_dispositions": {
   "auto_match": 59,
   "whitelist_ready": 278,
@@ -250,10 +253,20 @@
    "next_action": ""
   }
  ],
- "lease_owner": null,
- "lock_contended": true,
- "plan_written": false,
- "revivals": [],
+ "lease_owner": "WB-TRIAD-B",
+ "lock_contended": false,
+ "plan_written": true,
+ "revivals": [
+  {
+   "target": "WB-TRIAD-A",
+   "workflow": "wb-triad-a.yml",
+   "result": "dispatch_failed:0"
+  },
+  {
+   "target": "WB-TRIAD-C",
+   "result": "cooldown_skip"
+  }
+ ],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
