@@ -3,47 +3,47 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T04:22:45+00:00",
+ "ts": "2026-12-30T05:20:22+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=roleplay&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 3,
  "probed": 3,
- "verified": 0,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+   "model": "koboldcpp/Qwen3.5-0.8B-Q4_0",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
-   "hf_weight": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
-   "probed_at": "2026-12-30T04:22:35+00:00",
+   "hf_weight": "koboldcpp/Qwen3.5-0.8B-Q4_0",
+   "probed_at": "2026-12-30T05:20:11+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:roleplay",
+   "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
+   "probed_at": "2026-12-30T05:20:11+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Angelic_Eclipse_12B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:roleplay",
+   "hf_weight": "koboldcpp/Angelic_Eclipse_12B",
+   "probed_at": "2026-12-30T05:20:11+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/NVIDIA-Nemotron-3-Nano",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:roleplay",
-   "hf_weight": "koboldcpp/NVIDIA-Nemotron-3-Nano",
-   "probed_at": "2026-12-30T04:22:35+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/gemma-4-E4B-it",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:roleplay",
-   "hf_weight": "koboldcpp/gemma-4-E4B-it",
-   "probed_at": "2026-12-30T04:22:35+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
   }
  ],
  "zero_credit": true,
