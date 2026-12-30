@@ -1,1 +1,54 @@
-{"ts": "2026-12-30 18:50:03", "cloud_ts": "2026-12-30T10:49:40Z", "sig": "spin_telemetry,concurrency_gate|spin=0|dns=False|z=False|age=5", "triad_owner": "legacy", "catalog_total": null, "catalog_coverage_pct": null, "recipe_coverage_pct": null, "verify_pass": true, "receipts": [], "actions": [], "catalog_hits": 12, "reason": "deterministic historical-catalog match", "wb_pids_alive": [4344, 6540, 10044, 12448, 13616, 16248, 16920]}
+{
+ "sig": "spin_telemetry,concurrency_gate|spin=0|dns=False|z=False|age=5",
+ "cloud_ts": "2026-12-30T10:49:40Z",
+ "at": "2026-12-30T10:50:36.201180+00:00",
+ "owner": "",
+ "actions": [
+  "spin_telemetry",
+  "concurrency_gate"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 0,
+   "spin_working_2min": 0,
+   "working_sessions": 8,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 5.6,
+   "monitor_z_age_sec": 22.4,
+   "breaker_age_sec": 17.6,
+   "spool_files": 43794,
+   "spool_bytes": 4208858554,
+   "local_spin_active": true
+  },
+  "concurrency_gate": {
+   "ok": true,
+   "mode": "applied",
+   "before": {
+    "peak_minute_load": 1,
+    "peak_minute": 2,
+    "same_minute_groups": {},
+    "spin_2min": 0,
+    "working_sessions": 8
+   },
+   "after": {
+    "peak_minute_load": 1,
+    "peak_minute": 2,
+    "same_minute_groups": {}
+   },
+   "changes": [],
+   "changed_count": 0,
+   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
