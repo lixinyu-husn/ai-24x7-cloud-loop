@@ -1,1 +1,38 @@
-{"ts": "2026-12-30 08:53:09", "cloud_ts": "2026-12-30T00:44:36.281766+00:00", "sig": "006ebfef43d6dd9a", "triad_owner": "WB-TRIAD-C", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": true, "receipts": [{"at": "2026-12-30 08:53:09", "action": "noop", "ok": true, "verified": true, "evidence": "no symptom", "error": "", "wb_pids": [3376, 5528, 10980, 12792, 19412, 22224, 24556], "wb_untouched": true}], "actions": ["noop"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [3376, 5528, 10980, 12792, 19412, 22224, 24556]}
+{
+ "sig": "006ebfef43d6dd9a",
+ "cloud_ts": "2026-12-30T00:44:36.281766+00:00",
+ "at": "2026-12-30T01:05:02.265136+00:00",
+ "owner": "WB-TRIAD-C",
+ "actions": [
+  "noop"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 82,
+   "spin_working_2min": 80,
+   "working_sessions": 11,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 6.9,
+   "monitor_z_age_sec": 33496.2,
+   "breaker_age_sec": 665.3,
+   "spool_files": 41253,
+   "spool_bytes": 4007330556,
+   "local_spin_active": true
+  },
+  "noop": {
+   "ok": true,
+   "mode": "noop"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
