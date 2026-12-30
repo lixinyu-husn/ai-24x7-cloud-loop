@@ -189,6 +189,15 @@ function Ensure-OfficialQq {
     Where-Object { Test-Path $_ } | Select-Object -First 1
 }
 
+function Click-Point([int]$x, [int]$y) {
+  if ($x -le 0 -or $y -le 0) { return }
+  [void][QqPwWin]::SetCursorPos($x, $y)
+  Start-Sleep -Milliseconds 120
+  [QqPwWin]::mouse_event(0x0002, 0, 0, 0, [UIntPtr]::Zero)
+  [QqPwWin]::mouse_event(0x0004, 0, 0, 0, [UIntPtr]::Zero)
+  Start-Sleep -Milliseconds 180
+}
+
 function Get-UiaByType([string]$rootHandle, [string]$typeName) {
   $root = [System.Windows.Automation.AutomationElement]::FromHandle([IntPtr]$rootHandle)
   if ($null -eq $root) { return @() }
@@ -268,38 +277,44 @@ foreach ($acc in $accounts) {
   [void][QqPwWin]::SetForegroundWindow($win.Handle)
   Start-Sleep -Milliseconds 500
 
-  # Switch from QR login to account/password login using UI Automation.
-  $pwSwitch = Find-UiaByName $win.Handle @('账密登录', '密码登录', '账号密码', 'Password', '切换账号', '其他方式', '更多方式')
+  # Switch from QR login to account/password login (QQ NT label: 账密登录).
+  $pwSwitch = $null
+  for ($try = 0; $try -lt 4; $try++) {
+    $pwSwitch = Find-UiaByName $win.Handle @('账密登录', '密码登录', '账号密码', 'Password')
+    if ($pwSwitch) { break }
+    Start-Sleep -Seconds 2
+  }
   if ($pwSwitch) {
     [void](Invoke-UiaClick $pwSwitch)
     Write-Log ('UIA_SWITCH_CLICKED=' + $pwSwitch.Current.Name)
-    Start-Sleep -Milliseconds 900
+    Start-Sleep -Milliseconds 1500
   } else {
-    Write-Log 'UIA_SWITCH_NOT_FOUND; trying keyboard fallback'
-    # Known QQ NT shortcut: click lower-left area of login window where the switch sits.
-    $x = $win.Rect.Left + 70; $y = $win.Rect.Bottom - 70
-    [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point($x, $y)
-    [QqPwWin]::keybd_event(0x02, 0, 0, [UIntPtr]::Zero)
-    [QqPwWin]::keybd_event(0x02, 0, 2, [UIntPtr]::Zero)
-    Start-Sleep -Milliseconds 700
+    Write-Log 'UIA_SWITCH_NOT_FOUND; coordinate click fallback'
+    Click-Point ([int]($win.Rect.Left + 0.36 * $win.Width)) ([int]($win.Rect.Top + 0.762 * $win.Height))
+    Start-Sleep -Milliseconds 1500
   }
 
-  Save-Shot ('qq_pw_u' + $acc.Index + '_after_switch.png') | Out-Null
+  $w2 = $win.Width; $h2 = $win.Height
+  $pxUin = [int]($win.Rect.Left + 0.36 * $w2); $pyUin = [int]($win.Rect.Top + 0.32 * $h2)
+  $pxPass = [int]($win.Rect.Left + 0.36 * $w2); $pyPass = [int]($win.Rect.Top + 0.435 * $h2)
+  $pxAgree = [int]($win.Rect.Left + 0.13 * $w2); $pyAgree = [int]($win.Rect.Top + 0.69 * $h2)
+  $pxLogin = [int]($win.Rect.Left + 0.36 * $w2); $pyLogin = [int]($win.Rect.Top + 0.60 * $h2)
+
   $edits = Get-UiaByType $win.Handle 'Edit'
-  $uiaUin = $null; $uiaPass = $null
+  $uiaUin = $null
   foreach ($e in $edits) {
     $n = ''
     try { $n = $e.Current.Name } catch {}
-    if ($n -match '密码|Password') { $uiaPass = $e }
-    elseif ($n -match 'QQ号|号码|账号|手机号|UIN|Username|输入') { $uiaUin = $e }
+    if ($n -match 'QQ号|号码|账号|手机号|UIN|Username|输入') { $uiaUin = $e; break }
   }
   if (-not $uiaUin -and $edits.Count -ge 1) { $uiaUin = $edits[0] }
-  if (-not $uiaPass -and $edits.Count -ge 2) { $uiaPass = $edits[1] }
-  Write-Log ('UIA_EDITS=' + $edits.Count + ' UIN=' + $(if ($uiaUin) { $uiaUin.Current.Name } else { 'NULL' }) + ' PASS=' + $(if ($uiaPass) { $uiaPass.Current.Name } else { 'NULL' }))
+  Write-Log ('UIA_EDITS=' + $edits.Count + ' UIN=' + $(if ($uiaUin) { $uiaUin.Current.Name } else { 'NULL' }) + ' PASS_FIELD=custom_click')
 
-  if ($uiaUin -and $uiaPass) {
+  if ($uiaUin) {
     [void](Set-UiaValue $uiaUin $acc.Uin)
-    [void](Set-UiaValue $uiaPass $acc.Pass)
+    # QQ NT password field is a custom control not exposed as UIA Edit; fill via coordinate + SendKeys.
+    Click-Point $pxPass $pyPass
+    [System.Windows.Forms.SendKeys]::SendWait($acc.Pass)
     Start-Sleep -Milliseconds 300
     $agreed = $false
     foreach ($cb in (Get-UiaByType $win.Handle 'CheckBox')) {
@@ -316,6 +331,7 @@ foreach ($acc in $accounts) {
         } catch { [void](Invoke-UiaClick $cb); $agreed = $true }
       }
     }
+    if (-not $agreed) { Click-Point $pxAgree $pyAgree; Write-Log 'AGREE_COORD_CLICK' }
     $btn = $null
     foreach ($b in (Get-UiaByType $win.Handle 'Button')) {
       try {
@@ -323,15 +339,11 @@ foreach ($acc in $accounts) {
       } catch {}
     }
     if ($btn) { [void](Invoke-UiaClick $btn); Write-Log ('UIA_LOGIN_CLICKED=' + $btn.Current.Name) }
-    else {
-      [QqPwWin]::keybd_event(0x0D, 0, 0, [UIntPtr]::Zero)
-      [QqPwWin]::keybd_event(0x0D, 0, 2, [UIntPtr]::Zero)
-      Write-Log 'UIA_LOGIN_ENTER'
-    }
+    else { Click-Point $pxLogin $pyLogin; Write-Log 'LOGIN_COORD_CLICK' }
     Write-Log 'UIA_CREDENTIALS_SUBMITTED'
   } else {
     $rec.status = 'UIA_FIELDS_MISSING'
-    $rec.detail = 'QQ login window did not expose editable account/password fields'
+    $rec.detail = 'QQ login window did not expose editable account field'
     $rec.screenshot = Save-Shot ('qq_pw_u' + $acc.Index + '_fields.png')
     $results.Add($rec)
     continue
