@@ -2,7 +2,7 @@
  "role": "TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T15:23:53.717314+00:00",
+ "at": "2026-12-30T15:29:42.017539+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-A",
@@ -19,13 +19,13 @@
     "always-on-heal.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/overnight/LAST-TICK-cloud.json": 1385,
-    "state/overnight/KEEPALIVE-cloud.json": 1385
+    "state/overnight/LAST-TICK-cloud.json": 310,
+    "state/overnight/KEEPALIVE-cloud.json": 311
    },
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   },
   {
    "target": "TRIAD-A",
@@ -34,12 +34,12 @@
     "triad-keepalive-a.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-A.json": 1220
+    "state/triad/TRIAD-A.json": 250
    },
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   },
   {
    "target": "TRIAD-B",
@@ -48,7 +48,7 @@
     "triad-keepalive-b.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-B.json": 7
+    "state/triad/TRIAD-B.json": 355
    },
    "stale": false,
    "inactive": [],
@@ -82,19 +82,14 @@
   {
    "kind": "sync_heartbeat",
    "target": "state/overnight/LAST-TICK-cloud.json",
-   "result": "stale",
-   "age_sec": 1391
+   "result": "healthy",
+   "age_sec": 315
   },
   {
    "kind": "sync_heartbeat",
    "target": "state/overnight/KEEPALIVE-cloud.json",
-   "result": "stale",
-   "age_sec": 1391
-  },
-  {
-   "kind": "revive",
-   "target": "WATCH_TARGET:通宵五任务与24x7主循环",
-   "result": "cooldown_skip"
+   "result": "healthy",
+   "age_sec": 315
   },
   {
    "kind": "state_json",
@@ -126,11 +121,6 @@
    "kind": "workflow",
    "target": "wb-triad-c.yml",
    "result": "healthy"
-  },
-  {
-   "kind": "revive",
-   "target": "TRIAD-A",
-   "result": "cooldown_skip"
   },
   {
    "kind": "workflow",
