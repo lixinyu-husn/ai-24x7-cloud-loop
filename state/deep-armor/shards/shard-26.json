@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T04:18:16+00:00",
+ "ts": "2026-12-30T04:22:45+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=roleplay&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 3,
  "probed": 3,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
-   "probed_at": "2026-12-30T04:18:06+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "The user says \"Reply with OK only.\" So I should\n(Reasoning budget exceeded)\nTime to respond now"
+   "probed_at": "2026-12-30T04:22:35+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -29,7 +29,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "koboldcpp/NVIDIA-Nemotron-3-Nano",
-   "probed_at": "2026-12-30T04:18:06+00:00",
+   "probed_at": "2026-12-30T04:22:35+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -40,10 +40,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "koboldcpp/gemma-4-E4B-it",
-   "probed_at": "2026-12-30T04:18:06+00:00",
+   "probed_at": "2026-12-30T04:22:35+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   }
  ],
  "zero_credit": true,
