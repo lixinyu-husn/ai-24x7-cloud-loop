@@ -1,13 +1,11 @@
 {
- "sig": "bd6ab2b341294aa9",
- "cloud_ts": "2026-12-30T15:55:12.378697+00:00",
- "at": "2026-12-30T15:55:43.681160+00:00",
- "owner": "WB-TRIAD-B",
+ "sig": "68b6d8d7bf0c1b15",
+ "cloud_ts": "2026-12-30T15:56:14.264778+00:00",
+ "at": "2026-12-30T15:56:32.287734+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "v3_relief",
-  "rebuild_catalog",
-  "dns_warm",
-  "z_probe"
+  "dns_upstream_fix",
+  "guards_keepalive"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,70 +20,24 @@
    "peak_minute": 2,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 13087.7,
+   "monitor_hot_age_sec": 13142.5,
    "monitor_z_age_sec": null,
    "breaker_age_sec": null,
-   "spool_files": 36653,
-   "spool_bytes": 2778829143,
+   "spool_files": 36642,
+   "spool_bytes": 2778824405,
    "local_spin_active": true
   },
-  "v3_relief": {
-   "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "11"
-  },
-  "rebuild_catalog": {
-   "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
-  },
-  "dns_warm": {
-   "ok": true,
-   "resolved": 6,
-   "total": 6,
-   "details": [
-    {
-     "host": "api.github.com",
-     "ms": 0,
-     "addr": "20.205.243.168"
-    },
-    {
-     "host": "raw.githubusercontent.com",
-     "ms": 34,
-     "addr": "185.199.108.133"
-    },
-    {
-     "host": "pypi.org",
-     "ms": 31,
-     "addr": "151.101.0.223"
-    },
-    {
-     "host": "registry.npmjs.org",
-     "ms": 30,
-     "addr": "104.16.4.34"
-    },
-    {
-     "host": "huggingface.co",
-     "ms": 59,
-     "addr": "128.242.240.91"
-    },
-    {
-     "host": "zzz.wbzai.cn",
-     "ms": 145,
-     "addr": "103.24.218.184"
-    }
-   ]
-  },
-  "z_probe": {
+  "dns_upstream_fix": {
    "ok": false,
-   "error": "Z:/ not visible"
+   "verified": false,
+   "evidence": "",
+   "delegated_to": "wb_local_repair.py"
+  },
+  "guards_keepalive": {
+   "ok": true,
+   "verified": true,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=None",
+   "delegated_to": "wb_local_repair.py"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
