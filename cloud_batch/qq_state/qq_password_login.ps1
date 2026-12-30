@@ -200,14 +200,17 @@ if ($edits.Count -ge 2 -and $Uin -and $Pass) {
   [System.Windows.Forms.SendKeys]::SendWait('^a')
   [System.Windows.Forms.SendKeys]::SendWait($Uin)
   Start-Sleep -Milliseconds 250
-  Click-Rel $h 0.50 0.50
-  Start-Sleep -Milliseconds 150
+  Click-Rel $h 0.50 0.49
+  Start-Sleep -Milliseconds 200
+  Set-Clipboard -Value $Pass
   [System.Windows.Forms.SendKeys]::SendWait('^a')
-  [System.Windows.Forms.SendKeys]::SendWait($Pass)
-  Start-Sleep -Milliseconds 250
+  Start-Sleep -Milliseconds 100
+  [System.Windows.Forms.SendKeys]::SendWait('^v')
+  Start-Sleep -Milliseconds 300
+  Shot-Win $h "$OutDir\pwd_filled.png"
   Click-Rel $h 0.14 0.80
   Start-Sleep -Milliseconds 200
-  Click-Rel $h 0.50 0.88
+  Click-Rel $h 0.50 0.707
   Write-Output 'COORD_LOGIN_CLICKED=1'
 }
 Start-Sleep -Seconds 22
