@@ -1,14 +1,14 @@
 {
   "status": "immortal",
   "source": "cloud",
-  "at": "2026-12-30T17:57:29+00:00",
-  "elapsed_sec": 3.706,
+  "at": "2026-12-30T21:17:22+00:00",
+  "elapsed_sec": 3.831,
   "window": {
     "start_utc": "2026-12-27T16:16:00+00:00",
     "end_utc": "2099-12-31T23:59:59+00:00",
-    "now_utc": "2026-12-30T17:57:25.897100+00:00",
+    "now_utc": "2026-12-30T21:17:19.164496+00:00",
     "active": true,
-    "remaining_sec": 2303791353,
+    "remaining_sec": 2303779359,
     "must_run_until_morning": true,
     "permanent_24x7_until_user_delete": true,
     "termination_condition": "仅老大明确下令删除持续任务时终止"
@@ -24,7 +24,7 @@
     "L3_cross_source_revive": {
       "ok": true,
       "peer": "local",
-      "peer_heartbeat_age_sec": 144760,
+      "peer_heartbeat_age_sec": 156754,
       "stale": true,
       "revived": {
         "ok": true,
@@ -47,7 +47,7 @@
     "L3.5_billion_heartbeat": {
       "ok": true,
       "source": "github_api",
-      "age_sec": 1020,
+      "age_sec": 11941,
       "status": "alive",
       "revived": true,
       "dispatch": {
@@ -59,19 +59,22 @@
     "L3.6_hourly_coupling": {
       "ok": true,
       "source": "github_api",
-      "age_sec": 1022,
+      "age_sec": 13014,
       "status": "alive",
-      "couplings": 42,
-      "system_id": "omni-system-gen-000042",
-      "revived": false
+      "revived": true,
+      "dispatch": {
+        "ok": true,
+        "status": 204,
+        "workflow": "omni-hourly-coupling.yml"
+      }
     },
     "L1_L2_v4_activation": {
       "interrupted_tasks": {},
       "ok": true
     },
     "L1_self_heartbeat": {
-      "age_sec": 152,
-      "revived": false,
+      "age_sec": 12145,
+      "revived": true,
       "window_active": true,
       "ok": true
     }
