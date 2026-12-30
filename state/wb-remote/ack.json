@@ -1,1 +1,40 @@
-{"ts": "2026-12-30 17:47:47", "cloud_ts": "2026-12-30T09:47:10.154109+00:00", "sig": "3abbf76a71d9e74c", "triad_owner": "WB-TRIAD-B", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": false, "receipts": [{"at": "2026-12-30 17:47:46", "action": "v3_relief", "ok": true, "verified": true, "evidence": "relief={'clamped': 27, 'empty_ws': 38, 'mcp_killed': [], 'focus_restored': 1, 'spool_replayed': []} spin_2min=1 breaker=True applied=True", "error": "", "wb_pids": [4344, 6540, 10044, 12448, 13616, 16248, 16920], "wb_untouched": true}, {"at": "2026-12-30 17:47:46", "action": "rebuild_catalog", "ok": true, "verified": false, "evidence": "count=0 coverage=None ", "error": "", "wb_pids": [4344, 6540, 10044, 12448, 13616, 16248, 16920], "wb_untouched": true}, {"at": "2026-12-30 17:47:47", "action": "rclone_converge", "ok": true, "verified": false, "evidence": "killed=[] mounts=[] z=False", "error": "", "wb_pids": [4344, 6540, 10044, 12448, 13616, 16248, 16920], "wb_untouched": true}, {"at": "2026-12-30 17:47:47", "action": "dns_upstream_fix", "ok": false, "verified": false, "evidence": "", "error": "FileNotFoundError(2, '系统找不到指定的路径。', None, 3, None)", "wb_pids": [4344, 6540, 10044, 12448, 13616, 16248, 16920], "wb_untouched": true}], "actions": ["v3_relief", "rebuild_catalog", "rclone_converge", "dns_upstream_fix"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [4344, 6540, 10044, 12448, 13616, 16248, 16920]}
+{
+ "sig": "2ca85a65f3bf9556",
+ "cloud_ts": "2026-12-30T09:47:45.629309+00:00",
+ "at": "2026-12-30T09:48:00.708289+00:00",
+ "owner": "WB-TRIAD-B",
+ "actions": [
+  "guards_keepalive"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 4,
+   "spin_working_2min": 4,
+   "working_sessions": 9,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 16579.4,
+   "monitor_z_age_sec": null,
+   "breaker_age_sec": null,
+   "spool_files": 43843,
+   "spool_bytes": 4253015387,
+   "local_spin_active": true
+  },
+  "guards_keepalive": {
+   "ok": true,
+   "verified": true,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'respawned', 'popup-guard.pyw': 'alive'} hb_age=None",
+   "delegated_to": "wb_local_repair.py"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
