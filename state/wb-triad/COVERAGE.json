@@ -71,10 +71,10 @@
   "recipe/R05-spin-computeruse"
  ],
  "actions_available": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "dns_warm",
-  "z_probe"
+  "rebuild_catalog",
+  "rclone_converge",
+  "v3_relief",
+  "dns_upstream_fix"
  ],
  "catalog_built_at": "2026-12-28 11:59:26"
 }
