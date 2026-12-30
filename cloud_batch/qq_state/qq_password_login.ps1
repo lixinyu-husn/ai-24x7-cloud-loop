@@ -56,7 +56,7 @@ function Get-QqLoginWindow {
   }
   [void][QqPwdWin]::EnumWindows($cb, [IntPtr]::Zero)
   foreach ($c in ($cands | Sort-Object Score -Descending)) {
-    Write-Output ("CAND h=" + $c.Handle + " pid=" + $c.Pid + " cls=" + $c.Cls + " title=" + $c.Title + " rect=" + $c.Rect.Left + "," + $c.Rect.Top + "," + ($c.Rect.Right - $c.Rect.Left) + "," + ($c.Rect.Bottom - $c.Rect.Top))
+    Write-Host ("CAND h=" + $c.Handle + " pid=" + $c.Pid + " cls=" + $c.Cls + " title=" + $c.Title + " rect=" + $c.Rect.Left + "," + $c.Rect.Top + "," + ($c.Rect.Right - $c.Rect.Left) + "," + ($c.Rect.Bottom - $c.Rect.Top))
   }
   $best = $cands | Sort-Object Score -Descending | Select-Object -First 1
   if ($best) { return [IntPtr]$best.Handle }
