@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T08:43:11.777308+00:00",
+ "at": "2026-12-30T09:47:21.554624+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    832
+    2718
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "WB-TRIAD-C",
@@ -45,12 +45,12 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    817
+    3153
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   }
  ],
  "actions": [
@@ -59,7 +59,7 @@
   "rclone_converge",
   "dns_upstream_fix"
  ],
- "sig": "942e95aa68174dc2",
+ "sig": "3abbf76a71d9e74c",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -250,10 +250,20 @@
    "next_action": ""
   }
  ],
- "lease_owner": null,
- "lock_contended": true,
- "plan_written": false,
- "revivals": [],
+ "lease_owner": "WB-TRIAD-B",
+ "lock_contended": false,
+ "plan_written": true,
+ "revivals": [
+  {
+   "target": "WB-TRIAD-A",
+   "workflow": "wb-triad-a.yml",
+   "result": "dispatch_failed:0"
+  },
+  {
+   "target": "WB-TRIAD-C",
+   "result": "cooldown_skip"
+  }
+ ],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
