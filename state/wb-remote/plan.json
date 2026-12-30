@@ -1,14 +1,14 @@
 {
- "cloud_ts": "2026-12-30T11:22:18.260065+00:00",
- "sig": "41b3f9b968daf57b",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-30T11:23:35.446327+00:00",
+ "sig": "67b880febc73d6f5",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
   "guards_keepalive",
-  "concurrency_gate",
-  "spin_telemetry"
+  "z_probe",
+  "v3_relief"
  ],
  "catalog_hits": [
   {
@@ -174,18 +174,18 @@
    "escalate": "noop"
   },
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   },
   {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
   }
  ],
  "verify_required": true,
@@ -197,7 +197,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 2,
+ "heartbeat_age_sec": 1,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
