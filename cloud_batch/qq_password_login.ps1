@@ -218,6 +218,39 @@ function Set-UiaValue($el, [string]$value) {
   return $true
 }
 
+function Fill-Password([string]$rootHandle, [string]$pass, [int]$px, [int]$py) {
+  $root = [System.Windows.Automation.AutomationElement]::FromHandle([IntPtr]$rootHandle)
+  if ($null -ne $root) {
+    $all = $root.FindAll([System.Windows.Automation.TreeScope]::Descendants, [System.Windows.Automation.Condition]::TrueCondition)
+    foreach ($el in $all) {
+      $n = ''; $ct = ''
+      try { $n = $el.Current.Name; $ct = $el.Current.ControlType.ProgrammaticName } catch {}
+      if ($n -match '记住密码|自动登录') { continue }
+      if (($n -match '输入QQ密码|请输入密码|^密码$') -or ($ct -match 'Password')) {
+        try {
+          $vp = $el.GetCurrentPattern([System.Windows.Automation.ValuePattern]::Pattern)
+          $vp.SetValue($pass)
+          Write-Log ('PASS_SET_UIA=' + $ct + '|' + $n)
+          return $true
+        } catch {}
+        Write-Log ('PASS_CANDIDATE_NO_VALUE=' + $ct + '|' + $n)
+      }
+    }
+  }
+  Click-Point $px $py
+  try {
+    [System.Windows.Forms.Clipboard]::SetText($pass)
+    [QqPwWin]::keybd_event(0x11, 0, 0, [UIntPtr]::Zero)
+    [QqPwWin]::keybd_event(0x56, 0, 0, [UIntPtr]::Zero)
+    [QqPwWin]::keybd_event(0x56, 0, 2, [UIntPtr]::Zero)
+    [QqPwWin]::keybd_event(0x11, 0, 2, [UIntPtr]::Zero)
+    Start-Sleep -Milliseconds 250
+  } catch {}
+  [System.Windows.Forms.SendKeys]::SendWait($pass)
+  Write-Log 'PASS_SET_CLIPBOARD_SENDKEYS'
+  return $true
+}
+
 function Test-UinLoggedIn([string]$uin) {
   if (-not $uin) { return $false }
   $profile = Join-Path $env:APPDATA ('QQ\' + $uin)
@@ -312,9 +345,7 @@ foreach ($acc in $accounts) {
 
   if ($uiaUin) {
     [void](Set-UiaValue $uiaUin $acc.Uin)
-    # QQ NT password field is a custom control not exposed as UIA Edit; fill via coordinate + SendKeys.
-    Click-Point $pxPass $pyPass
-    [System.Windows.Forms.SendKeys]::SendWait($acc.Pass)
+    [void](Fill-Password $win.Handle $acc.Pass $pxPass $pyPass)
     Start-Sleep -Milliseconds 300
     $agreed = $false
     foreach ($cb in (Get-UiaByType $win.Handle 'CheckBox')) {
@@ -338,6 +369,7 @@ foreach ($acc in $accounts) {
         if ($b.Current.Name -match '^登\s*录$') { $btn = $b; break }
       } catch {}
     }
+    Save-Shot ('qq_pw_u' + $acc.Index + '_before_login.png') | Out-Null
     if ($btn) { [void](Invoke-UiaClick $btn); Write-Log ('UIA_LOGIN_CLICKED=' + $btn.Current.Name) }
     else { Click-Point $pxLogin $pyLogin; Write-Log 'LOGIN_COORD_CLICK' }
     Write-Log 'UIA_CREDENTIALS_SUBMITTED'
