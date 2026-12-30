@@ -169,9 +169,10 @@ def cross_source_revive(source):
         if peer == "cloud":
             revived = dispatch("overnight-watchdog.yml", "local-detected-cloud-heartbeat-stale")
         else:
-            # 本机心跳陈旧：本机补跑一轮自己的编排器（云端不可写本机文件）
-            revived = oo.tick(source="local", session_id="CROSS-REVIVE-BY-CLOUD")
-            revived = {"ok": revived.get("status") == "alive", "local_tick_revived": True}
+            # 云端不可写本机文件：仅做云端侧补偿唤醒并标记本机自愈需求，禁止在 Linux runner 调用 Windows 本机编排器
+            d = dispatch("always-on-heal.yml", "cloud-detected-local-heartbeat-stale")
+            revived = {"ok": bool(d.get("ok")), "cloud_compensation_dispatch": d,
+                       "local_wakeup_required": True}
     return {"ok": (not stale) or bool(revived and revived.get("ok")),
             "peer": peer, "peer_heartbeat_age_sec": age, "stale": stale,
             "revived": revived, "window_active": win["active"]}
