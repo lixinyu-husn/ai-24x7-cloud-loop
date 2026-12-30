@@ -1,148 +1,134 @@
 {
-  "system_id": "omni-system-gen-000042",
-  "generation": 42,
-  "created_at": "2026-12-30T17:40:27+00:00",
-  "version": "v1.0.222",
-  "previous_system_id": "omni-system-gen-000041",
-  "couplings_since_start": 42,
+  "system_id": "omni-system-gen-000043",
+  "generation": 43,
+  "created_at": "2026-12-30T21:21:38+00:00",
+  "version": "v1.0.226",
+  "previous_system_id": "omni-system-gen-000042",
+  "couplings_since_start": 43,
   "aggregated_scope": {
     "waves": [
-      174,
-      175,
-      176,
-      177,
-      178,
-      179
+      180,
+      181,
+      182
     ],
     "fusions": [
-      174,
-      175,
-      176,
-      177,
-      178,
-      179
+      180,
+      181,
+      182
     ],
-    "cycles_aggregated": 6,
-    "projects_aggregated": 300,
-    "wave_new_info_items": 44,
-    "global_kb_items": 8283,
+    "cycles_aggregated": 3,
+    "projects_aggregated": 150,
+    "wave_new_info_items": 19,
+    "global_kb_items": 8302,
     "global_rules": 992,
     "domain_weights": 32,
     "sources": {
-      "github:ERR:HTTPError": 240,
-      "arxiv": 300,
-      "github:3": 60
+      "github:ERR:HTTPError": 120,
+      "arxiv": 150,
+      "github:3": 30
     },
     "top_domains": [
       [
-        "数学基础",
-        10
+        "边缘计算",
+        5
       ],
       [
-        "软件工程",
-        10
+        "经济与产业",
+        5
       ],
       [
-        "历史文献",
-        10
+        "能源系统",
+        5
       ],
       [
-        "数据工程",
-        10
+        "信息科学",
+        5
       ],
       [
-        "量子信息",
-        10
+        "分布式系统",
+        5
       ],
       [
-        "教育学习",
-        10
+        "物理前沿",
+        5
       ],
       [
-        "空间信息",
-        10
+        "产品与工具",
+        5
       ],
       [
-        "知识图谱",
-        10
+        "人工智能",
+        5
       ],
       [
-        "演化算法",
-        10
+        "自动化系统",
+        5
       ],
       [
-        "天文观测",
-        10
+        "生物信息",
+        5
       ]
     ],
     "top_operators": [
       [
-        "blindspot",
+        "lead",
         31
       ],
       [
-        "classify",
+        "learn",
         31
       ],
       [
-        "verify",
-        31
+        "metacognize",
+        29
       ],
       [
-        "concretize",
-        31
+        "criticize",
+        21
       ],
       [
-        "complete",
-        28
+        "advise",
+        17
       ],
       [
         "comprehend",
-        27
+        14
       ],
       [
-        "read",
-        23
+        "recognize",
+        5
       ],
       [
-        "reason",
-        22
-      ],
-      [
-        "trace",
-        16
-      ],
-      [
-        "deduce",
-        15
+        "blindspot",
+        2
       ]
     ]
   },
   "semantic_digest": [
-    "wave#174 pid=8700 conflict 物理前沿 领域=物理前沿",
-    "wave#174 pid=8701 conflict 产品与工具 领域=产品与工具",
-    "wave#174 pid=8702 conflict 人工智能 领域=人工智能",
-    "wave#174 pid=8703 conflict 自动化系统 领域=自动化系统",
-    "wave#174 pid=8704 conflict 生物信息 领域=生物信息",
-    "wave#174 pid=8705 conflict 语言与语义 领域=语言与语义",
-    "wave#174 pid=8706 conflict 社会计算 领域=社会计算",
-    "wave#174 pid=8707 conflict 开源生态 领域=开源生态",
-    "wave#174 pid=8708 conflict 网络安全 领域=网络安全",
-    "wave#174 pid=8709 conflict 数学基础 领域=数学基础",
-    "wave#174 pid=8710 conflict 软件工程 领域=软件工程",
-    "wave#174 pid=8711 blindspot 历史文献 领域=历史文献",
-    "wave#174 pid=8712 blindspot 数据工程 领域=数据工程",
-    "wave#174 pid=8713 blindspot 量子信息 领域=量子信息",
-    "wave#174 pid=8714 blindspot 教育学习 领域=教育学习",
-    "wave#174 pid=8715 blindspot 空间信息 领域=空间信息",
-    "wave#174 pid=8716 blindspot 知识图谱 领域=知识图谱",
-    "wave#174 pid=8717 blindspot 演化算法 领域=演化算法",
-    "wave#174 pid=8718 blindspot 天文观测 领域=天文观测",
-    "wave#174 pid=8719 blindspot 机器人 领域=机器人",
-    "wave#174 pid=8720 blindspot 哲学与方法论 领域=哲学与方法论",
-    "wave#174 pid=8721 blindspot 算力与芯片 领域=算力与芯片",
-    "wave#174 pid=8722 blindspot 边缘计算 领域=边缘计算",
-    "wave#174 pid=8723 blindspot 经济与产业 领域=经济与产业",
+    "wave#180 pid=9000 criticize 边缘计算 领域=边缘计算",
+    "wave#180 pid=9001 criticize 经济与产业 领域=经济与产业",
+    "wave#180 pid=9002 criticize 能源系统 领域=能源系统",
+    "wave#180 pid=9003 criticize 信息科学 领域=信息科学",
+    "wave#180 pid=9004 criticize 认知科学 领域=认知科学",
+    "wave#180 pid=9005 criticize 材料科学 领域=材料科学",
+    "wave#180 pid=9006 criticize 多模态理解 领域=多模态理解",
+    "wave#180 pid=9007 criticize 复杂系统 领域=复杂系统",
+    "wave#180 pid=9008 criticize 大模型 领域=大模型",
+    "wave#180 pid=9009 criticize 分布式系统 领域=分布式系统",
+    "wave#180 pid=9010 criticize 物理前沿 领域=物理前沿",
+    "wave#180 pid=9011 criticize 产品与工具 领域=产品与工具",
+    "wave#180 pid=9012 criticize 人工智能 领域=人工智能",
+    "wave#180 pid=9013 criticize 自动化系统 领域=自动化系统",
+    "wave#180 pid=9014 criticize 生物信息 领域=生物信息",
+    "wave#180 pid=9015 criticize 语言与语义 领域=语言与语义",
+    "wave#180 pid=9016 criticize 社会计算 领域=社会计算",
+    "wave#180 pid=9017 criticize 开源生态 领域=开源生态",
+    "wave#180 pid=9018 criticize 网络安全 领域=网络安全",
+    "wave#180 pid=9019 criticize 数学基础 领域=数学基础",
+    "wave#180 pid=9020 criticize 软件工程 领域=软件工程",
+    "wave#180 pid=9021 metacognize 历史文献 领域=历史文献",
+    "wave#180 pid=9022 metacognize 数据工程 领域=数据工程",
+    "wave#180 pid=9023 metacognize 量子信息 领域=量子信息",
     "[人工智能|github] REFLEX1A monet-music 本地音乐播放器 无广告 低占用 随封面换色的桌面 端本地音乐播放器 Python FastAPI SQLite",
     "[人工智能|github] asqw77918 Perps-news 多源股市资讯新闻 聚合器 具备人工智能摘要 功能",
     "[人工智能|github] cssmagic Awesome-AI curated list models tools and learning resources for",
@@ -165,15 +151,15 @@
   "replaces": {
     "target": "ALL_100M_SELF_ITERATING_PROJECTS",
     "project_count": 100000000,
-    "previous_system_id": "omni-system-gen-000041",
+    "previous_system_id": "omni-system-gen-000042",
     "mode": "global_omni_system_pointer_swap",
-    "at": "2026-12-30T17:40:27+00:00"
+    "at": "2026-12-30T21:21:38+00:00"
   },
   "recursive_self_improvement": {
     "status": "armed",
-    "recursive_depth": 42,
+    "recursive_depth": 43,
     "next_stage": "wave-execution-on-new-omni-system",
     "loop": "iterate-100M -> hourly-couple -> new-omni-system -> replace-100M -> recurse"
   },
-  "system_hash": "3f4abb5c243cfd14f4067bcd0d9dabc20d77512ce141936c242e953255694683"
+  "system_hash": "1eec299e70887771c6d59410182f91444cd7f92eeeb5cc35370245cf311addd0"
 }
