@@ -280,7 +280,8 @@ try {
   if ($page -and $page.webSocketDebuggerUrl) {
     try {
       $ws = New-Object System.Net.WebSockets.ClientWebSocket
-      $ct = [System.Threading.CancellationToken]::None
+      $cts = New-Object System.Threading.CancellationTokenSource(5000)
+      $ct = $cts.Token
       $ws.ConnectAsync([Uri]$page.webSocketDebuggerUrl, $ct).GetAwaiter().GetResult()
       $expr = "JSON.stringify([...document.querySelectorAll('input,button')].map(e=>({tag:e.tagName,type:e.type,ph:e.placeholder,id:e.id,cls:String(e.className).slice(0,60),txt:(e.innerText||'').slice(0,40)})))"
       $msg = @{ id=1; method='Runtime.evaluate'; params=@{ expression=$expr; returnByValue=$true } } | ConvertTo-Json -Depth 5 -Compress
