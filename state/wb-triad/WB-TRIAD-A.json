@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T02:07:47.334590+00:00",
+ "at": "2026-12-30T02:22:49.204582+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -31,7 +31,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    1471
+    2372
    ],
    "stale": true,
    "inactive": [],
@@ -45,21 +45,21 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    1359
+    836
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   }
  ],
  "actions": [
   "concurrency_gate",
   "spin_telemetry",
   "dns_warm",
-  "z_probe"
+  "rebuild_catalog"
  ],
- "sig": "ec53288bb4a8791a",
+ "sig": "4faa32068b84f884",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -87,11 +87,11 @@
    "escalate": "dns_upstream_fix"
   },
   {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
  "retry_failed_actions": [],
