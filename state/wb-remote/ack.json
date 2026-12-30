@@ -1,13 +1,11 @@
 {
- "sig": "1eef0e8e82f3b21d",
- "cloud_ts": "2026-12-30T10:50:19.979879+00:00",
- "at": "2026-12-30T10:51:49.348418+00:00",
- "owner": "WB-TRIAD-A",
+ "sig": "66a31bc9d52b8ff1",
+ "cloud_ts": "2026-12-30T10:51:49.608778+00:00",
+ "at": "2026-12-30T10:52:24.615826+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "z_probe",
-  "v3_relief"
+  "rebuild_catalog",
+  "guards_keepalive"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,42 +20,29 @@
    "peak_minute": 2,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 9.2,
-   "monitor_z_age_sec": 8.9,
-   "breaker_age_sec": 16.2,
+   "monitor_hot_age_sec": 12.5,
+   "monitor_z_age_sec": 11.9,
+   "breaker_age_sec": 1.0,
    "spool_files": 43794,
-   "spool_bytes": 4208858745,
+   "spool_bytes": 4208858936,
    "local_spin_active": true
   },
-  "concurrency_gate": {
+  "rebuild_catalog": {
    "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 1,
-    "peak_minute": 2,
-    "same_minute_groups": {},
-    "spin_2min": 0,
-    "working_sessions": 8
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
    },
-   "after": {
-    "peak_minute_load": 1,
-    "peak_minute": 2,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+   "coverage_pct": 100.0
   },
-  "z_probe": {
+  "guards_keepalive": {
    "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
-  },
-  "v3_relief": {
-   "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "10"
+   "verified": true,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=5.512222",
+   "delegated_to": "wb_local_repair.py"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
