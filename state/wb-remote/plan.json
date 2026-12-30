@@ -1,12 +1,14 @@
 {
- "cloud_ts": "2026-12-30T09:47:59.490230+00:00",
- "sig": "1258d1cf91c053fa",
+ "cloud_ts": "2026-12-30T10:18:29.230656+00:00",
+ "sig": "aa8b3bfbcb8c5b8a",
  "owner": "WB-TRIAD-A",
  "role": "A",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
-  "dns_upstream_fix"
+  "dns_upstream_fix",
+  "concurrency_gate",
+  "spin_telemetry"
  ],
  "catalog_hits": [
   {
@@ -53,7 +55,8 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and breaker alive",
    "keywords": [
-    "DNS"
+    "DNS",
+    "alidns"
    ],
    "next_action": ""
   },
@@ -65,7 +68,8 @@
    "action": "dns_upstream_fix",
    "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
    "keywords": [
-    "DNS"
+    "DNS",
+    "alidns"
    ],
    "next_action": ""
   },
@@ -168,19 +172,32 @@
    "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
    "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
    "escalate": "dns_warm"
+  },
+  {
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
   }
  ],
  "verify_required": true,
  "retry_failed_actions": [
   "rebuild_catalog",
-  "rclone_converge",
   "dns_upstream_fix"
  ],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 99999,
+ "heartbeat_age_sec": 10,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
