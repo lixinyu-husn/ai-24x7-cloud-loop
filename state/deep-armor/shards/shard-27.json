@@ -3,25 +3,47 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T21:19:49+00:00",
+ "ts": "2026-12-30T21:26:43+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=GGUF&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
- "candidates": 1,
- "probed": 1,
+ "candidates": 3,
+ "probed": 3,
  "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/LFM3-1.7B-Q8_0.gguf",
+   "model": "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:GGUF",
-   "hf_weight": "koboldcpp/LFM3-1.7B-Q8_0.gguf",
-   "probed_at": "2026-12-30T21:19:46+00:00",
+   "hf_weight": "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
+   "probed_at": "2026-12-30T21:26:33+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/L3-8B-Stheno-v3.2",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:GGUF",
+   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
+   "probed_at": "2026-12-30T21:26:33+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/gemma-4-E4B-it",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:GGUF",
+   "hf_weight": "koboldcpp/gemma-4-E4B-it",
+   "probed_at": "2026-12-30T21:26:33+00:00",
    "status": 200,
    "verified": true,
-   "sample": "We need to reply with \"OK only.\" The user said\n(Reasoning budget exceeded)\nTime to respond now.\n"
+   "sample": "OK"
   }
  ],
  "zero_credit": true,
