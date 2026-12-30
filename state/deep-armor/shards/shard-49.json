@@ -3,23 +3,23 @@
  "total": 100,
  "dimension": "horde_live",
  "arg": null,
- "ts": "2026-12-30T15:06:09+00:00",
+ "ts": "2026-12-30T17:37:53+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 1,
  "probed": 1,
- "verified": 0,
+ "verified": 1,
  "items": [
   {
    "provider": "AI Horde",
-   "model": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+   "model": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2026-12-30T15:05:58+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2026-12-30T17:37:51+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   }
  ],
  "zero_credit": true,
