@@ -189,6 +189,26 @@ function Ensure-OfficialQq {
     Where-Object { Test-Path $_ } | Select-Object -First 1
 }
 
+function Get-UiaByType([string]$rootHandle, [string]$typeName) {
+  $root = [System.Windows.Automation.AutomationElement]::FromHandle([IntPtr]$rootHandle)
+  if ($null -eq $root) { return @() }
+  $ct = [System.Windows.Automation.ControlType]::$typeName
+  $cond = New-Object System.Windows.Automation.PropertyCondition([System.Windows.Automation.AutomationElement]::ControlTypeProperty, $ct)
+  return @($root.FindAll([System.Windows.Automation.TreeScope]::Descendants, $cond))
+}
+
+function Set-UiaValue($el, [string]$value) {
+  if ($null -eq $el) { return $false }
+  try {
+    $vp = $el.GetCurrentPattern([System.Windows.Automation.ValuePattern]::Pattern)
+    $vp.SetValue($value)
+    return $true
+  } catch {}
+  [void](Invoke-UiaClick $el)
+  Send-Text $value
+  return $true
+}
+
 function Test-UinLoggedIn([string]$uin) {
   if (-not $uin) { return $false }
   $profile = Join-Path $env:APPDATA ('QQ\' + $uin)
@@ -265,20 +285,48 @@ foreach ($acc in $accounts) {
   }
 
   Save-Shot ('qq_pw_u' + $acc.Index + '_after_switch.png') | Out-Null
-  $uiaUin = Find-UiaByName $win.Handle @('QQ号', 'QQ号码', '账号', '手机号', 'UIN', 'Username', '请输入')
-  $uiaPass = Find-UiaByName $win.Handle @('密码', 'Password', '请输入')
-  $uiaSubmit = Find-UiaByName $win.Handle @('登录', '登 录', 'Sign in', 'Log in')
+  $edits = Get-UiaByType $win.Handle 'Edit'
+  $uiaUin = $null; $uiaPass = $null
+  foreach ($e in $edits) {
+    $n = ''
+    try { $n = $e.Current.Name } catch {}
+    if ($n -match '密码|Password') { $uiaPass = $e }
+    elseif ($n -match 'QQ号|号码|账号|手机号|UIN|Username|输入') { $uiaUin = $e }
+  }
+  if (-not $uiaUin -and $edits.Count -ge 1) { $uiaUin = $edits[0] }
+  if (-not $uiaPass -and $edits.Count -ge 2) { $uiaPass = $edits[1] }
+  Write-Log ('UIA_EDITS=' + $edits.Count + ' UIN=' + $(if ($uiaUin) { $uiaUin.Current.Name } else { 'NULL' }) + ' PASS=' + $(if ($uiaPass) { $uiaPass.Current.Name } else { 'NULL' }))
 
   if ($uiaUin -and $uiaPass) {
-    try { $uiaUin.SetFocus() } catch {}
-    [void](Invoke-UiaClick $uiaUin)
-    Send-Text $acc.Uin
-    [void](Invoke-UiaClick $uiaPass)
-    Send-Text $acc.Pass
-    if ($uiaSubmit) { [void](Invoke-UiaClick $uiaSubmit) }
+    [void](Set-UiaValue $uiaUin $acc.Uin)
+    [void](Set-UiaValue $uiaPass $acc.Pass)
+    Start-Sleep -Milliseconds 300
+    $agreed = $false
+    foreach ($cb in (Get-UiaByType $win.Handle 'CheckBox')) {
+      $cn = ''
+      try { $cn = $cb.Current.Name } catch {}
+      if ($cn -match '阅读|同意|协议') {
+        try {
+          $tp = $cb.GetCurrentPattern([System.Windows.Automation.TogglePattern]::Pattern)
+          if ($tp.Current.ToggleState -ne [System.Windows.Automation.ToggleState]::On) {
+            $tp.Toggle()
+            $agreed = $true
+            Write-Log ('UIA_AGREED=' + $cn)
+          }
+        } catch { [void](Invoke-UiaClick $cb); $agreed = $true }
+      }
+    }
+    $btn = $null
+    foreach ($b in (Get-UiaByType $win.Handle 'Button')) {
+      try {
+        if ($b.Current.Name -match '^登\s*录$') { $btn = $b; break }
+      } catch {}
+    }
+    if ($btn) { [void](Invoke-UiaClick $btn); Write-Log ('UIA_LOGIN_CLICKED=' + $btn.Current.Name) }
     else {
       [QqPwWin]::keybd_event(0x0D, 0, 0, [UIntPtr]::Zero)
       [QqPwWin]::keybd_event(0x0D, 0, 2, [UIntPtr]::Zero)
+      Write-Log 'UIA_LOGIN_ENTER'
     }
     Write-Log 'UIA_CREDENTIALS_SUBMITTED'
   } else {
