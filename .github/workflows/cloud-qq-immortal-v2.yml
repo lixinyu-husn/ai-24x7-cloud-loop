@@ -28,13 +28,11 @@ jobs:
         run: |
           $url = "${{ secrets.QQ_SETUP_URL }}"
           if (-not $url) { throw "QQ_SETUP_URL missing" }
-          if (-not (Test-Path "$env:ProgramFiles\Tencent\QQNT\QQ.exe")) {
-            $out = "$env:RUNNER_TEMP\QQNTSetup.exe"
-            Invoke-WebRequest -Uri $url -OutFile $out
-            Start-Process -FilePath $out -ArgumentList '/S' -Wait
-          }
+          $out = "$env:RUNNER_TEMP\QQNTSetup.exe"
+          Invoke-WebRequest -Uri $url -OutFile $out
+          Write-Output ("SETUP_BYTES=" + (Get-Item $out).Length)
+          Start-Process -FilePath $out -ArgumentList '/S' -Wait
           '{"mergeRenderProcess":false}' | Set-Content "$env:APPDATA\QQ\launch-flags.json" -Encoding ascii
-          Write-Output ("QQ_EXE_BYTES=" + (Get-Item "$env:ProgramFiles\Tencent\QQNT\QQ.exe").Length)
 
       - name: Strict login verify (emit live QR when session invalid)
         shell: pwsh
