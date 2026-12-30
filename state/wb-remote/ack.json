@@ -1,20 +1,18 @@
 {
- "sig": "49f9a3ccb78e0b6b",
- "cloud_ts": "2026-12-30T13:16:18.051569+00:00",
- "at": "2026-12-30T13:18:39.810287+00:00",
- "owner": "WB-TRIAD-A",
+ "sig": "290681a518b64b91",
+ "cloud_ts": "2026-12-30T13:16:38.836890+00:00",
+ "at": "2026-12-30T13:25:51.567912+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
   "rebuild_catalog",
-  "guards_keepalive",
-  "z_probe",
-  "dns_upstream_fix"
+  "guards_keepalive"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 58,
-   "spin_working_2min": 57,
+   "spin_2min": 69,
+   "spin_working_2min": 69,
    "working_sessions": 11,
    "active_automation_runs": 0,
    "stale_working_sessions": 6,
@@ -22,11 +20,11 @@
    "peak_minute": 2,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 3547.8,
-   "monitor_z_age_sec": null,
-   "breaker_age_sec": null,
+   "monitor_hot_age_sec": 3751.7,
+   "monitor_z_age_sec": 12366.6,
+   "breaker_age_sec": 8.9,
    "spool_files": 43745,
-   "spool_bytes": 4194279051,
+   "spool_bytes": 4194279624,
    "local_spin_active": true
   },
   "rebuild_catalog": {
@@ -41,19 +39,9 @@
    "coverage_pct": 100.0
   },
   "guards_keepalive": {
-   "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=None",
-   "delegated_to": "wb_local_repair.py"
-  },
-  "z_probe": {
-   "ok": false,
-   "error": "Z:/ not visible"
-  },
-  "dns_upstream_fix": {
    "ok": false,
    "verified": false,
-   "evidence": "",
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=322.074268",
    "delegated_to": "wb_local_repair.py"
   }
  },
