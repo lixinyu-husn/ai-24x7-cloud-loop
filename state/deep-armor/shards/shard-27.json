@@ -3,13 +3,13 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T23:06:16+00:00",
+ "ts": "2026-12-30T23:31:08+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=GGUF&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
- "candidates": 2,
- "probed": 2,
+ "candidates": 3,
+ "probed": 3,
  "verified": 0,
  "items": [
   {
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:GGUF",
    "hf_weight": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
-   "probed_at": "2026-12-30T23:06:06+00:00",
+   "probed_at": "2026-12-30T23:30:57+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -29,7 +29,18 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:GGUF",
    "hf_weight": "koboldcpp/Qwen3.5-4B",
-   "probed_at": "2026-12-30T23:06:06+00:00",
+   "probed_at": "2026-12-30T23:30:57+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Qwen/Qwen4-35B-A3B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:GGUF",
+   "hf_weight": "Qwen/Qwen4-35B-A3B",
+   "probed_at": "2026-12-30T23:30:57+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
