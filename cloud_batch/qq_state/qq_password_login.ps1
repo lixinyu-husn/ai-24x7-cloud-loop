@@ -200,19 +200,15 @@ if ($edits.Count -ge 2 -and $Uin -and $Pass) {
   [System.Windows.Forms.SendKeys]::SendWait('^a')
   [System.Windows.Forms.SendKeys]::SendWait($Uin)
   Start-Sleep -Milliseconds 250
-  Click-Rel $h 0.50 0.49
-  Start-Sleep -Milliseconds 200
-  [System.Windows.Forms.SendKeys]::SendWait('^a')
-  Start-Sleep -Milliseconds 80
+  # 与本机已验证 qq_uia_tab_login.ps1 一致：账号框 TAB 切密码框后输入
+  [System.Windows.Forms.SendKeys]::SendWait('{TAB}')
+  Start-Sleep -Milliseconds 250
   Write-Output ("PWD_LEN=" + $Pass.Length)
-  foreach ($ch in $Pass.ToCharArray()) {
-    $s = [string]$ch
-    if ($s -match '[+^%~(){}\[\]]') { $s = '{' + $s + '}' }
-    [System.Windows.Forms.SendKeys]::SendWait($s)
-    Start-Sleep -Milliseconds 18
-  }
+  [System.Windows.Forms.SendKeys]::SendWait($Pass)
   Start-Sleep -Milliseconds 300
   Shot-Win $h "$OutDir\pwd_filled.png"
+  $clsList = @($nodes | ForEach-Object { try { $_.Current.ClassName + ':' + $_.Current.ControlType.ProgrammaticName } catch {} } | Where-Object { $_ } | Select-Object -Unique)
+  Write-Output ("UIA_CLASSES=" + ($clsList -join ' | '))
   Click-Rel $h 0.14 0.80
   Start-Sleep -Milliseconds 200
   Click-Rel $h 0.50 0.707
