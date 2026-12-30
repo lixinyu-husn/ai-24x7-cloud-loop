@@ -1,0 +1,27 @@
+name: QQ Cloud QR Live (Fast)
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qr-live:
+    runs-on: windows-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture fresh official QQ login QR
+        shell: pwsh
+        env:
+          QQ_SETUP_URL: ${{ secrets.QQ_SETUP_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pwsh -NoProfile -ExecutionPolicy Bypass -File cloud_batch/qr_login_fast.ps1
+      - name: Upload fresh QR
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qq-cloud-qr-live
+          path: cloud_batch/qr/*.png
+          if-no-files-found: warn
