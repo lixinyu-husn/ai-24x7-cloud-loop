@@ -79,4 +79,4 @@ lways-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD
 {"at": "2026-12-30T10:47:53.465618+00:00", "role": "C", "lease": false, "repairs": []}
 {"at": "2026-12-30T10:48:00.168510+00:00", "role": "A", "lease": false, "repairs": []}
 {"at": "2026-12-30T10:51:28.219092+00:00", "role": "B", "lease": false, "repairs": []}
-{"at": "2026-12-30T11:19:21.639501+00:00", "role": "C", "lease": false, "repairs": []}
+{"at": "2026-12-30T11:19:26.075633+00:00", "role": "A", "lease": "TRIAD-A", "repairs": [{"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "overnight-watchdog.yml", "result": "dispatched"}, {"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "endless-paint.yml", "result": "dispatched"}, {"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "always-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
