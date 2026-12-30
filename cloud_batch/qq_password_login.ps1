@@ -23,6 +23,8 @@ public class QqPwWin {
   [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr hWnd, out RECT lpRect);
   [DllImport("user32.dll")] public static extern uint GetWindowThreadProcessId(IntPtr hWnd, out uint pid);
   [DllImport("user32.dll")] public static extern void keybd_event(byte bVk, byte bScan, uint dwFlags, UIntPtr dwExtraInfo);
+  [DllImport("user32.dll")] public static extern bool SetCursorPos(int X, int Y);
+  [DllImport("user32.dll")] public static extern void mouse_event(uint dwFlags, uint dx, uint dy, uint dwData, UIntPtr dwExtraInfo);
   [StructLayout(LayoutKind.Sequential)] public struct RECT { public int Left, Top, Right, Bottom; }
 }
 "@
@@ -75,14 +77,13 @@ function Find-UiaByName([string]$rootHandle, [string[]]$names) {
   if ($null -eq $root) { return $null }
   $cond = [System.Windows.Automation.Condition]::TrueCondition
   $all = $root.FindAll([System.Windows.Automation.TreeScope]::Descendants, $cond)
-  foreach ($el in $all) {
-    try {
-      $n = $el.Current.Name
-      if (-not $n) { continue }
-      foreach ($pat in $names) {
-        if ($n -match $pat) { return $el }
-      }
-    } catch {}
+  foreach ($pat in $names) {
+    foreach ($el in $all) {
+      try {
+        $n = $el.Current.Name
+        if ($n -and ($n -match $pat)) { return $el }
+      } catch {}
+    }
   }
   return $null
 }
@@ -100,6 +101,18 @@ function Invoke-UiaClick([System.Windows.Automation.AutomationElement]$el) {
     [QqPwWin]::keybd_event(0x0D, 0, 0, [UIntPtr]::Zero)
     [QqPwWin]::keybd_event(0x0D, 0, 2, [UIntPtr]::Zero)
     return $true
+  } catch {}
+  try {
+    $rc = $el.Current.BoundingRectangle
+    $cx = [int]($rc.X + $rc.Width / 2)
+    $cy = [int]($rc.Y + $rc.Height / 2)
+    if ($cx -gt 0 -and $cy -gt 0 -and $rc.Width -gt 0) {
+      [void][QqPwWin]::SetCursorPos($cx, $cy)
+      Start-Sleep -Milliseconds 100
+      [QqPwWin]::mouse_event(0x0002, 0, 0, 0, [UIntPtr]::Zero)
+      [QqPwWin]::mouse_event(0x0004, 0, 0, 0, [UIntPtr]::Zero)
+      return $true
+    }
   } catch {}
   return $false
 }
@@ -236,7 +249,7 @@ foreach ($acc in $accounts) {
   Start-Sleep -Milliseconds 500
 
   # Switch from QR login to account/password login using UI Automation.
-  $pwSwitch = Find-UiaByName $win.Handle @('密码登录', '账号密码', 'Password', '切换账号', '其他方式', '更多方式')
+  $pwSwitch = Find-UiaByName $win.Handle @('账密登录', '密码登录', '账号密码', 'Password', '切换账号', '其他方式', '更多方式')
   if ($pwSwitch) {
     [void](Invoke-UiaClick $pwSwitch)
     Write-Log ('UIA_SWITCH_CLICKED=' + $pwSwitch.Current.Name)
@@ -251,9 +264,10 @@ foreach ($acc in $accounts) {
     Start-Sleep -Milliseconds 700
   }
 
-  $uiaUin = Find-UiaByName $win.Handle @('QQ号', 'QQ号码', '账号', '手机号', 'UIN', 'Username')
-  $uiaPass = Find-UiaByName $win.Handle @('密码', 'Password')
-  $uiaSubmit = Find-UiaByName $win.Handle @('登录', 'Sign in', 'Log in')
+  Save-Shot ('qq_pw_u' + $acc.Index + '_after_switch.png') | Out-Null
+  $uiaUin = Find-UiaByName $win.Handle @('QQ号', 'QQ号码', '账号', '手机号', 'UIN', 'Username', '请输入')
+  $uiaPass = Find-UiaByName $win.Handle @('密码', 'Password', '请输入')
+  $uiaSubmit = Find-UiaByName $win.Handle @('登录', '登 录', 'Sign in', 'Log in')
 
   if ($uiaUin -and $uiaPass) {
     try { $uiaUin.SetFocus() } catch {}
