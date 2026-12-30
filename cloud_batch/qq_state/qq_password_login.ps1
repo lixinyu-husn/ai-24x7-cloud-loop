@@ -20,6 +20,9 @@ public class QqPwdWin {
   [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr h, out RECT r);
   [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
   [DllImport("user32.dll")] public static extern uint GetWindowThreadProcessId(IntPtr h, out uint pid);
+  [DllImport("user32.dll")] public static extern short VkKeyScan(char ch);
+  [DllImport("user32.dll")] public static extern uint MapVirtualKey(uint code, uint mapType);
+  [DllImport("user32.dll")] public static extern void keybd_event(byte vk, byte scan, uint flags, UIntPtr extra);
   [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr h, int n);
   [DllImport("user32.dll")] public static extern bool SetCursorPos(int x, int y);
   [DllImport("user32.dll")] public static extern void mouse_event(uint f, uint x, uint y, uint d, UIntPtr e);
@@ -200,15 +203,23 @@ if ($edits.Count -ge 2 -and $Uin -and $Pass) {
   [System.Windows.Forms.SendKeys]::SendWait('^a')
   [System.Windows.Forms.SendKeys]::SendWait($Uin)
   Start-Sleep -Milliseconds 250
-  # 与本机已验证 qq_uia_tab_login.ps1 一致：账号框 TAB 切密码框后输入
-  [System.Windows.Forms.SendKeys]::SendWait('{TAB}')
+  # 真实扫描码输入密码（规避 SendKeys Unicode 被安全控件忽略）
+  Click-Rel $h 0.50 0.49
   Start-Sleep -Milliseconds 250
   Write-Output ("PWD_LEN=" + $Pass.Length)
-  [System.Windows.Forms.SendKeys]::SendWait($Pass)
+  foreach ($c in $Pass.ToCharArray()) {
+    $v = [QqPwdWin]::VkKeyScan($c)
+    $vk = [byte]($v -band 0xFF)
+    $sh = (($v -shr 8) -band 1) -ne 0
+    if ($sh) { [QqPwdWin]::keybd_event(0x10, 0, 0, [UIntPtr]::Zero) }
+    $scan = [byte][QqPwdWin]::MapVirtualKey([uint32]$vk, 0)
+    [QqPwdWin]::keybd_event($vk, $scan, 0, [UIntPtr]::Zero)
+    [QqPwdWin]::keybd_event($vk, $scan, 2, [UIntPtr]::Zero)
+    if ($sh) { [QqPwdWin]::keybd_event(0x10, 0, 2, [UIntPtr]::Zero) }
+    Start-Sleep -Milliseconds 25
+  }
   Start-Sleep -Milliseconds 300
   Shot-Win $h "$OutDir\pwd_filled.png"
-  $clsList = @($nodes | ForEach-Object { try { $_.Current.ClassName + ':' + $_.Current.ControlType.ProgrammaticName } catch {} } | Where-Object { $_ } | Select-Object -Unique)
-  Write-Output ("UIA_CLASSES=" + ($clsList -join ' | '))
   Click-Rel $h 0.14 0.80
   Start-Sleep -Milliseconds 200
   Click-Rel $h 0.50 0.707
