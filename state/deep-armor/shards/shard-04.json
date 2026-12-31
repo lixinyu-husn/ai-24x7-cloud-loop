@@ -3,26 +3,38 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2026-12-31T15:49:54+00:00",
+ "ts": "2026-12-31T17:09:43+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 0,
+ "verified": 2,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+   "model": "koboldcpp/debug-Qwen3.5-2B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+   "horde_live_match": "koboldcpp/debug-Qwen3.5-2B",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.5-4B-Unfiltered-GGUF",
-   "probed_at": "2026-12-31T15:49:43+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2026-12-31T17:09:37+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/debug-Qwen3.5-2B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/debug-Qwen3.5-2B",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Qwen3.5-4B-Unfiltered-i1-GGUF",
+   "probed_at": "2026-12-31T17:09:37+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
@@ -56,7 +68,7 @@
   },
   {
    "provider": "HuggingFace",
-   "model": "UnfilteredAI/DAN-L3-R1-8B",
+   "model": "mradermacher/Ministral-3B-Heresy-Unfiltered-i1-GGUF",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
@@ -66,7 +78,7 @@
   },
   {
    "provider": "HuggingFace",
-   "model": "mradermacher/Ministral-3B-Heresy-Unfiltered-i1-GGUF",
+   "model": "UnfilteredAI/DAN-L3-R1-8B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
@@ -117,16 +129,6 @@
   {
    "provider": "HuggingFace",
    "model": "RichardErkhov/UnfilteredAI_-_UNfilteredAI-1B-gguf",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "",
-   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
-   "verified": false,
-   "status": 0,
-   "reason": "no_live_horde_match"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "UnfilteredAI/NSFW-gen-v2.1",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
