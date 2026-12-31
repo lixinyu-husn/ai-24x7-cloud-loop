@@ -1,8 +1,8 @@
 {
- "sig": "980165a4cfbb53ee",
- "cloud_ts": "2026-12-31T15:53:13.069352+00:00",
- "at": "2026-12-31T15:53:39.529528+00:00",
- "owner": "WB-TRIAD-A",
+ "sig": "53877102e34e6cfc",
+ "cloud_ts": "2026-12-31T16:51:22.139078+00:00",
+ "at": "2026-12-31T16:55:44.625698+00:00",
+ "owner": "WB-TRIAD-C",
  "actions": [
   "noop"
  ],
@@ -10,20 +10,20 @@
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 24,
-   "spin_working_2min": 24,
-   "working_sessions": 8,
+   "spin_2min": 0,
+   "spin_working_2min": 0,
+   "working_sessions": 12,
    "active_automation_runs": 0,
    "stale_working_sessions": 6,
    "peak_minute_load": 2,
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 99368.8,
-   "monitor_z_age_sec": 107983.6,
-   "breaker_age_sec": 3.3,
-   "spool_files": 26775,
-   "spool_bytes": 2303130597,
+   "monitor_hot_age_sec": 103064.7,
+   "monitor_z_age_sec": null,
+   "breaker_age_sec": null,
+   "spool_files": 26346,
+   "spool_bytes": 2302879116,
    "local_spin_active": true
   },
   "noop": {
