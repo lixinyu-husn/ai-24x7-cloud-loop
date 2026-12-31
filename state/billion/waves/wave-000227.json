@@ -1,0 +1,856 @@
+{
+  "cycle": 227,
+  "base_version": "v1.0.281",
+  "results": [
+    {
+      "project_id": 11350,
+      "project_code": "OMNI-1E8-00011350",
+      "operator": "criticize",
+      "domain": "复杂系统",
+      "perspective": "应用",
+      "base_version": "v1.0.281",
+      "lane": 0,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "复杂系统|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11351,
+      "project_code": "OMNI-1E8-00011351",
+      "operator": "criticize",
+      "domain": "大模型",
+      "perspective": "反例",
+      "base_version": "v1.0.281",
+      "lane": 1,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "大模型|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11352,
+      "project_code": "OMNI-1E8-00011352",
+      "operator": "criticize",
+      "domain": "分布式系统",
+      "perspective": "元认知",
+      "base_version": "v1.0.281",
+      "lane": 2,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "分布式系统|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11353,
+      "project_code": "OMNI-1E8-00011353",
+      "operator": "criticize",
+      "domain": "物理前沿",
+      "perspective": "事实",
+      "base_version": "v1.0.281",
+      "lane": 3,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "物理前沿|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11354,
+      "project_code": "OMNI-1E8-00011354",
+      "operator": "criticize",
+      "domain": "产品与工具",
+      "perspective": "机制",
+      "base_version": "v1.0.281",
+      "lane": 4,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "产品与工具|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11355,
+      "project_code": "OMNI-1E8-00011355",
+      "operator": "criticize",
+      "domain": "人工智能",
+      "perspective": "证据",
+      "base_version": "v1.0.281",
+      "lane": 5,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "人工智能|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11356,
+      "project_code": "OMNI-1E8-00011356",
+      "operator": "criticize",
+      "domain": "自动化系统",
+      "perspective": "缺口",
+      "base_version": "v1.0.281",
+      "lane": 6,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "自动化系统|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11357,
+      "project_code": "OMNI-1E8-00011357",
+      "operator": "criticize",
+      "domain": "生物信息",
+      "perspective": "关联",
+      "base_version": "v1.0.281",
+      "lane": 7,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "生物信息|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11358,
+      "project_code": "OMNI-1E8-00011358",
+      "operator": "criticize",
+      "domain": "语言与语义",
+      "perspective": "应用",
+      "base_version": "v1.0.281",
+      "lane": 8,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "语言与语义|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11359,
+      "project_code": "OMNI-1E8-00011359",
+      "operator": "criticize",
+      "domain": "社会计算",
+      "perspective": "反例",
+      "base_version": "v1.0.281",
+      "lane": 9,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "社会计算|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11360,
+      "project_code": "OMNI-1E8-00011360",
+      "operator": "criticize",
+      "domain": "开源生态",
+      "perspective": "元认知",
+      "base_version": "v1.0.281",
+      "lane": 10,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "开源生态|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11361,
+      "project_code": "OMNI-1E8-00011361",
+      "operator": "criticize",
+      "domain": "网络安全",
+      "perspective": "事实",
+      "base_version": "v1.0.281",
+      "lane": 11,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "网络安全|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11362,
+      "project_code": "OMNI-1E8-00011362",
+      "operator": "criticize",
+      "domain": "数学基础",
+      "perspective": "机制",
+      "base_version": "v1.0.281",
+      "lane": 12,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "数学基础|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11363,
+      "project_code": "OMNI-1E8-00011363",
+      "operator": "criticize",
+      "domain": "软件工程",
+      "perspective": "证据",
+      "base_version": "v1.0.281",
+      "lane": 13,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "软件工程|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11364,
+      "project_code": "OMNI-1E8-00011364",
+      "operator": "criticize",
+      "domain": "历史文献",
+      "perspective": "缺口",
+      "base_version": "v1.0.281",
+      "lane": 14,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "历史文献|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11365,
+      "project_code": "OMNI-1E8-00011365",
+      "operator": "criticize",
+      "domain": "数据工程",
+      "perspective": "关联",
+      "base_version": "v1.0.281",
+      "lane": 15,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "数据工程|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11366,
+      "project_code": "OMNI-1E8-00011366",
+      "operator": "criticize",
+      "domain": "量子信息",
+      "perspective": "应用",
+      "base_version": "v1.0.281",
+      "lane": 16,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "量子信息|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11367,
+      "project_code": "OMNI-1E8-00011367",
+      "operator": "criticize",
+      "domain": "教育学习",
+      "perspective": "反例",
+      "base_version": "v1.0.281",
+      "lane": 17,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "教育学习|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11368,
+      "project_code": "OMNI-1E8-00011368",
+      "operator": "criticize",
+      "domain": "空间信息",
+      "perspective": "元认知",
+      "base_version": "v1.0.281",
+      "lane": 18,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "空间信息|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11369,
+      "project_code": "OMNI-1E8-00011369",
+      "operator": "criticize",
+      "domain": "知识图谱",
+      "perspective": "事实",
+      "base_version": "v1.0.281",
+      "lane": 19,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "知识图谱|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11370,
+      "project_code": "OMNI-1E8-00011370",
+      "operator": "criticize",
+      "domain": "演化算法",
+      "perspective": "机制",
+      "base_version": "v1.0.281",
+      "lane": 20,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "演化算法|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11371,
+      "project_code": "OMNI-1E8-00011371",
+      "operator": "criticize",
+      "domain": "天文观测",
+      "perspective": "证据",
+      "base_version": "v1.0.281",
+      "lane": 21,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "天文观测|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11372,
+      "project_code": "OMNI-1E8-00011372",
+      "operator": "criticize",
+      "domain": "机器人",
+      "perspective": "缺口",
+      "base_version": "v1.0.281",
+      "lane": 22,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "机器人|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11373,
+      "project_code": "OMNI-1E8-00011373",
+      "operator": "criticize",
+      "domain": "哲学与方法论",
+      "perspective": "关联",
+      "base_version": "v1.0.281",
+      "lane": 23,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "哲学与方法论|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11374,
+      "project_code": "OMNI-1E8-00011374",
+      "operator": "criticize",
+      "domain": "算力与芯片",
+      "perspective": "应用",
+      "base_version": "v1.0.281",
+      "lane": 24,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "算力与芯片|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11375,
+      "project_code": "OMNI-1E8-00011375",
+      "operator": "criticize",
+      "domain": "边缘计算",
+      "perspective": "反例",
+      "base_version": "v1.0.281",
+      "lane": 25,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "边缘计算|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11376,
+      "project_code": "OMNI-1E8-00011376",
+      "operator": "criticize",
+      "domain": "经济与产业",
+      "perspective": "元认知",
+      "base_version": "v1.0.281",
+      "lane": 26,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "经济与产业|criticize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11377,
+      "project_code": "OMNI-1E8-00011377",
+      "operator": "metacognize",
+      "domain": "能源系统",
+      "perspective": "事实",
+      "base_version": "v1.0.281",
+      "lane": 27,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "能源系统|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11378,
+      "project_code": "OMNI-1E8-00011378",
+      "operator": "metacognize",
+      "domain": "信息科学",
+      "perspective": "机制",
+      "base_version": "v1.0.281",
+      "lane": 28,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "信息科学|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11379,
+      "project_code": "OMNI-1E8-00011379",
+      "operator": "metacognize",
+      "domain": "认知科学",
+      "perspective": "证据",
+      "base_version": "v1.0.281",
+      "lane": 29,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "认知科学|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11380,
+      "project_code": "OMNI-1E8-00011380",
+      "operator": "metacognize",
+      "domain": "材料科学",
+      "perspective": "缺口",
+      "base_version": "v1.0.281",
+      "lane": 30,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "材料科学|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11381,
+      "project_code": "OMNI-1E8-00011381",
+      "operator": "metacognize",
+      "domain": "多模态理解",
+      "perspective": "关联",
+      "base_version": "v1.0.281",
+      "lane": 31,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "多模态理解|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11382,
+      "project_code": "OMNI-1E8-00011382",
+      "operator": "metacognize",
+      "domain": "复杂系统",
+      "perspective": "应用",
+      "base_version": "v1.0.281",
+      "lane": 32,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "复杂系统|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11383,
+      "project_code": "OMNI-1E8-00011383",
+      "operator": "metacognize",
+      "domain": "大模型",
+      "perspective": "反例",
+      "base_version": "v1.0.281",
+      "lane": 33,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "大模型|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11384,
+      "project_code": "OMNI-1E8-00011384",
+      "operator": "metacognize",
+      "domain": "分布式系统",
+      "perspective": "元认知",
+      "base_version": "v1.0.281",
+      "lane": 34,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "分布式系统|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11385,
+      "project_code": "OMNI-1E8-00011385",
+      "operator": "metacognize",
+      "domain": "物理前沿",
+      "perspective": "事实",
+      "base_version": "v1.0.281",
+      "lane": 35,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "物理前沿|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11386,
+      "project_code": "OMNI-1E8-00011386",
+      "operator": "metacognize",
+      "domain": "产品与工具",
+      "perspective": "机制",
+      "base_version": "v1.0.281",
+      "lane": 36,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "产品与工具|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11387,
+      "project_code": "OMNI-1E8-00011387",
+      "operator": "metacognize",
+      "domain": "人工智能",
+      "perspective": "证据",
+      "base_version": "v1.0.281",
+      "lane": 37,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "人工智能|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11388,
+      "project_code": "OMNI-1E8-00011388",
+      "operator": "metacognize",
+      "domain": "自动化系统",
+      "perspective": "缺口",
+      "base_version": "v1.0.281",
+      "lane": 38,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "自动化系统|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11389,
+      "project_code": "OMNI-1E8-00011389",
+      "operator": "metacognize",
+      "domain": "生物信息",
+      "perspective": "关联",
+      "base_version": "v1.0.281",
+      "lane": 39,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "生物信息|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11390,
+      "project_code": "OMNI-1E8-00011390",
+      "operator": "metacognize",
+      "domain": "语言与语义",
+      "perspective": "应用",
+      "base_version": "v1.0.281",
+      "lane": 40,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "语言与语义|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11391,
+      "project_code": "OMNI-1E8-00011391",
+      "operator": "metacognize",
+      "domain": "社会计算",
+      "perspective": "反例",
+      "base_version": "v1.0.281",
+      "lane": 41,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "社会计算|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11392,
+      "project_code": "OMNI-1E8-00011392",
+      "operator": "metacognize",
+      "domain": "开源生态",
+      "perspective": "元认知",
+      "base_version": "v1.0.281",
+      "lane": 42,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "开源生态|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11393,
+      "project_code": "OMNI-1E8-00011393",
+      "operator": "metacognize",
+      "domain": "网络安全",
+      "perspective": "事实",
+      "base_version": "v1.0.281",
+      "lane": 43,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "网络安全|metacognize",
+      "at": "2026-12-31T13:34:23+00:00"
+    },
+    {
+      "project_id": 11394,
+      "project_code": "OMNI-1E8-00011394",
+      "operator": "metacognize",
+      "domain": "数学基础",
+      "perspective": "机制",
+      "base_version": "v1.0.281",
+      "lane": 44,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "数学基础|metacognize",
+      "at": "2026-12-31T13:34:24+00:00"
+    },
+    {
+      "project_id": 11395,
+      "project_code": "OMNI-1E8-00011395",
+      "operator": "metacognize",
+      "domain": "软件工程",
+      "perspective": "证据",
+      "base_version": "v1.0.281",
+      "lane": 45,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "软件工程|metacognize",
+      "at": "2026-12-31T13:34:24+00:00"
+    },
+    {
+      "project_id": 11396,
+      "project_code": "OMNI-1E8-00011396",
+      "operator": "metacognize",
+      "domain": "历史文献",
+      "perspective": "缺口",
+      "base_version": "v1.0.281",
+      "lane": 46,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "历史文献|metacognize",
+      "at": "2026-12-31T13:34:24+00:00"
+    },
+    {
+      "project_id": 11397,
+      "project_code": "OMNI-1E8-00011397",
+      "operator": "metacognize",
+      "domain": "数据工程",
+      "perspective": "关联",
+      "base_version": "v1.0.281",
+      "lane": 47,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "数据工程|metacognize",
+      "at": "2026-12-31T13:34:24+00:00"
+    },
+    {
+      "project_id": 11398,
+      "project_code": "OMNI-1E8-00011398",
+      "operator": "metacognize",
+      "domain": "量子信息",
+      "perspective": "应用",
+      "base_version": "v1.0.281",
+      "lane": 48,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "量子信息|metacognize",
+      "at": "2026-12-31T13:34:24+00:00"
+    },
+    {
+      "project_id": 11399,
+      "project_code": "OMNI-1E8-00011399",
+      "operator": "metacognize",
+      "domain": "教育学习",
+      "perspective": "反例",
+      "base_version": "v1.0.281",
+      "lane": 49,
+      "sources": [
+        "github:ERR:HTTPError",
+        "arxiv"
+      ],
+      "collected": 0,
+      "new_items": 0,
+      "rule_key": "教育学习|metacognize",
+      "at": "2026-12-31T13:34:24+00:00"
+    }
+  ]
+}
