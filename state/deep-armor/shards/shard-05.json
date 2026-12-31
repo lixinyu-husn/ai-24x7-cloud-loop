@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2026-12-31T02:40:43+00:00",
+ "ts": "2026-12-31T04:39:40+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 0,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
@@ -19,19 +19,19 @@
    "horde_live_match": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
    "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
    "hf_weight": "lesliemore/z-image-turbo-nsfw-v2-GGUF",
-   "probed_at": "2026-12-31T02:40:33+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2026-12-31T04:39:30+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": ""
   },
   {
    "provider": "HuggingFace",
-   "model": "Qwen/Qwen4-35B-A3B",
+   "model": "koboldcpp/Synchopate-Qwen4-35B-A3B-Abliterated-MaxQ-16GB",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "Qwen/Qwen4-35B-A3B",
+   "horde_live_match": "koboldcpp/Synchopate-Qwen4-35B-A3B-Abliterated-MaxQ-16GB",
    "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
    "hf_weight": "shoemoney/qwen4-35b-a3b-shoemoney-ai-gguf-uncensored-nsfw",
-   "probed_at": "2026-12-31T02:40:33+00:00",
+   "probed_at": "2026-12-31T04:39:30+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
