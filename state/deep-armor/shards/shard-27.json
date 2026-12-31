@@ -3,33 +3,44 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T12:40:19+00:00",
+ "ts": "2026-12-31T13:41:57+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=GGUF&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
- "candidates": 2,
- "probed": 2,
- "verified": 0,
+ "candidates": 3,
+ "probed": 3,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Stheno-v3.2",
+   "model": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:GGUF",
-   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
-   "probed_at": "2026-12-31T12:40:08+00:00",
+   "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
+   "probed_at": "2026-12-31T13:41:47+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:GGUF",
-   "hf_weight": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
-   "probed_at": "2026-12-31T12:40:08+00:00",
+   "hf_weight": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "probed_at": "2026-12-31T13:41:47+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:GGUF",
+   "hf_weight": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+   "probed_at": "2026-12-31T13:41:47+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
