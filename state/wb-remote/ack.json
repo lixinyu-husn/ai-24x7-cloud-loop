@@ -1,1 +1,45 @@
-{"ts": "2026-12-31 16:55:57", "cloud_ts": "2026-12-31T08:55:44.621316+00:00", "sig": "27f5ce9a44ebeada", "triad_owner": "WB-TRIAD-B", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": false, "receipts": [{"at": "2026-12-31 16:55:57", "action": "v3_relief", "ok": true, "verified": true, "evidence": "relief={'clamped': 49, 'empty_ws': 66, 'mcp_killed': [], 'focus_restored': 0, 'spool_replayed': []} spin_2min=0 breaker=True applied=True", "error": "", "wb_pids": [], "wb_untouched": true}, {"at": "2026-12-31 16:55:57", "action": "rebuild_catalog", "ok": true, "verified": false, "evidence": "count=0 coverage=None ", "error": "", "wb_pids": [], "wb_untouched": true}, {"at": "2026-12-31 16:55:57", "action": "dns_upstream_fix", "ok": true, "verified": true, "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1", "error": "", "wb_pids": [], "wb_untouched": true}], "actions": ["v3_relief", "rebuild_catalog", "dns_upstream_fix"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": []}
+{
+ "sig": "b861e8446a0576b0",
+ "cloud_ts": "2026-12-31T08:56:03.152019+00:00",
+ "at": "2026-12-31T08:56:11.953427+00:00",
+ "owner": "WB-TRIAD-A",
+ "actions": [
+  "rebuild_catalog"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 0,
+   "spin_working_2min": 0,
+   "working_sessions": 6,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 74322.3,
+   "monitor_z_age_sec": 82937.2,
+   "breaker_age_sec": 2.7,
+   "spool_files": 32411,
+   "spool_bytes": 2306725232,
+   "local_spin_active": true
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
