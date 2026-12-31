@@ -3,13 +3,13 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T15:52:29+00:00",
+ "ts": "2026-12-31T17:11:30+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
- "candidates": 3,
- "probed": 3,
+ "candidates": 4,
+ "probed": 4,
  "verified": 1,
  "items": [
   {
@@ -18,29 +18,40 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/aphrodite/TheDrummer/Cydonia-24B-v4.3",
-   "probed_at": "2026-12-31T15:52:18+00:00",
+   "probed_at": "2026-12-31T17:11:19+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:EXL2",
+   "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
+   "probed_at": "2026-12-31T17:11:19+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Llama-3.2-3B-Instruct",
+   "model": "koboldcpp/Qwen3-0.6B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/Llama-3.2-3B-Instruct",
-   "probed_at": "2026-12-31T15:52:18+00:00",
+   "hf_weight": "koboldcpp/Qwen3-0.6B",
+   "probed_at": "2026-12-31T17:11:19+00:00",
    "status": 200,
    "verified": true,
-   "sample": "OK"
+   "sample": "<think>\nOkay, the user wants me to reply with \"OK\n(Reasoning budget exceeded)\nTime to respond now"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3.5-4B",
+   "model": "Qwen/Qwen3.8-Flash-Next",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/Qwen3.5-4B",
-   "probed_at": "2026-12-31T15:52:18+00:00",
+   "hf_weight": "Qwen/Qwen3.8-Flash-Next",
+   "probed_at": "2026-12-31T17:11:19+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
