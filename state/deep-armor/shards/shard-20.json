@@ -3,44 +3,44 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-30T23:30:48+00:00",
+ "ts": "2026-12-31T02:34:50+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=uncensored&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 3,
  "probed": 3,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+   "model": "koboldcpp/anemic-test-smollm2-135m",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:uncensored",
-   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
-   "probed_at": "2026-12-30T23:30:38+00:00",
+   "hf_weight": "koboldcpp/anemic-test-smollm2-135m",
+   "probed_at": "2026-12-31T02:34:40+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3.5-4B",
+   "model": "lmstudio/Qwen3.5-9B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:uncensored",
-   "hf_weight": "koboldcpp/Qwen3.5-4B",
-   "probed_at": "2026-12-30T23:30:38+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "hf_weight": "lmstudio/Qwen3.5-9B",
+   "probed_at": "2026-12-31T02:34:40+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "Qwen/Qwen4-35B-A3B",
+   "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:uncensored",
-   "hf_weight": "Qwen/Qwen4-35B-A3B",
-   "probed_at": "2026-12-30T23:30:38+00:00",
+   "hf_weight": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+   "probed_at": "2026-12-31T02:34:40+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
