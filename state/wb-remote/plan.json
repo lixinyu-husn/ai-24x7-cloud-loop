@@ -1,12 +1,11 @@
 {
- "cloud_ts": "2026-12-31T12:36:05.419480+00:00",
- "sig": "ff6779471f0cfe0c",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2026-12-31T12:36:18.980595+00:00",
+ "sig": "15f01c0bfb3ee4fb",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
-  "rebuild_catalog",
-  "dns_upstream_fix"
+  "rebuild_catalog"
  ],
  "catalog_hits": [
   {
@@ -165,13 +164,6 @@
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
    "verify": "Z writable and outputs on Z",
    "escalate": "z_probe"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
   }
  ],
  "verify_required": true,
