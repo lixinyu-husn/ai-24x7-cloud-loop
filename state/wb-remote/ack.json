@@ -1,12 +1,13 @@
 {
- "sig": "spin_telemetry,concurrency_gate,dns_warm|spin=24|dns=False|z=False|age=5",
- "cloud_ts": "2026-12-31T14:10:24Z",
- "at": "2026-12-31T14:10:59.475660+00:00",
- "owner": "",
+ "sig": "e60fcaa0b0e5a278",
+ "cloud_ts": "2026-12-31T14:10:57.974488+00:00",
+ "at": "2026-12-31T14:11:30.360547+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
-  "spin_telemetry",
-  "concurrency_gate",
-  "dns_warm"
+  "v3_relief",
+  "rebuild_catalog",
+  "dns_upstream_fix",
+  "guards_keepalive"
  ],
  "results": {
   "spin_telemetry": {
@@ -21,68 +22,41 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 93206.8,
-   "monitor_z_age_sec": 101821.6,
-   "breaker_age_sec": 3.5,
-   "spool_files": 28273,
-   "spool_bytes": 2304122704,
+   "monitor_hot_age_sec": 93237.1,
+   "monitor_z_age_sec": 101852.0,
+   "breaker_age_sec": 0.9,
+   "spool_files": 28265,
+   "spool_bytes": 2304119114,
    "local_spin_active": true
   },
-  "concurrency_gate": {
+  "v3_relief": {
    "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {},
-    "spin_2min": 24,
-    "working_sessions": 8
-   },
-   "after": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "16"
   },
-  "dns_warm": {
+  "rebuild_catalog": {
    "ok": true,
-   "resolved": 6,
-   "total": 6,
-   "details": [
-    {
-     "host": "api.github.com",
-     "ms": 0,
-     "addr": "20.205.243.168"
-    },
-    {
-     "host": "raw.githubusercontent.com",
-     "ms": 0,
-     "addr": "185.199.108.133"
-    },
-    {
-     "host": "pypi.org",
-     "ms": 1,
-     "addr": "151.101.64.223"
-    },
-    {
-     "host": "registry.npmjs.org",
-     "ms": 0,
-     "addr": "104.16.10.34"
-    },
-    {
-     "host": "huggingface.co",
-     "ms": 0,
-     "addr": "103.226.246.99"
-    },
-    {
-     "host": "zzz.wbzai.cn",
-     "ms": 0,
-     "addr": "103.24.218.184"
-    }
-   ]
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  },
+  "dns_upstream_fix": {
+   "ok": true,
+   "verified": true,
+   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "delegated_to": "wb_local_repair.py"
+  },
+  "guards_keepalive": {
+   "ok": true,
+   "verified": true,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=2.315162",
+   "delegated_to": "wb_local_repair.py"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
