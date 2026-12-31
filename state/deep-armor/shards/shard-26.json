@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T10:42:57+00:00",
+ "ts": "2026-12-31T10:47:02+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=roleplay&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
-   "probed_at": "2026-12-31T10:42:46+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "HTTPError"
+   "probed_at": "2026-12-31T10:46:51+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
@@ -29,10 +29,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "koboldcpp/Qwen3.5-0.8B-Q4_0",
-   "probed_at": "2026-12-31T10:42:46+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2026-12-31T10:46:51+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -40,7 +40,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "Qwen/Qwen3.8-Flash-Next",
-   "probed_at": "2026-12-31T10:42:46+00:00",
+   "probed_at": "2026-12-31T10:46:51+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
