@@ -1,14 +1,11 @@
 {
- "cloud_ts": "2026-12-31T07:17:05.563662+00:00",
- "sig": "07e7936ff06ce3ae",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-31T07:17:27.649044+00:00",
+ "sig": "a43e4a953e57d523",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
-  "rebuild_catalog",
-  "z_probe",
-  "rclone_converge",
-  "dns_upstream_fix"
+  "rebuild_catalog"
  ],
  "catalog_hits": [
   {
@@ -167,27 +164,6 @@
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
    "verify": "Z writable and outputs on Z",
    "escalate": "z_probe"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
-  },
-  {
-   "action": "rclone_converge",
-   "recipe": "R04-rclone-multi",
-   "name": "rclone mount 多实例冲突",
-   "verify": "<=1 rclone mount process and Z visible",
-   "escalate": "z_probe"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
   }
  ],
  "verify_required": true,
