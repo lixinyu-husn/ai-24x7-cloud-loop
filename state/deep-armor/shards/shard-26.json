@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T15:52:07+00:00",
+ "ts": "2026-12-31T17:11:43+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=roleplay&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -14,33 +14,33 @@
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
+   "model": "koboldcpp/gemma-4-E4B-it",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
-   "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
-   "probed_at": "2026-12-31T15:52:01+00:00",
+   "hf_weight": "koboldcpp/gemma-4-E4B-it",
+   "probed_at": "2026-12-31T17:11:33+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "model": "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
-   "hf_weight": "koboldcpp/Qwen2.5-1.5B-Instruct",
-   "probed_at": "2026-12-31T15:52:01+00:00",
+   "hf_weight": "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
+   "probed_at": "2026-12-31T17:11:33+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
   },
   {
    "provider": "HuggingFace",
-   "model": "lmstudio/Qwen3.5-9B",
+   "model": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
-   "hf_weight": "lmstudio/Qwen3.5-9B",
-   "probed_at": "2026-12-31T15:52:01+00:00",
+   "hf_weight": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS",
+   "probed_at": "2026-12-31T17:11:33+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
