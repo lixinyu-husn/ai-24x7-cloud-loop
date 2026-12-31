@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "horde_live",
  "arg": null,
- "ts": "2026-12-31T04:47:34+00:00",
+ "ts": "2026-12-31T06:01:34+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
@@ -13,13 +13,13 @@
  "items": [
   {
    "provider": "AI Horde",
-   "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+   "model": "koboldcpp/anemic-test-smollm2-135m",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2026-12-31T04:47:24+00:00",
+   "probed_at": "2026-12-31T06:01:32+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
