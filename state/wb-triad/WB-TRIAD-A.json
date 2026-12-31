@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-31T12:34:42.041314+00:00",
+ "at": "2026-12-31T13:08:34.541540+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -31,7 +31,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    3142
+    1925
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    3248
+    1982
    ],
    "stale": true,
    "inactive": [],
@@ -59,7 +59,7 @@
   "dns_warm",
   "z_probe"
  ],
- "sig": "7f3c7ac1d330ab7c",
+ "sig": "2d0f2beb63d25915",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -96,35 +96,11 @@
  ],
  "retry_failed_actions": [],
  "catalog_dispositions": {
-  "auto_match": 59,
-  "whitelist_ready": 278,
+  "auto_match": 48,
+  "whitelist_ready": 289,
   "monitored": 0
  },
  "catalog_hits": [
-  {
-   "id": "checkpoint/checkpoints/DISK-EXPAND-20261223.md",
-   "kind": "checkpoint",
-   "title": "id: DISK-EXPAND-20261223",
-   "recipe_id": "R03-z-mount-lost",
-   "action": "z_probe",
-   "verify": "Z:/Outputs visible",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "checkpoint/checkpoints/QQPRICE-20261226.md",
-   "kind": "checkpoint",
-   "title": "id: QQPRICE-20261226",
-   "recipe_id": "R03-z-mount-lost",
-   "action": "z_probe",
-   "verify": "Z:/Outputs visible",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": ""
-  },
   {
    "id": "checkpoint/checkpoints/SESSION-MONITOR-20261226.md",
    "kind": "checkpoint",
@@ -157,8 +133,7 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and no runaway WB-helper processes",
    "keywords": [
-    "DNS",
-    "rclone"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -189,18 +164,6 @@
    "next_action": ""
   },
   {
-   "id": "checkpoint/checkpoints/Z-PROPFIND-ROOTFIX.md",
-   "kind": "checkpoint",
-   "title": "id: Z-PROPFIND-ROOTFIX",
-   "recipe_id": "R03-z-mount-lost",
-   "action": "z_probe",
-   "verify": "Z:/Outputs visible",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": ""
-  },
-  {
    "id": "checkpoint/checkpoints/ZGUARD-001.md",
    "kind": "checkpoint",
    "title": "id: ZGUARD-001",
@@ -208,8 +171,7 @@
    "action": "guards_keepalive",
    "verify": "all 8 local guards alive and heartbeat fresh",
    "keywords": [
-    "DNS",
-    "rclone"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -248,12 +210,59 @@
     "DNS"
    ],
    "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-27.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-27",
+   "recipe_id": "R21-lock-screen",
+   "action": "guards_keepalive",
+   "verify": "desktop-shell-guard alive",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-29.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-29",
+   "recipe_id": "R01-dns-upstream",
+   "action": "dns_upstream_fix",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-12-01.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-12-01",
+   "recipe_id": "R02-dns-warm",
+   "action": "dns_warm",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
   }
  ],
- "lease_owner": null,
- "lock_contended": true,
- "plan_written": false,
- "revivals": [],
+ "lease_owner": "WB-TRIAD-A",
+ "lock_contended": false,
+ "plan_written": true,
+ "revivals": [
+  {
+   "target": "WB-TRIAD-B",
+   "workflow": "wb-triad-b.yml",
+   "result": "dispatch_failed:0"
+  },
+  {
+   "target": "WB-TRIAD-C",
+   "workflow": "wb-triad-c.yml",
+   "result": "dispatch_failed:0"
+  }
+ ],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
