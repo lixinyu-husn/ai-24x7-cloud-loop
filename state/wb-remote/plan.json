@@ -1,12 +1,14 @@
 {
- "cloud_ts": "2026-12-31T17:11:17.660465+00:00",
- "sig": "8f6c6fd5872cde7d",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2026-12-31T17:40:59.676770+00:00",
+ "sig": "46b3057ac6f515e2",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "rebuild_catalog",
-  "guards_keepalive"
+  "concurrency_gate",
+  "spin_telemetry",
+  "dns_warm",
+  "z_probe"
  ],
  "catalog_hits": [
   {
@@ -158,30 +160,41 @@
  ],
  "repair_recipes": [
   {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
   },
   {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
    "escalate": "noop"
+  },
+  {
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   }
  ],
  "verify_required": true,
- "retry_failed_actions": [
-  "rebuild_catalog",
-  "guards_keepalive"
- ],
+ "retry_failed_actions": [],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 49,
+ "heartbeat_age_sec": 4,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
