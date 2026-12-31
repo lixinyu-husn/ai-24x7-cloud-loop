@@ -1,20 +1,17 @@
 {
- "sig": "e60fcaa0b0e5a278",
- "cloud_ts": "2026-12-31T14:10:57.974488+00:00",
- "at": "2026-12-31T14:11:30.360547+00:00",
- "owner": "WB-TRIAD-B",
+ "sig": "fa6d9552ef7fcc45",
+ "cloud_ts": "2026-12-31T14:11:28.085895+00:00",
+ "at": "2026-12-31T14:12:06.136378+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "v3_relief",
-  "rebuild_catalog",
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "noop"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 24,
-   "spin_working_2min": 24,
+   "spin_2min": 23,
+   "spin_working_2min": 23,
    "working_sessions": 8,
    "active_automation_runs": 0,
    "stale_working_sessions": 6,
@@ -22,41 +19,16 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 93237.1,
-   "monitor_z_age_sec": 101852.0,
-   "breaker_age_sec": 0.9,
-   "spool_files": 28265,
-   "spool_bytes": 2304119114,
+   "monitor_hot_age_sec": 93270.5,
+   "monitor_z_age_sec": 101885.4,
+   "breaker_age_sec": 1.1,
+   "spool_files": 28253,
+   "spool_bytes": 2304113309,
    "local_spin_active": true
   },
-  "v3_relief": {
+  "noop": {
    "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "16"
-  },
-  "rebuild_catalog": {
-   "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
-  },
-  "dns_upstream_fix": {
-   "ok": true,
-   "verified": true,
-   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
-   "delegated_to": "wb_local_repair.py"
-  },
-  "guards_keepalive": {
-   "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=2.315162",
-   "delegated_to": "wb_local_repair.py"
+   "mode": "noop"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
