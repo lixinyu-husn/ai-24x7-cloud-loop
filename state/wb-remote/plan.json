@@ -1,11 +1,14 @@
 {
- "cloud_ts": "2026-12-31T08:56:03.152019+00:00",
- "sig": "b861e8446a0576b0",
+ "cloud_ts": "2026-12-31T08:56:45.918388+00:00",
+ "sig": "29f6dc974ecdd31d",
  "owner": "WB-TRIAD-A",
  "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "rebuild_catalog"
+  "concurrency_gate",
+  "spin_telemetry",
+  "z_probe",
+  "rclone_converge"
  ],
  "catalog_hits": [
   {
@@ -159,17 +162,36 @@
  ],
  "repair_recipes": [
   {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
+  },
+  {
+   "action": "rclone_converge",
+   "recipe": "R04-rclone-multi",
+   "name": "rclone mount 多实例冲突",
+   "verify": "<=1 rclone mount process and Z visible",
    "escalate": "z_probe"
   }
  ],
  "verify_required": true,
- "retry_failed_actions": [
-  "rebuild_catalog"
- ],
+ "retry_failed_actions": [],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
