@@ -1,13 +1,12 @@
 {
- "sig": "9cb96ece2cb57779",
- "cloud_ts": "2026-12-31T08:32:21.664148+00:00",
- "at": "2026-12-31T08:32:36.926554+00:00",
+ "sig": "2e0a9687bb4d4d7f",
+ "cloud_ts": "2026-12-31T08:32:52.957050+00:00",
+ "at": "2026-12-31T08:33:04.990595+00:00",
  "owner": "WB-TRIAD-A",
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "z_probe",
-  "rclone_converge"
+  "v3_relief",
+  "rebuild_catalog",
+  "dns_upstream_fix"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,42 +21,35 @@
    "peak_minute": 2,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 72905.1,
-   "monitor_z_age_sec": 81519.9,
-   "breaker_age_sec": 4.8,
-   "spool_files": 32681,
-   "spool_bytes": 2306891763,
+   "monitor_hot_age_sec": 72933.2,
+   "monitor_z_age_sec": 81548.0,
+   "breaker_age_sec": 0.8,
+   "spool_files": 32676,
+   "spool_bytes": 2306888809,
    "local_spin_active": true
   },
-  "concurrency_gate": {
+  "v3_relief": {
    "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 1,
-    "peak_minute": 2,
-    "same_minute_groups": {},
-    "spin_2min": 0,
-    "working_sessions": 6
-   },
-   "after": {
-    "peak_minute_load": 1,
-    "peak_minute": 2,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "1"
   },
-  "z_probe": {
+  "rebuild_catalog": {
    "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
   },
-  "rclone_converge": {
+  "dns_upstream_fix": {
    "ok": true,
-   "mode": "probe_only",
-   "detail": "rclone binary absent; Z:/ probed instead",
-   "z_visible": true
+   "verified": true,
+   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "delegated_to": "wb_local_repair.py"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
