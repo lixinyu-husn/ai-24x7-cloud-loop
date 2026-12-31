@@ -3,14 +3,25 @@
  "total": 100,
  "dimension": "horde_live",
  "arg": null,
- "ts": "2026-12-31T12:40:39+00:00",
+ "ts": "2026-12-31T13:42:54+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
- "candidates": 0,
- "probed": 0,
+ "candidates": 1,
+ "probed": 1,
  "verified": 0,
- "items": [],
+ "items": [
+  {
+   "provider": "AI Horde",
+   "model": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "https://oai.aihorde.net/v1/models",
+   "probed_at": "2026-12-31T13:42:44+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
+  }
+ ],
  "zero_credit": true,
  "wb_restart": false
 }
