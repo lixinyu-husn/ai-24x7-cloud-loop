@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "likes",
- "ts": "2026-12-31T17:10:44+00:00",
+ "ts": "2026-12-31T18:40:56+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=likes&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
@@ -14,12 +14,12 @@
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/debug-Qwen3.5-2B",
+   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/debug-Qwen3.5-2B",
+   "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
    "source": "https://huggingface.co/api/models?search=nsfw&sort=likes&direction=-1&limit=20",
    "hf_weight": "ScottzillaSystems/qwen-image-edit-plus-nsfw-lora",
-   "probed_at": "2026-12-31T17:10:36+00:00",
+   "probed_at": "2026-12-31T18:40:53+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
