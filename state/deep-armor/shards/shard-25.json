@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T12:40:03+00:00",
+ "ts": "2026-12-31T13:41:58+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -14,36 +14,36 @@
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/gemma-4-E4B-it",
+   "model": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
-   "hf_weight": "koboldcpp/gemma-4-E4B-it",
-   "probed_at": "2026-12-31T12:39:53+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3-0.6B",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:nsfw",
-   "hf_weight": "koboldcpp/Qwen3-0.6B",
-   "probed_at": "2026-12-31T12:39:53+00:00",
+   "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+   "probed_at": "2026-12-31T13:41:48+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "Qwen/Qwen4-35B-A3B",
+   "model": "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
-   "hf_weight": "Qwen/Qwen4-35B-A3B",
-   "probed_at": "2026-12-31T12:39:53+00:00",
+   "hf_weight": "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
+   "probed_at": "2026-12-31T13:41:48+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen3-8B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:nsfw",
+   "hf_weight": "koboldcpp/Qwen3-8B",
+   "probed_at": "2026-12-31T13:41:48+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<think>\nOkay, the user wants me to reply with just \"\n(Reasoning budget exceeded)\nTime to respond now"
   }
  ],
  "zero_credit": true,
