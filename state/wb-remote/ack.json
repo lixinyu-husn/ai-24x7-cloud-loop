@@ -1,13 +1,10 @@
 {
- "sig": "38b9d968976a0bba",
- "cloud_ts": "2026-12-31T09:32:39.605006+00:00",
- "at": "2026-12-31T09:33:29.921536+00:00",
+ "sig": "ace34fedc3c7aed7",
+ "cloud_ts": "2026-12-31T09:33:26.993752+00:00",
+ "at": "2026-12-31T09:34:06.544273+00:00",
  "owner": "WB-TRIAD-A",
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "z_probe",
-  "rclone_converge"
+  "noop"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,42 +19,16 @@
    "peak_minute": 2,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 76551.5,
-   "monitor_z_age_sec": 85166.3,
-   "breaker_age_sec": 3.3,
-   "spool_files": 31926,
-   "spool_bytes": 2306416442,
+   "monitor_hot_age_sec": 76593.3,
+   "monitor_z_age_sec": 85208.1,
+   "breaker_age_sec": 1.7,
+   "spool_files": 31914,
+   "spool_bytes": 2306410154,
    "local_spin_active": true
   },
-  "concurrency_gate": {
+  "noop": {
    "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 1,
-    "peak_minute": 2,
-    "same_minute_groups": {},
-    "spin_2min": 0,
-    "working_sessions": 6
-   },
-   "after": {
-    "peak_minute_load": 1,
-    "peak_minute": 2,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
-  },
-  "z_probe": {
-   "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
-  },
-  "rclone_converge": {
-   "ok": true,
-   "mode": "probe_only",
-   "detail": "rclone binary absent; Z:/ probed instead",
-   "z_visible": true
+   "mode": "noop"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
