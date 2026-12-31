@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2026-12-31T08:53:15+00:00",
+ "ts": "2026-12-31T10:40:22+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
@@ -19,19 +19,19 @@
    "horde_live_match": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
    "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
    "hf_weight": "lesliemore/z-image-turbo-nsfw-v2-GGUF",
-   "probed_at": "2026-12-31T08:53:05+00:00",
+   "probed_at": "2026-12-31T10:40:11+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen4-35B-A3B",
+   "model": "koboldcpp/Qwen4-35B-A3B-Uncensored",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B-Uncensored",
    "source": "https://huggingface.co/api/models?search=nsfw&sort=downloads&direction=-1&limit=20",
    "hf_weight": "shoemoney/qwen4-35b-a3b-shoemoney-ai-gguf-uncensored-nsfw",
-   "probed_at": "2026-12-31T08:53:05+00:00",
+   "probed_at": "2026-12-31T10:40:11+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
