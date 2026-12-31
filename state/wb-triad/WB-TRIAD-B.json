@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-31T01:56:29.841657+00:00",
+ "at": "2026-12-31T01:57:07.463326+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -17,7 +17,7 @@
     "wb-remote-healer.yml"
    ],
    "ages_sec": [
-    4898
+    4936
    ],
    "stale": true,
    "inactive": [],
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    10486
+    10524
    ],
    "stale": true,
    "inactive": [],
@@ -45,12 +45,12 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    11691
+    90
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   }
  ],
  "actions": [
@@ -232,10 +232,6 @@
   },
   {
    "target": "WB-TRIAD-A",
-   "result": "cooldown_skip"
-  },
-  {
-   "target": "WB-TRIAD-C",
    "result": "cooldown_skip"
   }
  ],
