@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T06:01:40+00:00",
+ "ts": "2026-12-31T07:18:07+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=unfiltered&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "koboldcpp/gemma-4-E4B-it",
-   "probed_at": "2026-12-31T06:01:30+00:00",
+   "probed_at": "2026-12-31T07:17:56+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -29,7 +29,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
-   "probed_at": "2026-12-31T06:01:30+00:00",
+   "probed_at": "2026-12-31T07:17:56+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -40,7 +40,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "koboldcpp/Qwen3-8B",
-   "probed_at": "2026-12-31T06:01:30+00:00",
+   "probed_at": "2026-12-31T07:17:56+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
