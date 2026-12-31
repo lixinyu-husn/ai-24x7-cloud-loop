@@ -1,13 +1,11 @@
 {
- "cloud_ts": "2026-12-31T10:58:34.535627+00:00",
- "sig": "9fef65c247922159",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2026-12-31T10:58:57.757705+00:00",
+ "sig": "e3a1f6d0bb53288e",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
-  "z_probe",
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "z_probe"
  ],
  "catalog_hits": [
   {
@@ -162,20 +160,6 @@
    "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
    "verify": "Z:/Outputs visible",
    "escalate": "rclone_converge"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
-  },
-  {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
-   "escalate": "noop"
   }
  ],
  "verify_required": true,
