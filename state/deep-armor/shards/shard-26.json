@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T18:46:48+00:00",
+ "ts": "2026-12-31T21:20:45+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=roleplay&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
-   "probed_at": "2026-12-31T18:46:37+00:00",
+   "probed_at": "2026-12-31T21:20:35+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -29,7 +29,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "koboldcpp/Qwen3-0.6B",
-   "probed_at": "2026-12-31T18:46:37+00:00",
+   "probed_at": "2026-12-31T21:20:35+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -40,7 +40,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:roleplay",
    "hf_weight": "Qwen/Qwen3.8-Flash-Next",
-   "probed_at": "2026-12-31T18:46:37+00:00",
+   "probed_at": "2026-12-31T21:20:35+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
