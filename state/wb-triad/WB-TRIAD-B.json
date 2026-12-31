@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-31T17:10:35.738168+00:00",
+ "at": "2026-12-31T17:11:27.715447+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1167
+    1216
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    1132
+    1181
    ],
    "stale": true,
    "inactive": [],
@@ -54,37 +54,21 @@
   }
  ],
  "actions": [
-  "v3_relief",
   "rebuild_catalog",
-  "dns_upstream_fix",
   "guards_keepalive"
  ],
- "sig": "6ae5dd859371b862",
+ "sig": "8f6c6fd5872cde7d",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
-  {
    "action": "rebuild_catalog",
    "recipe": "R20-memory-disk",
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
    "verify": "Z writable and outputs on Z",
    "escalate": "z_probe"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
   },
   {
    "action": "guards_keepalive",
@@ -94,7 +78,10 @@
    "escalate": "noop"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "rebuild_catalog",
+  "guards_keepalive"
+ ],
  "catalog_dispositions": {
   "auto_match": 48,
   "whitelist_ready": 289,
@@ -254,8 +241,7 @@
  "revivals": [
   {
    "target": "WB-TRIAD-A",
-   "workflow": "wb-triad-a.yml",
-   "result": "dispatch_failed:0"
+   "result": "cooldown_skip"
   },
   {
    "target": "WB-TRIAD-C",
