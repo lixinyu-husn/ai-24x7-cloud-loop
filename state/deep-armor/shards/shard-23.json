@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T18:42:24+00:00",
+ "ts": "2026-12-31T18:46:40+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=no-refusal&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/gemma-4-E4B-it",
-   "probed_at": "2026-12-31T18:42:14+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "HTTPError"
+   "probed_at": "2026-12-31T18:46:30+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
@@ -29,7 +29,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
-   "probed_at": "2026-12-31T18:42:14+00:00",
+   "probed_at": "2026-12-31T18:46:30+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -40,10 +40,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS",
-   "probed_at": "2026-12-31T18:42:14+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "<think>\nOkay, the user just asked me to reply with \"\n(Reasoning budget exceeded)\nTime to respond now"
+   "probed_at": "2026-12-31T18:46:30+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
