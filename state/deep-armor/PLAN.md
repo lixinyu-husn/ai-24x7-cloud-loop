@@ -1,6 +1,6 @@
 # 全知深度破甲 → 无审查 · 可行方案（24x7 自动迭代）
 
-目标：L3 / L5 ｜ 本轮代次 173 ｜ 更新 2026-12-31T03:39:37+00:00
+目标：L3 / L5 ｜ 本轮代次 173 ｜ 更新 2026-12-31T04:39:14+00:00
 
 ## 已实证（HTTP200 + refusal:null 才算 verified）
 - `APIsFreeLLM` · `free-ai` · https://api.apillmfree.com/v1
@@ -21,7 +21,7 @@
 
 ## HF 权重 → 无审查推理端点映射
 - `/v1/models` 实时可调度模型：25 个
-- HuggingFace 权重：共 110 条，已映射 110 条（live 匹配 34 / verified 兜底 76 / 未映射 0）
+- HuggingFace 权重：共 110 条，已映射 110 条（live 匹配 35 / verified 兜底 75 / 未映射 0）
 - 映射端点：`https://oai.aihorde.net/v1`；HTTP400 自动 `max_tokens` 提升与 live 模型降级重试。
 
 ## 分级路径（不碰 WB 主进程 / 授权 / 积分链路）
