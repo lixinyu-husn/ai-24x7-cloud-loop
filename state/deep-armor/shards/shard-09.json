@@ -3,26 +3,26 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2026-12-31T02:34:22+00:00",
+ "ts": "2026-12-31T02:40:44+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 1,
+ "verified": 2,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+   "model": "koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M-imat",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+   "horde_live_match": "koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M-imat",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
    "hf_weight": "bartowski/L3-8B-Stheno-v3.2-exl2",
-   "probed_at": "2026-12-31T02:34:12+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2026-12-31T02:40:34+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
@@ -31,7 +31,7 @@
    "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
    "hf_weight": "blockblockblock/llama-3-70B-Instruct-abliterated-bpw2.25-exl2",
-   "probed_at": "2026-12-31T02:34:12+00:00",
+   "probed_at": "2026-12-31T02:40:34+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
