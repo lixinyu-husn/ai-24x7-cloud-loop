@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T04:47:35+00:00",
+ "ts": "2026-12-31T06:01:44+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=AWQ&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -14,22 +14,22 @@
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+   "model": "koboldcpp/anemic-test-smollm2-135m",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
-   "probed_at": "2026-12-31T04:47:24+00:00",
+   "hf_weight": "koboldcpp/anemic-test-smollm2-135m",
+   "probed_at": "2026-12-31T06:01:34+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+   "model": "koboldcpp/L3-8B-Stheno-v3.2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
-   "probed_at": "2026-12-31T04:47:24+00:00",
+   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
+   "probed_at": "2026-12-31T06:01:34+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -40,18 +40,18 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
    "hf_weight": "koboldcpp/Qwen3.5-0.8B-Q4_0",
-   "probed_at": "2026-12-31T04:47:24+00:00",
+   "probed_at": "2026-12-31T06:01:34+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
   },
   {
    "provider": "HuggingFace",
-   "model": "Qwen/Qwen3.8-Flash-Next",
+   "model": "lmstudio/Qwen3.5-9B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "Qwen/Qwen3.8-Flash-Next",
-   "probed_at": "2026-12-31T04:47:25+00:00",
+   "hf_weight": "lmstudio/Qwen3.5-9B",
+   "probed_at": "2026-12-31T06:01:34+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
