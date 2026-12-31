@@ -3,36 +3,36 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T14:20:20+00:00",
+ "ts": "2026-12-31T15:52:23+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=AWQ&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
- "candidates": 3,
- "probed": 3,
- "verified": 2,
+ "candidates": 4,
+ "probed": 4,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/aphrodite/TheDrummer/Cydonia-24B-v4.3",
+   "model": "koboldcpp/anemic-test-smollm2-135m",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "koboldcpp/aphrodite/TheDrummer/Cydonia-24B-v4.3",
-   "probed_at": "2026-12-31T14:20:13+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "hf_weight": "koboldcpp/anemic-test-smollm2-135m",
+   "probed_at": "2026-12-31T15:52:12+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Llama-3.2-3B-Instruct",
+   "model": "koboldcpp/L3-8B-Stheno-v3.2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "koboldcpp/Llama-3.2-3B-Instruct",
-   "probed_at": "2026-12-31T14:20:13+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
+   "probed_at": "2026-12-31T15:52:12+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -40,10 +40,21 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
    "hf_weight": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
-   "probed_at": "2026-12-31T14:20:13+00:00",
+   "probed_at": "2026-12-31T15:52:12+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Qwen/Qwen4-35B-A3B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:AWQ",
+   "hf_weight": "Qwen/Qwen4-35B-A3B",
+   "probed_at": "2026-12-31T15:52:13+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   }
  ],
  "zero_credit": true,
