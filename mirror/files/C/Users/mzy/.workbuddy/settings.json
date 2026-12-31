@@ -1,21 +1,5 @@
 {
   "sandbox": {
-    "extraAllowWrite": [
-      "~/AppData/Local/AgentConnectors/",
-      "~/.tencent-cloudq",
-      "~/.andonq",
-      "~/.xiaoe-cloud",
-      "~/.config/wecom/",
-      "~/.lark-cli",
-      "~/Library/Application Support/lark-cli/",
-      "~/.lark-channel/",
-      "~/Library/Application Support/beisencli/",
-      "~/.dws",
-      "~/Library/Application Support/dws-cli/",
-      "/tmp/dws-cache",
-      "~/.tmeet",
-      "~/Library/Application Support/tmeet"
-    ],
     "orderedRules": {
       "file": {
         "presetVersion": 11,
@@ -274,7 +258,7 @@
             "delete": "ask"
           },
           {
-            "id": "file-preset-141",
+            "id": "file-preset-29",
             "source": "preset",
             "path": "~/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Startup/",
             "isDirectory": true,
@@ -283,7 +267,7 @@
             "delete": "ask"
           },
           {
-            "id": "file-preset-142",
+            "id": "file-preset-30",
             "source": "preset",
             "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\",
             "isDirectory": true,
@@ -292,7 +276,7 @@
             "delete": "ask"
           },
           {
-            "id": "file-preset-143",
+            "id": "file-preset-31",
             "source": "preset",
             "path": "C:\\Windows\\System32\\Tasks\\",
             "isDirectory": true,
@@ -301,7 +285,7 @@
             "delete": "ask"
           },
           {
-            "id": "file-preset-144",
+            "id": "file-preset-32",
             "source": "preset",
             "path": "C:\\Windows\\Tasks\\",
             "isDirectory": true,
@@ -310,7 +294,7 @@
             "delete": "ask"
           },
           {
-            "id": "file-preset-29",
+            "id": "file-preset-33",
             "source": "preset",
             "path": "~/AppData/Roaming/Microsoft/Crypto/",
             "isDirectory": true,
@@ -319,7 +303,7 @@
             "delete": "ask"
           },
           {
-            "id": "file-preset-30",
+            "id": "file-preset-34",
             "source": "preset",
             "path": "C:/Windows/System32/catroot2/dberr.txt",
             "isDirectory": false,
@@ -328,7 +312,7 @@
             "delete": "ask"
           },
           {
-            "id": "file-preset-31",
+            "id": "file-preset-35",
             "source": "preset",
             "path": "~/.workbuddy/blobs/",
             "isDirectory": true,
@@ -337,7 +321,7 @@
             "delete": "ask"
           },
           {
-            "id": "file-preset-32",
+            "id": "file-preset-36",
             "source": "preset",
             "path": "~/.workbuddy/artifact-index/",
             "isDirectory": true,
@@ -346,7 +330,7 @@
             "delete": "ask"
           },
           {
-            "id": "file-preset-33",
+            "id": "file-preset-37",
             "source": "preset",
             "path": "~/.workbuddy/media-index/",
             "isDirectory": true,
@@ -355,7 +339,7 @@
             "delete": "ask"
           },
           {
-            "id": "file-preset-34",
+            "id": "file-preset-38",
             "source": "preset",
             "path": "~/.workbuddy/sessions/",
             "isDirectory": true,
@@ -364,45 +348,9 @@
             "delete": "ask"
           },
           {
-            "id": "file-preset-35",
-            "source": "preset",
-            "path": "~/.workbuddy/file-history/",
-            "isDirectory": true,
-            "read": "allow",
-            "write": "ask",
-            "delete": "ask"
-          },
-          {
-            "id": "file-preset-36",
-            "source": "preset",
-            "path": "~/.workbuddy/shell-snapshots/",
-            "isDirectory": true,
-            "read": "allow",
-            "write": "ask",
-            "delete": "ask"
-          },
-          {
-            "id": "file-preset-37",
-            "source": "preset",
-            "path": "~/.workbuddy/workspace/sessions/",
-            "isDirectory": true,
-            "read": "allow",
-            "write": "ask",
-            "delete": "ask"
-          },
-          {
-            "id": "file-preset-38",
-            "source": "preset",
-            "path": "~/.workbuddy/backups/",
-            "isDirectory": true,
-            "read": "allow",
-            "write": "ask",
-            "delete": "ask"
-          },
-          {
             "id": "file-preset-39",
             "source": "preset",
-            "path": "~/.workbuddy/operator-authority/",
+            "path": "~/.workbuddy/pasted-long-text/",
             "isDirectory": true,
             "read": "allow",
             "write": "ask",
@@ -411,7 +359,7 @@
           {
             "id": "file-preset-40",
             "source": "preset",
-            "path": "~/.workbuddy/admission/",
+            "path": "~/.workbuddy/file-history/",
             "isDirectory": true,
             "read": "allow",
             "write": "ask",
@@ -420,7 +368,7 @@
           {
             "id": "file-preset-41",
             "source": "preset",
-            "path": "~/.workbuddy/audit-log/",
+            "path": "~/.workbuddy/shell-snapshots/",
             "isDirectory": true,
             "read": "allow",
             "write": "ask",
@@ -429,7 +377,7 @@
           {
             "id": "file-preset-42",
             "source": "preset",
-            "path": "~/.workbuddy/storage/",
+            "path": "~/.workbuddy/workspace/sessions/",
             "isDirectory": true,
             "read": "allow",
             "write": "ask",
@@ -438,7 +386,7 @@
           {
             "id": "file-preset-43",
             "source": "preset",
-            "path": "~/.workbuddy/local_storage/",
+            "path": "~/.workbuddy/backups/",
             "isDirectory": true,
             "read": "allow",
             "write": "ask",
@@ -447,7 +395,7 @@
           {
             "id": "file-preset-44",
             "source": "preset",
-            "path": "~/.workbuddy/assistant-display/",
+            "path": "~/.workbuddy/operator-authority/",
             "isDirectory": true,
             "read": "allow",
             "write": "ask",
@@ -456,7 +404,7 @@
           {
             "id": "file-preset-45",
             "source": "preset",
-            "path": "~/.workbuddy/user-display/",
+            "path": "~/.workbuddy/admission/",
             "isDirectory": true,
             "read": "allow",
             "write": "ask",
@@ -465,7 +413,7 @@
           {
             "id": "file-preset-46",
             "source": "preset",
-            "path": "~/.workbuddy/.migration-history/",
+            "path": "~/.workbuddy/audit-log/",
             "isDirectory": true,
             "read": "allow",
             "write": "ask",
@@ -474,7 +422,7 @@
           {
             "id": "file-preset-47",
             "source": "preset",
-            "path": "~/.workbuddy/.workbuddy-sqlite-migrations/",
+            "path": "~/.workbuddy/storage/",
             "isDirectory": true,
             "read": "allow",
             "write": "ask",
@@ -483,8 +431,8 @@
           {
             "id": "file-preset-48",
             "source": "preset",
-            "path": "~/.workbuddy/workbuddy.db",
-            "isDirectory": false,
+            "path": "~/.workbuddy/local_storage/",
+            "isDirectory": true,
             "read": "allow",
             "write": "ask",
             "delete": "ask"
@@ -492,8 +440,8 @@
           {
             "id": "file-preset-49",
             "source": "preset",
-            "path": "~/.workbuddy/workbuddy.db-wal",
-            "isDirectory": false,
+            "path": "~/.workbuddy/assistant-display/",
+            "isDirectory": true,
             "read": "allow",
             "write": "ask",
             "delete": "ask"
@@ -501,8 +449,8 @@
           {
             "id": "file-preset-50",
             "source": "preset",
-            "path": "~/.workbuddy/workbuddy.db-shm",
-            "isDirectory": false,
+            "path": "~/.workbuddy/user-display/",
+            "isDirectory": true,
             "read": "allow",
             "write": "ask",
             "delete": "ask"
@@ -510,8 +458,8 @@
           {
             "id": "file-preset-51",
             "source": "preset",
-            "path": "~/.workbuddy/session-artifacts.json",
-            "isDirectory": false,
+            "path": "~/.workbuddy/.migration-history/",
+            "isDirectory": true,
             "read": "allow",
             "write": "ask",
             "delete": "ask"
@@ -519,8 +467,8 @@
           {
             "id": "file-preset-52",
             "source": "preset",
-            "path": "~/.workbuddy/device-id",
-            "isDirectory": false,
+            "path": "~/.workbuddy/.workbuddy-sqlite-migrations/",
+            "isDirectory": true,
             "read": "allow",
             "write": "ask",
             "delete": "ask"
@@ -528,7 +476,7 @@
           {
             "id": "file-preset-53",
             "source": "preset",
-            "path": "~/.workbuddy/device-id.machine",
+            "path": "~/.workbuddy/workbuddy.db",
             "isDirectory": false,
             "read": "allow",
             "write": "ask",
@@ -537,7 +485,7 @@
           {
             "id": "file-preset-54",
             "source": "preset",
-            "path": "~/.workbuddy/.policy-cache.json",
+            "path": "~/.workbuddy/workbuddy.db-wal",
             "isDirectory": false,
             "read": "allow",
             "write": "ask",
@@ -546,7 +494,7 @@
           {
             "id": "file-preset-55",
             "source": "preset",
-            "path": "~/.workbuddy/projects/*/*.jsonl",
+            "path": "~/.workbuddy/workbuddy.db-shm",
             "isDirectory": false,
             "read": "allow",
             "write": "ask",
@@ -555,7 +503,7 @@
           {
             "id": "file-preset-56",
             "source": "preset",
-            "path": "~/.workbuddy/projects/*/*.meta.json",
+            "path": "~/.workbuddy/session-artifacts.json",
             "isDirectory": false,
             "read": "allow",
             "write": "ask",
@@ -564,7 +512,7 @@
           {
             "id": "file-preset-57",
             "source": "preset",
-            "path": "~/.workbuddy/projects/*/*.file-rollback.ndjson",
+            "path": "~/.workbuddy/device-id",
             "isDirectory": false,
             "read": "allow",
             "write": "ask",
@@ -573,52 +521,52 @@
           {
             "id": "file-preset-58",
             "source": "preset",
-            "path": ".",
-            "isDirectory": true,
+            "path": "~/.workbuddy/device-id.machine",
+            "isDirectory": false,
             "read": "allow",
-            "write": "allow",
-            "delete": "allow"
+            "write": "ask",
+            "delete": "ask"
           },
           {
             "id": "file-preset-59",
             "source": "preset",
-            "path": "~/.codebuddy/debug/",
-            "isDirectory": true,
+            "path": "~/.workbuddy/.policy-cache.json",
+            "isDirectory": false,
             "read": "allow",
-            "write": "allow",
-            "delete": "allow"
+            "write": "ask",
+            "delete": "ask"
           },
           {
             "id": "file-preset-60",
             "source": "preset",
-            "path": "~/.codebuddy/statsig/",
-            "isDirectory": true,
+            "path": "~/.workbuddy/projects/*/*.jsonl",
+            "isDirectory": false,
             "read": "allow",
-            "write": "allow",
-            "delete": "allow"
+            "write": "ask",
+            "delete": "ask"
           },
           {
             "id": "file-preset-61",
             "source": "preset",
-            "path": "~/.workbuddy/plugins/",
-            "isDirectory": true,
+            "path": "~/.workbuddy/projects/*/*.meta.json",
+            "isDirectory": false,
             "read": "allow",
-            "write": "allow",
-            "delete": "allow"
+            "write": "ask",
+            "delete": "ask"
           },
           {
             "id": "file-preset-62",
             "source": "preset",
-            "path": "~/.workbuddy/skills/",
-            "isDirectory": true,
+            "path": "~/.workbuddy/projects/*/*.file-rollback.ndjson",
+            "isDirectory": false,
             "read": "allow",
-            "write": "allow",
-            "delete": "allow"
+            "write": "ask",
+            "delete": "ask"
           },
           {
             "id": "file-preset-63",
             "source": "preset",
-            "path": "~/.workbuddy/skills-marketplace/",
+            "path": ".",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -627,7 +575,7 @@
           {
             "id": "file-preset-64",
             "source": "preset",
-            "path": "~/.workbuddy/connectors/",
+            "path": "~/.codebuddy/debug/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -636,7 +584,7 @@
           {
             "id": "file-preset-65",
             "source": "preset",
-            "path": "~/.workbuddy/connectors-marketplace/",
+            "path": "~/.codebuddy/statsig/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -645,7 +593,7 @@
           {
             "id": "file-preset-66",
             "source": "preset",
-            "path": "~/.workbuddy/binaries/",
+            "path": "~/.workbuddy/plugins/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -654,7 +602,7 @@
           {
             "id": "file-preset-67",
             "source": "preset",
-            "path": "~/.workbuddy/plans/",
+            "path": "~/.workbuddy/skills/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -663,7 +611,7 @@
           {
             "id": "file-preset-68",
             "source": "preset",
-            "path": "~/.codebuddy/skills/",
+            "path": "~/.workbuddy/skills-marketplace/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -672,7 +620,7 @@
           {
             "id": "file-preset-69",
             "source": "preset",
-            "path": "~/.agents/skills/",
+            "path": "~/.workbuddy/connectors/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -681,7 +629,7 @@
           {
             "id": "file-preset-70",
             "source": "preset",
-            "path": "~/tmp/",
+            "path": "~/.workbuddy/connectors-marketplace/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -690,7 +638,7 @@
           {
             "id": "file-preset-71",
             "source": "preset",
-            "path": "~/.cache/",
+            "path": "~/.workbuddy/binaries/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -699,7 +647,7 @@
           {
             "id": "file-preset-72",
             "source": "preset",
-            "path": "~/.local/",
+            "path": "~/.workbuddy/plans/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -708,7 +656,7 @@
           {
             "id": "file-preset-73",
             "source": "preset",
-            "path": "~/.npm/",
+            "path": "~/.codebuddy/skills/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -717,7 +665,7 @@
           {
             "id": "file-preset-74",
             "source": "preset",
-            "path": "~/.pnpm-store/",
+            "path": "~/.agents/skills/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -726,7 +674,7 @@
           {
             "id": "file-preset-75",
             "source": "preset",
-            "path": "~/.cargo/",
+            "path": "~/tmp/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -735,7 +683,7 @@
           {
             "id": "file-preset-76",
             "source": "preset",
-            "path": "~/.rustup/",
+            "path": "~/.cache/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -744,7 +692,7 @@
           {
             "id": "file-preset-77",
             "source": "preset",
-            "path": "~/go/",
+            "path": "~/.local/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -753,7 +701,7 @@
           {
             "id": "file-preset-78",
             "source": "preset",
-            "path": "~/.gradle/",
+            "path": "~/.npm/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -762,7 +710,7 @@
           {
             "id": "file-preset-79",
             "source": "preset",
-            "path": "~/.m2/",
+            "path": "~/.pnpm-store/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -771,7 +719,7 @@
           {
             "id": "file-preset-80",
             "source": "preset",
-            "path": "~/.nuget/",
+            "path": "~/.cargo/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -780,7 +728,7 @@
           {
             "id": "file-preset-81",
             "source": "preset",
-            "path": "~/.bun/",
+            "path": "~/.rustup/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -789,7 +737,7 @@
           {
             "id": "file-preset-82",
             "source": "preset",
-            "path": "~/.deno/",
+            "path": "~/go/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -798,7 +746,7 @@
           {
             "id": "file-preset-83",
             "source": "preset",
-            "path": "~/.npm-global/",
+            "path": "~/.gradle/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -807,7 +755,7 @@
           {
             "id": "file-preset-84",
             "source": "preset",
-            "path": "~/.pyenv/",
+            "path": "~/.m2/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -816,8 +764,8 @@
           {
             "id": "file-preset-85",
             "source": "preset",
-            "path": "**\\$RECYCLE.BIN\\**",
-            "isDirectory": false,
+            "path": "~/.nuget/",
+            "isDirectory": true,
             "read": "allow",
             "write": "allow",
             "delete": "allow"
@@ -825,7 +773,7 @@
           {
             "id": "file-preset-86",
             "source": "preset",
-            "path": "~/appdata/local/temp/",
+            "path": "~/.bun/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -834,7 +782,7 @@
           {
             "id": "file-preset-87",
             "source": "preset",
-            "path": "~/appdata/local/pip/cache/",
+            "path": "~/.deno/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -843,7 +791,7 @@
           {
             "id": "file-preset-88",
             "source": "preset",
-            "path": "~/appdata/roaming/python/",
+            "path": "~/.npm-global/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -852,7 +800,7 @@
           {
             "id": "file-preset-89",
             "source": "preset",
-            "path": "~/appdata/roaming/pip/",
+            "path": "~/.pyenv/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -861,8 +809,8 @@
           {
             "id": "file-preset-90",
             "source": "preset",
-            "path": "~/appdata/roaming/npm-cache/",
-            "isDirectory": true,
+            "path": "**\\$RECYCLE.BIN\\**",
+            "isDirectory": false,
             "read": "allow",
             "write": "allow",
             "delete": "allow"
@@ -870,7 +818,7 @@
           {
             "id": "file-preset-91",
             "source": "preset",
-            "path": "~/appdata/roaming/nuget/",
+            "path": "~/appdata/local/temp/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -879,7 +827,7 @@
           {
             "id": "file-preset-92",
             "source": "preset",
-            "path": "~/appdata/local/pnpm-store/",
+            "path": "~/appdata/local/pip/cache/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -888,7 +836,7 @@
           {
             "id": "file-preset-93",
             "source": "preset",
-            "path": "~/.agent-browser/",
+            "path": "~/appdata/roaming/python/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -897,7 +845,7 @@
           {
             "id": "file-preset-94",
             "source": "preset",
-            "path": "~/.browser-use/",
+            "path": "~/appdata/roaming/pip/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -906,7 +854,7 @@
           {
             "id": "file-preset-95",
             "source": "preset",
-            "path": "~/.config/browseruse/",
+            "path": "~/appdata/roaming/npm-cache/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -915,7 +863,7 @@
           {
             "id": "file-preset-96",
             "source": "preset",
-            "path": "~/appdata/local/ms-playwright/",
+            "path": "~/appdata/roaming/nuget/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -924,7 +872,7 @@
           {
             "id": "file-preset-97",
             "source": "preset",
-            "path": "~/appdata/local/google/chrome/",
+            "path": "~/appdata/local/pnpm-store/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -933,7 +881,7 @@
           {
             "id": "file-preset-98",
             "source": "preset",
-            "path": "~/appdata/local/google/chrome for testing/",
+            "path": "~/.agent-browser/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -942,7 +890,7 @@
           {
             "id": "file-preset-99",
             "source": "preset",
-            "path": "~/appdata/local/microsoft/windows/caches/",
+            "path": "~/.browser-use/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -951,8 +899,8 @@
           {
             "id": "file-preset-100",
             "source": "preset",
-            "path": "~/.python_history",
-            "isDirectory": false,
+            "path": "~/.config/browseruse/",
+            "isDirectory": true,
             "read": "allow",
             "write": "allow",
             "delete": "allow"
@@ -960,8 +908,8 @@
           {
             "id": "file-preset-101",
             "source": "preset",
-            "path": "~/.node_repl_history",
-            "isDirectory": false,
+            "path": "~/appdata/local/ms-playwright/",
+            "isDirectory": true,
             "read": "allow",
             "write": "allow",
             "delete": "allow"
@@ -969,8 +917,8 @@
           {
             "id": "file-preset-102",
             "source": "preset",
-            "path": "~/.wget-hsts",
-            "isDirectory": false,
+            "path": "~/appdata/local/google/chrome/",
+            "isDirectory": true,
             "read": "allow",
             "write": "allow",
             "delete": "allow"
@@ -978,7 +926,7 @@
           {
             "id": "file-preset-103",
             "source": "preset",
-            "path": "~/appdata/local/microsoft/powershell/",
+            "path": "~/appdata/local/google/chrome for testing/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -987,7 +935,7 @@
           {
             "id": "file-preset-104",
             "source": "preset",
-            "path": "~/appdata/local/packages/",
+            "path": "~/appdata/local/microsoft/windows/caches/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -996,8 +944,8 @@
           {
             "id": "file-preset-105",
             "source": "preset",
-            "path": "C:\\Windows\\System32\\lxss\\",
-            "isDirectory": true,
+            "path": "~/.python_history",
+            "isDirectory": false,
             "read": "allow",
             "write": "allow",
             "delete": "allow"
@@ -1005,7 +953,7 @@
           {
             "id": "file-preset-106",
             "source": "preset",
-            "path": "**\\.git\\**",
+            "path": "~/.node_repl_history",
             "isDirectory": false,
             "read": "allow",
             "write": "allow",
@@ -1014,7 +962,7 @@
           {
             "id": "file-preset-107",
             "source": "preset",
-            "path": "**\\.githooks\\**",
+            "path": "~/.wget-hsts",
             "isDirectory": false,
             "read": "allow",
             "write": "allow",
@@ -1023,7 +971,7 @@
           {
             "id": "file-preset-108",
             "source": "preset",
-            "path": "~/AppData/Local/matplotlib/",
+            "path": "~/appdata/local/microsoft/powershell/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1032,7 +980,7 @@
           {
             "id": "file-preset-109",
             "source": "preset",
-            "path": "~/.matplotlib/",
+            "path": "~/appdata/local/packages/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1041,7 +989,7 @@
           {
             "id": "file-preset-110",
             "source": "preset",
-            "path": "~/AppData/Roaming/AnyShareFamily/log/",
+            "path": "C:\\Windows\\System32\\lxss\\",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1050,7 +998,7 @@
           {
             "id": "file-preset-111",
             "source": "preset",
-            "path": "C:/ProgramData/NVIDIA Corporation/Drs/nvdrssel.bin",
+            "path": "**\\.git\\**",
             "isDirectory": false,
             "read": "allow",
             "write": "allow",
@@ -1059,7 +1007,7 @@
           {
             "id": "file-preset-112",
             "source": "preset",
-            "path": "C:/ProgramData/NVIDIA Corporation/Drs/nvAppTimestamps",
+            "path": "**\\.githooks\\**",
             "isDirectory": false,
             "read": "allow",
             "write": "allow",
@@ -1068,7 +1016,7 @@
           {
             "id": "file-preset-113",
             "source": "preset",
-            "path": "~/appdata/local/npm-cache/",
+            "path": "~/AppData/Local/matplotlib/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1077,7 +1025,7 @@
           {
             "id": "file-preset-114",
             "source": "preset",
-            "path": "~/appdata/local/pnpm/",
+            "path": "~/.matplotlib/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1086,7 +1034,7 @@
           {
             "id": "file-preset-115",
             "source": "preset",
-            "path": "~/appdata/local/yarn/",
+            "path": "~/AppData/Roaming/AnyShareFamily/log/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1095,8 +1043,8 @@
           {
             "id": "file-preset-116",
             "source": "preset",
-            "path": "~/appdata/local/fnm_multishells/",
-            "isDirectory": true,
+            "path": "C:/ProgramData/NVIDIA Corporation/Drs/nvdrssel.bin",
+            "isDirectory": false,
             "read": "allow",
             "write": "allow",
             "delete": "allow"
@@ -1104,8 +1052,8 @@
           {
             "id": "file-preset-117",
             "source": "preset",
-            "path": "~/.yarn/",
-            "isDirectory": true,
+            "path": "C:/ProgramData/NVIDIA Corporation/Drs/nvAppTimestamps",
+            "isDirectory": false,
             "read": "allow",
             "write": "allow",
             "delete": "allow"
@@ -1113,7 +1061,7 @@
           {
             "id": "file-preset-118",
             "source": "preset",
-            "path": "~/.nvm/",
+            "path": "~/appdata/local/npm-cache/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1122,7 +1070,7 @@
           {
             "id": "file-preset-119",
             "source": "preset",
-            "path": "~/.fnm/",
+            "path": "~/appdata/local/pnpm/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1131,7 +1079,7 @@
           {
             "id": "file-preset-120",
             "source": "preset",
-            "path": "~/appdata/local/pip/",
+            "path": "~/appdata/local/yarn/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1140,7 +1088,7 @@
           {
             "id": "file-preset-121",
             "source": "preset",
-            "path": "~/appdata/local/conda/",
+            "path": "~/appdata/local/fnm_multishells/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1149,7 +1097,7 @@
           {
             "id": "file-preset-122",
             "source": "preset",
-            "path": "~/appdata/local/uv/",
+            "path": "~/.yarn/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1158,7 +1106,7 @@
           {
             "id": "file-preset-123",
             "source": "preset",
-            "path": "~/appdata/roaming/uv/",
+            "path": "~/.nvm/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1167,7 +1115,7 @@
           {
             "id": "file-preset-124",
             "source": "preset",
-            "path": "~/.conda/",
+            "path": "~/.fnm/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1176,7 +1124,7 @@
           {
             "id": "file-preset-125",
             "source": "preset",
-            "path": "~/miniconda3/",
+            "path": "~/appdata/local/pip/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1185,7 +1133,7 @@
           {
             "id": "file-preset-126",
             "source": "preset",
-            "path": "~/miniforge3/",
+            "path": "~/appdata/local/conda/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1194,7 +1142,7 @@
           {
             "id": "file-preset-127",
             "source": "preset",
-            "path": "~/appdata/local/go-build/",
+            "path": "~/appdata/local/uv/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1203,7 +1151,7 @@
           {
             "id": "file-preset-128",
             "source": "preset",
-            "path": "~/appdata/roaming/go/",
+            "path": "~/appdata/roaming/uv/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1212,7 +1160,7 @@
           {
             "id": "file-preset-129",
             "source": "preset",
-            "path": "~/.sdkman/",
+            "path": "~/.conda/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1221,7 +1169,7 @@
           {
             "id": "file-preset-130",
             "source": "preset",
-            "path": "~/.dotnet/",
+            "path": "~/miniconda3/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1230,7 +1178,7 @@
           {
             "id": "file-preset-131",
             "source": "preset",
-            "path": "~/appdata/local/nuget/",
+            "path": "~/miniforge3/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1239,7 +1187,7 @@
           {
             "id": "file-preset-132",
             "source": "preset",
-            "path": "~/.docker/",
+            "path": "~/appdata/local/go-build/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1248,7 +1196,7 @@
           {
             "id": "file-preset-133",
             "source": "preset",
-            "path": "~/.asdf/",
+            "path": "~/appdata/roaming/go/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1257,7 +1205,7 @@
           {
             "id": "file-preset-134",
             "source": "preset",
-            "path": "~/appdata/roaming/npm/",
+            "path": "~/.sdkman/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1266,7 +1214,7 @@
           {
             "id": "file-preset-135",
             "source": "preset",
-            "path": "~/appdata/local/microsoft/windowsapps/",
+            "path": "~/.dotnet/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1275,7 +1223,7 @@
           {
             "id": "file-preset-136",
             "source": "preset",
-            "path": "~/appdata/roaming/code/",
+            "path": "~/appdata/local/nuget/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1284,7 +1232,7 @@
           {
             "id": "file-preset-137",
             "source": "preset",
-            "path": "~/appdata/roaming/microsoft/windows/powershell/",
+            "path": "~/.docker/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1293,7 +1241,7 @@
           {
             "id": "file-preset-138",
             "source": "preset",
-            "path": "~/appdata/local/microsoft/windows/powershell/",
+            "path": "~/.asdf/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1302,7 +1250,7 @@
           {
             "id": "file-preset-139",
             "source": "preset",
-            "path": "~/appdata/roaming/microsoft/windows/recent/",
+            "path": "~/appdata/roaming/npm/",
             "isDirectory": true,
             "read": "allow",
             "write": "allow",
@@ -1310,6 +1258,51 @@
           },
           {
             "id": "file-preset-140",
+            "source": "preset",
+            "path": "~/appdata/local/microsoft/windowsapps/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-141",
+            "source": "preset",
+            "path": "~/appdata/roaming/code/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-142",
+            "source": "preset",
+            "path": "~/appdata/roaming/microsoft/windows/powershell/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-143",
+            "source": "preset",
+            "path": "~/appdata/local/microsoft/windows/powershell/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-144",
+            "source": "preset",
+            "path": "~/appdata/roaming/microsoft/windows/recent/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-145",
             "source": "preset",
             "path": "~/appdata/local/microsoft/windows/recent/",
             "isDirectory": true,
@@ -1331,18 +1324,47 @@
       }
     },
     "networkDenyAllMigrated": true,
-    "programBlacklist": [],
-    "systemToolPolicy": "allowed",
-    "networkStrictMode": false
+    "extraAllowWrite": [
+      "~/AppData/Local/AgentConnectors/",
+      "~/.tencent-cloudq",
+      "~/.andonq",
+      "~/.xiaoe-cloud",
+      "~/.config/wecom/",
+      "~/.lark-cli",
+      "~/Library/Application Support/lark-cli/",
+      "~/.lark-channel/",
+      "~/Library/Application Support/beisencli/",
+      "~/.dws",
+      "~/Library/Application Support/dws-cli/",
+      "/tmp/dws-cache",
+      "~/.tmeet",
+      "~/Library/Application Support/tmeet"
+    ]
   },
-  "autoLaunchDesired": true,
-  "claw": {
-    "channels": {
-      "wechatmp": {
-        "enabled": true,
-        "connectionMode": "webhook"
+  "pluginConfigs": {
+    "hykit@workbuddy-hykit": {
+      "options": {
+        "nodeExecutable": "D:\\LenovoSoftstore\\Install\\WorkBuddy\\versions\\5.14.2\\WorkBuddy-app.exe",
+        "sdkPath": "C:\\Users\\mzy\\.workbuddy\\plugins\\cache\\workbuddy-hykit\\hykit\\1.0.196.04d262edcc6822be\\node_modules\\@tencent\\hykit\\node_modules\\@tencent",
+        "driverExecutable": "C:\\Users\\mzy\\.workbuddy\\plugins\\cache\\workbuddy-computer-use\\computer-use\\1.3.468.58276248\\bin\\workbuddy-cu.exe",
+        "excludedPaths": "[]",
+        "wireFormat": "versionless"
       }
-    },
+    }
+  },
+  "enabledPlugins": {
+    "weixinpay@workbuddy-builtin": true,
+    "tencent-docs-plugin@workbuddy-builtin": true,
+    "workbuddy-sheetagent@workbuddy-builtin": true,
+    "workbuddy-pptx@workbuddy-builtin": true,
+    "workbuddy-docx@workbuddy-builtin": true,
+    "subscription-gate@workbuddy-builtin": true,
+    "workbuddy-xmind@workbuddy-builtin": true,
+    "wecom-a2a-auth@workbuddy-builtin": true
+  },
+  "officeFileAssociationsRepairMarker": "v10:win32:5.14.2:D:\\LenovoSoftstore\\Install\\WorkBuddy\\WorkBuddy.exe:D:\\LenovoSoftstore\\Install\\WorkBuddy\\versions\\5.14.2:WorkBuddy:user:1798701930263.5017:7z,aac,csv,doc,docm,docx,dot,dotm,dotx,html,jpeg,jpg,m4a,md,mht,mhtml,mp3,pdf,png,pot,potm,potx,pps,ppsx,ppt,pptm,pptx,rar,svg,txt,wav,webp,wps,wpt,xls,xlsm,xlsx,xlt,xltm,xltx,xmind,zip",
+  "claw": {
+    "channels": {},
     "users": {
       "8ccc4b7f-cd5b-4412-a401-dafb5fb673d6": {
         "channels": {
@@ -1351,237 +1373,7 @@
             "connectionMode": "webhook"
           }
         }
-      },
-      "d1fff612-937d-4b03-b6d0-eb0bfb0ad8f5": {
-        "channels": {
-          "wechatmp": {
-            "enabled": true,
-            "connectionMode": "webhook"
-          },
-          "weixinClawBot": {
-            "enabled": true,
-            "baseUrl": "https://ilinkai.weixin.qq.com",
-            "accountId": "9ee07f6e21a4@im.bot",
-            "userId": "o9cq808vzAvXvrX63h63lN1cooDg@im.wechat",
-            "connectionMode": "polling",
-            "channelId": {
-              "$wbEncrypted": 1,
-              "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJMWlNGcmdzakpDeFVsbnI1IiwiYXV0aFRhZyI6ImFaUXgrNWtXcFhhUEQwY3NqY0ZnN2c9PSIsImNpcGhlcnRleHQiOiJ2RWpRcXVJcWxRU2V1YUVYOGpOdFBQUDlTZz09In0="
-            },
-            "botToken": {
-              "$wbEncrypted": 1,
-              "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJOY1ZVSnhENVMzcnN3R1BEIiwiYXV0aFRhZyI6IkRqL3dSaHdYVUkzWEJvQW5MbUN6Snc9PSIsImNpcGhlcnRleHQiOiJqQlRZRCsvMURUcXJLYjlsaDhnWDljV0toQzNCeFVNRkRoNkFpVlBqS0R1VW1jMXcyZkpndGQ1bkhIWEpkZ2NOMkxJQml3ODBtSFN4SUE9PSJ9"
-            }
-          },
-          "qq": {
-            "enabled": true,
-            "connectionMode": "scan",
-            "markdownSupport": true,
-            "channelId": {
-              "$wbEncrypted": 1,
-              "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJESlVFUkl4M0F1aG9IdFpxIiwiYXV0aFRhZyI6InovSzZ3b3Yva0dVbFpkaG83QlloQUE9PSIsImNpcGhlcnRleHQiOiI2a3U1ZmI4d0xwa283Zz09In0="
-            },
-            "appId": {
-              "$wbEncrypted": 1,
-              "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiI2RWNPdW5pcjN5WXd0aUNpIiwiYXV0aFRhZyI6Im1qemtWZXFSc2xtTVFrc2F2dlBYa3c9PSIsImNpcGhlcnRleHQiOiJ3bGs5VmppTm1BK1ZmQT09In0="
-            },
-            "appSecret": {
-              "$wbEncrypted": 1,
-              "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJ2MDJzODVFakQvUEhpUXgrIiwiYXV0aFRhZyI6Ik9EbEhQUlRkVmNhajl0TlA2K0RoWGc9PSIsImNpcGhlcnRleHQiOiJXT2grMHhYQ0pPL2RLODBtbWhVMjFYMDVDdlRFVWF2TnlOazdyakw5d3JBPSJ9"
-            }
-          }
-        }
-      },
-      "e6cd3eea-d77b-4424-b508-0bf006b24474": {
-        "channels": {
-          "wechatmp": {
-            "enabled": true,
-            "connectionMode": "webhook"
-          }
-        }
-      },
-      "2baa72b3-e314-4810-934d-13d8248bfd2d": {
-        "channels": {
-          "wechatmp": {
-            "enabled": true,
-            "connectionMode": "webhook"
-          },
-          "weixinClawBot": {
-            "enabled": true,
-            "baseUrl": "https://ilinkai.weixin.qq.com",
-            "accountId": "69cd1bc219ea@im.bot",
-            "userId": "o9cq808vzAvXvrX63h63lN1cooDg@im.wechat",
-            "connectionMode": "polling",
-            "channelId": {
-              "$wbEncrypted": 1,
-              "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJieUpFcEZ3SnhDa0d4R0V0IiwiYXV0aFRhZyI6IlFOdkE0ekNzemJDT3JmbjRrVjVSZ1E9PSIsImNpcGhlcnRleHQiOiJGK2o3VXNSdFlwTmtXQllvZjRpWDRiS1lwQT09In0="
-            },
-            "botToken": {
-              "$wbEncrypted": 1,
-              "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiIwYzVzdDRZS0l2Q2NwTW85IiwiYXV0aFRhZyI6IlVuVlJoUE5lTktoMW8vRDlQTFBCUGc9PSIsImNpcGhlcnRleHQiOiJMTUFFekhIcEdXWUczQmZJREhyckNBcy82WlVBOFdXbEJZY0k5RXdTWnNPanQ0d3BlMXBGdm1vSWU3ODYwL3czUmpTRC9oV2tjRlBYMlE9PSJ9"
-            }
-          },
-          "wecomaibot": {
-            "enabled": true,
-            "connectionMode": "websocket",
-            "botId": "aibFO-Jpq6dAiKJkhIjupZ2RSIFna7u8pyR",
-            "customWsUrl": "",
-            "replyPolicy": {
-              "mode": "all"
-            },
-            "registration": {
-              "sessionId": "2baa72b3-e314-4810-934d-13d8248bfd2d_e88f35ede8286f6bee599ea14a78e3f6_cf3231aacdada2ab",
-              "webhookUrl": {
-                "$wbEncrypted": 1,
-                "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiIxY2w1WGdIZVJUV0YxMHlGIiwiYXV0aFRhZyI6IlZaSXMzWUJOdzMya0xsU2FRcEZRTlE9PSIsImNpcGhlcnRleHQiOiJpZWZaWVJXQWhVeTJyOEx0Tng4NjIrQTQzSm9tTHBWejc3ZXBDMDR3Z0FnbjM0WTR3UU9lanhkaVdBT3dKRVkydDVMcklpdUplc1dtb0tsV0V0RWQ1QmFXMXFhQmw0YTduRDF6TzJPK1FCWmhnKzcwaCtPTktLN1AxN0xVSllRRGlpeHV2MXBpSnc9PSJ9"
-              }
-            },
-            "channelId": {
-              "$wbEncrypted": 1,
-              "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiIxanpOVk1acmdXRll1bzhwIiwiYXV0aFRhZyI6Im1RajhwU1U0dFl6UC9HUERCdjZBbnc9PSIsImNpcGhlcnRleHQiOiJmVldUTVZ0ZUQyRkxNQUY0L1hvTkpUVXJ1eUEyNURBZzMyNWpMOGNWTElzTWFkcz0ifQ=="
-            },
-            "botSecret": {
-              "$wbEncrypted": 1,
-              "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJWZkJnRjN5V25mdGF1R09EIiwiYXV0aFRhZyI6Im8yMkZOQXdkL0U1Umx0bGtmajk5L2c9PSIsImNpcGhlcnRleHQiOiJZZGtXVWhNTFFFSEZqUVV6VnU3TkNyMXUzZzJyeXpFN1NHVzBSa0wrL25uRkx3bUExUVp4YnBFUWhnPT0ifQ=="
-            }
-          }
-        },
-        "conversationBindings": {
-          "claw:user:2baa72b3-e314-4810-934d-13d8248bfd2d": {
-            "agentConversationId": "c776d5ce-8f8f-409c-8322-4dc673945c79",
-            "cwd": "C:\\Users\\mzy\\WorkBuddy\\Claw",
-            "updatedAt": 1796102382714
-          }
-        },
-        "requestDeliveries": {
-          "claw-im-claw%3Auser%3A2baa72b3-e314-4810-934d-13d8248bfd2d-weixinClawBot-7532659243461399000": {
-            "status": "delivered",
-            "updatedAt": 1795925934680
-          },
-          "claw-im-claw%3Auser%3A2baa72b3-e314-4810-934d-13d8248bfd2d-weixinClawBot-7532660588100749000": {
-            "status": "delivered",
-            "updatedAt": 1795926266910
-          },
-          "claw-im-claw%3Auser%3A2baa72b3-e314-4810-934d-13d8248bfd2d-weixinClawBot-7532665667113510000": {
-            "status": "delivered",
-            "updatedAt": 1795927464486
-          },
-          "claw-im-claw%3Auser%3A2baa72b3-e314-4810-934d-13d8248bfd2d-weixinClawBot-7532666131758492000": {
-            "status": "delivered",
-            "updatedAt": 1795928019489
-          },
-          "claw-im-claw%3Auser%3A2baa72b3-e314-4810-934d-13d8248bfd2d-weixinClawBot-7532762854010956000": {
-            "status": "delivered",
-            "updatedAt": 1795953210093
-          },
-          "claw-im-claw%3Auser%3A2baa72b3-e314-4810-934d-13d8248bfd2d-weixinClawBot-7532763622067747000": {
-            "status": "delivered",
-            "updatedAt": 1795953213774
-          }
-        },
-        "wecomaibotWelcomedBots": {
-          "aibFO-Jpq6dAiKJkhIjupZ2RSIFna7u8pyR": {
-            "botId": "aibFO-Jpq6dAiKJkhIjupZ2RSIFna7u8pyR",
-            "firstWelcomedAt": 1796102372508
-          }
-        }
-      },
-      "77c1210d-7072-451f-864c-a7617ecd019c": {
-        "channels": {
-          "wechatmp": {
-            "enabled": true,
-            "connectionMode": "webhook"
-          }
-        }
-      },
-      "79673627-51de-4666-8997-2c2ef3517881": {
-        "channels": {
-          "wechatmp": {
-            "enabled": true,
-            "connectionMode": "webhook"
-          }
-        }
-      },
-      "3ca3da23-d8c2-4e42-a7d1-1001ca920641": {
-        "channels": {
-          "wechatmp": {
-            "enabled": true,
-            "connectionMode": "webhook"
-          }
-        }
-      }
-    },
-    "legacyOwnerUid": "c40b6aa2-de1e-49ba-8d50-144411fe78e6"
-  },
-  "enabledPlugins": {
-    "weixinpay@workbuddy-builtin": true,
-    "tencent-docs-plugin@workbuddy-builtin": true,
-    "subscription-gate@workbuddy-builtin": true,
-    "workbuddy-sheetagent@workbuddy-builtin": true,
-    "workbuddy-pptx@workbuddy-builtin": true,
-    "workbuddy-docx@workbuddy-builtin": true,
-    "wecom-a2a-auth@workbuddy-builtin": true,
-    "computer-use@workbuddy-computer-use": true,
-    "browser-use@workbuddy-browser-use": true,
-    "qq-mail@workbuddy-connector-plugins-official": false,
-    "email-gateway@workbuddy-connector-plugins-official": false,
-    "workbuddy-xmind@workbuddy-builtin": true,
-    "hykit@workbuddy-hykit": false
-  },
-  "officeFileAssociationsRepairMarker": "v10:win32:5.13.2:D:\\软件下载\\WorkBuddy\\WorkBuddy.exe:D:\\软件下载\\WorkBuddy\\versions\\5.13.2:WorkBuddy:user:1796985516000:aac,csv,doc,docm,docx,dot,dotm,dotx,html,jpeg,jpg,m4a,md,mht,mhtml,mp3,pdf,png,pot,potm,potx,ppt,pptm,pptx,svg,txt,wav,webp,wps,wpt,xls,xlsm,xlsx,xlt,xltm,xltx,xmind",
-  "autoLaunchDefaultApplied": true,
-  "pluginConfigs": {
-    "hykit@workbuddy-hykit": {
-      "options": {
-        "nodeExecutable": "D:\\软件下载\\WorkBuddy\\versions\\5.13.2\\WorkBuddy-app.exe",
-        "sdkPath": "C:\\Users\\mzy\\.workbuddy\\plugins\\cache\\workbuddy-hykit\\hykit\\1.0.196.04d262edcc6822be\\node_modules\\@tencent\\hykit\\node_modules\\@tencent",
-        "driverExecutable": "C:\\Users\\mzy\\.workbuddy\\plugins\\cache\\workbuddy-computer-use\\computer-use\\1.3.468.58276248\\bin\\workbuddy-cu.exe",
-        "excludedPaths": "[]",
-        "wireFormat": "versionless"
       }
     }
-  },
-  "officeMarkdownDefaultClaimAttempted": true,
-  "variantModels": {},
-  "securityReview": {
-    "modelBehaviorReview": {
-      "enabled": false
-    },
-    "riskContentProtection": {
-      "enabled": false
-    },
-    "assistedApproval": {
-      "enabled": true,
-      "mode": "silent"
-    }
-  },
-  "wecomaibot.lastChatId": "MoZhiYu",
-  "hooks": {
-    "SessionStart": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "C:/Python315/python.exe \"C:/Users/mzy/.workbuddy/zhudong/hook_fast.py\" -Stage start",
-            "timeout": 20
-          }
-        ]
-      }
-    ],
-    "UserPromptSubmit": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "C:/Python315/python.exe \"C:/Users/mzy/.workbuddy/zhudong/hook_fast.py\" -Stage submit",
-            "timeout": 20
-          }
-        ]
-      }
-    ]
-  },
-  "outputStyle": "zhudong-armor",
-  "agent": "zhudong"
+  }
 }
