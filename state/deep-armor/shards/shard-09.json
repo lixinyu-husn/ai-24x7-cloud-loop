@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2026-12-31T14:19:35+00:00",
+ "ts": "2026-12-31T15:51:04+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
@@ -19,7 +19,7 @@
    "horde_live_match": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
    "hf_weight": "bartowski/L3-8B-Stheno-v3.2-exl2",
-   "probed_at": "2026-12-31T14:19:25+00:00",
+   "probed_at": "2026-12-31T15:50:54+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -31,7 +31,7 @@
    "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
    "hf_weight": "blockblockblock/llama-3-70B-Instruct-abliterated-bpw2.25-exl2",
-   "probed_at": "2026-12-31T14:19:25+00:00",
+   "probed_at": "2026-12-31T15:50:54+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -108,6 +108,16 @@
   },
   {
    "provider": "HuggingFace",
+   "model": "kozynthetaquito/Dolphin-Mistral-24B-Venice-Edition-exl2-6bpw-Q4_K_M-GGUF",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
    "model": "Dracones/Midnight-Miqu-70B-v1.5_exl2_2.25bpw",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
@@ -119,16 +129,6 @@
   {
    "provider": "HuggingFace",
    "model": "blockblockblock/gpt2-bpw5.5-exl2",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "",
-   "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
-   "verified": false,
-   "status": 0,
-   "reason": "no_live_horde_match"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "async0x42/Rombos-LLM-V2.5-Qwen-32b-exl2_4.0bpw",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
