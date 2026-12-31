@@ -1,1 +1,67 @@
-{"ts": "2026-12-31 18:43:02", "cloud_ts": "2026-12-31T10:41:37Z", "sig": "spin_telemetry,concurrency_gate,rclone_converge,z_probe|spin=0|dns=False|z=True|age=35", "triad_owner": "legacy", "catalog_total": null, "catalog_coverage_pct": null, "recipe_coverage_pct": null, "verify_pass": true, "receipts": [{"at": "2026-12-31 18:43:01", "action": "rclone_converge", "ok": true, "verified": true, "evidence": "killed=[] mounts=[12092] z=True", "error": "", "wb_pids": [5816, 12836, 15868, 17660, 18328, 25672], "wb_untouched": true}, {"at": "2026-12-31 18:43:02", "action": "z_probe", "ok": true, "verified": true, "evidence": "Z:/Outputs visible=True", "error": "", "wb_pids": [5816, 12836, 15868, 17660, 18328, 25672], "wb_untouched": true}], "actions": ["rclone_converge", "z_probe"], "catalog_hits": 12, "reason": "deterministic historical-catalog match", "wb_pids_alive": [5816, 12836, 15868, 17660, 18328, 25672]}
+{
+ "sig": "spin_telemetry,concurrency_gate,rclone_converge,z_probe|spin=0|dns=False|z=True|age=35",
+ "cloud_ts": "2026-12-31T10:41:37Z",
+ "at": "2026-12-31T10:43:43.556453+00:00",
+ "owner": "",
+ "actions": [
+  "spin_telemetry",
+  "concurrency_gate",
+  "rclone_converge",
+  "z_probe"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 0,
+   "spin_working_2min": 0,
+   "working_sessions": 7,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 1,
+   "peak_minute": 2,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 80688.8,
+   "monitor_z_age_sec": 89303.6,
+   "breaker_age_sec": 4.1,
+   "spool_files": 31029,
+   "spool_bytes": 2305907679,
+   "local_spin_active": true
+  },
+  "concurrency_gate": {
+   "ok": true,
+   "mode": "applied",
+   "before": {
+    "peak_minute_load": 1,
+    "peak_minute": 2,
+    "same_minute_groups": {},
+    "spin_2min": 0,
+    "working_sessions": 7
+   },
+   "after": {
+    "peak_minute_load": 1,
+    "peak_minute": 2,
+    "same_minute_groups": {}
+   },
+   "changes": [],
+   "changed_count": 0,
+   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+  },
+  "rclone_converge": {
+   "ok": true,
+   "mode": "probe_only",
+   "detail": "rclone binary absent; Z:/ probed instead",
+   "z_visible": true
+  },
+  "z_probe": {
+   "ok": true,
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
