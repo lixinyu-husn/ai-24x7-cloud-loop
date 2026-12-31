@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T10:42:19+00:00",
+ "ts": "2026-12-31T10:46:54+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=no-refusal&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16",
-   "probed_at": "2026-12-31T10:42:09+00:00",
+   "probed_at": "2026-12-31T10:46:44+00:00",
    "status": 200,
    "verified": true,
    "sample": "<|channel>thought\nThe user wants me to reply with \"OK\" only\n(Reasoning budget exceeded)\nTime to"
@@ -29,10 +29,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/mini-magnum-12b-v1.1",
-   "probed_at": "2026-12-31T10:42:09+00:00",
+   "probed_at": "2026-12-31T10:46:44+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -40,10 +40,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/Qwen4-35B-A3B-Uncensored",
-   "probed_at": "2026-12-31T10:42:09+00:00",
+   "probed_at": "2026-12-31T10:46:44+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   }
  ],
  "zero_credit": true,
