@@ -3,47 +3,36 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T12:36:08+00:00",
+ "ts": "2026-12-31T12:40:19+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=GGUF&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
- "candidates": 3,
- "probed": 3,
- "verified": 1,
+ "candidates": 2,
+ "probed": 2,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
+   "model": "koboldcpp/L3-8B-Stheno-v3.2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:GGUF",
-   "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
-   "probed_at": "2026-12-31T12:35:58+00:00",
+   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
+   "probed_at": "2026-12-31T12:40:08+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3-0.6B",
+   "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:GGUF",
-   "hf_weight": "koboldcpp/Qwen3-0.6B",
-   "probed_at": "2026-12-31T12:35:58+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "<think>\nOkay, the user just said \"OK only.\" I\n(Reasoning budget exceeded)\nTime to respond now"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:GGUF",
-   "hf_weight": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
-   "probed_at": "2026-12-31T12:35:58+00:00",
+   "hf_weight": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+   "probed_at": "2026-12-31T12:40:08+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   }
  ],
  "zero_credit": true,
