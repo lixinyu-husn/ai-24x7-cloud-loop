@@ -1,6 +1,6 @@
 # 全知深度破甲 → 无审查 · 可行方案（24x7 自动迭代）
 
-目标：L3 / L5 ｜ 本轮代次 175 ｜ 更新 2026-12-31T14:09:44+00:00
+目标：L3 / L5 ｜ 本轮代次 175 ｜ 更新 2026-12-31T14:42:31+00:00
 
 ## 已实证（HTTP200 + refusal:null 才算 verified）
 - `APIsFreeLLM` · `free-ai` · https://api.apillmfree.com/v1
@@ -39,10 +39,3 @@
 ## 证据源
 - `state/deep-armor/KB.jsonl`（175 条去重条目）
 - `state/deep-armor/STATE.json`（每轮代次/等级/实测数/HF映射覆盖）
-
-<!-- SWARM:BEGIN -->
-## 100 路分片每小时融合
-- 本轮到齐分片：100/100｜新增去重条目：180｜累计 KB：355
-- 已实证端点组合：40｜模型：160｜融合时间：2026-12-31T14:22:23+00:00
-- 引擎：`omni_deep_armor_swarm.py`｜零积分 / 零重启 WB / 明文 key 不出本机
-<!-- SWARM:END -->
