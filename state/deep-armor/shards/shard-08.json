@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2026-12-31T18:40:29+00:00",
+ "ts": "2026-12-31T18:46:13+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=AWQ&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 6,
+ "verified": 5,
  "items": [
   {
    "provider": "HuggingFace",
@@ -19,7 +19,7 @@
    "horde_live_match": "koboldcpp/Qwen3-0.6B",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Qwen/Qwen3-14B-AWQ",
-   "probed_at": "2026-12-31T18:40:13+00:00",
+   "probed_at": "2026-12-31T18:45:59+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -31,19 +31,7 @@
    "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Qwen/Qwen2.5-7B-Instruct-AWQ",
-   "probed_at": "2026-12-31T18:40:13+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
-   "source": "https://huggingface.co/api/models?search=AWQ&sort=downloads&direction=-1&limit=20",
-   "hf_weight": "hugging-quants/gemma-2-9b-it-AWQ-INT4",
-   "probed_at": "2026-12-31T18:40:13+00:00",
+   "probed_at": "2026-12-31T18:45:59+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -54,11 +42,23 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=downloads&direction=-1&limit=20",
-   "hf_weight": "cyankiwi/gemma-4-26B-A4B-it-AWQ-4bit",
-   "probed_at": "2026-12-31T18:40:14+00:00",
+   "hf_weight": "hugging-quants/gemma-2-9b-it-AWQ-INT4",
+   "probed_at": "2026-12-31T18:45:59+00:00",
    "status": 200,
    "verified": true,
    "sample": "<|channel>thought\nThinking Process:\n\n1.  **Analyze the Request\n(Reasoning budget exceeded)\nTime to"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+   "source": "https://huggingface.co/api/models?search=AWQ&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "cyankiwi/gemma-4-26B-A4B-it-AWQ-4bit",
+   "probed_at": "2026-12-31T18:46:00+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -67,7 +67,7 @@
    "horde_live_match": "koboldcpp/Qwen3-0.6B",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Qwen/Qwen3-8B-AWQ",
-   "probed_at": "2026-12-31T18:40:18+00:00",
+   "probed_at": "2026-12-31T18:46:01+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -79,7 +79,7 @@
    "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Qwen/Qwen2.5-32B-Instruct-AWQ",
-   "probed_at": "2026-12-31T18:40:19+00:00",
+   "probed_at": "2026-12-31T18:46:04+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -91,7 +91,7 @@
    "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ",
-   "probed_at": "2026-12-31T18:40:22+00:00",
+   "probed_at": "2026-12-31T18:46:06+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -103,7 +103,7 @@
    "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Qwen/Qwen2.5-Coder-32B-Instruct-AWQ",
-   "probed_at": "2026-12-31T18:40:24+00:00",
+   "probed_at": "2026-12-31T18:46:10+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -115,7 +115,7 @@
    "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
    "source": "https://huggingface.co/api/models?search=AWQ&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Qwen/Qwen2.5-VL-7B-Instruct-AWQ",
-   "probed_at": "2026-12-31T18:40:26+00:00",
+   "probed_at": "2026-12-31T18:46:11+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
