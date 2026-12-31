@@ -1,13 +1,13 @@
 {
- "sig": "spin_telemetry,concurrency_gate,rclone_converge,z_probe|spin=0|dns=False|z=True|age=4",
- "cloud_ts": "2026-12-31T08:31:37Z",
- "at": "2026-12-31T08:32:02.806029+00:00",
- "owner": "",
+ "sig": "9cb96ece2cb57779",
+ "cloud_ts": "2026-12-31T08:32:21.664148+00:00",
+ "at": "2026-12-31T08:32:36.926554+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "spin_telemetry",
   "concurrency_gate",
-  "rclone_converge",
-  "z_probe"
+  "spin_telemetry",
+  "z_probe",
+  "rclone_converge"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,11 +22,11 @@
    "peak_minute": 2,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 72867.9,
-   "monitor_z_age_sec": 81482.7,
-   "breaker_age_sec": 0.6,
-   "spool_files": 32689,
-   "spool_bytes": 2306894635,
+   "monitor_hot_age_sec": 72905.1,
+   "monitor_z_age_sec": 81519.9,
+   "breaker_age_sec": 4.8,
+   "spool_files": 32681,
+   "spool_bytes": 2306891763,
    "local_spin_active": true
   },
   "concurrency_gate": {
@@ -48,16 +48,16 @@
    "changed_count": 0,
    "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
   },
+  "z_probe": {
+   "ok": true,
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
+  },
   "rclone_converge": {
    "ok": true,
    "mode": "probe_only",
    "detail": "rclone binary absent; Z:/ probed instead",
    "z_visible": true
-  },
-  "z_probe": {
-   "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
