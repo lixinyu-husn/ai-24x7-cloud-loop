@@ -108536,98 +108536,423 @@
       "base_version": "v1.0.235",
       "project_id": 9526,
       "at": "2026-12-31T02:35:43+00:00"
+    },
+    "5348ba4d33445558": {
+      "uid": "5348ba4d33445558",
+      "source": "github",
+      "title": "main1015/CodeLens",
+      "url": "https://github.com/main1015/CodeLens",
+      "text": "CodeLens — 本地 Agent 驱动的代码分析与依赖可视化平台  本方案整理了一套本地 Agent 与 Web 仪表盘解耦的代码项目分析工具需求与第一版实现蓝图：通过独立运行的本地 Agent 扫描项目（统计文件大小、函数数量、圈复杂度与引用关系，并实时监控文件变动），再通过 WebSocket 将分析结果推送至明亮清爽的 Web 仪表盘，支持交互式依赖关系图、复杂度热力图、SVG/PDF 导出及 AI 智能代码解释。",
+      "domain": "复杂系统",
+      "operator": "scan",
+      "perspective": "应用",
+      "base_version": "v1.0.242",
+      "project_id": 9750,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "a982edc627ad0d41": {
+      "uid": "a982edc627ad0d41",
+      "source": "github",
+      "title": "wxquare/reliable-system-design",
+      "url": "https://github.com/wxquare/reliable-system-design",
+      "text": "Reliable System Design — 系统设计基础、可靠性机制与复杂业务实践",
+      "domain": "复杂系统",
+      "operator": "scan",
+      "perspective": "应用",
+      "base_version": "v1.0.242",
+      "project_id": 9750,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "d0770e58e05e82eb": {
+      "uid": "d0770e58e05e82eb",
+      "source": "github",
+      "title": "Temo456/orbitops",
+      "url": "https://github.com/Temo456/orbitops",
+      "text": "OrbitOps · 自托管的 Linux 对话运维控制台，支持本地大模型、Docker、systemd、文件上传和操作审计。",
+      "domain": "大模型",
+      "operator": "scan",
+      "perspective": "反例",
+      "base_version": "v1.0.242",
+      "project_id": 9751,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "90317d758be6a56a": {
+      "uid": "90317d758be6a56a",
+      "source": "github",
+      "title": "DaBinBinah/dsh-bigbridge",
+      "url": "https://github.com/DaBinBinah/dsh-bigbridge",
+      "text": "DSH大桥：登录自己的 WorkBuddy，就能在 DSH（DeepSeek Harness）里用它的模型 · X/推特 @yedabinbinah",
+      "domain": "大模型",
+      "operator": "scan",
+      "perspective": "反例",
+      "base_version": "v1.0.242",
+      "project_id": 9751,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "f1725d0e363d86db": {
+      "uid": "f1725d0e363d86db",
+      "source": "github",
+      "title": "scale-org-B/oa-system",
+      "url": "https://github.com/scale-org-B/oa-system",
+      "text": "Copy of ZhengDevLevel1/oa-system: 企业分布式协同办公系统（OA System）",
+      "domain": "分布式系统",
+      "operator": "scan",
+      "perspective": "元认知",
+      "base_version": "v1.0.242",
+      "project_id": 9752,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "33dc434709c489b3": {
+      "uid": "33dc434709c489b3",
+      "source": "github",
+      "title": "zorlan/xianverse",
+      "url": "https://github.com/zorlan/xianverse",
+      "text": "栖贤宇宙-人工智能对齐项目",
+      "domain": "人工智能",
+      "operator": "scan",
+      "perspective": "证据",
+      "base_version": "v1.0.242",
+      "project_id": 9755,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "7fc67b76292d75ae": {
+      "uid": "7fc67b76292d75ae",
+      "source": "github",
+      "title": "haha6464/SnapTally",
+      "url": "https://github.com/haha6464/SnapTally",
+      "text": "本地优先的 Android AI 记账应用，支持自然语言拆账、自定义模型、消费分析与加密备份。",
+      "domain": "语言与语义",
+      "operator": "scan",
+      "perspective": "应用",
+      "base_version": "v1.0.242",
+      "project_id": 9758,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "0d3dc6bb5f50f11f": {
+      "uid": "0d3dc6bb5f50f11f",
+      "source": "github",
+      "title": "JSH-BITSAE/dsh-launch-panel",
+      "url": "https://github.com/JSH-BITSAE/dsh-launch-panel",
+      "text": "DSH综合控制面板：Windows 上的 DeepSeek Harness 轻量原生控制台。一屏查看运行中会话数、API 服务状态、DSH 版本、系统资源与账户余额；一键打开 Web UI、重启面板、重启或安全结束 DSH。",
+      "domain": "开源生态",
+      "operator": "scan",
+      "perspective": "元认知",
+      "base_version": "v1.0.242",
+      "project_id": 9760,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "46a832430abe1a86": {
+      "uid": "46a832430abe1a86",
+      "source": "github",
+      "title": "sgld007/sgld007",
+      "url": "https://github.com/sgld007/sgld007",
+      "text": "苏格拉底的 GitHub 主页 · 网络安全 / 渗透与 Linux 运维",
+      "domain": "网络安全",
+      "operator": "scan",
+      "perspective": "事实",
+      "base_version": "v1.0.242",
+      "project_id": 9761,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "2b7a7075aba1a6fa": {
+      "uid": "2b7a7075aba1a6fa",
+      "source": "github",
+      "title": "johnnyliat/vpsdazi",
+      "url": "https://github.com/johnnyliat/vpsdazi",
+      "text": "VPS搭子是一款面向 Debian / Ubuntu 的开源中文 VPS 工具箱，集新机初始化、系统与网络优化、SSH 安全配置、常用脚本和日常运维命令于一体。先检测，再推荐，按需配置，支持备份与恢复。源于个人日常使用需求，将常用操作整理成中文菜单，新手容易上手，熟手随用随开。欢迎使用，也欢迎 Fork 后按自己的需求和使用习惯定制，打造适合自己的 VPS 工具箱。",
+      "domain": "网络安全",
+      "operator": "scan",
+      "perspective": "事实",
+      "base_version": "v1.0.242",
+      "project_id": 9761,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "ec39adbdb1b08b7d": {
+      "uid": "ec39adbdb1b08b7d",
+      "source": "github",
+      "title": "17386007248-lang/personal-web",
+      "url": "https://github.com/17386007248-lang/personal-web",
+      "text": "计算机专业学生｜人工智能方向 邮箱：3026777211@qq.com GitHub：github.com/17386007248-lang 求职意向：Python 后端开发实习生 / AI 应用开发实习生 教育背景 学校名称｜计算机相关专业｜本科/专科 20XX.09—20XX.06 主修课程：Python 程序设计、数据结构、数据库原理、计算机网络、人工智能基础（按照你的真实课程填写） 专业技能 - 掌握 Python 基础语法、函数、面向对象编程和常用数据结构。 - 能够使用 FastAPI 开发 RESTful API，完成参数校验、异常处理和接口文档生成。 数据增删改查及关联数据管理了解 TF-IDF、余弦相似度、文本分词等自然语言处理基础算法。",
+      "domain": "数学基础",
+      "operator": "scan",
+      "perspective": "机制",
+      "base_version": "v1.0.242",
+      "project_id": 9762,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "b9dda2c6b0a5a273": {
+      "uid": "b9dda2c6b0a5a273",
+      "source": "github",
+      "title": "2winter-dev/hardware-for-software-engineers",
+      "url": "https://github.com/2winter-dev/hardware-for-software-engineers",
+      "text": "给软件工程师看的硬件入门小册子。19 章、12 个随章实验、53 张实拍照片。在 3D 实验室里自己接线，观察电容充放电、电阻升温和电机堵转。还有 ESP32 实操、宠物定位器桌面原型和可编程电子会牌。支持离线阅读。",
+      "domain": "软件工程",
+      "operator": "scan",
+      "perspective": "证据",
+      "base_version": "v1.0.242",
+      "project_id": 9763,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "b9b6426a3613ef54": {
+      "uid": "b9b6426a3613ef54",
+      "source": "github",
+      "title": "NAKADAO0/SE_Homework02",
+      "url": "https://github.com/NAKADAO0/SE_Homework02",
+      "text": "软件工程与项目实践第二次作业",
+      "domain": "软件工程",
+      "operator": "scan",
+      "perspective": "证据",
+      "base_version": "v1.0.242",
+      "project_id": 9763,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "5afeeb73624b2652": {
+      "uid": "5afeeb73624b2652",
+      "source": "github",
+      "title": "bgruiiii/microtrait-extractor",
+      "url": "https://github.com/bgruiiii/microtrait-extractor",
+      "text": "微生物表面性状文献提参、证据核对与历史数据管理的 Python 命令行工具",
+      "domain": "历史文献",
+      "operator": "scan",
+      "perspective": "缺口",
+      "base_version": "v1.0.242",
+      "project_id": 9764,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "7d01388dc591b2a6": {
+      "uid": "7d01388dc591b2a6",
+      "source": "github",
+      "title": "davidmartinez214/project-notes-3f4359ca142bfdc14c86",
+      "url": "https://github.com/davidmartinez214/project-notes-3f4359ca142bfdc14c86",
+      "text": "基于YOLOv8的路面缺陷实例分割检测系统，支持图片、视频及摄像头输入，实现裂缝、坑洼、道路三类缺陷检测。包含1500张标注数据集、训练模型、完整源码及教程。功能包括实时显示目标位置、数量、置信度，支持批量检测、阈值调整及结果保存，环境为Python3.9搭配PyQt5、Pycharm等工具。",
+      "domain": "数据工程",
+      "operator": "read",
+      "perspective": "关联",
+      "base_version": "v1.0.242",
+      "project_id": 9765,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "09652c5fd3c0cb83": {
+      "uid": "09652c5fd3c0cb83",
+      "source": "github",
+      "title": "WilliamWang6586/JLU-xinshengbaixiaosheng",
+      "url": "https://github.com/WilliamWang6586/JLU-xinshengbaixiaosheng",
+      "text": "吉林大学本科知识库 Skill - 转专业/培养方案/保研/英语考试，内置2026年各学院转专业实施细则（167页）、2025年转专业招收政策汇总、24个学院专业培养方案、11篇学长学姐转专业真实经验、英语分级考试真题与四级备考资料。可回答：转专业条件名额与笔试面试要求、GPA计算与提升方法、车辆工程/交通运输等专业课程结构与学分、专业所在校区、英语分级考试题型、大一课程规划等问题。数据源自吉林大学官方文件与学生经验整理，回答有据可查。",
+      "domain": "数据工程",
+      "operator": "read",
+      "perspective": "关联",
+      "base_version": "v1.0.242",
+      "project_id": 9765,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "583ae2fcc3f8215a": {
+      "uid": "583ae2fcc3f8215a",
+      "source": "github",
+      "title": "joe-qai/primary-middle-poetry",
+      "url": "https://github.com/joe-qai/primary-middle-poetry",
+      "text": "墨韵 · K12 语文诗歌学习站：456 条诗词、文言散文、现代诗、国外诗与 9 组名人专题，含难字 ruby 注音、译文、赏析与考点；456 篇预生成朗读 MP3（约 350 分钟）支持逐句高亮；内置五关闯关、听音辨诗、九宫格对诗与扫码直达单篇的国风分享卡。纯静态零外部依赖，GitHub Pages 自动发布；篇目依教育部语文课标整理，对照见 docs/curriculum-gaps.md。 | Static K12 Chinese poetry & prose site with ruby pinyin, 456 narrated audio tracks, quizzes and share cards.",
+      "domain": "教育学习",
+      "operator": "read",
+      "perspective": "反例",
+      "base_version": "v1.0.242",
+      "project_id": 9767,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "9ab2f3f814fb0fda": {
+      "uid": "9ab2f3f814fb0fda",
+      "source": "github",
+      "title": "NPU-HC/HCourses",
+      "url": "https://github.com/NPU-HC/HCourses",
+      "text": "西北工业大学 教育实验学院/未来技术学院/学科交叉中心 的课程学习资料汇总",
+      "domain": "教育学习",
+      "operator": "read",
+      "perspective": "反例",
+      "base_version": "v1.0.242",
+      "project_id": 9767,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "b47407fbddec55fe": {
+      "uid": "b47407fbddec55fe",
+      "source": "github",
+      "title": "hanyuejin519-beep/yingxian-pagoda",
+      "url": "https://github.com/hanyuejin519-beep/yingxian-pagoda",
+      "text": "千年回响 · 应县木塔旅游形象的投射与感知｜游客点评、专题报道、三维木塔与双层知识图谱",
+      "domain": "知识图谱",
+      "operator": "read",
+      "perspective": "事实",
+      "base_version": "v1.0.242",
+      "project_id": 9769,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "38563473f8f2304b": {
+      "uid": "38563473f8f2304b",
+      "source": "github",
+      "title": "CMDRKilmer/NoteGo",
+      "url": "https://github.com/CMDRKilmer/NoteGo",
+      "text": "本地优先的 Markdown 知识库 — Tauri 2 + React 18 + SQLite，类 Obsidian 双向链接/图谱/S3 同步",
+      "domain": "知识图谱",
+      "operator": "read",
+      "perspective": "事实",
+      "base_version": "v1.0.242",
+      "project_id": 9769,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "ee3fb09b62aad022": {
+      "uid": "ee3fb09b62aad022",
+      "source": "github",
+      "title": "NeilGuanTianHao/-",
+      "url": "https://github.com/NeilGuanTianHao/-",
+      "text": "杭州芯枢未来娃娃抓取交付项目，所用机器人为银河通用Galbot机器人，轮式双臂夹爪机器人",
+      "domain": "机器人",
+      "operator": "read",
+      "perspective": "缺口",
+      "base_version": "v1.0.242",
+      "project_id": 9772,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "2d7013c159ed3708": {
+      "uid": "2d7013c159ed3708",
+      "source": "github",
+      "title": "ChenXingLing/Meanwhile",
+      "url": "https://github.com/ChenXingLing/Meanwhile",
+      "text": "此间·Meanwhile：面向DSH AuraBot QQ聊天机器人的自主生活整合「在你与我交谈的间隙，生活从未停止」",
+      "domain": "机器人",
+      "operator": "read",
+      "perspective": "缺口",
+      "base_version": "v1.0.242",
+      "project_id": 9772,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "bda19ca3a6236026": {
+      "uid": "bda19ca3a6236026",
+      "source": "github",
+      "title": "oliviaturner531/project-notes-34a5be28b47e28f1484b",
+      "url": "https://github.com/oliviaturner531/project-notes-34a5be28b47e28f1484b",
+      "text": "本系统是一个基于计算机科学的线上教学资源推荐平台，旨在为用户提供高效的学习资源搜索和推荐服务。系统包含用户资料管理、资源分类、搜索匹配和推荐算法等模块。采用先进的数据挖掘和人工智能技术，为不同需求的学习者精准推荐所需教学资源。",
+      "domain": "能源系统",
+      "operator": "read",
+      "perspective": "事实",
+      "base_version": "v1.0.242",
+      "project_id": 9777,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "f5db3f5617ba9e4e": {
+      "uid": "f5db3f5617ba9e4e",
+      "source": "github",
+      "title": "joosuw/lecaihui-h5-showcase",
+      "url": "https://github.com/joosuw/lecaihui-h5-showcase",
+      "text": "最新合买源码功能展示｜乐彩汇合买系统 H5：合买大厅、方案认购、实时开奖、选号投注、合买方案与会员中心。仅展示功能与页面，源码不公开；TG：@All12123。",
+      "domain": "能源系统",
+      "operator": "read",
+      "perspective": "事实",
+      "base_version": "v1.0.242",
+      "project_id": 9777,
+      "at": "2026-12-31T04:52:18+00:00"
+    },
+    "fa62103981fb1c2e": {
+      "uid": "fa62103981fb1c2e",
+      "source": "github",
+      "title": "sibaihua/qitianlingtang",
+      "url": "https://github.com/sibaihua/qitianlingtang",
+      "text": "七天灵堂 · 七天学堂成绩查询 Web 应用：OAuth 登录 / 访客模式、等第趋势、科目雷达图、答题卡与试卷、可隐藏信息的分享报告",
+      "domain": "信息科学",
+      "operator": "read",
+      "perspective": "机制",
+      "base_version": "v1.0.242",
+      "project_id": 9778,
+      "at": "2026-12-31T04:52:18+00:00"
     }
   },
   "rules": {
     "人工智能|scan": {
       "domain": "人工智能",
       "operator": "scan",
-      "perspective": "事实",
-      "hits": 10,
-      "last_project_id": 9436,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "证据",
+      "hits": 11,
+      "last_project_id": 9755,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "自动化系统|scan": {
       "domain": "自动化系统",
       "operator": "scan",
-      "perspective": "机制",
-      "hits": 10,
-      "last_project_id": 9437,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "缺口",
+      "hits": 11,
+      "last_project_id": 9756,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "生物信息|scan": {
       "domain": "生物信息",
       "operator": "scan",
-      "perspective": "证据",
-      "hits": 10,
-      "last_project_id": 9438,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "关联",
+      "hits": 11,
+      "last_project_id": 9757,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "语言与语义|scan": {
       "domain": "语言与语义",
       "operator": "scan",
-      "perspective": "缺口",
-      "hits": 10,
-      "last_project_id": 9439,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "应用",
+      "hits": 11,
+      "last_project_id": 9758,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "社会计算|scan": {
       "domain": "社会计算",
       "operator": "scan",
-      "perspective": "关联",
-      "hits": 10,
-      "last_project_id": 9440,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "反例",
+      "hits": 11,
+      "last_project_id": 9759,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "开源生态|scan": {
       "domain": "开源生态",
       "operator": "scan",
-      "perspective": "应用",
-      "hits": 11,
-      "last_project_id": 9441,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "元认知",
+      "hits": 12,
+      "last_project_id": 9760,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "网络安全|scan": {
       "domain": "网络安全",
       "operator": "scan",
-      "perspective": "反例",
-      "hits": 9,
-      "last_project_id": 9442,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "事实",
+      "hits": 10,
+      "last_project_id": 9761,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "数学基础|scan": {
       "domain": "数学基础",
       "operator": "scan",
-      "perspective": "元认知",
-      "hits": 10,
-      "last_project_id": 9443,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "机制",
+      "hits": 11,
+      "last_project_id": 9762,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "软件工程|scan": {
       "domain": "软件工程",
       "operator": "scan",
-      "perspective": "事实",
-      "hits": 9,
-      "last_project_id": 9444,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "证据",
+      "hits": 10,
+      "last_project_id": 9763,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "历史文献|scan": {
       "domain": "历史文献",
       "operator": "scan",
-      "perspective": "机制",
-      "hits": 10,
-      "last_project_id": 9445,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "缺口",
+      "hits": 11,
+      "last_project_id": 9764,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "数据工程|scan": {
       "domain": "数据工程",
@@ -108785,128 +109110,128 @@
     "复杂系统|scan": {
       "domain": "复杂系统",
       "operator": "scan",
-      "perspective": "缺口",
-      "hits": 11,
-      "last_project_id": 9431,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "应用",
+      "hits": 12,
+      "last_project_id": 9750,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "大模型|scan": {
       "domain": "大模型",
       "operator": "scan",
-      "perspective": "关联",
-      "hits": 11,
-      "last_project_id": 9432,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "反例",
+      "hits": 12,
+      "last_project_id": 9751,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "分布式系统|scan": {
       "domain": "分布式系统",
       "operator": "scan",
-      "perspective": "应用",
-      "hits": 10,
-      "last_project_id": 9433,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "元认知",
+      "hits": 11,
+      "last_project_id": 9752,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "物理前沿|scan": {
       "domain": "物理前沿",
       "operator": "scan",
-      "perspective": "反例",
-      "hits": 10,
-      "last_project_id": 9434,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "事实",
+      "hits": 11,
+      "last_project_id": 9753,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "产品与工具|read": {
       "domain": "产品与工具",
       "operator": "read",
-      "perspective": "元认知",
-      "hits": 10,
-      "last_project_id": 7411,
-      "last_version": "v1.0.183",
-      "at": "2026-12-30T08:38:23+00:00"
+      "perspective": "机制",
+      "hits": 11,
+      "last_project_id": 9786,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "人工智能|read": {
       "domain": "人工智能",
       "operator": "read",
-      "perspective": "事实",
-      "hits": 9,
-      "last_project_id": 7412,
-      "last_version": "v1.0.183",
-      "at": "2026-12-30T08:38:23+00:00"
+      "perspective": "证据",
+      "hits": 10,
+      "last_project_id": 9787,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "自动化系统|read": {
       "domain": "自动化系统",
       "operator": "read",
-      "perspective": "机制",
-      "hits": 10,
-      "last_project_id": 7413,
-      "last_version": "v1.0.183",
-      "at": "2026-12-30T08:38:23+00:00"
+      "perspective": "缺口",
+      "hits": 11,
+      "last_project_id": 9788,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "生物信息|read": {
       "domain": "生物信息",
       "operator": "read",
-      "perspective": "证据",
-      "hits": 9,
-      "last_project_id": 7414,
-      "last_version": "v1.0.183",
-      "at": "2026-12-30T08:38:23+00:00"
+      "perspective": "关联",
+      "hits": 10,
+      "last_project_id": 9789,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "语言与语义|read": {
       "domain": "语言与语义",
       "operator": "read",
-      "perspective": "缺口",
-      "hits": 9,
-      "last_project_id": 7415,
-      "last_version": "v1.0.183",
-      "at": "2026-12-30T08:38:23+00:00"
+      "perspective": "应用",
+      "hits": 10,
+      "last_project_id": 9790,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "社会计算|read": {
       "domain": "社会计算",
       "operator": "read",
-      "perspective": "关联",
-      "hits": 8,
-      "last_project_id": 7416,
-      "last_version": "v1.0.183",
-      "at": "2026-12-30T08:38:23+00:00"
+      "perspective": "反例",
+      "hits": 9,
+      "last_project_id": 9791,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "开源生态|read": {
       "domain": "开源生态",
       "operator": "read",
-      "perspective": "应用",
-      "hits": 8,
-      "last_project_id": 7417,
-      "last_version": "v1.0.183",
-      "at": "2026-12-30T08:38:23+00:00"
+      "perspective": "元认知",
+      "hits": 9,
+      "last_project_id": 9792,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "网络安全|read": {
       "domain": "网络安全",
       "operator": "read",
-      "perspective": "反例",
-      "hits": 10,
-      "last_project_id": 7418,
-      "last_version": "v1.0.183",
-      "at": "2026-12-30T08:38:23+00:00"
+      "perspective": "事实",
+      "hits": 11,
+      "last_project_id": 9793,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "数学基础|read": {
       "domain": "数学基础",
       "operator": "read",
       "perspective": "机制",
-      "hits": 10,
-      "last_project_id": 8750,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 11,
+      "last_project_id": 9794,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "软件工程|read": {
       "domain": "软件工程",
       "operator": "read",
       "perspective": "证据",
-      "hits": 11,
-      "last_project_id": 8751,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 12,
+      "last_project_id": 9795,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "历史文献|read": {
       "domain": "历史文献",
@@ -108921,73 +109246,73 @@
       "domain": "数据工程",
       "operator": "read",
       "perspective": "关联",
-      "hits": 11,
-      "last_project_id": 8753,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 12,
+      "last_project_id": 9765,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "量子信息|read": {
       "domain": "量子信息",
       "operator": "read",
       "perspective": "应用",
-      "hits": 11,
-      "last_project_id": 8754,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 12,
+      "last_project_id": 9766,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "教育学习|read": {
       "domain": "教育学习",
       "operator": "read",
       "perspective": "反例",
-      "hits": 11,
-      "last_project_id": 8755,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 12,
+      "last_project_id": 9767,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "空间信息|read": {
       "domain": "空间信息",
       "operator": "read",
       "perspective": "元认知",
-      "hits": 11,
-      "last_project_id": 8756,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 12,
+      "last_project_id": 9768,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "知识图谱|read": {
       "domain": "知识图谱",
       "operator": "read",
       "perspective": "事实",
-      "hits": 12,
-      "last_project_id": 8757,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 13,
+      "last_project_id": 9769,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "演化算法|read": {
       "domain": "演化算法",
       "operator": "read",
       "perspective": "机制",
-      "hits": 11,
-      "last_project_id": 8758,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 12,
+      "last_project_id": 9770,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "天文观测|read": {
       "domain": "天文观测",
       "operator": "read",
       "perspective": "证据",
-      "hits": 12,
-      "last_project_id": 8759,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 13,
+      "last_project_id": 9771,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "机器人|read": {
       "domain": "机器人",
       "operator": "read",
       "perspective": "缺口",
-      "hits": 11,
-      "last_project_id": 8760,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 12,
+      "last_project_id": 9772,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "历史文献|recognize": {
       "domain": "历史文献",
@@ -109100,92 +109425,92 @@
     "经济与产业|summarize": {
       "domain": "经济与产业",
       "operator": "summarize",
-      "perspective": "缺口",
-      "hits": 10,
-      "last_project_id": 9498,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "应用",
+      "hits": 11,
+      "last_project_id": 9817,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "能源系统|summarize": {
       "domain": "能源系统",
       "operator": "summarize",
-      "perspective": "关联",
-      "hits": 9,
-      "last_project_id": 9499,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "反例",
+      "hits": 10,
+      "last_project_id": 9818,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "信息科学|summarize": {
       "domain": "信息科学",
       "operator": "summarize",
-      "perspective": "应用",
-      "hits": 8,
-      "last_project_id": 8488,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "元认知",
+      "hits": 9,
+      "last_project_id": 9819,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "认知科学|summarize": {
       "domain": "认知科学",
       "operator": "summarize",
-      "perspective": "反例",
-      "hits": 7,
-      "last_project_id": 8489,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "事实",
+      "hits": 8,
+      "last_project_id": 9820,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "材料科学|summarize": {
       "domain": "材料科学",
       "operator": "summarize",
-      "perspective": "元认知",
-      "hits": 7,
-      "last_project_id": 8490,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "机制",
+      "hits": 8,
+      "last_project_id": 9821,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "多模态理解|summarize": {
       "domain": "多模态理解",
       "operator": "summarize",
-      "perspective": "事实",
-      "hits": 8,
-      "last_project_id": 8491,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "证据",
+      "hits": 9,
+      "last_project_id": 9822,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "复杂系统|summarize": {
       "domain": "复杂系统",
       "operator": "summarize",
-      "perspective": "机制",
-      "hits": 8,
-      "last_project_id": 8492,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "缺口",
+      "hits": 9,
+      "last_project_id": 9823,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "大模型|summarize": {
       "domain": "大模型",
       "operator": "summarize",
-      "perspective": "证据",
-      "hits": 10,
-      "last_project_id": 8493,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "关联",
+      "hits": 11,
+      "last_project_id": 9824,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "分布式系统|summarize": {
       "domain": "分布式系统",
       "operator": "summarize",
-      "perspective": "缺口",
-      "hits": 9,
-      "last_project_id": 7450,
-      "last_version": "v1.0.184",
-      "at": "2026-12-30T08:51:56+00:00"
+      "perspective": "应用",
+      "hits": 10,
+      "last_project_id": 9825,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "物理前沿|summarize": {
       "domain": "物理前沿",
       "operator": "summarize",
-      "perspective": "关联",
-      "hits": 10,
-      "last_project_id": 8463,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "反例",
+      "hits": 11,
+      "last_project_id": 9826,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "产品与工具|summarize": {
       "domain": "产品与工具",
@@ -109235,164 +109560,164 @@
     "社会计算|summarize": {
       "domain": "社会计算",
       "operator": "summarize",
-      "perspective": "证据",
-      "hits": 11,
-      "last_project_id": 8469,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "关联",
+      "hits": 12,
+      "last_project_id": 9800,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "开源生态|summarize": {
       "domain": "开源生态",
       "operator": "summarize",
-      "perspective": "缺口",
-      "hits": 10,
-      "last_project_id": 8470,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "应用",
+      "hits": 11,
+      "last_project_id": 9801,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "网络安全|summarize": {
       "domain": "网络安全",
       "operator": "summarize",
-      "perspective": "关联",
-      "hits": 10,
-      "last_project_id": 8471,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "反例",
+      "hits": 11,
+      "last_project_id": 9802,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "数学基础|summarize": {
       "domain": "数学基础",
       "operator": "summarize",
-      "perspective": "应用",
-      "hits": 10,
-      "last_project_id": 8472,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "元认知",
+      "hits": 11,
+      "last_project_id": 9803,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "软件工程|summarize": {
       "domain": "软件工程",
       "operator": "summarize",
-      "perspective": "反例",
-      "hits": 11,
-      "last_project_id": 8473,
-      "last_version": "v1.0.209",
-      "at": "2026-12-30T13:14:02+00:00"
+      "perspective": "事实",
+      "hits": 12,
+      "last_project_id": 9804,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "历史文献|summarize": {
       "domain": "历史文献",
       "operator": "summarize",
-      "perspective": "元认知",
-      "hits": 11,
-      "last_project_id": 9486,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "机制",
+      "hits": 12,
+      "last_project_id": 9805,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "数据工程|summarize": {
       "domain": "数据工程",
       "operator": "summarize",
-      "perspective": "事实",
-      "hits": 11,
-      "last_project_id": 9487,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "证据",
+      "hits": 12,
+      "last_project_id": 9806,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "量子信息|summarize": {
       "domain": "量子信息",
       "operator": "summarize",
-      "perspective": "机制",
-      "hits": 10,
-      "last_project_id": 9488,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "缺口",
+      "hits": 11,
+      "last_project_id": 9807,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "教育学习|summarize": {
       "domain": "教育学习",
       "operator": "summarize",
-      "perspective": "证据",
-      "hits": 10,
-      "last_project_id": 9489,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "关联",
+      "hits": 11,
+      "last_project_id": 9808,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "空间信息|summarize": {
       "domain": "空间信息",
       "operator": "summarize",
-      "perspective": "缺口",
-      "hits": 11,
-      "last_project_id": 9490,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "应用",
+      "hits": 12,
+      "last_project_id": 9809,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "知识图谱|summarize": {
       "domain": "知识图谱",
       "operator": "summarize",
-      "perspective": "关联",
-      "hits": 11,
-      "last_project_id": 9491,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "反例",
+      "hits": 12,
+      "last_project_id": 9810,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "演化算法|summarize": {
       "domain": "演化算法",
       "operator": "summarize",
-      "perspective": "应用",
-      "hits": 12,
-      "last_project_id": 9492,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "元认知",
+      "hits": 13,
+      "last_project_id": 9811,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "天文观测|summarize": {
       "domain": "天文观测",
       "operator": "summarize",
-      "perspective": "反例",
-      "hits": 11,
-      "last_project_id": 9493,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "事实",
+      "hits": 12,
+      "last_project_id": 9812,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "机器人|summarize": {
       "domain": "机器人",
       "operator": "summarize",
-      "perspective": "元认知",
-      "hits": 12,
-      "last_project_id": 9494,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "机制",
+      "hits": 13,
+      "last_project_id": 9813,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "哲学与方法论|summarize": {
       "domain": "哲学与方法论",
       "operator": "summarize",
-      "perspective": "事实",
-      "hits": 11,
-      "last_project_id": 9495,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "证据",
+      "hits": 12,
+      "last_project_id": 9814,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "算力与芯片|summarize": {
       "domain": "算力与芯片",
       "operator": "summarize",
-      "perspective": "机制",
-      "hits": 11,
-      "last_project_id": 9496,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "缺口",
+      "hits": 12,
+      "last_project_id": 9815,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "边缘计算|classify": {
       "domain": "边缘计算",
       "operator": "classify",
       "perspective": "关联",
-      "hits": 10,
-      "last_project_id": 8804,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 11,
+      "last_project_id": 9848,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "经济与产业|classify": {
       "domain": "经济与产业",
       "operator": "classify",
       "perspective": "应用",
-      "hits": 10,
-      "last_project_id": 8805,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 11,
+      "last_project_id": 9849,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "能源系统|classify": {
       "domain": "能源系统",
@@ -111693,28 +112018,28 @@
       "domain": "哲学与方法论",
       "operator": "read",
       "perspective": "关联",
-      "hits": 11,
-      "last_project_id": 8761,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 12,
+      "last_project_id": 9773,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "算力与芯片|read": {
       "domain": "算力与芯片",
       "operator": "read",
       "perspective": "应用",
-      "hits": 10,
-      "last_project_id": 8762,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 11,
+      "last_project_id": 9774,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "边缘计算|read": {
       "domain": "边缘计算",
       "operator": "read",
       "perspective": "反例",
-      "hits": 10,
-      "last_project_id": 8763,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 11,
+      "last_project_id": 9775,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "经济与产业|comprehend": {
       "domain": "经济与产业",
@@ -111899,38 +112224,38 @@
     "历史文献|comprehend": {
       "domain": "历史文献",
       "operator": "comprehend",
-      "perspective": "应用",
-      "hits": 10,
-      "last_project_id": 9103,
-      "last_version": "v1.0.224",
-      "at": "2026-12-30T21:21:38+00:00"
+      "perspective": "缺口",
+      "hits": 11,
+      "last_project_id": 9796,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "数据工程|comprehend": {
       "domain": "数据工程",
       "operator": "comprehend",
-      "perspective": "反例",
-      "hits": 10,
-      "last_project_id": 9104,
-      "last_version": "v1.0.224",
-      "at": "2026-12-30T21:21:38+00:00"
+      "perspective": "关联",
+      "hits": 11,
+      "last_project_id": 9797,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "量子信息|comprehend": {
       "domain": "量子信息",
       "operator": "comprehend",
-      "perspective": "元认知",
-      "hits": 9,
-      "last_project_id": 9105,
-      "last_version": "v1.0.224",
-      "at": "2026-12-30T21:21:38+00:00"
+      "perspective": "应用",
+      "hits": 10,
+      "last_project_id": 9798,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "教育学习|comprehend": {
       "domain": "教育学习",
       "operator": "comprehend",
-      "perspective": "事实",
-      "hits": 10,
-      "last_project_id": 9106,
-      "last_version": "v1.0.224",
-      "at": "2026-12-30T21:21:38+00:00"
+      "perspective": "反例",
+      "hits": 11,
+      "last_project_id": 9799,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "空间信息|comprehend": {
       "domain": "空间信息",
@@ -111972,82 +112297,82 @@
       "domain": "量子信息",
       "operator": "classify",
       "perspective": "缺口",
-      "hits": 10,
-      "last_project_id": 8827,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 11,
+      "last_project_id": 9839,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "教育学习|classify": {
       "domain": "教育学习",
       "operator": "classify",
       "perspective": "关联",
-      "hits": 9,
-      "last_project_id": 8828,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 10,
+      "last_project_id": 9840,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "空间信息|classify": {
       "domain": "空间信息",
       "operator": "classify",
       "perspective": "应用",
-      "hits": 9,
-      "last_project_id": 8829,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 10,
+      "last_project_id": 9841,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "知识图谱|classify": {
       "domain": "知识图谱",
       "operator": "classify",
       "perspective": "反例",
-      "hits": 8,
-      "last_project_id": 8830,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 9,
+      "last_project_id": 9842,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "演化算法|classify": {
       "domain": "演化算法",
       "operator": "classify",
       "perspective": "元认知",
-      "hits": 7,
-      "last_project_id": 8831,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 8,
+      "last_project_id": 9843,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "天文观测|classify": {
       "domain": "天文观测",
       "operator": "classify",
       "perspective": "事实",
-      "hits": 8,
-      "last_project_id": 8832,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 9,
+      "last_project_id": 9844,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "机器人|classify": {
       "domain": "机器人",
       "operator": "classify",
       "perspective": "机制",
-      "hits": 8,
-      "last_project_id": 8833,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 9,
+      "last_project_id": 9845,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "哲学与方法论|classify": {
       "domain": "哲学与方法论",
       "operator": "classify",
       "perspective": "证据",
-      "hits": 9,
-      "last_project_id": 8834,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 10,
+      "last_project_id": 9846,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "算力与芯片|classify": {
       "domain": "算力与芯片",
       "operator": "classify",
-      "perspective": "机制",
-      "hits": 8,
-      "last_project_id": 7472,
-      "last_version": "v1.0.184",
-      "at": "2026-12-30T08:51:56+00:00"
+      "perspective": "缺口",
+      "hits": 9,
+      "last_project_id": 9847,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "复杂系统|classify": {
       "domain": "复杂系统",
@@ -112089,100 +112414,100 @@
       "domain": "产品与工具",
       "operator": "classify",
       "perspective": "元认知",
-      "hits": 10,
-      "last_project_id": 8815,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 11,
+      "last_project_id": 9827,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "人工智能|classify": {
       "domain": "人工智能",
       "operator": "classify",
       "perspective": "事实",
-      "hits": 10,
-      "last_project_id": 8816,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 11,
+      "last_project_id": 9828,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "自动化系统|classify": {
       "domain": "自动化系统",
       "operator": "classify",
       "perspective": "机制",
-      "hits": 11,
-      "last_project_id": 8817,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 12,
+      "last_project_id": 9829,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "生物信息|classify": {
       "domain": "生物信息",
       "operator": "classify",
       "perspective": "证据",
-      "hits": 11,
-      "last_project_id": 8818,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 12,
+      "last_project_id": 9830,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "语言与语义|classify": {
       "domain": "语言与语义",
       "operator": "classify",
       "perspective": "缺口",
-      "hits": 11,
-      "last_project_id": 8819,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 12,
+      "last_project_id": 9831,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "社会计算|classify": {
       "domain": "社会计算",
       "operator": "classify",
       "perspective": "关联",
-      "hits": 10,
-      "last_project_id": 8820,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 11,
+      "last_project_id": 9832,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "开源生态|classify": {
       "domain": "开源生态",
       "operator": "classify",
       "perspective": "应用",
-      "hits": 11,
-      "last_project_id": 8821,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 12,
+      "last_project_id": 9833,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "网络安全|classify": {
       "domain": "网络安全",
       "operator": "classify",
       "perspective": "反例",
-      "hits": 10,
-      "last_project_id": 8822,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 11,
+      "last_project_id": 9834,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "数学基础|classify": {
       "domain": "数学基础",
       "operator": "classify",
       "perspective": "元认知",
-      "hits": 10,
-      "last_project_id": 8823,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 11,
+      "last_project_id": 9835,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "软件工程|classify": {
       "domain": "软件工程",
       "operator": "classify",
       "perspective": "事实",
-      "hits": 9,
-      "last_project_id": 8824,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 10,
+      "last_project_id": 9836,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "历史文献|classify": {
       "domain": "历史文献",
       "operator": "classify",
       "perspective": "机制",
-      "hits": 10,
-      "last_project_id": 8825,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 11,
+      "last_project_id": 9837,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "数据工程|deduce": {
       "domain": "数据工程",
@@ -115832,11 +116157,11 @@
     "产品与工具|scan": {
       "domain": "产品与工具",
       "operator": "scan",
-      "perspective": "元认知",
-      "hits": 9,
-      "last_project_id": 9435,
-      "last_version": "v1.0.232",
-      "at": "2026-12-31T01:57:19+00:00"
+      "perspective": "机制",
+      "hits": 10,
+      "last_project_id": 9754,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "自动化系统|recognize": {
       "domain": "自动化系统",
@@ -116580,109 +116905,109 @@
       "domain": "经济与产业",
       "operator": "read",
       "perspective": "元认知",
-      "hits": 9,
-      "last_project_id": 8764,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 10,
+      "last_project_id": 9776,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "能源系统|read": {
       "domain": "能源系统",
       "operator": "read",
       "perspective": "事实",
-      "hits": 9,
-      "last_project_id": 8765,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 10,
+      "last_project_id": 9777,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "信息科学|read": {
       "domain": "信息科学",
       "operator": "read",
       "perspective": "机制",
-      "hits": 8,
-      "last_project_id": 8766,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 9,
+      "last_project_id": 9778,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "认知科学|read": {
       "domain": "认知科学",
       "operator": "read",
       "perspective": "证据",
-      "hits": 8,
-      "last_project_id": 8767,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 9,
+      "last_project_id": 9779,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "材料科学|read": {
       "domain": "材料科学",
       "operator": "read",
       "perspective": "缺口",
-      "hits": 9,
-      "last_project_id": 8768,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 10,
+      "last_project_id": 9780,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "多模态理解|read": {
       "domain": "多模态理解",
       "operator": "read",
       "perspective": "关联",
-      "hits": 8,
-      "last_project_id": 8769,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 9,
+      "last_project_id": 9781,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "复杂系统|read": {
       "domain": "复杂系统",
       "operator": "read",
       "perspective": "应用",
-      "hits": 9,
-      "last_project_id": 8770,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 10,
+      "last_project_id": 9782,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "大模型|read": {
       "domain": "大模型",
       "operator": "read",
       "perspective": "反例",
-      "hits": 8,
-      "last_project_id": 8771,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 9,
+      "last_project_id": 9783,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "分布式系统|read": {
       "domain": "分布式系统",
       "operator": "read",
       "perspective": "元认知",
-      "hits": 9,
-      "last_project_id": 8772,
-      "last_version": "v1.0.216",
-      "at": "2026-12-30T15:12:56+00:00"
+      "hits": 10,
+      "last_project_id": 9784,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "物理前沿|read": {
       "domain": "物理前沿",
       "operator": "read",
-      "perspective": "反例",
-      "hits": 8,
-      "last_project_id": 7410,
-      "last_version": "v1.0.183",
-      "at": "2026-12-30T08:38:23+00:00"
+      "perspective": "事实",
+      "hits": 9,
+      "last_project_id": 9785,
+      "last_version": "v1.0.242",
+      "at": "2026-12-31T04:52:18+00:00"
     },
     "边缘计算|summarize": {
       "domain": "边缘计算",
       "operator": "summarize",
-      "perspective": "证据",
-      "hits": 9,
-      "last_project_id": 9497,
-      "last_version": "v1.0.234",
-      "at": "2026-12-31T01:57:20+00:00"
+      "perspective": "关联",
+      "hits": 10,
+      "last_project_id": 9816,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "数据工程|classify": {
       "domain": "数据工程",
       "operator": "classify",
       "perspective": "证据",
-      "hits": 9,
-      "last_project_id": 8826,
-      "last_version": "v1.0.217",
-      "at": "2026-12-30T15:27:30+00:00"
+      "hits": 10,
+      "last_project_id": 9838,
+      "last_version": "v1.0.244",
+      "at": "2026-12-31T04:52:19+00:00"
     },
     "社会计算|trace": {
       "domain": "社会计算",
@@ -117469,40 +117794,40 @@
     }
   },
   "probe_weights": {
-    "人工智能": 2.58,
-    "自动化系统": 2.1,
-    "生物信息": -3.06,
-    "语言与语义": -2.34,
-    "社会计算": -4.84,
-    "开源生态": 0.08,
-    "网络安全": 0.2,
-    "数学基础": -1.48,
-    "软件工程": 1.88,
-    "历史文献": -4.5,
-    "数据工程": 2.1,
-    "量子信息": -4.5,
-    "教育学习": -2.82,
-    "空间信息": -4.5,
-    "知识图谱": 1.02,
-    "演化算法": -3.9,
-    "天文观测": -4.38,
-    "机器人": 4.38,
-    "哲学与方法论": -4.98,
-    "算力与芯片": -4.98,
-    "边缘计算": -4.14,
-    "经济与产业": -4.62,
-    "能源系统": 2.46,
-    "信息科学": -2.7,
-    "认知科学": -4.5,
-    "材料科学": -3.54,
-    "多模态理解": -3.78,
-    "复杂系统": -3.04,
-    "大模型": 4.52,
-    "分布式系统": -1.72,
-    "物理前沿": -4.84,
-    "产品与工具": -1.96
+    "人工智能": 2.64,
+    "自动化系统": 2.04,
+    "生物信息": -3.12,
+    "语言与语义": -2.28,
+    "社会计算": -4.92,
+    "开源生态": 0.12,
+    "网络安全": 0.24,
+    "数学基础": -1.44,
+    "软件工程": 1.92,
+    "历史文献": -4.46,
+    "数据工程": 2.14,
+    "量子信息": -4.58,
+    "教育学习": -2.78,
+    "空间信息": -4.56,
+    "知识图谱": 1.08,
+    "演化算法": -3.96,
+    "天文观测": -4.44,
+    "机器人": 4.44,
+    "哲学与方法论": -5.04,
+    "算力与芯片": -5.04,
+    "边缘计算": -4.2,
+    "经济与产业": -4.68,
+    "能源系统": 2.54,
+    "信息科学": -2.62,
+    "认知科学": -4.54,
+    "材料科学": -3.58,
+    "多模态理解": -3.82,
+    "复杂系统": -2.98,
+    "大模型": 4.58,
+    "分布式系统": -1.66,
+    "物理前沿": -4.9,
+    "产品与工具": -2.02
   },
-  "version": "v1.0.242",
+  "version": "v1.0.245",
   "created_at": "2026-12-28T14:15:19+00:00",
-  "updated_at": "2026-12-31T04:50:26+00:00"
+  "updated_at": "2026-12-31T04:52:19+00:00"
 }
