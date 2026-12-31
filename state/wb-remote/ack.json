@@ -1,18 +1,20 @@
 {
- "sig": "spin_telemetry,dns_warm|spin=0|dns=False|z=False|age=99999",
- "cloud_ts": "2026-12-31T11:39:49Z",
- "at": "2026-12-31T11:40:17.379622+00:00",
- "owner": "",
+ "sig": "5e04fd0df93938da",
+ "cloud_ts": "2026-12-31T11:40:26.790766+00:00",
+ "at": "2026-12-31T11:40:47.090308+00:00",
+ "owner": "WB-TRIAD-C",
  "actions": [
-  "spin_telemetry",
-  "dns_warm"
+  "rebuild_catalog",
+  "dns_warm",
+  "z_probe",
+  "v3_relief"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 22,
-   "spin_working_2min": 22,
+   "spin_2min": 24,
+   "spin_working_2min": 24,
    "working_sessions": 7,
    "active_automation_runs": 0,
    "stale_working_sessions": 6,
@@ -20,12 +22,23 @@
    "peak_minute": 2,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 84164.0,
+   "monitor_hot_age_sec": 84194.3,
    "monitor_z_age_sec": null,
    "breaker_age_sec": null,
-   "spool_files": 30355,
-   "spool_bytes": 2305479323,
+   "spool_files": 30349,
+   "spool_bytes": 2305476440,
    "local_spin_active": true
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
   },
   "dns_warm": {
    "ok": true,
@@ -34,7 +47,7 @@
    "details": [
     {
      "host": "api.github.com",
-     "ms": 0,
+     "ms": 1,
      "addr": "20.205.243.168"
     },
     {
@@ -44,29 +57,39 @@
     },
     {
      "host": "pypi.org",
-     "ms": 1,
+     "ms": 0,
      "addr": "151.101.192.223"
     },
     {
      "host": "registry.npmjs.org",
-     "ms": 31,
+     "ms": 1,
      "addr": "104.16.9.34"
     },
     {
      "host": "huggingface.co",
-     "ms": 63,
+     "ms": 0,
      "addr": "202.160.128.40"
     },
     {
      "host": "zzz.wbzai.cn",
-     "ms": 88,
+     "ms": 0,
      "addr": "103.24.218.184"
     }
    ]
+  },
+  "z_probe": {
+   "ok": false,
+   "error": "Z:/ not visible"
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "14"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
  "forced_reapply": false,
- "all_ok": true,
+ "all_ok": false,
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
 }
