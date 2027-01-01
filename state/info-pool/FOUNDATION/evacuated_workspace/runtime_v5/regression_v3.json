@@ -1,0 +1,42 @@
+{
+ "structure_checks": {
+  "N1_quartet_in_contract": true,
+  "N2_always_on_budget": true,
+  "N3_reusable_M_dims": true,
+  "N4_dual_track": true,
+  "N5_demand_lock_file": true,
+  "N6_E3_in_change_log": true,
+  "N7_fingerprint_gate": true,
+  "N8_manifest_auto": true,
+  "N9_dry_run": true,
+  "protocol_ladder_no_downgrade": true,
+  "meta_contract": true,
+  "mount_pointer": true,
+  "sha_match": true
+ },
+ "structure_pass": 13,
+ "structure_total": 13,
+ "fingerprint_merge": {
+  "dup_groups": 1,
+  "raw_urls": 7,
+  "raw_items": 56,
+  "deduped_items": 8,
+  "sha16": [
+   "4312acce33c699fb"
+  ],
+  "before": "7 URL 计 56 条目",
+  "after": "7 URL 归并为 1 规范键计 8 条目"
+ },
+ "dry_run": {
+  "summary_fields": true,
+  "audit_fields": true,
+  "demand_lock_12": true,
+  "PASS": true
+ },
+ "manifest_check": "CHECK PASS M v3 beaad13f140c4dbe",
+ "manifest_check_rc": 0,
+ "same_batch_e3": {
+  "before": "0 条目 / 0 出链",
+  "after": "11749 条目 / 89 出链"
+ }
+}
