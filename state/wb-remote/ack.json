@@ -1,11 +1,13 @@
 {
- "sig": "spin_telemetry,concurrency_gate|spin=18|dns=False|z=False|age=1",
- "cloud_ts": "2027-01-01T07:16:58Z",
- "at": "2027-01-01T07:18:15.686551+00:00",
- "owner": "",
+ "sig": "761cccf61917a693",
+ "cloud_ts": "2027-01-01T07:18:28.065208+00:00",
+ "at": "2027-01-01T07:20:01.792966+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
+  "concurrency_gate",
   "spin_telemetry",
-  "concurrency_gate"
+  "v3_relief",
+  "rebuild_catalog"
  ],
  "results": {
   "spin_telemetry": {
@@ -20,11 +22,11 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 47006.0,
-   "monitor_z_age_sec": 163450.8,
-   "breaker_age_sec": 2.0,
-   "spool_files": 21323,
-   "spool_bytes": 2299577474,
+   "monitor_hot_age_sec": 47060.2,
+   "monitor_z_age_sec": 163505.0,
+   "breaker_age_sec": 2.3,
+   "spool_files": 21305,
+   "spool_bytes": 2299569298,
    "local_spin_active": true
   },
   "concurrency_gate": {
@@ -45,6 +47,23 @@
    "changes": [],
    "changed_count": 0,
    "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "error": "Command '['powershell', '-NoProfile', '-Command', \"(Get-Process | Where-Object {$_.ProcessName -matc"
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
