@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T15:59:39.928254+00:00",
+ "at": "2027-01-01T16:01:00.050492+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    99
+    66
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    155
+    224
    ],
    "stale": false,
    "inactive": [],
@@ -60,44 +60,44 @@
   }
  ],
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "rebuild_catalog",
-  "dns_warm"
+  "v3_relief",
+  "z_probe",
+  "dns_upstream_fix",
+  "guards_keepalive"
  ],
- "sig": "4b22dc9fe962577f",
+ "sig": "6cd45085977900e3",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
+  },
+  {
+   "action": "dns_upstream_fix",
+   "recipe": "R01-dns-upstream",
+   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "escalate": "dns_warm"
+  },
+  {
+   "action": "guards_keepalive",
+   "recipe": "R24-wb-restart-ban",
+   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
+   "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
-  },
-  {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
   }
  ],
  "retry_failed_actions": [],
@@ -254,10 +254,23 @@
    "next_action": ""
   }
  ],
- "lease_owner": null,
- "lock_contended": true,
- "plan_written": false,
- "revivals": [],
+ "lease_owner": "WB-TRIAD-B",
+ "lock_contended": false,
+ "plan_written": true,
+ "revivals": [
+  {
+   "target": "WB-REMOTE-HEALER",
+   "result": "cooldown_skip"
+  },
+  {
+   "target": "WB-TRIAD-A",
+   "result": "cooldown_skip"
+  },
+  {
+   "target": "WB-TRIAD-C",
+   "result": "cooldown_skip"
+  }
+ ],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
