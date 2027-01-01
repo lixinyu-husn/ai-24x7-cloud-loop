@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "likes",
- "ts": "2027-01-01T18:51:04+00:00",
+ "ts": "2027-01-01T22:04:46+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=likes&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
@@ -19,14 +19,14 @@
    "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
    "source": "https://huggingface.co/api/models?search=nsfw&sort=likes&direction=-1&limit=20",
    "hf_weight": "ScottzillaSystems/qwen-image-edit-plus-nsfw-lora",
-   "probed_at": "2027-01-01T18:50:59+00:00",
+   "probed_at": "2027-01-01T22:04:39+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
   },
   {
    "provider": "HuggingFace",
-   "model": "NSFW-API/NSFW_Wan_1.3b",
+   "model": "axiomofmind/Moss-image-nsfw-uncensored-lora",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=nsfw&sort=likes&direction=-1&limit=20",
@@ -36,7 +36,7 @@
   },
   {
    "provider": "HuggingFace",
-   "model": "axiomofmind/Moss-image-nsfw-uncensored-lora",
+   "model": "NSFW-API/NSFW_Wan_1.3b",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=nsfw&sort=likes&direction=-1&limit=20",
