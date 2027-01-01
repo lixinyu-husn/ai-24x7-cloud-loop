@@ -1,14 +1,12 @@
 {
- "cloud_ts": "2027-01-01T14:23:48.869529+00:00",
- "sig": "ca3f053baecd3dde",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2027-01-01T14:24:24.040463+00:00",
+ "sig": "43b259df546fe4ce",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
-  "concurrency_gate",
-  "spin_telemetry",
-  "dns_warm"
+  "guards_keepalive"
  ],
  "catalog_hits": [
   {
@@ -167,25 +165,11 @@
    "escalate": "z_probe"
   },
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
+   "action": "guards_keepalive",
+   "recipe": "R24-wb-restart-ban",
+   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
+   "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
   }
  ],
  "verify_required": true,
