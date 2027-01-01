@@ -1,10 +1,10 @@
 {
-  "at": "2027-01-01T14:17:14+00:00",
+  "at": "2027-01-01T14:51:42+00:00",
   "inbox": {
-    "M_version": null,
-    "P_version": null,
-    "at": null,
-    "goal_lock_sha256": null
+    "M_version": "v10",
+    "P_version": "v10",
+    "at": "2027-01-01T14:27:01+00:00",
+    "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59"
   },
   "lines": [
     {
@@ -54,7 +54,7 @@
       "line": 7,
       "m": "",
       "p": "",
-      "wave": 0
+      "wave": 1
     },
     {
       "goal": "",
@@ -71,16 +71,16 @@
       "wave": 0
     },
     {
-      "goal": "",
+      "goal": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "line": 10,
-      "m": "",
-      "p": "",
-      "wave": 0
+      "m": "v10",
+      "p": "v9",
+      "wave": 1
     }
   ],
-  "lines_aligned": 10,
+  "lines_aligned": 0,
   "lines_total": 10,
   "pool": "信息池",
   "system": "全知系统",
-  "zero_local_info_artifacts": false
+  "zero_local_info_artifacts": true
 }
