@@ -1,5 +1,4 @@
-, "lease": false, "repairs": []}
-{"at": "2027-01-01T06:37:15.890248+00:00", "role": "A", "lease": "TRIAD-A", "repairs": [{"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "overnight-watchdog.yml", "result": "dispatched"}, {"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "endless-paint.yml", "result": "dispatched"}, {"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "always-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
+ease": "TRIAD-A", "repairs": [{"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "overnight-watchdog.yml", "result": "dispatched"}, {"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "endless-paint.yml", "result": "dispatched"}, {"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "always-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
 {"at": "2027-01-01T06:40:30.244326+00:00", "role": "B", "lease": "TRIAD-B", "repairs": []}
 {"at": "2027-01-01T06:40:44.521678+00:00", "role": "C", "lease": "TRIAD-C", "repairs": []}
 {"at": "2027-01-01T07:16:06.373552+00:00", "role": "C", "lease": false, "repairs": []}
@@ -80,3 +79,4 @@
 {"at": "2027-01-01T18:39:21.045898+00:00", "role": "C", "lease": false, "repairs": []}
 {"at": "2027-01-01T18:39:31.108492+00:00", "role": "A", "lease": "TRIAD-A", "repairs": [{"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}]}
 {"at": "2027-01-01T18:40:06.481193+00:00", "role": "B", "lease": "TRIAD-B", "repairs": []}
+{"at": "2027-01-01T18:40:49.102109+00:00", "role": "C", "lease": "TRIAD-C", "repairs": []}
