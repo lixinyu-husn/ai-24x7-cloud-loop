@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-01T18:51:24+00:00",
+ "ts": "2027-01-01T22:07:28+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=uncensored&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:uncensored",
    "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
-   "probed_at": "2027-01-01T18:51:14+00:00",
+   "probed_at": "2027-01-01T22:07:17+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
