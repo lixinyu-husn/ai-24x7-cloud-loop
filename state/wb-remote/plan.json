@@ -1,12 +1,12 @@
 {
- "cloud_ts": "2027-01-01T06:28:32.102665+00:00",
- "sig": "41c3f3f7d0facc0e",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2027-01-01T06:28:36.552672+00:00",
+ "sig": "7608ec796dd1499c",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "v3_relief",
   "z_probe",
+  "v3_relief",
   "dns_upstream_fix",
   "guards_keepalive"
  ],
@@ -160,18 +160,18 @@
  ],
  "repair_recipes": [
   {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
-  {
    "action": "z_probe",
    "recipe": "R03-z-mount-lost",
    "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
    "verify": "Z:/Outputs visible",
    "escalate": "rclone_converge"
+  },
+  {
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
   },
   {
    "action": "dns_upstream_fix",
