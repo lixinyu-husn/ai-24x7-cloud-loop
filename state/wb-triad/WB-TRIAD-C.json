@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T08:28:51.081297+00:00",
+ "at": "2027-01-01T08:30:00.525046+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    2409
+    171
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   },
   {
    "target": "WB-TRIAD-B",
@@ -45,7 +45,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    2375
+    2443
    ],
    "stale": true,
    "inactive": [],
@@ -54,20 +54,36 @@
   }
  ],
  "actions": [
-  "guards_keepalive"
+  "concurrency_gate",
+  "spin_telemetry",
+  "dns_warm"
  ],
- "sig": "07d5bc4b8f5178ae",
+ "sig": "06bbc30b5615a2a4",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
    "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
   }
  ],
  "retry_failed_actions": [],
@@ -229,12 +245,9 @@
  "plan_written": true,
  "revivals": [
   {
-   "target": "WB-TRIAD-A",
-   "result": "cooldown_skip"
-  },
-  {
    "target": "WB-TRIAD-B",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-b.yml",
+   "result": "dispatch_failed:0"
   }
  ],
  "free_model_ok": false,
