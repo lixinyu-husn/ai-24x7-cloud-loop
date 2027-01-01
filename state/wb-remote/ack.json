@@ -1,19 +1,16 @@
 {
- "sig": "2dedfc69028167dd",
- "cloud_ts": "2027-01-01T08:28:21.591268+00:00",
- "at": "2027-01-01T08:28:39.481473+00:00",
- "owner": "WB-TRIAD-B",
+ "sig": "07d5bc4b8f5178ae",
+ "cloud_ts": "2027-01-01T08:28:45.974837+00:00",
+ "at": "2027-01-01T08:29:12.980289+00:00",
+ "owner": "WB-TRIAD-C",
  "actions": [
-  "v3_relief",
-  "rebuild_catalog",
-  "z_probe",
-  "dns_upstream_fix"
+  "guards_keepalive"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 34,
+   "spin_2min": 33,
    "spin_working_2min": 32,
    "working_sessions": 9,
    "active_automation_runs": 0,
@@ -22,39 +19,17 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 51234.6,
-   "monitor_z_age_sec": 167679.3,
-   "breaker_age_sec": 2.3,
-   "spool_files": 20468,
-   "spool_bytes": 2298991919,
+   "monitor_hot_age_sec": 51268.4,
+   "monitor_z_age_sec": 167713.1,
+   "breaker_age_sec": 3.9,
+   "spool_files": 20461,
+   "spool_bytes": 2298988795,
    "local_spin_active": true
   },
-  "v3_relief": {
-   "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "20"
-  },
-  "rebuild_catalog": {
-   "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
-  },
-  "z_probe": {
-   "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
-  },
-  "dns_upstream_fix": {
+  "guards_keepalive": {
    "ok": true,
    "verified": true,
-   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=5.931803",
    "delegated_to": "wb_local_repair.py"
   }
  },
