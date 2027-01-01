@@ -1,11 +1,11 @@
 {
- "cloud_ts": "2027-01-01T15:54:40.994885+00:00",
- "sig": "9d5fff35c6a32b75",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2027-01-01T15:54:53.445886+00:00",
+ "sig": "2f983e605a409811",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
-  "noop"
+  "guards_keepalive"
  ],
  "catalog_hits": [
   {
@@ -157,15 +157,17 @@
  ],
  "repair_recipes": [
   {
-   "action": "noop",
-   "recipe": "R23-free-model",
-   "name": "云上模型必须用免费 / 禁止付费 key",
-   "verify": "no PAID_ENV and FREE_AI_* only",
+   "action": "guards_keepalive",
+   "recipe": "R24-wb-restart-ban",
+   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
+   "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
   }
  ],
  "verify_required": true,
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "guards_keepalive"
+ ],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
