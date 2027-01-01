@@ -1,11 +1,11 @@
 {
- "cloud_ts": "2027-01-01T04:06:45.841255+00:00",
- "sig": "00b90c18521cbea5",
+ "cloud_ts": "2027-01-01T04:07:24.507836+00:00",
+ "sig": "66e0784ddee418d5",
  "owner": "WB-TRIAD-B",
  "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "noop"
+  "rebuild_catalog"
  ],
  "catalog_hits": [
   {
@@ -157,20 +157,22 @@
  ],
  "repair_recipes": [
   {
-   "action": "noop",
-   "recipe": "R23-free-model",
-   "name": "云上模型必须用免费 / 禁止付费 key",
-   "verify": "no PAID_ENV and FREE_AI_* only",
-   "escalate": "noop"
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
  "verify_required": true,
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "rebuild_catalog"
+ ],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 1,
+ "heartbeat_age_sec": 3,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
