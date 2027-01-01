@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T19:00:00.301568+00:00",
+ "at": "2027-01-01T19:00:54.340455+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    151
+    203
    ],
    "stale": false,
    "inactive": [],
@@ -49,9 +49,9 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    994
+    69
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [
     "wb-triad-c.yml"
@@ -60,20 +60,44 @@
   }
  ],
  "actions": [
-  "noop"
+  "concurrency_gate",
+  "spin_telemetry",
+  "dns_warm",
+  "z_probe"
  ],
- "sig": "8ddbc4fb903d2add",
+ "sig": "fc960c35a8e41550",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "noop",
-   "recipe": "R23-free-model",
-   "name": "云上模型必须用免费 / 禁止付费 key",
-   "verify": "no PAID_ENV and FREE_AI_* only",
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
    "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   }
  ],
  "retry_failed_actions": [],
@@ -240,7 +264,8 @@
   },
   {
    "target": "WB-TRIAD-A",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-a.yml",
+   "result": "dispatch_failed:0"
   },
   {
    "target": "WB-TRIAD-C",
