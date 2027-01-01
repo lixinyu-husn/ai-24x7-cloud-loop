@@ -81,7 +81,7 @@ def get_token():
 TOKEN = get_token()
 
 
-def api(method, path, body=None, retries=4):
+def api(method, path, body=None, retries=6):
     url = path if path.startswith("http") else API + path
     data = json.dumps(body).encode("utf-8") if body is not None else None
     hdr = {
@@ -89,13 +89,15 @@ def api(method, path, body=None, retries=4):
         "Accept": "application/vnd.github+json",
         "User-Agent": "omni-cloud-evolution/1.0",
         "X-GitHub-Api-Version": "2022-11-28",
+        "Connection": "close",
     }
     if data is not None:
         hdr["Content-Type"] = "application/json"
+    timeout = 90 if "/git/trees/" in path else 45
     for i in range(retries):
         try:
             req = urllib.request.Request(url, data=data, headers=hdr, method=method)
-            with urllib.request.urlopen(req, timeout=45) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 raw = r.read()
                 return json.loads(raw.decode("utf-8")) if raw else {}
         except urllib.error.HTTPError as e:
