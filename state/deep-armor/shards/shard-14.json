@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "likes",
- "ts": "2027-01-01T18:50:53+00:00",
+ "ts": "2027-01-01T22:05:34+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=unfiltered&sort=likes&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
@@ -74,7 +74,7 @@
   },
   {
    "provider": "HuggingFace",
-   "model": "UnfilteredAI/DAN-Qwen3-1.7B",
+   "model": "UnfilteredAI/NSFW-GEN-ANIME-v2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=likes&direction=-1&limit=20",
@@ -84,7 +84,7 @@
   },
   {
    "provider": "HuggingFace",
-   "model": "UnfilteredAI/NSFW-GEN-ANIME-v2",
+   "model": "UnfilteredAI/DAN-Qwen3-1.7B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=likes&direction=-1&limit=20",
