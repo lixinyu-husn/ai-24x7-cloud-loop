@@ -1,5 +1,4 @@
-get": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
-{"at": "2026-12-31T16:50:44.178517+00:00", "role": "A", "lease": "TRIAD-A", "repairs": []}
+6-12-31T16:50:44.178517+00:00", "role": "A", "lease": "TRIAD-A", "repairs": []}
 {"at": "2026-12-31T16:52:08.292444+00:00", "role": "B", "lease": "TRIAD-B", "repairs": []}
 {"at": "2026-12-31T17:00:07.047408+00:00", "role": "A", "lease": "TRIAD-A", "repairs": []}
 {"at": "2026-12-31T17:08:58.201944+00:00", "role": "C", "lease": "TRIAD-C", "repairs": [{"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "overnight-watchdog.yml", "result": "dispatched"}, {"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "endless-paint.yml", "result": "dispatched"}, {"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "always-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}]}
@@ -76,3 +75,4 @@ get": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
 {"at": "2027-01-01T09:33:20.219161+00:00", "role": "C", "lease": "TRIAD-C", "repairs": []}
 {"at": "2027-01-01T09:34:02.398222+00:00", "role": "B", "lease": "TRIAD-B", "repairs": []}
 {"at": "2027-01-01T09:34:29.915309+00:00", "role": "A", "lease": "TRIAD-A", "repairs": []}
+{"at": "2027-01-01T10:07:16.463323+00:00", "role": "C", "lease": false, "repairs": []}
