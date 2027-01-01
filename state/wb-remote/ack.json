@@ -1,1 +1,98 @@
-{"ts": "2027-01-01 11:48:16", "cloud_ts": "2027-01-01T03:47:35.269918+00:00", "sig": "d68acd54b4f7ff4f", "triad_owner": "WB-TRIAD-A", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": true, "receipts": [{"at": "2027-01-01 11:48:16", "action": "dns_warm", "ok": true, "verified": true, "evidence": "warm=4 bad=[]", "error": "", "wb_pids": [8700, 9848, 15672, 15800, 17740, 21152, 21288], "wb_untouched": true}, {"at": "2027-01-01 11:48:16", "action": "z_probe", "ok": true, "verified": true, "evidence": "Z:/Outputs visible=True", "error": "", "wb_pids": [8700, 9848, 15672, 15800, 17740, 21152, 21288], "wb_untouched": true}], "actions": ["dns_warm", "z_probe"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [8700, 9848, 15672, 15800, 17740, 21152, 21288]}
+{
+ "sig": "d68acd54b4f7ff4f",
+ "cloud_ts": "2027-01-01T03:47:35.269918+00:00",
+ "at": "2027-01-01T03:48:31.761542+00:00",
+ "owner": "WB-TRIAD-A",
+ "actions": [
+  "concurrency_gate",
+  "spin_telemetry",
+  "dns_warm",
+  "z_probe"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 24,
+   "spin_working_2min": 24,
+   "working_sessions": 8,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 2,
+   "peak_minute": 0,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 34427.6,
+   "monitor_z_age_sec": 150872.3,
+   "breaker_age_sec": 1.9,
+   "spool_files": 23851,
+   "spool_bytes": 2301270789,
+   "local_spin_active": true
+  },
+  "concurrency_gate": {
+   "ok": true,
+   "mode": "applied",
+   "before": {
+    "peak_minute_load": 2,
+    "peak_minute": 0,
+    "same_minute_groups": {},
+    "spin_2min": 24,
+    "working_sessions": 8
+   },
+   "after": {
+    "peak_minute_load": 2,
+    "peak_minute": 0,
+    "same_minute_groups": {}
+   },
+   "changes": [],
+   "changed_count": 0,
+   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+  },
+  "dns_warm": {
+   "ok": true,
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 3,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 0,
+     "addr": "185.199.108.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 28,
+     "addr": "151.101.128.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 35,
+     "addr": "104.16.5.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 29,
+     "addr": "185.45.6.103"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 51,
+     "addr": "103.24.218.184"
+    }
+   ]
+  },
+  "z_probe": {
+   "ok": true,
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
