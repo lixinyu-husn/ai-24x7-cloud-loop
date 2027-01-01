@@ -1,13 +1,10 @@
 {
- "sig": "c452b5611a4ab4e2",
- "cloud_ts": "2027-01-01T16:04:50.842686+00:00",
- "at": "2027-01-01T16:05:32.398348+00:00",
+ "sig": "423a616be010b0a1",
+ "cloud_ts": "2027-01-01T16:05:43.053280+00:00",
+ "at": "2027-01-01T16:06:02.930390+00:00",
  "owner": "WB-TRIAD-A",
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "dns_warm",
-  "z_probe"
+  "noop"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,73 +19,16 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 78650.4,
-   "monitor_z_age_sec": 195095.2,
-   "breaker_age_sec": 3.2,
-   "spool_files": 16714,
-   "spool_bytes": 2296596410,
+   "monitor_hot_age_sec": 78682.2,
+   "monitor_z_age_sec": 195126.9,
+   "breaker_age_sec": 2.4,
+   "spool_files": 16707,
+   "spool_bytes": 2296593444,
    "local_spin_active": true
   },
-  "concurrency_gate": {
+  "noop": {
    "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {},
-    "spin_2min": 48,
-    "working_sessions": 9
-   },
-   "after": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
-  },
-  "dns_warm": {
-   "ok": true,
-   "resolved": 6,
-   "total": 6,
-   "details": [
-    {
-     "host": "api.github.com",
-     "ms": 1,
-     "addr": "20.205.243.168"
-    },
-    {
-     "host": "raw.githubusercontent.com",
-     "ms": 2,
-     "addr": "185.199.110.133"
-    },
-    {
-     "host": "pypi.org",
-     "ms": 1,
-     "addr": "151.101.64.223"
-    },
-    {
-     "host": "registry.npmjs.org",
-     "ms": 1,
-     "addr": "104.16.7.34"
-    },
-    {
-     "host": "huggingface.co",
-     "ms": 57,
-     "addr": "31.13.91.33"
-    },
-    {
-     "host": "zzz.wbzai.cn",
-     "ms": 93,
-     "addr": "103.24.218.184"
-    }
-   ]
-  },
-  "z_probe": {
-   "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
+   "mode": "noop"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
