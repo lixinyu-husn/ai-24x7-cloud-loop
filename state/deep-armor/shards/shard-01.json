@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2027-01-01T15:49:41+00:00",
+ "ts": "2027-01-01T18:42:09+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 0,
+ "verified": 3,
  "items": [
   {
    "provider": "HuggingFace",
@@ -19,10 +19,10 @@
    "horde_live_match": "Qwen/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-   "probed_at": "2027-01-01T15:49:20+00:00",
+   "probed_at": "2027-01-01T18:41:54+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -31,7 +31,7 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-   "probed_at": "2027-01-01T15:49:20+00:00",
+   "probed_at": "2027-01-01T18:41:54+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -43,10 +43,10 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
-   "probed_at": "2027-01-01T15:49:20+00:00",
+   "probed_at": "2027-01-01T18:41:54+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -55,7 +55,7 @@
    "horde_live_match": "Qwen/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
-   "probed_at": "2027-01-01T15:49:20+00:00",
+   "probed_at": "2027-01-01T18:41:54+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -67,10 +67,10 @@
    "horde_live_match": "Qwen/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
-   "probed_at": "2027-01-01T15:49:21+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2027-01-01T18:41:55+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
@@ -79,10 +79,10 @@
    "horde_live_match": "Qwen/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-Strata",
-   "probed_at": "2027-01-01T15:49:30+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2027-01-01T18:41:59+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
@@ -91,10 +91,10 @@
    "horde_live_match": "Qwen/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
-   "probed_at": "2027-01-01T15:49:30+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2027-01-01T18:42:03+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
