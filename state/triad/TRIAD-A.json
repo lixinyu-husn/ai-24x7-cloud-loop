@@ -2,7 +2,7 @@
  "role": "TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T01:25:12.925340+00:00",
+ "at": "2027-01-01T01:26:35.675712+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-B",
@@ -19,13 +19,13 @@
     "always-on-heal.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/overnight/LAST-TICK-cloud.json": 3705,
-    "state/overnight/KEEPALIVE-cloud.json": 3706
+    "state/overnight/LAST-TICK-cloud.json": 47,
+    "state/overnight/KEEPALIVE-cloud.json": 48
    },
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   },
   {
    "target": "TRIAD-B",
@@ -34,12 +34,12 @@
     "triad-keepalive-b.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-B.json": 3705
+    "state/triad/TRIAD-B.json": 26
    },
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   },
   {
    "target": "TRIAD-C",
@@ -48,12 +48,12 @@
     "triad-keepalive-c.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-C.json": 3710
+    "state/triad/TRIAD-C.json": 10
    },
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   }
  ],
  "lease_owner": "TRIAD-A",
@@ -82,32 +82,14 @@
   {
    "kind": "sync_heartbeat",
    "target": "state/overnight/LAST-TICK-cloud.json",
-   "result": "stale",
-   "age_sec": 3711
+   "result": "healthy",
+   "age_sec": 51
   },
   {
    "kind": "sync_heartbeat",
    "target": "state/overnight/KEEPALIVE-cloud.json",
-   "result": "stale",
-   "age_sec": 3712
-  },
-  {
-   "kind": "revive",
-   "target": "WATCH_TARGET:通宵五任务与24x7主循环",
-   "workflow": "overnight-watchdog.yml",
-   "result": "dispatched"
-  },
-  {
-   "kind": "revive",
-   "target": "WATCH_TARGET:通宵五任务与24x7主循环",
-   "workflow": "endless-paint.yml",
-   "result": "dispatched"
-  },
-  {
-   "kind": "revive",
-   "target": "WATCH_TARGET:通宵五任务与24x7主循环",
-   "workflow": "always-on-heal.yml",
-   "result": "dispatched"
+   "result": "healthy",
+   "age_sec": 52
   },
   {
    "kind": "state_json",
@@ -139,18 +121,6 @@
    "kind": "workflow",
    "target": "wb-triad-c.yml",
    "result": "healthy"
-  },
-  {
-   "kind": "revive",
-   "target": "TRIAD-B",
-   "workflow": "triad-keepalive-b.yml",
-   "result": "dispatched"
-  },
-  {
-   "kind": "revive",
-   "target": "TRIAD-C",
-   "workflow": "triad-keepalive-c.yml",
-   "result": "dispatched"
   },
   {
    "kind": "workflow",
