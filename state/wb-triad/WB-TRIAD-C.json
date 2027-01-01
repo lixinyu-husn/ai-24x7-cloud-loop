@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T08:30:00.525046+00:00",
+ "at": "2027-01-01T09:03:36.124148+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    171
+    2054
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "WB-TRIAD-B",
@@ -45,7 +45,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    2443
+    1962
    ],
    "stale": true,
    "inactive": [],
@@ -56,9 +56,10 @@
  "actions": [
   "concurrency_gate",
   "spin_telemetry",
+  "rebuild_catalog",
   "dns_warm"
  ],
- "sig": "06bbc30b5615a2a4",
+ "sig": "8500fd91f2d23c07",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -77,6 +78,13 @@
    "name": "",
    "verify": "",
    "escalate": "noop"
+  },
+  {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   },
   {
    "action": "dns_warm",
@@ -244,6 +252,11 @@
  "lock_contended": false,
  "plan_written": true,
  "revivals": [
+  {
+   "target": "WB-TRIAD-A",
+   "workflow": "wb-triad-a.yml",
+   "result": "dispatch_failed:0"
+  },
   {
    "target": "WB-TRIAD-B",
    "workflow": "wb-triad-b.yml",
