@@ -1,150 +1,149 @@
 {
-  "system_id": "omni-system-gen-000071",
-  "generation": 71,
-  "created_at": "2027-01-01T05:49:33+00:00",
-  "version": "v1.0.366",
-  "previous_system_id": "omni-system-gen-000070",
-  "couplings_since_start": 71,
+  "system_id": "omni-system-gen-000072",
+  "generation": 72,
+  "created_at": "2027-01-01T06:52:39+00:00",
+  "version": "v1.0.373",
+  "previous_system_id": "omni-system-gen-000071",
+  "couplings_since_start": 72,
   "aggregated_scope": {
     "waves": [
-      289,
-      290,
-      291,
-      292,
-      293,
-      294
+      295,
+      296,
+      297,
+      298,
+      299,
+      300
     ],
     "fusions": [
-      289,
-      290,
-      291,
-      292,
-      293,
-      294
+      295,
+      296,
+      297,
+      298,
+      299,
+      300
     ],
     "cycles_aggregated": 6,
     "projects_aggregated": 300,
-    "wave_new_info_items": 31,
-    "global_kb_items": 8788,
+    "wave_new_info_items": 18,
+    "global_kb_items": 8806,
     "global_rules": 992,
     "domain_weights": 32,
     "sources": {
-      "github:ERR:HTTPError": 210,
-      "arxiv": 274,
-      "arxiv:ERR:HTTPError": 22,
-      "github:3": 90,
-      "arxiv:ERR:TimeoutError": 4
+      "github:ERR:HTTPError": 240,
+      "arxiv": 264,
+      "arxiv:ERR:HTTPError": 36,
+      "github:3": 60
     },
     "top_domains": [
       [
-        "哲学与方法论",
+        "软件工程",
         10
       ],
       [
-        "算力与芯片",
+        "历史文献",
         10
       ],
       [
-        "边缘计算",
+        "数据工程",
         10
       ],
       [
-        "经济与产业",
+        "量子信息",
         10
       ],
       [
-        "能源系统",
+        "教育学习",
         10
       ],
       [
-        "信息科学",
+        "空间信息",
         10
       ],
       [
-        "认知科学",
+        "知识图谱",
         10
       ],
       [
-        "材料科学",
+        "演化算法",
         10
       ],
       [
-        "多模态理解",
+        "天文观测",
         10
       ],
       [
-        "复杂系统",
+        "机器人",
         10
       ]
     ],
     "top_operators": [
       [
-        "summarize",
+        "blindspot",
         31
       ],
       [
-        "refute",
+        "comprehend",
         31
       ],
       [
-        "abstract",
+        "verify",
         31
       ],
       [
-        "trace",
+        "concretize",
+        31
+      ],
+      [
+        "classify",
         30
       ],
       [
-        "scan",
+        "reason",
         27
       ],
       [
-        "evaluate",
-        25
-      ],
-      [
-        "criticize",
-        25
-      ],
-      [
-        "read",
+        "complete",
         23
       ],
       [
-        "compare",
+        "deduce",
         20
       ],
       [
-        "complete",
+        "read",
         18
+      ],
+      [
+        "rephrase",
+        15
       ]
     ]
   },
   "semantic_digest": [
-    "wave#289 pid=14450 scan 历史文献 领域=历史文献",
-    "wave#289 pid=14451 scan 数据工程 领域=数据工程",
-    "wave#289 pid=14452 scan 量子信息 领域=量子信息",
-    "wave#289 pid=14453 scan 教育学习 领域=教育学习",
-    "wave#289 pid=14454 scan 空间信息 领域=空间信息",
-    "wave#289 pid=14455 scan 知识图谱 领域=知识图谱",
-    "wave#289 pid=14456 scan 演化算法 领域=演化算法",
-    "wave#289 pid=14457 scan 天文观测 领域=天文观测",
-    "wave#289 pid=14458 scan 机器人 领域=机器人",
-    "wave#289 pid=14459 scan 哲学与方法论 领域=哲学与方法论",
-    "wave#289 pid=14460 scan 算力与芯片 领域=算力与芯片",
-    "wave#289 pid=14461 scan 边缘计算 领域=边缘计算",
-    "wave#289 pid=14462 scan 经济与产业 领域=经济与产业",
-    "wave#289 pid=14463 scan 能源系统 领域=能源系统",
-    "wave#289 pid=14464 scan 信息科学 领域=信息科学",
-    "wave#289 pid=14465 scan 认知科学 领域=认知科学",
-    "wave#289 pid=14466 scan 材料科学 领域=材料科学",
-    "wave#289 pid=14467 scan 多模态理解 领域=多模态理解",
-    "wave#289 pid=14468 scan 复杂系统 领域=复杂系统",
-    "wave#289 pid=14469 scan 大模型 领域=大模型",
-    "wave#289 pid=14470 scan 分布式系统 领域=分布式系统",
-    "wave#289 pid=14471 scan 物理前沿 领域=物理前沿",
-    "wave#289 pid=14472 scan 产品与工具 领域=产品与工具",
-    "wave#289 pid=14473 scan 人工智能 领域=人工智能",
+    "wave#295 pid=14750 conflict 产品与工具 领域=产品与工具",
+    "wave#295 pid=14751 conflict 人工智能 领域=人工智能",
+    "wave#295 pid=14752 conflict 自动化系统 领域=自动化系统",
+    "wave#295 pid=14753 conflict 生物信息 领域=生物信息",
+    "wave#295 pid=14754 conflict 语言与语义 领域=语言与语义",
+    "wave#295 pid=14755 conflict 社会计算 领域=社会计算",
+    "wave#295 pid=14756 blindspot 开源生态 领域=开源生态",
+    "wave#295 pid=14757 blindspot 网络安全 领域=网络安全",
+    "wave#295 pid=14758 blindspot 数学基础 领域=数学基础",
+    "wave#295 pid=14759 blindspot 软件工程 领域=软件工程",
+    "wave#295 pid=14760 blindspot 历史文献 领域=历史文献",
+    "wave#295 pid=14761 blindspot 数据工程 领域=数据工程",
+    "wave#295 pid=14762 blindspot 量子信息 领域=量子信息",
+    "wave#295 pid=14763 blindspot 教育学习 领域=教育学习",
+    "wave#295 pid=14764 blindspot 空间信息 领域=空间信息",
+    "wave#295 pid=14765 blindspot 知识图谱 领域=知识图谱",
+    "wave#295 pid=14766 blindspot 演化算法 领域=演化算法",
+    "wave#295 pid=14767 blindspot 天文观测 领域=天文观测",
+    "wave#295 pid=14768 blindspot 机器人 领域=机器人",
+    "wave#295 pid=14769 blindspot 哲学与方法论 领域=哲学与方法论",
+    "wave#295 pid=14770 blindspot 算力与芯片 领域=算力与芯片",
+    "wave#295 pid=14771 blindspot 边缘计算 领域=边缘计算",
+    "wave#295 pid=14772 blindspot 经济与产业 领域=经济与产业",
+    "wave#295 pid=14773 blindspot 能源系统 领域=能源系统",
     "[人工智能|github] REFLEX1A monet-music 本地音乐播放器 无广告 低占用 随封面换色的桌面 端本地音乐播放器 Python FastAPI SQLite",
     "[人工智能|github] asqw77918 Perps-news 多源股市资讯新闻 聚合器 具备人工智能摘要 功能",
     "[人工智能|github] cssmagic Awesome-AI curated list models tools and learning resources for",
@@ -167,15 +166,15 @@
   "replaces": {
     "target": "ALL_100M_SELF_ITERATING_PROJECTS",
     "project_count": 100000000,
-    "previous_system_id": "omni-system-gen-000070",
+    "previous_system_id": "omni-system-gen-000071",
     "mode": "global_omni_system_pointer_swap",
-    "at": "2027-01-01T05:49:33+00:00"
+    "at": "2027-01-01T06:52:39+00:00"
   },
   "recursive_self_improvement": {
     "status": "armed",
-    "recursive_depth": 71,
+    "recursive_depth": 72,
     "next_stage": "wave-execution-on-new-omni-system",
     "loop": "iterate-100M -> hourly-couple -> new-omni-system -> replace-100M -> recurse"
   },
-  "system_hash": "876bb48caf1381d4bdc7943169693f47a9c706e291d42c14b59ded01e2269447"
+  "system_hash": "e875a65285a7fb430659c66da3c9edd5849b872d3e87568a03360edcf99a0c8b"
 }
