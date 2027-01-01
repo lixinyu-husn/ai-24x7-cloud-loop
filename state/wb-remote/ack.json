@@ -1,30 +1,28 @@
 {
- "sig": "19e970c85b2952a6",
- "cloud_ts": "2027-01-01T10:10:46.497338+00:00",
- "at": "2027-01-01T10:12:05.359350+00:00",
- "owner": "WB-TRIAD-C",
+ "sig": "47d2208c07e72d2a",
+ "cloud_ts": "2027-01-01T10:12:00.196813+00:00",
+ "at": "2027-01-01T10:12:32.828542+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
   "rebuild_catalog",
-  "v3_relief",
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "dns_warm"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 24,
-   "spin_working_2min": 24,
-   "working_sessions": 8,
+   "spin_2min": 14,
+   "spin_working_2min": 13,
+   "working_sessions": 7,
    "active_automation_runs": 0,
    "stale_working_sessions": 6,
-   "peak_minute_load": 3,
+   "peak_minute_load": 4,
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 57395.6,
-   "monitor_z_age_sec": 173840.3,
-   "breaker_age_sec": 0.5,
+   "monitor_hot_age_sec": 57473.8,
+   "monitor_z_age_sec": 173918.5,
+   "breaker_age_sec": 3.6,
    "spool_files": 19108,
    "spool_bytes": 2298140378,
    "local_spin_active": true
@@ -40,23 +38,42 @@
    },
    "coverage_pct": 100.0
   },
-  "v3_relief": {
+  "dns_warm": {
    "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "16"
-  },
-  "dns_upstream_fix": {
-   "ok": true,
-   "verified": true,
-   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
-   "delegated_to": "wb_local_repair.py"
-  },
-  "guards_keepalive": {
-   "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=4.321322",
-   "delegated_to": "wb_local_repair.py"
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 69,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 34,
+     "addr": "185.199.108.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 0,
+     "addr": "151.101.192.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 35,
+     "addr": "104.16.8.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 58,
+     "addr": "210.56.51.192"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 60,
+     "addr": "103.24.218.184"
+    }
+   ]
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
