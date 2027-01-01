@@ -1,0 +1,169 @@
+[
+ {
+  "name": "invalid_domain",
+  "original": "https://omni-nonexistent-probe-20270101.invalid/",
+  "orig_error": "URLError:<urlopen error [Errno 11001] getaddrinfo failed>",
+  "orig_B": "B_exit",
+  "step2_same_domain": null,
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "wikipedia_en",
+  "original": "https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://en.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "wikipedia_ja",
+  "original": "https://ja.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://ja.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "wikipedia_zh",
+  "original": "https://zh.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://zh.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "wayback_cdx",
+  "original": "https://web.archive.org/cdx/search/cdx?url=example.com&output=json&limit=5",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://web.archive.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "dns_google",
+  "original": "https://dns.google/resolve?name=example.com&type=A",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://dns.google/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "hnrss",
+  "original": "https://hnrss.org/frontpage",
+  "orig_error": "URLError:<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://hnrss.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "huggingface",
+  "original": "https://huggingface.co/api/models?limit=3",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://huggingface.co/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "openalex",
+  "original": "https://api.openalex.org/works?per-page=3",
+  "orig_error": "HTTP_429",
+  "orig_B": "B_site",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://api.openalex.org/",
+   "status": 200,
+   "bytes_prefix": 1175,
+   "sha16_prefix": "6bf1ffea189c23ed"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "wikidata",
+  "original": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q42&format=json",
+  "orig_error": "URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://www.wikidata.org/",
+   "error": "URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "ipfs_gw",
+  "original": "https://ipfs.io/ipfs/QmT78zSuBmuS4z925WZfrqQ1qHaJ56DQaTfyMUF7F8ff5o",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://ipfs.io/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "uic_wav",
+  "original": "https://www2.cs.uic.edu/~i101/SoundFiles/BabyElephantWalk60.wav",
+  "orig_error": "URLError:<urlopen error [Errno 11001] getaddrinfo failed>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://www2.cs.uic.edu/",
+   "error": "URLError:<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ },
+ {
+  "name": "wikimedia_png",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/PNG_transparency_demonstration_1.png/120px-PNG_transparency_demonstration_1.png",
+  "orig_error": "URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://upload.wikimedia.org/",
+   "error": "URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>"
+  },
+  "step3_mirror": "NOT_APPLICABLE_NO_MIRROR",
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER"
+ }
+]
