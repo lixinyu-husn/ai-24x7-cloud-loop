@@ -1,0 +1,200 @@
+{
+  "at": "2027-01-01T14:29:12+00:00",
+  "cloud": {
+    "bundle_at": "2027-01-01T14:20:47+00:00",
+    "pool_manifest": {
+      "addressable_units": 100000000,
+      "coverage_identity": "10 lines × 10,000,000 logical units = 100,000,000 (接管原一亿逻辑岗位)",
+      "iterated_slots_total": 50,
+      "lanes": 50,
+      "logical_units": 100000000,
+      "materialized_k_items": 0,
+      "physical_concurrent": 1,
+      "physical_lines": 10,
+      "pool": "信息池",
+      "system": "全知系统",
+      "truth_basis": "RULE-335 物理并发/已迭代槽位/逻辑可寻址/物化 K 四分列",
+      "units_per_line": 10000000,
+      "updated_at": "2027-01-01T14:22:49+00:00",
+      "waves_per_line": 200000
+    },
+    "watchdog": {}
+  },
+  "lines": [
+    {
+      "blindspot_class": "",
+      "domain": "",
+      "goal_lock_sha256": "",
+      "heartbeat_at": "",
+      "inbox_m": "",
+      "inbox_p": "",
+      "k_delta": 0,
+      "layer": "",
+      "line": 1,
+      "wave": 0
+    },
+    {
+      "blindspot_class": "",
+      "domain": "",
+      "goal_lock_sha256": "",
+      "heartbeat_at": "",
+      "inbox_m": "",
+      "inbox_p": "",
+      "k_delta": 0,
+      "layer": "",
+      "line": 2,
+      "wave": 0
+    },
+    {
+      "blindspot_class": "",
+      "domain": "",
+      "goal_lock_sha256": "",
+      "heartbeat_at": "",
+      "inbox_m": "",
+      "inbox_p": "",
+      "k_delta": 0,
+      "layer": "",
+      "line": 3,
+      "wave": 0
+    },
+    {
+      "blindspot_class": "",
+      "domain": "",
+      "goal_lock_sha256": "",
+      "heartbeat_at": "",
+      "inbox_m": "",
+      "inbox_p": "",
+      "k_delta": 0,
+      "layer": "",
+      "line": 4,
+      "wave": 0
+    },
+    {
+      "blindspot_class": "",
+      "domain": "",
+      "goal_lock_sha256": "",
+      "heartbeat_at": "",
+      "inbox_m": "",
+      "inbox_p": "",
+      "k_delta": 0,
+      "layer": "",
+      "line": 5,
+      "wave": 0
+    },
+    {
+      "blindspot_class": "",
+      "domain": "",
+      "goal_lock_sha256": "",
+      "heartbeat_at": "",
+      "inbox_m": "",
+      "inbox_p": "",
+      "k_delta": 0,
+      "layer": "",
+      "line": 6,
+      "wave": 0
+    },
+    {
+      "blindspot_class": "B_exit",
+      "domain": "物理前沿",
+      "goal_lock_sha256": "",
+      "heartbeat_at": "2027-01-01T14:18:26+00:00",
+      "inbox_m": "",
+      "inbox_p": "",
+      "k_delta": 0,
+      "layer": "实时流",
+      "line": 7,
+      "wave": 1
+    },
+    {
+      "blindspot_class": "",
+      "domain": "",
+      "goal_lock_sha256": "",
+      "heartbeat_at": "",
+      "inbox_m": "",
+      "inbox_p": "",
+      "k_delta": 0,
+      "layer": "",
+      "line": 8,
+      "wave": 0
+    },
+    {
+      "blindspot_class": "",
+      "domain": "",
+      "goal_lock_sha256": "",
+      "heartbeat_at": "",
+      "inbox_m": "",
+      "inbox_p": "",
+      "k_delta": 0,
+      "layer": "",
+      "line": 9,
+      "wave": 0
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "自动化系统",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "heartbeat_at": "2027-01-01T14:22:48+00:00",
+      "inbox_m": "v10",
+      "inbox_p": "v9",
+      "k_delta": 0,
+      "layer": "语义与内涵层",
+      "line": 10,
+      "wave": 1
+    }
+  ],
+  "local": {
+    "M_version": "v10",
+    "P_version": "v10",
+    "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+    "last_delivered": "P_v"
+  },
+  "pool": "信息池",
+  "six_fusion_rules": {
+    "1_goal_lock_prior": {
+      "lines_aligned": 1,
+      "lines_total": 10,
+      "local_sha": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "pass": false
+    },
+    "2_content_fingerprint_dedup": {
+      "cross_line_dups": 0,
+      "unique_k": 0
+    },
+    "3_lineage_and_domain_quota": {
+      "domain_share": {},
+      "over_40pct": {}
+    },
+    "4_blindspot_trichotomy": {
+      "B_engine": 0,
+      "B_exit": 1,
+      "B_site": 0,
+      "B_storage": 0
+    },
+    "5_increment_bias_correction": {
+      "addressable_units": 100000000,
+      "iterated_slots_total": 100,
+      "materialized_k_items": 0,
+      "note": "四分列；不得以逻辑寻址冒充物理并发",
+      "physical_concurrent": 10
+    },
+    "6_prompt_patch_admission": {
+      "action": "由本地全知系统读本决策后自主判断采纳，仅采纳者升级 P_v/M_v 并 commit",
+      "candidates": [
+        {
+          "class": "B_exit",
+          "evidence": "line-07 wave=1 src=hn http=0 err=B_exit:UnicodeEncodeError",
+          "line": 7,
+          "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
+        }
+      ],
+      "criteria": [
+        "真实失败证据",
+        "本地同批回归通过",
+        "不违反 GOAL_LOCK",
+        "不虚报物理真无限"
+      ]
+    }
+  },
+  "system": "全知系统",
+  "thinking_brief": "本地全知系统融合思考：先核 GOAL_LOCK 指纹 2b3b7989a698cc1b（1/10 线对齐）；再按 sha16 归并 10 线 K，跨线重复 0 条只计 1；检查单域配额 全部<=40%；汇总 B 三分 {'B_exit': 1, 'B_site': 0, 'B_engine': 0, 'B_storage': 0}；从 1 条云端失败证据中筛选可修缺陷，按 P/M/E/R/A 归属当场自修，然后以融合后的最新提示词再完整运行一次，最后 --push 回传云端 10 线。"
+}
