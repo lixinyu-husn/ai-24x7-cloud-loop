@@ -1,33 +1,44 @@
 {
- "sig": "d01128fcfbb79558",
- "cloud_ts": "2027-01-01T15:07:57.058262+00:00",
- "at": "2027-01-01T15:08:14.035971+00:00",
- "owner": "WB-TRIAD-A",
+ "sig": "66b1c5067df0d268",
+ "cloud_ts": "2027-01-01T15:08:29.052431+00:00",
+ "at": "2027-01-01T15:08:46.610694+00:00",
+ "owner": "WB-TRIAD-C",
  "actions": [
+  "rebuild_catalog",
   "dns_warm",
   "z_probe",
-  "rebuild_catalog",
   "dns_upstream_fix"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 48,
-   "spin_working_2min": 48,
-   "working_sessions": 9,
+   "spin_2min": 49,
+   "spin_working_2min": 49,
+   "working_sessions": 10,
    "active_automation_runs": 0,
    "stale_working_sessions": 7,
    "peak_minute_load": 2,
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 75215.2,
-   "monitor_z_age_sec": 191660.0,
-   "breaker_age_sec": 1.5,
-   "spool_files": 17467,
-   "spool_bytes": 2297068714,
+   "monitor_hot_age_sec": 75247.7,
+   "monitor_z_age_sec": 191692.5,
+   "breaker_age_sec": 1.7,
+   "spool_files": 17461,
+   "spool_bytes": 2297065939,
    "local_spin_active": true
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
   },
   "dns_warm": {
    "ok": true,
@@ -36,7 +47,7 @@
    "details": [
     {
      "host": "api.github.com",
-     "ms": 3,
+     "ms": 0,
      "addr": "20.205.243.168"
     },
     {
@@ -70,17 +81,6 @@
    "ok": true,
    "bytes": 46,
    "path": "Z:\\Outputs\\.triad\\z-probe.txt"
-  },
-  "rebuild_catalog": {
-   "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
   },
   "dns_upstream_fix": {
    "ok": true,
