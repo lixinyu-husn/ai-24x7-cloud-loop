@@ -2,7 +2,7 @@
  "role": "TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T15:48:44.062151+00:00",
+ "at": "2027-01-01T15:49:56.090258+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-A",
@@ -19,11 +19,11 @@
     "omni-evolve-line-01.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/info-pool/HEARTBEAT.json": 2150,
-    "state/info-pool/WATCHDOG.json": 2150,
+    "state/info-pool/HEARTBEAT.json": 2231,
+    "state/info-pool/WATCHDOG.json": 2231,
     "state/info-pool/lines/line-01/HEARTBEAT.json": null,
-    "state/info-pool/lines/line-10/HEARTBEAT.json": 5137,
-    "state/overnight/LAST-TICK-cloud.json": 172
+    "state/info-pool/lines/line-10/HEARTBEAT.json": 5218,
+    "state/overnight/LAST-TICK-cloud.json": 73
    },
    "stale": true,
    "inactive": [],
@@ -37,9 +37,9 @@
     "triad-keepalive-a.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-A.json": 2139
+    "state/triad/TRIAD-A.json": 66
    },
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [
     "triad-keepalive-a.yml"
@@ -53,9 +53,9 @@
     "triad-keepalive-c.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-C.json": 2144
+    "state/triad/TRIAD-C.json": 10
    },
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [
     "triad-keepalive-c.yml"
@@ -90,31 +90,18 @@
    "kind": "sync_heartbeat",
    "target": "state/overnight/LAST-TICK-cloud.json",
    "result": "healthy",
-   "age_sec": 176
+   "age_sec": 77
   },
   {
    "kind": "sync_heartbeat",
    "target": "state/overnight/KEEPALIVE-cloud.json",
    "result": "healthy",
-   "age_sec": 177
+   "age_sec": 78
   },
   {
    "kind": "revive",
    "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）",
-   "workflow": "omni-evolve-watchdog.yml",
-   "result": "forbidden_workflow"
-  },
-  {
-   "kind": "revive",
-   "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）",
-   "workflow": "always-on-heal.yml",
-   "result": "dispatched"
-  },
-  {
-   "kind": "revive",
-   "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）",
-   "workflow": "omni-evolve-line-01.yml",
-   "result": "forbidden_workflow"
+   "result": "cooldown_skip"
   },
   {
    "kind": "state_json",
@@ -150,14 +137,12 @@
   {
    "kind": "revive",
    "target": "TRIAD-A",
-   "workflow": "triad-keepalive-a.yml",
-   "result": "dispatched"
+   "result": "cooldown_skip"
   },
   {
    "kind": "revive",
    "target": "TRIAD-C",
-   "workflow": "triad-keepalive-c.yml",
-   "result": "dispatched"
+   "result": "cooldown_skip"
   },
   {
    "kind": "workflow",
