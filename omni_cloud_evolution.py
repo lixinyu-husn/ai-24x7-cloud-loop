@@ -177,7 +177,7 @@ def acquire_lease(blobs, line):
 
 def fetch_url(url, token=""):
     """真实采集，返回 (status, body_text, content_type, err_class)。"""
-    hdr = {"User-Agent": "全知系统-info-pool/1.0", "Accept": "application/json, text/xml, text/plain, */*"}
+    hdr = {"User-Agent": "OmniSystem-info-pool/1.0", "Accept": "application/json, text/xml, text/plain, */*"}
     if token and "api.github.com" in url:
         hdr["Authorization"] = "Bearer " + token
     req = urllib.request.Request(url, headers=hdr)
