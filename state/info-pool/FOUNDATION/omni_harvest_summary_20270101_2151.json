@@ -1,0 +1,110 @@
+{
+ "ts": "2027-01-01T21:51:10",
+ "elapsed_sec": 294.76,
+ "endpoints_total": 44,
+ "layers": [
+  "L1",
+  "L11",
+  "L2",
+  "L3",
+  "L4",
+  "L5",
+  "L6",
+  "L7",
+  "L8"
+ ],
+ "languages": [
+  "en",
+  "zh",
+  "ja",
+  "de",
+  "fr",
+  "ru",
+  "es",
+  "ar",
+  "ko",
+  "vi",
+  "sw"
+ ],
+ "historical_slices": [
+  "2020",
+  "2021",
+  "1998",
+  "1999"
+ ],
+ "U_denominator": "12 层公开可枚举目录；本批可操作分母 = 本次枚举的 44 个跨层端点",
+ "K_unique": 14,
+ "K_semantic_items": 147809,
+ "K_binary_bytes": 0,
+ "K_u": 0,
+ "decoded_complete_count": 14,
+ "partial_decode": [],
+ "exact_dup": 1,
+ "near_dup": 0,
+ "dedup_groups": [
+  {
+   "url": "https://example.com/",
+   "sha16": "25ddf2c883e0d195",
+   "reason": "exact_sha16:example_com"
+  }
+ ],
+ "B_exit": [
+  "invalid_domain:URLError:<urlopen error [Errno 11001] getaddrinfo failed>",
+  "wikipedia_ar:URLError:<urlopen error timed out>",
+  "wikipedia_de:URLError:<urlopen error timed out>",
+  "wikipedia_en:URLError:<urlopen error timed out>",
+  "wikipedia_en_alias:URLError:<urlopen error timed out>",
+  "wikipedia_es:URLError:<urlopen error timed out>",
+  "wikipedia_fr:URLError:<urlopen error timed out>",
+  "wikipedia_ja:URLError:<urlopen error timed out>",
+  "wikipedia_ko:URLError:<urlopen error timed out>",
+  "wikipedia_ru:URLError:<urlopen error timed out>",
+  "wikipedia_sw:URLError:<urlopen error timed out>",
+  "wikipedia_vi:URLError:<urlopen error timed out>",
+  "wikipedia_zh:URLError:<urlopen error timed out>",
+  "wayback_cdx_example:URLError:<urlopen error timed out>",
+  "wayback_cdx_iana_2020:URLError:<urlopen error timed out>",
+  "wayback_cdx_w3_1998:URLError:<urlopen error timed out>",
+  "cloudflare_doh:URLError:<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+  "crt_sh:TimeoutError:The read operation timed out",
+  "dns_google:URLError:<urlopen error timed out>",
+  "rdap_org:URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>",
+  "activitypub_instance:URLError:<urlopen error timed out>",
+  "common_crawl_collinfo:URLError:<urlopen error timed out>",
+  "huggingface:URLError:<urlopen error timed out>",
+  "osm_nominatim:URLError:<urlopen error timed out>",
+  "wikidata:URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>",
+  "ipfs_gw:URLError:<urlopen error timed out>",
+  "uic_wav:URLError:<urlopen error [Errno 11001] getaddrinfo failed>",
+  "wikimedia_png:URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>"
+ ],
+ "B_site": [
+  "openalex:HTTP_429"
+ ],
+ "B_engine": [],
+ "domain_distribution": {
+  "www.example.com": 1,
+  "www.iana.org": 2,
+  "hnrss.org": 1,
+  "www.rssboard.org": 1,
+  "export.arxiv.org": 1,
+  "crates.io": 1,
+  "api.crossref.org": 1,
+  "api.github.com": 1,
+  "registry.npmjs.org": 1,
+  "pypi.org": 1,
+  "zenodo.org": 1,
+  "musicbrainz.org": 1,
+  "data.iana.org": 1
+ },
+ "single_domain_ratio": 0.1429,
+ "single_domain_quota_40pct_pass": true,
+ "outlinks_total": 2168,
+ "protocol_ladder_tested": 29,
+ "protocol_ladder_recovered": 2,
+ "storage_discovery": {
+  "primary": "Z:/Outputs/2027-01-01/omni-hourly",
+  "external_writable_count": 1
+ },
+ "bottom_line": "NOT_REACHED"
+}
