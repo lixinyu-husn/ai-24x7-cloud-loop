@@ -1,10 +1,10 @@
 {
- "sig": "f862baee0c64860a",
- "cloud_ts": "2027-01-01T14:25:18.444329+00:00",
- "at": "2027-01-01T14:25:29.094651+00:00",
- "owner": "WB-TRIAD-A",
+ "sig": "19326357eb8b3cbb",
+ "cloud_ts": "2027-01-01T14:25:37.865850+00:00",
+ "at": "2027-01-01T14:25:58.007929+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
-  "rebuild_catalog"
+  "noop"
  ],
  "results": {
   "spin_telemetry": {
@@ -19,23 +19,16 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 72647.4,
-   "monitor_z_age_sec": 189092.1,
-   "breaker_age_sec": 1.3,
-   "spool_files": 17968,
-   "spool_bytes": 2297423655,
+   "monitor_hot_age_sec": 72675.6,
+   "monitor_z_age_sec": 189120.4,
+   "breaker_age_sec": 2.1,
+   "spool_files": 17965,
+   "spool_bytes": 2297422439,
    "local_spin_active": true
   },
-  "rebuild_catalog": {
+  "noop": {
    "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
+   "mode": "noop"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
