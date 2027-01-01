@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-01T09:36:43+00:00",
+ "ts": "2027-01-01T09:41:03+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16",
-   "probed_at": "2027-01-01T09:36:33+00:00",
+   "probed_at": "2027-01-01T09:40:53+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -29,10 +29,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
-   "probed_at": "2027-01-01T09:36:33+00:00",
+   "probed_at": "2027-01-01T09:40:53+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -40,7 +40,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/Qwen3.5-0.8B-Q4_0",
-   "probed_at": "2027-01-01T09:36:33+00:00",
+   "probed_at": "2027-01-01T09:40:53+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -51,7 +51,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "Qwen/Qwen3.8-Flash-Next",
-   "probed_at": "2027-01-01T09:36:33+00:00",
+   "probed_at": "2027-01-01T09:40:53+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
