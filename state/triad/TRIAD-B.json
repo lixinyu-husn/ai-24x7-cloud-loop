@@ -2,7 +2,7 @@
  "role": "TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T14:07:25.669373+00:00",
+ "at": "2027-01-01T14:15:32.966073+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-A",
@@ -11,21 +11,24 @@
  "guard_count": 3,
  "checks": [
   {
-   "target": "WATCH_TARGET:通宵五任务与24x7主循环",
+   "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）",
    "kind": "specified_project",
    "workflows": [
-    "overnight-watchdog.yml",
-    "endless-paint.yml",
-    "always-on-heal.yml"
+    "omni-evolve-watchdog.yml",
+    "always-on-heal.yml",
+    "omni-evolve-line-01.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/overnight/LAST-TICK-cloud.json": 34,
-    "state/overnight/KEEPALIVE-cloud.json": 35
+    "state/info-pool/HEARTBEAT.json": null,
+    "state/info-pool/WATCHDOG.json": null,
+    "state/info-pool/lines/line-01/HEARTBEAT.json": null,
+    "state/info-pool/lines/line-10/HEARTBEAT.json": null,
+    "state/overnight/LAST-TICK-cloud.json": 473
    },
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "TRIAD-A",
@@ -34,12 +37,14 @@
     "triad-keepalive-a.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-A.json": 46
+    "state/triad/TRIAD-A.json": 482
    },
    "stale": false,
    "inactive": [],
-   "missing": [],
-   "need_revive": false
+   "missing": [
+    "triad-keepalive-a.yml"
+   ],
+   "need_revive": true
   },
   {
    "target": "TRIAD-C",
@@ -48,12 +53,14 @@
     "triad-keepalive-c.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-C.json": 52
+    "state/triad/TRIAD-C.json": 472
    },
    "stale": false,
    "inactive": [],
-   "missing": [],
-   "need_revive": false
+   "missing": [
+    "triad-keepalive-c.yml"
+   ],
+   "need_revive": true
   }
  ],
  "lease_owner": false,
