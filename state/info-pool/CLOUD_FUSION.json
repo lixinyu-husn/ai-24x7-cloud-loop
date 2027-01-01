@@ -1,7 +1,14 @@
 {
-  "at": "2027-01-01T14:18:48+00:00",
+  "at": "2027-01-01T14:20:47+00:00",
   "dedup_k_items": 0,
-  "evolution_candidates": [],
+  "evolution_candidates": [
+    {
+      "class": "B_exit",
+      "evidence": "line-07 wave=1 src=hn http=0 err=B_exit:UnicodeEncodeError",
+      "line": 7,
+      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
+    }
+  ],
   "fusion_rule": [
     "GOAL_LOCK 先验",
     "内容指纹 sha16 归并",
@@ -72,14 +79,14 @@
       "wave": 0
     },
     {
-      "blindspot_class": "",
-      "domain": "",
+      "blindspot_class": "B_exit",
+      "domain": "物理前沿",
       "goal_lock_sha256": "",
       "inbox_local_p_version": "",
       "k_delta": 0,
-      "layer": "",
+      "layer": "实时流",
       "line": 7,
-      "wave": 0
+      "wave": 1
     },
     {
       "blindspot_class": "",
