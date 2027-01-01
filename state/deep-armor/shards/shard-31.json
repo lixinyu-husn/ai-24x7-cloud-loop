@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "horde_live",
  "arg": null,
- "ts": "2027-01-01T02:39:27+00:00",
+ "ts": "2027-01-01T03:50:31+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
@@ -13,10 +13,10 @@
  "items": [
   {
    "provider": "AI Horde",
-   "model": "koboldcpp/gemma-4-E4B-it",
+   "model": "koboldcpp/gemma-3-4b-it-Q4_K_M",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2027-01-01T02:39:17+00:00",
+   "probed_at": "2027-01-01T03:50:21+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
