@@ -1,0 +1,52 @@
+{
+  "job_id": "heal-20270101T090321Z",
+  "status": "healed",
+  "started_utc": "2027-01-01T09:03:21.516235+00:00",
+  "finished_utc": "2027-01-01T09:03:27.788618+00:00",
+  "issues": [
+    "no_recent_success"
+  ],
+  "actions": [
+    {
+      "forced_loop_rerun": {
+        "status": "ok",
+        "rc": 0,
+        "tail": "vault_entry_count\": 1229, \"vault_ciphertext_bytes\": 11588377, \"vault_envelope_ok\": true, \"sample_checked\": 20, \"sample_sha256_ok\": 8, \"sample_hash_mismatch\": 2, \"sample_missing\": 10, \"tasks_recorded\": 115, \"cloud_receipts_recorded\": 223}, \"pending_tasks_done\": 0, \"errors\": [], \"files\": [\"RESULT.md\", \"facts.jsonl\", \"_receipt.json\"], \"chain\": {\"seq\": 183, \"chain_hash\": \"5c7c5ad3298caf5bc61980e6d2ad04e159cf0a624ca2d48777004bcf42245ea2\", \"prev_hash\": \"8e3708d3e1d987770e49c9c9132713f5e5a6501b2fc193f316b4e24bdc6b3d59\", \"run_id\": \"20270101T090322Z\", \"updated_at\": \"2027-01-01T09:03:27.778360+00:00\"}}\n"
+      }
+    }
+  ],
+  "last_success_age_sec": null,
+  "cloud_audit_status": "ok",
+  "pending_count": 0,
+  "mirror_repair": {
+    "status": "ok",
+    "sampled": 203,
+    "fixed": [],
+    "fixed_count": 0
+  },
+  "free_model_guard": {
+    "checked_at": "2027-01-01T09:03:21.507329+00:00",
+    "mode": "deterministic",
+    "provider": "none",
+    "model": "deterministic",
+    "wb_credit_touched": false,
+    "paid_model_touched": false,
+    "vault_plaintext_read": false,
+    "vault_guard": true,
+    "reasons": [
+      "no_endpoint:deterministic_only"
+    ],
+    "allowlist": [
+      "127.0.0.1",
+      "::1",
+      "api.groq.com",
+      "generativelanguage.googleapis.com",
+      "localhost",
+      "pollinations.ai",
+      "text.pollinations.ai"
+    ]
+  },
+  "wb_credit_touched": false,
+  "paid_model_touched": false,
+  "local_machine_written": false
+}
