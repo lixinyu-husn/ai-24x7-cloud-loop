@@ -1,0 +1,114 @@
+REJECT NO_VERSION_INCREMENT: M still v0, expected > v10
+REJECT OBJECT_MISMATCH: suggested M, got P
+REJECT NO_FILE_CHANGE: M content sha256 unchanged
+{
+ "ts": "2027-01-01T22:24:38",
+ "schema": "workbuddy-omni-self-heal-probe/v1",
+ "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+ "PASS": true,
+ "fail_count": 0,
+ "items": [
+  {
+   "code": "S1",
+   "owner": "R",
+   "title": "入口文件与绝对路径可达",
+   "PASS": true,
+   "detail": "missing=[]",
+   "self_fix": "补齐缺失入口或修 MANIFEST 绝对路径"
+  },
+  {
+   "code": "S2",
+   "owner": "M",
+   "title": "MANIFEST 与 P/M 文件 sha256 一致",
+   "PASS": true,
+   "detail": "M_sha_match=True P_sha_match=True",
+   "self_fix": "以当前文件内容重算 sha256 并核对 commit 是否落盘"
+  },
+  {
+   "code": "S3",
+   "owner": "M",
+   "title": "GOAL_LOCK 双侧校验与篡改负向拦截",
+   "PASS": true,
+   "detail": "positive=True negative={'M': True, 'P': True}",
+   "self_fix": "补回被删不变量或修 goal_check 双侧逻辑"
+  },
+  {
+   "code": "S4",
+   "owner": "R",
+   "title": "接力器版本/对象/内容三闸门有效",
+   "PASS": true,
+   "detail": "{'NO_VERSION_INCREMENT': True, 'OBJECT_MISMATCH': True, 'NO_FILE_CHANGE': True}",
+   "self_fix": "在 hourly_evolution_runner.py commit 中补回拒绝分支；负向目标随轮转动态取反"
+  },
+  {
+   "code": "S5",
+   "owner": "P",
+   "title": "P/M 首行 # ... vN 版本号可被解析",
+   "PASS": true,
+   "detail": "M_firstline_v=10 P_firstline_v=10",
+   "self_fix": "把目标文件首行标题改为 # ... vN（N 递增）"
+  },
+  {
+   "code": "S6",
+   "owner": "M",
+   "title": "RULE-349 / SKILL.md 只指 MANIFEST",
+   "PASS": true,
+   "detail": "mounts=2 bad=[]",
+   "self_fix": "把挂载点指针改回 PROMPT_MANIFEST.json"
+  },
+  {
+   "code": "S7",
+   "owner": "M",
+   "title": "PROMPT_CHANGELOG.md 四元组齐全",
+   "PASS": true,
+   "detail": "quadruple=True",
+   "self_fix": "按 触发证据→原句→新句→回归结果 补写变更账本"
+  },
+  {
+   "code": "S8",
+   "owner": "M",
+   "title": "P/M 均含每轮自愈探针与 [自愈] 契约",
+   "PASS": true,
+   "detail": "M_has=True P_has=True",
+   "self_fix": "把 STEP 0.5 自愈探针与 [自愈] 契约字段写回 P/M 并升版本"
+  },
+  {
+   "code": "S9",
+   "owner": "M",
+   "title": "审计维度与探针编号与实际条目数一致（M/P 双侧含 S1~S12）",
+   "PASS": true,
+   "detail": "E_max=9 step4=True S_probe_max=12 M_S_range=True P_S_range=True P_6.1_E_range=True",
+   "self_fix": "统一 M/P 的 S1~S12 探针口径与 P §6.1 的 E1~E9 审计维度"
+  },
+  {
+   "code": "S10",
+   "owner": "R",
+   "title": "runtime_hourly 证据与 commit 日志可回读",
+   "PASS": true,
+   "detail": "commit_log_lines=11",
+   "self_fix": "重建 runtime_hourly 与 commit_log.jsonl"
+  },
+  {
+   "code": "S11",
+   "owner": "R",
+   "title": "每轮存储自发现已执行且主写入点可写（含写后回读）",
+   "PASS": true,
+   "detail": "fresh=True z_writable=True readback_ok=True cloud=[]",
+   "self_fix": "运行 storage_autopilot.py discover 并切换主写入点；修 z_write_probe 加逐字节回读"
+  },
+  {
+   "code": "S12",
+   "owner": "R",
+   "title": "零本机落盘 + 纯外部写入链（无 local_fallback）",
+   "PASS": true,
+   "detail": "guard_PASS=True violations=0 fallback=False",
+   "self_fix": "跑 storage_autopilot.py evacuate 迁外部并截断本机原件；route 删除 local_fallback"
+  }
+ ],
+ "automation_check_required": {
+  "A1": "automation_update view 回读：status=ACTIVE 且 rrule 含 FREQ=HOURLY;INTERVAL=1（允许 BYMINUTE 等附加限定）",
+  "A2": "prompt 中所有路径为完整绝对路径（不得有裸 runtime_hourly/ 等相对路径）",
+  "A3": "prompt 不写死任何 M/P 版本号，且含 STEP 0.5 自愈探针与 automation_update 自修授权",
+  "owner": "A（用 automation_update mode=update 只改 prompt，禁止新建/删除/改 rrule）"
+ }
+}
