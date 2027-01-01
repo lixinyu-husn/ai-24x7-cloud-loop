@@ -1,13 +1,6 @@
 {
   "history": [
     {
-      "at": "2026-12-31T14:10:39+00:00",
-      "reason": "heartbeat-direct-tick",
-      "cycle": 231,
-      "new_info_items": 0,
-      "coupling_generation": null
-    },
-    {
       "at": "2026-12-31T14:22:59+00:00",
       "reason": "heartbeat-direct-tick",
       "cycle": 232,
@@ -419,12 +412,19 @@
       "cycle": 308,
       "new_info_items": 0,
       "coupling_generation": 74
+    },
+    {
+      "at": "2027-01-01T08:12:48+00:00",
+      "reason": "heartbeat-direct-tick",
+      "cycle": 310,
+      "new_info_items": 0,
+      "coupling_generation": null
     }
   ],
   "status": "alive",
-  "at": "2027-01-01T08:01:27+00:00",
+  "at": "2027-01-01T08:12:48+00:00",
   "driver": "direct-github-api-cas",
   "bypasses": "github-actions-runner-queue",
-  "last_reason": "hourly-coupling-direct-tick",
-  "executions": 214
+  "last_reason": "heartbeat-direct-tick",
+  "executions": 215
 }
