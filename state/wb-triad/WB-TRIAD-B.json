@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T10:50:52.213577+00:00",
+ "at": "2027-01-01T11:20:18.979203+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    2313
+    4089
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    2369
+    1787
    ],
    "stale": true,
    "inactive": [],
@@ -56,7 +56,7 @@
  "actions": [
   "noop"
  ],
- "sig": "8a99c807819ffb67",
+ "sig": "e881898b311cf335",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -72,8 +72,8 @@
  ],
  "retry_failed_actions": [],
  "catalog_dispositions": {
-  "auto_match": 48,
-  "whitelist_ready": 289,
+  "auto_match": 47,
+  "whitelist_ready": 290,
   "monitored": 0
  },
  "catalog_hits": [
@@ -121,8 +121,7 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and breaker alive",
    "keywords": [
-    "DNS",
-    "alidns"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -134,8 +133,7 @@
    "action": "dns_upstream_fix",
    "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
    "keywords": [
-    "DNS",
-    "alidns"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -224,19 +222,10 @@
    "next_action": ""
   }
  ],
- "lease_owner": "WB-TRIAD-B",
- "lock_contended": false,
- "plan_written": true,
- "revivals": [
-  {
-   "target": "WB-TRIAD-A",
-   "result": "cooldown_skip"
-  },
-  {
-   "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
-  }
- ],
+ "lease_owner": null,
+ "lock_contended": true,
+ "plan_written": false,
+ "revivals": [],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
