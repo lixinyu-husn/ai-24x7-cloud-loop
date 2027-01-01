@@ -1,8 +1,8 @@
 {
- "sig": "b7d66891ed8cd421",
- "cloud_ts": "2027-01-01T07:48:37.368220+00:00",
- "at": "2027-01-01T07:48:59.781831+00:00",
- "owner": "WB-TRIAD-C",
+ "sig": "17ae5cd7fe76ba51",
+ "cloud_ts": "2027-01-01T07:48:56.668951+00:00",
+ "at": "2027-01-01T07:49:29.410444+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
   "guards_keepalive"
  ],
@@ -19,17 +19,17 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 48855.2,
-   "monitor_z_age_sec": 165300.0,
-   "breaker_age_sec": 0.6,
-   "spool_files": 20977,
-   "spool_bytes": 2299325767,
+   "monitor_hot_age_sec": 48886.9,
+   "monitor_z_age_sec": 165331.6,
+   "breaker_age_sec": 5.4,
+   "spool_files": 20969,
+   "spool_bytes": 2299320642,
    "local_spin_active": true
   },
   "guards_keepalive": {
    "ok": false,
    "verified": false,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'spawn_unconfirmed'} hb_age=3.705856",
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'spawn_unconfirmed'} hb_age=0.329452",
    "delegated_to": "wb_local_repair.py"
   }
  },
