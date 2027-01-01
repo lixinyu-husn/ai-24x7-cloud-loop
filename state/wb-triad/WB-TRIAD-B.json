@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T03:16:22.723000+00:00",
+ "at": "2027-01-01T03:16:56.566825+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1050
+    70
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   },
   {
    "target": "WB-TRIAD-C",
@@ -45,12 +45,12 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    2914
+    60
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [],
-   "need_revive": true
+   "need_revive": false
   }
  ],
  "actions": [
@@ -232,9 +232,9 @@
    "next_action": ""
   }
  ],
- "lease_owner": null,
- "lock_contended": true,
- "plan_written": false,
+ "lease_owner": "WB-TRIAD-B",
+ "lock_contended": false,
+ "plan_written": true,
  "revivals": [],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
