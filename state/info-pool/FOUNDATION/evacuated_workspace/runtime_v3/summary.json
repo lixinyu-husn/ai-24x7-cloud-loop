@@ -1,0 +1,574 @@
+{
+ "started": "2027-01-01T17:29:38",
+ "finished": "2027-01-01T17:34:41",
+ "targets_total": 97,
+ "rounds": {
+  "1": {
+   "targets": 97,
+   "ok": 51,
+   "semantic_items": 19954,
+   "binary_bytes": 0,
+   "partial_decode": 1
+  },
+  "2": {
+   "targets": 15,
+   "ok": 14,
+   "semantic_items": 0,
+   "binary_bytes": 2695649,
+   "partial_decode": 1
+  },
+  "3": {
+   "targets": 23,
+   "ok": 9,
+   "semantic_items": 3023,
+   "binary_bytes": 0,
+   "partial_decode": 0
+  }
+ },
+ "by_layer": {
+  "L1": {
+   "targets": 14,
+   "ok": 7,
+   "failed": 7
+  },
+  "L2": {
+   "targets": 10,
+   "ok": 4,
+   "failed": 6
+  },
+  "L3": {
+   "targets": 13,
+   "ok": 11,
+   "failed": 2
+  },
+  "L4": {
+   "targets": 22,
+   "ok": 12,
+   "failed": 10
+  },
+  "L5": {
+   "targets": 36,
+   "ok": 20,
+   "failed": 16
+  },
+  "L6": {
+   "targets": 7,
+   "ok": 1,
+   "failed": 6
+  },
+  "L7": {
+   "targets": 6,
+   "ok": 0,
+   "failed": 6
+  },
+  "L8": {
+   "targets": 6,
+   "ok": 4,
+   "failed": 2
+  },
+  "L9": {
+   "targets": 4,
+   "ok": 1,
+   "failed": 3
+  },
+  "L11": {
+   "targets": 2,
+   "ok": 0,
+   "failed": 2
+  },
+  "L-X": {
+   "targets": 15,
+   "ok": 14,
+   "failed": 1
+  }
+ },
+ "blindspots": [
+  {
+   "name": "cc_collinfo",
+   "layer": "L1",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://index.commoncrawl.org/collinfo.json"
+  },
+  {
+   "name": "wayback_cdx",
+   "layer": "L1",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://web.archive.org/cdx/search/cdx?url=example.com&output=json&limit=3"
+  },
+  {
+   "name": "wiki_zh_api",
+   "layer": "L1",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://zh.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json"
+  },
+  {
+   "name": "wiki_en_api",
+   "layer": "L1",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json"
+  },
+  {
+   "name": "archive_search",
+   "layer": "L1",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://archive.org/advancedsearch.php?q=subject:books&rows=2&output=json"
+  },
+  {
+   "name": "dns_google",
+   "layer": "L2",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://dns.google/resolve?name=example.com&type=A"
+  },
+  {
+   "name": "cloudflare_doh",
+   "layer": "L2",
+   "class": "B2-反爬/鉴权风控",
+   "side": "B_site",
+   "err": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+   "url": "https://cloudflare-dns.com/dns-query?name=example.com&type=A"
+  },
+  {
+   "name": "bgpview",
+   "layer": "L2",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error [Errno 11001] getaddrinfo failed>",
+   "url": "https://api.bgpview.io/asn/13335/prefixes"
+  },
+  {
+   "name": "arin_rest",
+   "layer": "L2",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://whois.arin.net/rest/ip/8.8.8.8.json"
+  },
+  {
+   "name": "github_raw_tranco",
+   "layer": "L2",
+   "class": "B2-反爬/鉴权风控",
+   "side": "B_site",
+   "err": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+   "url": "https://raw.githubusercontent.com/Tranco-list/tranco/master/README.md"
+  },
+  {
+   "name": "weibo_hot",
+   "layer": "L3",
+   "class": "B2-反爬/鉴权风控",
+   "side": "B_site",
+   "err": "HTTP Error 403: Forbidden",
+   "url": "https://weibo.com/ajax/side/hotSearch"
+  },
+  {
+   "name": "nasa_apod",
+   "layer": "L3",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "The read operation timed out",
+   "url": "https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY"
+  },
+  {
+   "name": "openalex",
+   "layer": "L4",
+   "class": "B2-反爬/鉴权风控",
+   "side": "B_site",
+   "err": "HTTP Error 429: Too Many Requests",
+   "url": "https://api.openalex.org/works?per-page=3"
+  },
+  {
+   "name": "huggingface_api",
+   "layer": "L4",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://huggingface.co/api/models?limit=3"
+  },
+  {
+   "name": "dockerhub",
+   "layer": "L4",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://hub.docker.com/v2/repositories/library/python/"
+  },
+  {
+   "name": "bioconductor",
+   "layer": "L4",
+   "class": "B5-资源已删除/无入口",
+   "side": "B_site",
+   "err": "HTTP Error 404: Not Found",
+   "url": "https://bioconductor.org/packages/release/bioc/packages.json"
+  },
+  {
+   "name": "cran",
+   "layer": "L4",
+   "class": "B5-资源已删除/无入口",
+   "side": "B_site",
+   "err": "HTTP Error 404: Not Found",
+   "url": "https://crandb.r-pkg.org/-/recent"
+  },
+  {
+   "name": "datacite",
+   "layer": "L4",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "The read operation timed out",
+   "url": "https://api.datacite.org/dois?page[size]=2"
+  },
+  {
+   "name": "modelscope_api",
+   "layer": "L4",
+   "class": "B5-API端点变更",
+   "side": "B_site",
+   "err": "HTTP Error 404: Not Found",
+   "url": "https://modelscope.cn/api/v1/models?PageSize=2&PageNumber=1"
+  },
+  {
+   "name": "gitee_api",
+   "layer": "L4",
+   "class": "B2-反爬/鉴权风控",
+   "side": "B_site",
+   "err": "HTTP Error 403: Forbidden",
+   "url": "https://gitee.com/api/v5/search/repositories?q=AI&per_page=2"
+  },
+  {
+   "name": "binance",
+   "layer": "L5",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT"
+  },
+  {
+   "name": "coingecko",
+   "layer": "L5",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://api.coingecko.com/api/v3/ping"
+  },
+  {
+   "name": "imf",
+   "layer": "L5",
+   "class": "B5-API端点变更",
+   "side": "B_site",
+   "err": "HTTP Error 404: Resource Not Found",
+   "url": "https://api.imf.org/external/datamapper/api/v1/indicators"
+  },
+  {
+   "name": "osm_nominatim",
+   "layer": "L5",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://nominatim.openstreetmap.org/search?q=Beijing&format=json&limit=2"
+  },
+  {
+   "name": "datagov",
+   "layer": "L5",
+   "class": "B5-API端点变更",
+   "side": "B_site",
+   "err": "HTTP Error 404: Not Found",
+   "url": "https://data.gov/api/3/action/package_search?q=climate&rows=2"
+  },
+  {
+   "name": "musicbrainz",
+   "layer": "L5",
+   "class": "B4-临时过载(可退避重试)",
+   "side": "B_site",
+   "err": "HTTP Error 503: Service Temporarily Unavailable",
+   "url": "https://musicbrainz.org/ws/2/release/?query=ai&fmt=json&limit=2"
+  },
+  {
+   "name": "steam_applist",
+   "layer": "L5",
+   "class": "B5-API端点变更",
+   "side": "B_site",
+   "err": "HTTP Error 404: Not Found",
+   "url": "https://api.steampowered.com/ISteamApps/GetAppList/v2/"
+  },
+  {
+   "name": "itchio",
+   "layer": "L5",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://itch.io/games?q=ai"
+  },
+  {
+   "name": "nvd_meta",
+   "layer": "L5",
+   "class": "B2-反爬/鉴权风控",
+   "side": "B_site",
+   "err": "HTTP Error 403: Forbidden",
+   "url": "https://nvd.nist.gov/feeds/json/cve/1.1/nvdcve-1.1-2024.meta"
+  },
+  {
+   "name": "tuna_mirror",
+   "layer": "L5",
+   "class": "B2-反爬/鉴权风控",
+   "side": "B_site",
+   "err": "HTTP Error 403: Forbidden",
+   "url": "https://mirrors.tuna.tsinghua.edu.cn/"
+  },
+  {
+   "name": "v2ex",
+   "layer": "L5",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://www.v2ex.com/api/topics/hot.json"
+  },
+  {
+   "name": "stackexchange",
+   "layer": "L5",
+   "class": "B4-协议/端点不匹配",
+   "side": "B_site",
+   "err": "HTTP Error 400: Bad Request",
+   "url": "https://api.stackexchange.com/2.3/questions?order=desc&sort=activity&site=stackoverflow&pagesize=2"
+  },
+  {
+   "name": "mastodon_public",
+   "layer": "L6",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://mastodon.social/api/v1/timelines/public?limit=2"
+  },
+  {
+   "name": "bluesky_public",
+   "layer": "L6",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPublicTimeline?limit=2"
+  },
+  {
+   "name": "matrix_public",
+   "layer": "L6",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://matrix.org/_matrix/client/v3/publicRooms?limit=2"
+  },
+  {
+   "name": "ipfs_gateway",
+   "layer": "L6",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://dweb.link/"
+  },
+  {
+   "name": "archive_metadata",
+   "layer": "L7",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://archive.org/metadata/nasa"
+  },
+  {
+   "name": "youtube_oembed",
+   "layer": "L7",
+   "class": "B2-反爬/鉴权风控",
+   "side": "B_site",
+   "err": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+   "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=dQw4w9WgXcQ&format=json"
+  },
+  {
+   "name": "commons_api",
+   "layer": "L7",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error _ssl.c:1129: The handshake operation timed out>",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&meta=siteinfo&format=json"
+  },
+  {
+   "name": "commons_file",
+   "layer": "L7",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error _ssl.c:1129: The handshake operation timed out>",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EXAMPLE.jpg"
+  },
+  {
+   "name": "public_apis_readme",
+   "layer": "L8",
+   "class": "B2-反爬/鉴权风控",
+   "side": "B_site",
+   "err": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+   "url": "https://raw.githubusercontent.com/public-apis/public-apis/master/README.md"
+  },
+  {
+   "name": "qbit_sitemap",
+   "layer": "L8",
+   "class": "B2-反爬/鉴权风控",
+   "side": "B_site",
+   "err": "HTTP Error 403: Forbidden",
+   "url": "https://www.qbitai.com/sitemap.xml"
+  },
+  {
+   "name": "wikidata_q42",
+   "layer": "L9",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error _ssl.c:1129: The handshake operation timed out>",
+   "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q42&format=json"
+  },
+  {
+   "name": "openalex_concepts",
+   "layer": "L9",
+   "class": "B2-反爬/鉴权风控",
+   "side": "B_site",
+   "err": "HTTP Error 429: Too Many Requests",
+   "url": "https://api.openalex.org/concepts?per-page=2"
+  },
+  {
+   "name": "dbpedia",
+   "layer": "L9",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "The read operation timed out",
+   "url": "https://dbpedia.org/data/Beijing.json"
+  },
+  {
+   "name": "wayback_available",
+   "layer": "L11",
+   "class": "B6-出口/DNS/TLS不可达",
+   "side": "B_exit",
+   "err": "<urlopen error timed out>",
+   "url": "https://archive.org/wayback/available?url=example.com"
+  }
+ ],
+ "mirror_recovered": [
+  {
+   "name": "hf_mirror",
+   "items": 2,
+   "url": "https://hf-mirror.com/api/models?limit=2"
+  },
+  {
+   "name": "modelscope_web",
+   "items": 106,
+   "url": "https://modelscope.cn/"
+  },
+  {
+   "name": "osm_overpass_mirror",
+   "items": 7,
+   "url": "https://overpass-api.de/api/status"
+  },
+  {
+   "name": "bioconductor_html",
+   "items": 2580,
+   "url": "https://bioconductor.org/packages/release/bioc/"
+  },
+  {
+   "name": "weibo_mirror",
+   "items": 0,
+   "url": "https://s.weibo.com/top/summary"
+  },
+  {
+   "name": "binance_alt",
+   "items": 21,
+   "url": "https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT"
+  },
+  {
+   "name": "datagov_html",
+   "items": 290,
+   "url": "https://catalog.data.gov/"
+  },
+  {
+   "name": "nvd_html",
+   "items": 0,
+   "url": "https://nvd.nist.gov/vuln"
+  },
+  {
+   "name": "cran_html",
+   "items": 17,
+   "url": "https://cran.r-project.org/web/packages/"
+  }
+ ],
+ "lineage_hits": [
+  {
+   "name": "lineage_1cc18b37",
+   "items": 0,
+   "url": "https://blog.majestic.com"
+  },
+  {
+   "name": "lineage_66ec07ec",
+   "items": 0,
+   "url": "https://blog.majestic.com/"
+  },
+  {
+   "name": "lineage_cd14b249",
+   "items": 0,
+   "url": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+   "name": "lineage_9eb7adde",
+   "items": 0,
+   "url": "https://de.majestic.com/reports/majestic-million"
+  },
+  {
+   "name": "lineage_61a59849",
+   "items": 0,
+   "url": "https://developer-support.majestic.com/"
+  },
+  {
+   "name": "lineage_62e29e9b",
+   "items": 0,
+   "url": "https://developer-support.majestic.com/api/"
+  },
+  {
+   "name": "lineage_6088ed60",
+   "items": 0,
+   "url": "https://downloads.majestic.com/majestic_million.csv"
+  },
+  {
+   "name": "lineage_6a541a20",
+   "items": 0,
+   "url": "https://baike.so.com/doc/10954565-11482446.html?nav_header=help"
+  },
+  {
+   "name": "lineage_b7106832",
+   "items": 0,
+   "url": "https://baike.so.com/doc/10958330-11495587.html"
+  },
+  {
+   "name": "lineage_c10f12af",
+   "items": 0,
+   "url": "https://baike.so.com/doc/10958378-11495662.html"
+  },
+  {
+   "name": "lineage_1220b9a6",
+   "items": 0,
+   "url": "https://baike.so.com/doc/10958380-11495664.html"
+  },
+  {
+   "name": "lineage_1c047856",
+   "items": 0,
+   "url": "https://baike.so.com/doc/10958389-11495680.html?nav_header=help"
+  },
+  {
+   "name": "lineage_994cc4f0",
+   "items": 0,
+   "url": "https://baike.so.com/doc/23638612-24193262.html"
+  },
+  {
+   "name": "lineage_370b6c68",
+   "items": 0,
+   "url": "https://baike.so.com/doc/5343776-5579219.html"
+  }
+ ]
+}
