@@ -1,12 +1,9 @@
 {
- "sig": "dfc33df3ad279d3c",
- "cloud_ts": "2027-01-01T09:03:32.665012+00:00",
- "at": "2027-01-01T09:06:44.164376+00:00",
- "owner": "WB-TRIAD-B",
+ "sig": "e507dca3aa1e2e66",
+ "cloud_ts": "2027-01-01T09:04:23.284217+00:00",
+ "at": "2027-01-01T09:07:48.841732+00:00",
+ "owner": "WB-TRIAD-C",
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "v3_relief",
   "rebuild_catalog"
  ],
  "results": {
@@ -22,37 +19,12 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 53461.0,
-   "monitor_z_age_sec": 169905.7,
-   "breaker_age_sec": 3.9,
-   "spool_files": 19958,
-   "spool_bytes": 2298690978,
+   "monitor_hot_age_sec": 53561.4,
+   "monitor_z_age_sec": 170006.2,
+   "breaker_age_sec": 1.0,
+   "spool_files": 19933,
+   "spool_bytes": 2298676440,
    "local_spin_active": true
-  },
-  "concurrency_gate": {
-   "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 3,
-    "peak_minute": 0,
-    "same_minute_groups": {},
-    "spin_2min": 28,
-    "working_sessions": 8
-   },
-   "after": {
-    "peak_minute_load": 3,
-    "peak_minute": 0,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
-  },
-  "v3_relief": {
-   "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "error": "Command '['powershell', '-NoProfile', '-Command', \"(Get-Process | Where-Object {$_.ProcessName -matc"
   },
   "rebuild_catalog": {
    "ok": true,
