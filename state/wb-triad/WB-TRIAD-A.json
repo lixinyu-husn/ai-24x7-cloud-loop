@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T15:05:53.599576+00:00",
+ "at": "2027-01-01T15:10:53.298218+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -33,7 +33,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    90
+    48
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    29
+    123
    ],
    "stale": false,
    "inactive": [],
@@ -60,29 +60,63 @@
   }
  ],
  "actions": [
-  "noop"
+  "rebuild_catalog",
+  "v3_relief"
  ],
- "sig": "71d7051ef94d5c19",
+ "sig": "8f9e47a8168d5283",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "noop",
-   "recipe": "R23-free-model",
-   "name": "云上模型必须用免费 / 禁止付费 key",
-   "verify": "no PAID_ENV and FREE_AI_* only",
-   "escalate": "noop"
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
+  },
+  {
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "rebuild_catalog"
+ ],
  "catalog_dispositions": {
-  "auto_match": 49,
-  "whitelist_ready": 288,
+  "auto_match": 59,
+  "whitelist_ready": 278,
   "monitored": 0
  },
  "catalog_hits": [
+  {
+   "id": "checkpoint/checkpoints/DISK-EXPAND-20261223.md",
+   "kind": "checkpoint",
+   "title": "id: DISK-EXPAND-20261223",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/QQPRICE-20261226.md",
+   "kind": "checkpoint",
+   "title": "id: QQPRICE-20261226",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
   {
    "id": "checkpoint/checkpoints/SESSION-MONITOR-20261226.md",
    "kind": "checkpoint",
@@ -115,7 +149,8 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and no runaway WB-helper processes",
    "keywords": [
-    "DNS"
+    "DNS",
+    "rclone"
    ],
    "next_action": ""
   },
@@ -146,6 +181,18 @@
    "next_action": ""
   },
   {
+   "id": "checkpoint/checkpoints/Z-PROPFIND-ROOTFIX.md",
+   "kind": "checkpoint",
+   "title": "id: Z-PROPFIND-ROOTFIX",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
    "id": "checkpoint/checkpoints/ZGUARD-001.md",
    "kind": "checkpoint",
    "title": "id: ZGUARD-001",
@@ -153,7 +200,8 @@
    "action": "guards_keepalive",
    "verify": "all 8 local guards alive and heartbeat fresh",
    "keywords": [
-    "DNS"
+    "DNS",
+    "rclone"
    ],
    "next_action": ""
   },
@@ -192,42 +240,6 @@
     "DNS"
    ],
    "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-11-27.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-11-27",
-   "recipe_id": "R21-lock-screen",
-   "action": "guards_keepalive",
-   "verify": "desktop-shell-guard alive",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-11-29.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-11-29",
-   "recipe_id": "R01-dns-upstream",
-   "action": "dns_upstream_fix",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-12-01.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-12-01",
-   "recipe_id": "R02-dns-warm",
-   "action": "dns_warm",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
   }
  ],
  "lease_owner": "WB-TRIAD-A",
@@ -244,7 +256,8 @@
   },
   {
    "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-c.yml",
+   "result": "dispatch_failed:0"
   }
  ],
  "free_model_ok": false,
