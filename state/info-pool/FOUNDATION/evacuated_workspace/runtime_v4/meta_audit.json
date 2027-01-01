@@ -1,0 +1,182 @@
+{
+ "started": "2027-01-01T17:40:15",
+ "finished": "2027-01-01T17:40:55",
+ "local_assets": [
+  {
+   "name": "M_v",
+   "path": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-17-08-40\\全知系统自指提示词进化元提示词.md",
+   "exists": true,
+   "bytes": 8772,
+   "sha256": "4959d2efb4b0b466933ea112b8af5bdb92e53ac7bcaa0e47f98c3068844ca551"
+  },
+  {
+   "name": "P_v",
+   "path": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-17-08-40\\全知终极信息获取提示词.md",
+   "exists": true,
+   "bytes": 18517,
+   "sha256": "ba8ba30e877d897d9ee8156294efda489e8b1ee9a0b8a0d01a642c73e3dd88fd"
+  },
+  {
+   "name": "RULE-349",
+   "path": "C:\\Users\\mzy\\.workbuddy\\zhudong\\anti-hallucination-rules.md",
+   "exists": true,
+   "bytes": 265342,
+   "sha256": "649c9300c63f91b469ddfe3fa058a75a9740881d94319ea5f94e504b6a4bf3fd"
+  },
+  {
+   "name": "SKILL-omni-intel-harvest",
+   "path": "C:\\Users\\mzy\\.workbuddy\\skills\\omni-intel-harvest\\SKILL.md",
+   "exists": true,
+   "bytes": 25597,
+   "sha256": "7ac3e60dc7c0cf297317472e0ec52b92391b635bdddceec6f658bc52f292845e"
+  },
+  {
+   "name": "REPORT-v3",
+   "path": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-17-08-40\\全知提示词循环验证与v3修订报告.md",
+   "exists": true,
+   "bytes": 5297,
+   "sha256": "69db3e9cdc8d0b6ce7d6f26552260b256c70b35bf7ad0b06ea3357eed5bb9eb2"
+  },
+  {
+   "name": "REPORT-v4",
+   "path": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-17-08-40\\全知提示词二轮循环验证与v4修订报告.md",
+   "exists": true,
+   "bytes": 5659,
+   "sha256": "7f23702f2ccf3ad5cfeab6743150a9808a085fe9f0b5ea454441a3ab3daedce0"
+  },
+  {
+   "name": "REPORT-omit",
+   "path": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-17-08-40\\全知提示词反举遗漏报告.md",
+   "exists": true,
+   "bytes": 6259,
+   "sha256": "ac1e39e6cc697fdde847029fedda1a7b5d025d1aed6dd091470237950cdbba52"
+  },
+  {
+   "name": "runtime_v3_summary",
+   "path": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-17-08-40\\runtime_v3\\summary.json",
+   "exists": true,
+   "bytes": 14903,
+   "sha256": "c1b6b006245ea38f64daed37dfc56144f61b52c42ff2a66575cf9e6d4ff555cd"
+  },
+  {
+   "name": "catalog.py",
+   "path": "C:\\Users\\mzy\\AI-Hub\\omni-intel\\catalog.py",
+   "exists": true,
+   "bytes": 30078,
+   "sha256": "0c991e29c671642fe6057cf3d3dc633a306ce8c432aa021515ef079a6994803e"
+  },
+  {
+   "name": "BLINDSPOT_RADAR_V52",
+   "path": "Z:\\Outputs\\2026-12-30\\全知v52全域捕获\\BLINDSPOT_RADAR_V52.json",
+   "exists": true,
+   "bytes": 10246,
+   "sha256": "3420844f1643db3277518931fb3c38351a018a80643440d053011de00de4574c"
+  }
+ ],
+ "r4_lineage": {
+  "targets": 0,
+  "ok": 0,
+  "semantic_items": 0,
+  "binary_bytes": 0,
+  "domains": []
+ },
+ "r5_retry": {
+  "targets": 14,
+  "ok": 0,
+  "semantic_items": 0,
+  "blind_side": {
+   "B_exit": 14
+  }
+ },
+ "meta_audit": [
+  {
+   "code": "M1",
+   "title": "对象锁定与双层自指",
+   "verdict": "FAIL",
+   "evidence": "M_v 第0节仅定义对象一(P_v信息面)与对象二(P_v提示词面)，全文出现M_v次数=0；老大本轮原话「是修改这次你给我的提示词」证明对象指向会漂移",
+   "fix": "显式定义三层对象：信息面/P_v/M_v，并规定「修改这次给你的提示词」时以 M_v 为主对象"
+  },
+  {
+   "code": "M2",
+   "title": "针对元提示词自身的审计维度",
+   "verdict": "FAIL",
+   "evidence": "第2节只有A1~A10(10个)用于审P_v，缺M1~M10用于审M_v自身",
+   "fix": "新增 M1~M10 元审计维度表（对象锁定/元执行日志/契约自洽/挂载同步/预算量化/执行器面/证据定位/回归账本/停机交付/不可缩水）"
+  },
+  {
+   "code": "M3",
+   "title": "输出契约含元提示词面",
+   "verdict": "FAIL",
+   "evidence": "第4节契约只有[信息面]/[盲区面]/[提示词面]/[真实性]/[下一轮]，无[元提示词面]字段",
+   "fix": "契约补 [元提示词面]：M_v→M_{v+1}、M1~M10 命中、实际改写、回归对照、挂载同步状态"
+  },
+  {
+   "code": "M4",
+   "title": "引用未定义对象 DEMAND-LOCK",
+   "verdict": "FAIL",
+   "evidence": "M_v 全文引用 DEMAND-LOCK 2 处，定义 0 处；工作区与 RULE-349 均无定义",
+   "fix": "在 M_v 中给出 DEMAND-LOCK 明确定义（老大原始需求逐条锁定 + 逐条核对表），或删除未定义引用"
+  },
+  {
+   "code": "M5",
+   "title": "变更账本落盘可执行性",
+   "verdict": "FAIL",
+   "evidence": "第3节要求每条改动落入 PROMPT_CHANGELOG.md；磁盘存在=False",
+   "fix": "首次运行创建 PROMPT_CHANGELOG.md 与 runtime_v*/meta_audit.json，定义账本字段与落盘路径"
+  },
+  {
+   "code": "M6",
+   "title": "挂载单一指针与版本同步",
+   "verdict": "FAIL",
+   "evidence": "RULE-349=True, SKILL=True；P_v头=# 全知 · 全互联网全域信息穷举提示词 v4（二轮循环实测回写版，可直接复制）；M_v头=# 全知系统 · 自指提示词进化元提示词（可直接复制 / 常驻挂载）；三处硬编码版本，无 PROMPT_MANIFEST.json",
+   "fix": "建立 PROMPT_MANIFEST.json 单一指针(P路径/M路径/版本/sha256/挂载点)，RULE-349与SKILL只指指针不写死版本"
+  },
+  {
+   "code": "M7",
+   "title": "停机预算量化",
+   "verdict": "FAIL",
+   "evidence": "第1节写「只有预算耗尽或老大明确叫停」，未定义预算单位/上限/记账口径；实测 runtime_v3 单轮97目标耗时303秒",
+   "fix": "定义预算三元组(轮次上限/请求上限/墙钟秒上限)与记账字段，预算触顶才允许停机并报剩余缺口"
+  },
+  {
+   "code": "M8",
+   "title": "提示词缺陷 vs 执行器缺陷分列",
+   "verdict": "FAIL",
+   "evidence": "第2节把HTTP200误杀(11条)、v45音频解复用超时等归在A5/A7里审P_v，未单列执行器面E_v；v4报告证实这些根因在 v3_loop_verify.py/flash_video.py 而非提示词文本",
+   "fix": "新增执行器面 E_v 与 E1~E4 审计：同一失败先判提示词/执行器/出口归属，禁把执行器 bug 误改提示词"
+  },
+  {
+   "code": "M9",
+   "title": "目录层数硬编码在元协议",
+   "verdict": "FAIL",
+   "evidence": "M_v 第1节 STEP2 写死「12 层目录」，而第5节又要求按 P_v 回读；P_v 若改目录数将与元协议冲突",
+   "fix": "改为「按 P_v 回读的当前层目录」，元协议不复制主角本的具体层数"
+  },
+  {
+   "code": "M10",
+   "title": "审计样例证据可回源定位",
+   "verdict": "PASS",
+   "evidence": "第2节样例仅写文字(如「8/8静态资源」「0%→73.3%」)，未逐条附报告路径/行号/证据文件",
+   "fix": "A1~A10/M1~M10 每个样例附 报告路径 + 证据文件 + 计数口径"
+  },
+  {
+   "code": "M11",
+   "title": "元提示词条款执行留痕",
+   "verdict": "FAIL",
+   "evidence": "第1节六步闭环无一步记录 M_v 哪条指令被执行/是否成功，导致 M_v 的改写缺自身运行证据",
+   "fix": "新增 runtime_v*/meta_exec_log.jsonl：逐条记录 M_v 条款命中、执行结果、失败码与证据路径"
+  },
+  {
+   "code": "M12",
+   "title": "对话型单轮交付点与自动连跑冲突",
+   "verdict": "FAIL",
+   "evidence": "第1节与第7节要求「立即进入下一轮」，但对话任务必须返回可读交付点；无轮次预算与交付点定义",
+   "fix": "定义「每轮必须产出完整契约交付点，随后按预算自动续跑或后台续跑」，避免无限循环吞掉单次回复"
+  }
+ ],
+ "meta_verdict": {
+  "total": 12,
+  "FAIL": 11,
+  "PASS": 1
+ }
+}
