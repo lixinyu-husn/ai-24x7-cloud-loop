@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T03:16:56.566825+00:00",
+ "at": "2027-01-01T03:48:22.454181+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    70
+    1930
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "WB-TRIAD-C",
@@ -45,36 +45,28 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    60
+    1938
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   }
  ],
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry"
+  "noop"
  ],
- "sig": "46e59d304f3b8e75",
+ "sig": "353958c370c17d2e",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
   }
  ],
@@ -232,9 +224,9 @@
    "next_action": ""
   }
  ],
- "lease_owner": "WB-TRIAD-B",
- "lock_contended": false,
- "plan_written": true,
+ "lease_owner": null,
+ "lock_contended": true,
+ "plan_written": false,
  "revivals": [],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
