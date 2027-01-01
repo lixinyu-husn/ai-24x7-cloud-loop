@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T15:03:05.967113+00:00",
+ "at": "2027-01-01T15:04:16.975995+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -33,7 +33,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    194
+    265
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    208
+    185
    ],
    "stale": false,
    "inactive": [],
@@ -62,9 +62,10 @@
  "actions": [
   "dns_warm",
   "z_probe",
-  "dns_upstream_fix"
+  "rclone_converge",
+  "rebuild_catalog"
  ],
- "sig": "862d0190d64990a5",
+ "sig": "cbd6e4246b754c5a",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -85,20 +86,51 @@
    "escalate": "rclone_converge"
   },
   {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
+   "action": "rclone_converge",
+   "recipe": "R04-rclone-multi",
+   "name": "rclone mount 多实例冲突",
+   "verify": "<=1 rclone mount process and Z visible",
+   "escalate": "z_probe"
+  },
+  {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
  "retry_failed_actions": [],
  "catalog_dispositions": {
-  "auto_match": 49,
-  "whitelist_ready": 288,
+  "auto_match": 59,
+  "whitelist_ready": 278,
   "monitored": 0
  },
  "catalog_hits": [
+  {
+   "id": "checkpoint/checkpoints/DISK-EXPAND-20261223.md",
+   "kind": "checkpoint",
+   "title": "id: DISK-EXPAND-20261223",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/QQPRICE-20261226.md",
+   "kind": "checkpoint",
+   "title": "id: QQPRICE-20261226",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
   {
    "id": "checkpoint/checkpoints/SESSION-MONITOR-20261226.md",
    "kind": "checkpoint",
@@ -131,7 +163,8 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and no runaway WB-helper processes",
    "keywords": [
-    "DNS"
+    "DNS",
+    "rclone"
    ],
    "next_action": ""
   },
@@ -162,6 +195,18 @@
    "next_action": ""
   },
   {
+   "id": "checkpoint/checkpoints/Z-PROPFIND-ROOTFIX.md",
+   "kind": "checkpoint",
+   "title": "id: Z-PROPFIND-ROOTFIX",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
    "id": "checkpoint/checkpoints/ZGUARD-001.md",
    "kind": "checkpoint",
    "title": "id: ZGUARD-001",
@@ -169,7 +214,8 @@
    "action": "guards_keepalive",
    "verify": "all 8 local guards alive and heartbeat fresh",
    "keywords": [
-    "DNS"
+    "DNS",
+    "rclone"
    ],
    "next_action": ""
   },
@@ -204,42 +250,6 @@
    "recipe_id": "R11-ui-stall-result",
    "action": "ui_stall_guard",
    "verify": "ui_stall_guard alive and renderer stall watch active",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-11-27.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-11-27",
-   "recipe_id": "R21-lock-screen",
-   "action": "guards_keepalive",
-   "verify": "desktop-shell-guard alive",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-11-29.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-11-29",
-   "recipe_id": "R01-dns-upstream",
-   "action": "dns_upstream_fix",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-12-01.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-12-01",
-   "recipe_id": "R02-dns-warm",
-   "action": "dns_warm",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
    "keywords": [
     "DNS"
    ],
