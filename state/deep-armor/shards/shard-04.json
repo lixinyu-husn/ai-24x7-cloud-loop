@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2027-01-01T08:27:05+00:00",
+ "ts": "2027-01-01T09:35:11+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 2,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
@@ -19,19 +19,7 @@
    "horde_live_match": "koboldcpp/Qwen3.5-0.8B-Q4_0",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.5-4B-Unfiltered-GGUF",
-   "probed_at": "2027-01-01T08:26:58+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3.5-0.8B-Q4_0",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen3.5-0.8B-Q4_0",
-   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
-   "hf_weight": "mradermacher/Qwen3.5-4B-Unfiltered-i1-GGUF",
-   "probed_at": "2027-01-01T08:26:58+00:00",
+   "probed_at": "2027-01-01T09:35:02+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -129,6 +117,16 @@
   {
    "provider": "HuggingFace",
    "model": "RichardErkhov/UnfilteredAI_-_UNfilteredAI-1B-gguf",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "mradermacher/UNfilteredAI-1B-GGUF",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
