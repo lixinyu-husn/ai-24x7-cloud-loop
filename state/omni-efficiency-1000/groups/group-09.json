@@ -1,6 +1,6 @@
 {
  "group": 9,
- "batch_id": "b-20270101T160421Z",
+ "batch_id": "b-20270101T185634Z",
  "range": [
   900,
   1000
@@ -11,10 +11,10 @@
   {
    "shard": 900,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/反幻觉证据校验/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -27,21 +27,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 900,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 delivery_quality 上把 反幻觉证据校验 的 缓存有效期分级 从当前基线 451705 调至 519460.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 delivery_quality 上把 反幻觉证据校验 的 缓存有效期分级 从当前基线 468258 调至 538496.7，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 519460.75,
+     "value": 468258,
+     "target": 538496.7,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -58,16 +58,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 901,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/反幻觉证据校验/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -80,21 +80,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 901,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 delivery_quality 上把 反幻觉证据校验 的 批处理粒度 从当前基线 451705 调至 528494.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 delivery_quality 上把 反幻觉证据校验 的 批处理粒度 从当前基线 468258 调至 547861.86，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 528494.85,
+     "value": 468258,
+     "target": 547861.86,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -111,16 +111,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 902,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/反幻觉证据校验/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -133,21 +133,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 902,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 delivery_quality 上把 反幻觉证据校验 的 规范化去重键 从当前基线 451705 调至 537528.95，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 delivery_quality 上把 反幻觉证据校验 的 规范化去重键 从当前基线 468258 调至 557227.02，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 537528.95,
+     "value": 468258,
+     "target": 557227.02,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -164,16 +164,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 903,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/反幻觉证据校验/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -186,21 +186,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 903,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 delivery_quality 上把 反幻觉证据校验 的 指数退避重试 从当前基线 451705 调至 546563.05，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 delivery_quality 上把 反幻觉证据校验 的 指数退避重试 从当前基线 468258 调至 566592.18，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 546563.05,
+     "value": 468258,
+     "target": 566592.18,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -217,16 +217,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 904,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/反幻觉证据校验/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -239,21 +239,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 904,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 delivery_quality 上把 反幻觉证据校验 的 分片并行度 从当前基线 451705 调至 555597.15，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 delivery_quality 上把 反幻觉证据校验 的 分片并行度 从当前基线 468258 调至 575957.34，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 555597.15,
+     "value": 468258,
+     "target": 575957.34,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -270,16 +270,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 905,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/反幻觉证据校验/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -292,21 +292,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 905,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 delivery_quality 上把 反幻觉证据校验 的 索引分片与预筛 从当前基线 451705 调至 564631.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 delivery_quality 上把 反幻觉证据校验 的 索引分片与预筛 从当前基线 468258 调至 585322.5，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 564631.25,
+     "value": 468258,
+     "target": 585322.5,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -323,16 +323,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 906,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/反幻觉证据校验/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -345,21 +345,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 906,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 delivery_quality 上把 反幻觉证据校验 的 租约与单写者窗口 从当前基线 451705 调至 573665.35，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 delivery_quality 上把 反幻觉证据校验 的 租约与单写者窗口 从当前基线 468258 调至 594687.66，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 573665.35,
+     "value": 468258,
+     "target": 594687.66,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -376,16 +376,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 907,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/反幻觉证据校验/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -398,21 +398,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 907,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 delivery_quality 上把 反幻觉证据校验 的 上云判定阈值 从当前基线 451705 调至 582699.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 delivery_quality 上把 反幻觉证据校验 的 上云判定阈值 从当前基线 468258 调至 604052.82，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 582699.45,
+     "value": 468258,
+     "target": 604052.82,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -429,16 +429,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 908,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/反幻觉证据校验/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -451,21 +451,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 908,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 delivery_quality 上把 反幻觉证据校验 的 证据与回读断言 从当前基线 451705 调至 591733.55，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 delivery_quality 上把 反幻觉证据校验 的 证据与回读断言 从当前基线 468258 调至 613417.98，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 591733.55,
+     "value": 468258,
+     "target": 613417.98,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -482,16 +482,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 909,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/反幻觉证据校验/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -504,21 +504,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 909,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 delivery_quality 上把 反幻觉证据校验 的 SLA 超时兜底 从当前基线 451705 调至 600767.65，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[反幻觉证据校验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 delivery_quality 上把 反幻觉证据校验 的 SLA 超时兜底 从当前基线 468258 调至 622783.14，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 600767.65,
+     "value": 468258,
+     "target": 622783.14,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -535,16 +535,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 910,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付前主动找茬/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -557,21 +557,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 910,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 delivery_quality 上把 交付前主动找茬 的 缓存有效期分级 从当前基线 451705 调至 519460.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 delivery_quality 上把 交付前主动找茬 的 缓存有效期分级 从当前基线 468258 调至 538496.7，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 519460.75,
+     "value": 468258,
+     "target": 538496.7,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -588,16 +588,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 911,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付前主动找茬/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -610,21 +610,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 911,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 delivery_quality 上把 交付前主动找茬 的 批处理粒度 从当前基线 451705 调至 528494.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 delivery_quality 上把 交付前主动找茬 的 批处理粒度 从当前基线 468258 调至 547861.86，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 528494.85,
+     "value": 468258,
+     "target": 547861.86,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -641,16 +641,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 912,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付前主动找茬/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -663,21 +663,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 912,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 delivery_quality 上把 交付前主动找茬 的 规范化去重键 从当前基线 451705 调至 537528.95，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 delivery_quality 上把 交付前主动找茬 的 规范化去重键 从当前基线 468258 调至 557227.02，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 537528.95,
+     "value": 468258,
+     "target": 557227.02,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -694,16 +694,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 913,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付前主动找茬/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -716,21 +716,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 913,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 delivery_quality 上把 交付前主动找茬 的 指数退避重试 从当前基线 451705 调至 546563.05，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 delivery_quality 上把 交付前主动找茬 的 指数退避重试 从当前基线 468258 调至 566592.18，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 546563.05,
+     "value": 468258,
+     "target": 566592.18,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -747,16 +747,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 914,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付前主动找茬/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -769,21 +769,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 914,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 delivery_quality 上把 交付前主动找茬 的 分片并行度 从当前基线 451705 调至 555597.15，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 delivery_quality 上把 交付前主动找茬 的 分片并行度 从当前基线 468258 调至 575957.34，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 555597.15,
+     "value": 468258,
+     "target": 575957.34,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -800,16 +800,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 915,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付前主动找茬/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -822,21 +822,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 915,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 delivery_quality 上把 交付前主动找茬 的 索引分片与预筛 从当前基线 451705 调至 564631.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 delivery_quality 上把 交付前主动找茬 的 索引分片与预筛 从当前基线 468258 调至 585322.5，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 564631.25,
+     "value": 468258,
+     "target": 585322.5,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -853,16 +853,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 916,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付前主动找茬/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -875,21 +875,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 916,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 delivery_quality 上把 交付前主动找茬 的 租约与单写者窗口 从当前基线 451705 调至 573665.35，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 delivery_quality 上把 交付前主动找茬 的 租约与单写者窗口 从当前基线 468258 调至 594687.66，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 573665.35,
+     "value": 468258,
+     "target": 594687.66,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -906,16 +906,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 917,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付前主动找茬/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -928,21 +928,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 917,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 delivery_quality 上把 交付前主动找茬 的 上云判定阈值 从当前基线 451705 调至 582699.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 delivery_quality 上把 交付前主动找茬 的 上云判定阈值 从当前基线 468258 调至 604052.82，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 582699.45,
+     "value": 468258,
+     "target": 604052.82,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -959,16 +959,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 918,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付前主动找茬/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -981,21 +981,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 918,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 delivery_quality 上把 交付前主动找茬 的 证据与回读断言 从当前基线 451705 调至 591733.55，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 delivery_quality 上把 交付前主动找茬 的 证据与回读断言 从当前基线 468258 调至 613417.98，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 591733.55,
+     "value": 468258,
+     "target": 613417.98,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1012,16 +1012,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 919,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付前主动找茬/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1034,21 +1034,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 919,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 delivery_quality 上把 交付前主动找茬 的 SLA 超时兜底 从当前基线 451705 调至 600767.65，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付前主动找茬]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 delivery_quality 上把 交付前主动找茬 的 SLA 超时兜底 从当前基线 468258 调至 622783.14，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 600767.65,
+     "value": 468258,
+     "target": 622783.14,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1065,16 +1065,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 920,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/端到端回读验收/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1087,21 +1087,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 920,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 delivery_quality 上把 端到端回读验收 的 缓存有效期分级 从当前基线 451705 调至 519460.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 delivery_quality 上把 端到端回读验收 的 缓存有效期分级 从当前基线 468258 调至 538496.7，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 519460.75,
+     "value": 468258,
+     "target": 538496.7,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1118,16 +1118,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 921,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/端到端回读验收/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1140,21 +1140,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 921,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 delivery_quality 上把 端到端回读验收 的 批处理粒度 从当前基线 451705 调至 528494.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 delivery_quality 上把 端到端回读验收 的 批处理粒度 从当前基线 468258 调至 547861.86，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 528494.85,
+     "value": 468258,
+     "target": 547861.86,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1171,16 +1171,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 922,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/端到端回读验收/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1193,21 +1193,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 922,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 delivery_quality 上把 端到端回读验收 的 规范化去重键 从当前基线 451705 调至 537528.95，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 delivery_quality 上把 端到端回读验收 的 规范化去重键 从当前基线 468258 调至 557227.02，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 537528.95,
+     "value": 468258,
+     "target": 557227.02,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1224,16 +1224,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 923,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/端到端回读验收/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1246,21 +1246,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 923,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 delivery_quality 上把 端到端回读验收 的 指数退避重试 从当前基线 451705 调至 546563.05，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 delivery_quality 上把 端到端回读验收 的 指数退避重试 从当前基线 468258 调至 566592.18，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 546563.05,
+     "value": 468258,
+     "target": 566592.18,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1277,16 +1277,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 924,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/端到端回读验收/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1299,21 +1299,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 924,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 delivery_quality 上把 端到端回读验收 的 分片并行度 从当前基线 451705 调至 555597.15，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 delivery_quality 上把 端到端回读验收 的 分片并行度 从当前基线 468258 调至 575957.34，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 555597.15,
+     "value": 468258,
+     "target": 575957.34,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1330,16 +1330,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 925,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/端到端回读验收/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1352,21 +1352,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 925,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 delivery_quality 上把 端到端回读验收 的 索引分片与预筛 从当前基线 451705 调至 564631.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 delivery_quality 上把 端到端回读验收 的 索引分片与预筛 从当前基线 468258 调至 585322.5，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 564631.25,
+     "value": 468258,
+     "target": 585322.5,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1383,16 +1383,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 926,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/端到端回读验收/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1405,21 +1405,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 926,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 delivery_quality 上把 端到端回读验收 的 租约与单写者窗口 从当前基线 451705 调至 573665.35，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 delivery_quality 上把 端到端回读验收 的 租约与单写者窗口 从当前基线 468258 调至 594687.66，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 573665.35,
+     "value": 468258,
+     "target": 594687.66,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1436,16 +1436,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 927,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/端到端回读验收/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1458,21 +1458,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 927,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 delivery_quality 上把 端到端回读验收 的 上云判定阈值 从当前基线 451705 调至 582699.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 delivery_quality 上把 端到端回读验收 的 上云判定阈值 从当前基线 468258 调至 604052.82，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 582699.45,
+     "value": 468258,
+     "target": 604052.82,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1489,16 +1489,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 928,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/端到端回读验收/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1511,21 +1511,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 928,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 delivery_quality 上把 端到端回读验收 的 证据与回读断言 从当前基线 451705 调至 591733.55，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 delivery_quality 上把 端到端回读验收 的 证据与回读断言 从当前基线 468258 调至 613417.98，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 591733.55,
+     "value": 468258,
+     "target": 613417.98,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1542,16 +1542,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 929,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/端到端回读验收/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1564,21 +1564,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 929,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 delivery_quality 上把 端到端回读验收 的 SLA 超时兜底 从当前基线 451705 调至 600767.65，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[端到端回读验收]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 delivery_quality 上把 端到端回读验收 的 SLA 超时兜底 从当前基线 468258 调至 622783.14，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 600767.65,
+     "value": 468258,
+     "target": 622783.14,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1595,16 +1595,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 930,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/Z盘路径与字节核验/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1617,21 +1617,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 930,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 缓存有效期分级 从当前基线 451705 调至 519460.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 缓存有效期分级 从当前基线 468258 调至 538496.7，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 519460.75,
+     "value": 468258,
+     "target": 538496.7,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1648,16 +1648,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 931,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/Z盘路径与字节核验/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1670,21 +1670,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 931,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 批处理粒度 从当前基线 451705 调至 528494.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 批处理粒度 从当前基线 468258 调至 547861.86，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 528494.85,
+     "value": 468258,
+     "target": 547861.86,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1701,16 +1701,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 932,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/Z盘路径与字节核验/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1723,21 +1723,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 932,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 规范化去重键 从当前基线 451705 调至 537528.95，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 规范化去重键 从当前基线 468258 调至 557227.02，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 537528.95,
+     "value": 468258,
+     "target": 557227.02,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1754,16 +1754,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 933,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/Z盘路径与字节核验/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1776,21 +1776,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 933,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 指数退避重试 从当前基线 451705 调至 546563.05，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 指数退避重试 从当前基线 468258 调至 566592.18，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 546563.05,
+     "value": 468258,
+     "target": 566592.18,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1807,16 +1807,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 934,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/Z盘路径与字节核验/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1829,21 +1829,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 934,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 分片并行度 从当前基线 451705 调至 555597.15，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 分片并行度 从当前基线 468258 调至 575957.34，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 555597.15,
+     "value": 468258,
+     "target": 575957.34,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1860,16 +1860,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 935,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/Z盘路径与字节核验/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1882,21 +1882,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 935,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 索引分片与预筛 从当前基线 451705 调至 564631.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 索引分片与预筛 从当前基线 468258 调至 585322.5，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 564631.25,
+     "value": 468258,
+     "target": 585322.5,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1913,16 +1913,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 936,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/Z盘路径与字节核验/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1935,21 +1935,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 936,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 租约与单写者窗口 从当前基线 451705 调至 573665.35，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 租约与单写者窗口 从当前基线 468258 调至 594687.66，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 573665.35,
+     "value": 468258,
+     "target": 594687.66,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -1966,16 +1966,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 937,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/Z盘路径与字节核验/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1988,21 +1988,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 937,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 上云判定阈值 从当前基线 451705 调至 582699.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 上云判定阈值 从当前基线 468258 调至 604052.82，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 582699.45,
+     "value": 468258,
+     "target": 604052.82,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2019,16 +2019,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 938,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/Z盘路径与字节核验/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2041,21 +2041,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 938,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 证据与回读断言 从当前基线 451705 调至 591733.55，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 证据与回读断言 从当前基线 468258 调至 613417.98，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 591733.55,
+     "value": 468258,
+     "target": 613417.98,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2072,16 +2072,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 939,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/Z盘路径与字节核验/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2094,21 +2094,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 939,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 SLA 超时兜底 从当前基线 451705 调至 600767.65，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[Z盘路径与字节核验]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 delivery_quality 上把 Z盘路径与字节核验 的 SLA 超时兜底 从当前基线 468258 调至 622783.14，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 600767.65,
+     "value": 468258,
+     "target": 622783.14,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2125,16 +2125,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 940,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/逐任务四维反思/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2147,21 +2147,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 940,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 delivery_quality 上把 逐任务四维反思 的 缓存有效期分级 从当前基线 451705 调至 519460.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 delivery_quality 上把 逐任务四维反思 的 缓存有效期分级 从当前基线 468258 调至 538496.7，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 519460.75,
+     "value": 468258,
+     "target": 538496.7,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2178,16 +2178,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 941,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/逐任务四维反思/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2200,21 +2200,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 941,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 delivery_quality 上把 逐任务四维反思 的 批处理粒度 从当前基线 451705 调至 528494.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 delivery_quality 上把 逐任务四维反思 的 批处理粒度 从当前基线 468258 调至 547861.86，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 528494.85,
+     "value": 468258,
+     "target": 547861.86,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2231,16 +2231,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 942,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/逐任务四维反思/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2253,21 +2253,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 942,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 delivery_quality 上把 逐任务四维反思 的 规范化去重键 从当前基线 451705 调至 537528.95，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 delivery_quality 上把 逐任务四维反思 的 规范化去重键 从当前基线 468258 调至 557227.02，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 537528.95,
+     "value": 468258,
+     "target": 557227.02,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2284,16 +2284,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 943,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/逐任务四维反思/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2306,21 +2306,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 943,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 delivery_quality 上把 逐任务四维反思 的 指数退避重试 从当前基线 451705 调至 546563.05，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 delivery_quality 上把 逐任务四维反思 的 指数退避重试 从当前基线 468258 调至 566592.18，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 546563.05,
+     "value": 468258,
+     "target": 566592.18,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2337,16 +2337,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 944,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/逐任务四维反思/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2359,21 +2359,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 944,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 delivery_quality 上把 逐任务四维反思 的 分片并行度 从当前基线 451705 调至 555597.15，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 delivery_quality 上把 逐任务四维反思 的 分片并行度 从当前基线 468258 调至 575957.34，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 555597.15,
+     "value": 468258,
+     "target": 575957.34,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2390,16 +2390,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 945,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/逐任务四维反思/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2412,21 +2412,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 945,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 delivery_quality 上把 逐任务四维反思 的 索引分片与预筛 从当前基线 451705 调至 564631.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 delivery_quality 上把 逐任务四维反思 的 索引分片与预筛 从当前基线 468258 调至 585322.5，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 564631.25,
+     "value": 468258,
+     "target": 585322.5,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2443,16 +2443,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 946,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/逐任务四维反思/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2465,21 +2465,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 946,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 delivery_quality 上把 逐任务四维反思 的 租约与单写者窗口 从当前基线 451705 调至 573665.35，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 delivery_quality 上把 逐任务四维反思 的 租约与单写者窗口 从当前基线 468258 调至 594687.66，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 573665.35,
+     "value": 468258,
+     "target": 594687.66,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2496,16 +2496,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 947,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/逐任务四维反思/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2518,21 +2518,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 947,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 delivery_quality 上把 逐任务四维反思 的 上云判定阈值 从当前基线 451705 调至 582699.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 delivery_quality 上把 逐任务四维反思 的 上云判定阈值 从当前基线 468258 调至 604052.82，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 582699.45,
+     "value": 468258,
+     "target": 604052.82,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2549,16 +2549,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 948,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/逐任务四维反思/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2571,21 +2571,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 948,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 delivery_quality 上把 逐任务四维反思 的 证据与回读断言 从当前基线 451705 调至 591733.55，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 delivery_quality 上把 逐任务四维反思 的 证据与回读断言 从当前基线 468258 调至 613417.98，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 591733.55,
+     "value": 468258,
+     "target": 613417.98,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2602,16 +2602,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 949,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/逐任务四维反思/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2624,21 +2624,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 949,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 delivery_quality 上把 逐任务四维反思 的 SLA 超时兜底 从当前基线 451705 调至 600767.65，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[逐任务四维反思]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 delivery_quality 上把 逐任务四维反思 的 SLA 超时兜底 从当前基线 468258 调至 622783.14，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 600767.65,
+     "value": 468258,
+     "target": 622783.14,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2655,16 +2655,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 950,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/技能沉淀与路由同步/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2677,21 +2677,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 950,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 缓存有效期分级 从当前基线 451705 调至 519460.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 缓存有效期分级 从当前基线 468258 调至 538496.7，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 519460.75,
+     "value": 468258,
+     "target": 538496.7,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2708,16 +2708,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 951,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/技能沉淀与路由同步/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2730,21 +2730,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 951,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 批处理粒度 从当前基线 451705 调至 528494.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 批处理粒度 从当前基线 468258 调至 547861.86，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 528494.85,
+     "value": 468258,
+     "target": 547861.86,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2761,16 +2761,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 952,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/技能沉淀与路由同步/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2783,21 +2783,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 952,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 规范化去重键 从当前基线 451705 调至 537528.95，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 规范化去重键 从当前基线 468258 调至 557227.02，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 537528.95,
+     "value": 468258,
+     "target": 557227.02,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2814,16 +2814,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 953,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/技能沉淀与路由同步/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2836,21 +2836,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 953,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 指数退避重试 从当前基线 451705 调至 546563.05，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 指数退避重试 从当前基线 468258 调至 566592.18，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 546563.05,
+     "value": 468258,
+     "target": 566592.18,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2867,16 +2867,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 954,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/技能沉淀与路由同步/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2889,21 +2889,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 954,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 分片并行度 从当前基线 451705 调至 555597.15，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 分片并行度 从当前基线 468258 调至 575957.34，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 555597.15,
+     "value": 468258,
+     "target": 575957.34,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2920,16 +2920,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 955,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/技能沉淀与路由同步/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2942,21 +2942,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 955,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 索引分片与预筛 从当前基线 451705 调至 564631.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 索引分片与预筛 从当前基线 468258 调至 585322.5，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 564631.25,
+     "value": 468258,
+     "target": 585322.5,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -2973,16 +2973,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 956,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/技能沉淀与路由同步/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2995,21 +2995,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 956,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 租约与单写者窗口 从当前基线 451705 调至 573665.35，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 租约与单写者窗口 从当前基线 468258 调至 594687.66，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 573665.35,
+     "value": 468258,
+     "target": 594687.66,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3026,16 +3026,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 957,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/技能沉淀与路由同步/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3048,21 +3048,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 957,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 上云判定阈值 从当前基线 451705 调至 582699.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 上云判定阈值 从当前基线 468258 调至 604052.82，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 582699.45,
+     "value": 468258,
+     "target": 604052.82,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3079,16 +3079,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 958,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/技能沉淀与路由同步/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3101,21 +3101,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 958,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 证据与回读断言 从当前基线 451705 调至 591733.55，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 证据与回读断言 从当前基线 468258 调至 613417.98，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 591733.55,
+     "value": 468258,
+     "target": 613417.98,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3132,16 +3132,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 959,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/技能沉淀与路由同步/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3154,21 +3154,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 959,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 SLA 超时兜底 从当前基线 451705 调至 600767.65，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[技能沉淀与路由同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 delivery_quality 上把 技能沉淀与路由同步 的 SLA 超时兜底 从当前基线 468258 调至 622783.14，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 600767.65,
+     "value": 468258,
+     "target": 622783.14,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3185,16 +3185,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 960,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/长期记忆更新/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3207,21 +3207,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 960,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 delivery_quality 上把 长期记忆更新 的 缓存有效期分级 从当前基线 451705 调至 519460.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 delivery_quality 上把 长期记忆更新 的 缓存有效期分级 从当前基线 468258 调至 538496.7，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 519460.75,
+     "value": 468258,
+     "target": 538496.7,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3238,16 +3238,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 961,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/长期记忆更新/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3260,21 +3260,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 961,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 delivery_quality 上把 长期记忆更新 的 批处理粒度 从当前基线 451705 调至 528494.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 delivery_quality 上把 长期记忆更新 的 批处理粒度 从当前基线 468258 调至 547861.86，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 528494.85,
+     "value": 468258,
+     "target": 547861.86,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3291,16 +3291,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 962,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/长期记忆更新/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3313,21 +3313,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 962,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 delivery_quality 上把 长期记忆更新 的 规范化去重键 从当前基线 451705 调至 537528.95，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 delivery_quality 上把 长期记忆更新 的 规范化去重键 从当前基线 468258 调至 557227.02，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 537528.95,
+     "value": 468258,
+     "target": 557227.02,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3344,16 +3344,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 963,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/长期记忆更新/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3366,21 +3366,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 963,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 delivery_quality 上把 长期记忆更新 的 指数退避重试 从当前基线 451705 调至 546563.05，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 delivery_quality 上把 长期记忆更新 的 指数退避重试 从当前基线 468258 调至 566592.18，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 546563.05,
+     "value": 468258,
+     "target": 566592.18,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3397,16 +3397,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 964,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/长期记忆更新/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3419,21 +3419,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 964,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 delivery_quality 上把 长期记忆更新 的 分片并行度 从当前基线 451705 调至 555597.15，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 delivery_quality 上把 长期记忆更新 的 分片并行度 从当前基线 468258 调至 575957.34，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 555597.15,
+     "value": 468258,
+     "target": 575957.34,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3450,16 +3450,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 965,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/长期记忆更新/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3472,21 +3472,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 965,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 delivery_quality 上把 长期记忆更新 的 索引分片与预筛 从当前基线 451705 调至 564631.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 delivery_quality 上把 长期记忆更新 的 索引分片与预筛 从当前基线 468258 调至 585322.5，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 564631.25,
+     "value": 468258,
+     "target": 585322.5,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3503,16 +3503,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 966,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/长期记忆更新/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3525,21 +3525,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 966,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 delivery_quality 上把 长期记忆更新 的 租约与单写者窗口 从当前基线 451705 调至 573665.35，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 delivery_quality 上把 长期记忆更新 的 租约与单写者窗口 从当前基线 468258 调至 594687.66，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 573665.35,
+     "value": 468258,
+     "target": 594687.66,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3556,16 +3556,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 967,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/长期记忆更新/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3578,21 +3578,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 967,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 delivery_quality 上把 长期记忆更新 的 上云判定阈值 从当前基线 451705 调至 582699.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 delivery_quality 上把 长期记忆更新 的 上云判定阈值 从当前基线 468258 调至 604052.82，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 582699.45,
+     "value": 468258,
+     "target": 604052.82,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3609,16 +3609,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 968,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/长期记忆更新/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3631,21 +3631,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 968,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 delivery_quality 上把 长期记忆更新 的 证据与回读断言 从当前基线 451705 调至 591733.55，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 delivery_quality 上把 长期记忆更新 的 证据与回读断言 从当前基线 468258 调至 613417.98，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 591733.55,
+     "value": 468258,
+     "target": 613417.98,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3662,16 +3662,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 969,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/长期记忆更新/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3684,21 +3684,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 969,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 delivery_quality 上把 长期记忆更新 的 SLA 超时兜底 从当前基线 451705 调至 600767.65，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[长期记忆更新]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 delivery_quality 上把 长期记忆更新 的 SLA 超时兜底 从当前基线 468258 调至 622783.14，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 600767.65,
+     "value": 468258,
+     "target": 622783.14,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3715,16 +3715,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 970,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付清单逐条对账/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3737,21 +3737,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 970,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 delivery_quality 上把 交付清单逐条对账 的 缓存有效期分级 从当前基线 451705 调至 519460.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 delivery_quality 上把 交付清单逐条对账 的 缓存有效期分级 从当前基线 468258 调至 538496.7，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 519460.75,
+     "value": 468258,
+     "target": 538496.7,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3768,16 +3768,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 971,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付清单逐条对账/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3790,21 +3790,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 971,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 delivery_quality 上把 交付清单逐条对账 的 批处理粒度 从当前基线 451705 调至 528494.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 delivery_quality 上把 交付清单逐条对账 的 批处理粒度 从当前基线 468258 调至 547861.86，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 528494.85,
+     "value": 468258,
+     "target": 547861.86,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3821,16 +3821,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 972,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付清单逐条对账/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3843,21 +3843,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 972,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 delivery_quality 上把 交付清单逐条对账 的 规范化去重键 从当前基线 451705 调至 537528.95，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 delivery_quality 上把 交付清单逐条对账 的 规范化去重键 从当前基线 468258 调至 557227.02，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 537528.95,
+     "value": 468258,
+     "target": 557227.02,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3874,16 +3874,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 973,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付清单逐条对账/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3896,21 +3896,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 973,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 delivery_quality 上把 交付清单逐条对账 的 指数退避重试 从当前基线 451705 调至 546563.05，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 delivery_quality 上把 交付清单逐条对账 的 指数退避重试 从当前基线 468258 调至 566592.18，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 546563.05,
+     "value": 468258,
+     "target": 566592.18,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3927,16 +3927,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 974,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付清单逐条对账/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3949,21 +3949,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 974,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 delivery_quality 上把 交付清单逐条对账 的 分片并行度 从当前基线 451705 调至 555597.15，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 delivery_quality 上把 交付清单逐条对账 的 分片并行度 从当前基线 468258 调至 575957.34，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 555597.15,
+     "value": 468258,
+     "target": 575957.34,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -3980,16 +3980,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 975,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付清单逐条对账/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4002,21 +4002,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 975,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 delivery_quality 上把 交付清单逐条对账 的 索引分片与预筛 从当前基线 451705 调至 564631.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 delivery_quality 上把 交付清单逐条对账 的 索引分片与预筛 从当前基线 468258 调至 585322.5，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 564631.25,
+     "value": 468258,
+     "target": 585322.5,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4033,16 +4033,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 976,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付清单逐条对账/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4055,21 +4055,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 976,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 delivery_quality 上把 交付清单逐条对账 的 租约与单写者窗口 从当前基线 451705 调至 573665.35，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 delivery_quality 上把 交付清单逐条对账 的 租约与单写者窗口 从当前基线 468258 调至 594687.66，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 573665.35,
+     "value": 468258,
+     "target": 594687.66,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4086,16 +4086,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 977,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付清单逐条对账/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4108,21 +4108,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 977,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 delivery_quality 上把 交付清单逐条对账 的 上云判定阈值 从当前基线 451705 调至 582699.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 delivery_quality 上把 交付清单逐条对账 的 上云判定阈值 从当前基线 468258 调至 604052.82，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 582699.45,
+     "value": 468258,
+     "target": 604052.82,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4139,16 +4139,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 978,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付清单逐条对账/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4161,21 +4161,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 978,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 delivery_quality 上把 交付清单逐条对账 的 证据与回读断言 从当前基线 451705 调至 591733.55，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 delivery_quality 上把 交付清单逐条对账 的 证据与回读断言 从当前基线 468258 调至 613417.98，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 591733.55,
+     "value": 468258,
+     "target": 613417.98,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4192,16 +4192,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 979,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/交付清单逐条对账/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4214,21 +4214,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 979,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 delivery_quality 上把 交付清单逐条对账 的 SLA 超时兜底 从当前基线 451705 调至 600767.65，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[交付清单逐条对账]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 delivery_quality 上把 交付清单逐条对账 的 SLA 超时兜底 从当前基线 468258 调至 622783.14，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 600767.65,
+     "value": 468258,
+     "target": 622783.14,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4245,16 +4245,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 980,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/报告与看板呈现/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4267,21 +4267,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 980,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 delivery_quality 上把 报告与看板呈现 的 缓存有效期分级 从当前基线 451705 调至 519460.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 delivery_quality 上把 报告与看板呈现 的 缓存有效期分级 从当前基线 468258 调至 538496.7，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 519460.75,
+     "value": 468258,
+     "target": 538496.7,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4298,16 +4298,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 981,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/报告与看板呈现/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4320,21 +4320,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 981,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 delivery_quality 上把 报告与看板呈现 的 批处理粒度 从当前基线 451705 调至 528494.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 delivery_quality 上把 报告与看板呈现 的 批处理粒度 从当前基线 468258 调至 547861.86，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 528494.85,
+     "value": 468258,
+     "target": 547861.86,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4351,16 +4351,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 982,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/报告与看板呈现/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4373,21 +4373,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 982,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 delivery_quality 上把 报告与看板呈现 的 规范化去重键 从当前基线 451705 调至 537528.95，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 delivery_quality 上把 报告与看板呈现 的 规范化去重键 从当前基线 468258 调至 557227.02，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 537528.95,
+     "value": 468258,
+     "target": 557227.02,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4404,16 +4404,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 983,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/报告与看板呈现/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4426,21 +4426,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 983,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 delivery_quality 上把 报告与看板呈现 的 指数退避重试 从当前基线 451705 调至 546563.05，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 delivery_quality 上把 报告与看板呈现 的 指数退避重试 从当前基线 468258 调至 566592.18，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 546563.05,
+     "value": 468258,
+     "target": 566592.18,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4457,16 +4457,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 984,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/报告与看板呈现/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4479,21 +4479,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 984,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 delivery_quality 上把 报告与看板呈现 的 分片并行度 从当前基线 451705 调至 555597.15，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 delivery_quality 上把 报告与看板呈现 的 分片并行度 从当前基线 468258 调至 575957.34，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 555597.15,
+     "value": 468258,
+     "target": 575957.34,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4510,16 +4510,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 985,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/报告与看板呈现/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4532,21 +4532,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 985,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 delivery_quality 上把 报告与看板呈现 的 索引分片与预筛 从当前基线 451705 调至 564631.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 delivery_quality 上把 报告与看板呈现 的 索引分片与预筛 从当前基线 468258 调至 585322.5，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 564631.25,
+     "value": 468258,
+     "target": 585322.5,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4563,16 +4563,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 986,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/报告与看板呈现/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4585,21 +4585,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 986,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 delivery_quality 上把 报告与看板呈现 的 租约与单写者窗口 从当前基线 451705 调至 573665.35，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 delivery_quality 上把 报告与看板呈现 的 租约与单写者窗口 从当前基线 468258 调至 594687.66，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 573665.35,
+     "value": 468258,
+     "target": 594687.66,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4616,16 +4616,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 987,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/报告与看板呈现/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4638,21 +4638,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 987,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 delivery_quality 上把 报告与看板呈现 的 上云判定阈值 从当前基线 451705 调至 582699.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 delivery_quality 上把 报告与看板呈现 的 上云判定阈值 从当前基线 468258 调至 604052.82，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 582699.45,
+     "value": 468258,
+     "target": 604052.82,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4669,16 +4669,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 988,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/报告与看板呈现/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4691,21 +4691,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 988,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 delivery_quality 上把 报告与看板呈现 的 证据与回读断言 从当前基线 451705 调至 591733.55，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 delivery_quality 上把 报告与看板呈现 的 证据与回读断言 从当前基线 468258 调至 613417.98，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 591733.55,
+     "value": 468258,
+     "target": 613417.98,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4722,16 +4722,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 989,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/报告与看板呈现/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4744,21 +4744,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 989,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 delivery_quality 上把 报告与看板呈现 的 SLA 超时兜底 从当前基线 451705 调至 600767.65，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[报告与看板呈现]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 delivery_quality 上把 报告与看板呈现 的 SLA 超时兜底 从当前基线 468258 调至 622783.14，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 600767.65,
+     "value": 468258,
+     "target": 622783.14,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4775,16 +4775,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 990,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/用户画像与规矩同步/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4797,21 +4797,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 990,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 缓存有效期分级 从当前基线 451705 调至 519460.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 缓存有效期分级 从当前基线 468258 调至 538496.7，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 519460.75,
+     "value": 468258,
+     "target": 538496.7,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4828,16 +4828,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 991,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/用户画像与规矩同步/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4850,21 +4850,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 991,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 批处理粒度 从当前基线 451705 调至 528494.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 批处理粒度 从当前基线 468258 调至 547861.86，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 528494.85,
+     "value": 468258,
+     "target": 547861.86,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4881,16 +4881,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 992,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/用户画像与规矩同步/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4903,21 +4903,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 992,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 规范化去重键 从当前基线 451705 调至 537528.95，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 规范化去重键 从当前基线 468258 调至 557227.02，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 537528.95,
+     "value": 468258,
+     "target": 557227.02,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4934,16 +4934,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 993,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/用户画像与规矩同步/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4956,21 +4956,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 993,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 指数退避重试 从当前基线 451705 调至 546563.05，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 指数退避重试 从当前基线 468258 调至 566592.18，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 546563.05,
+     "value": 468258,
+     "target": 566592.18,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -4987,16 +4987,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 994,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/用户画像与规矩同步/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5009,21 +5009,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 994,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 分片并行度 从当前基线 451705 调至 555597.15，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 分片并行度 从当前基线 468258 调至 575957.34，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 555597.15,
+     "value": 468258,
+     "target": 575957.34,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -5040,16 +5040,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 995,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/用户画像与规矩同步/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5062,21 +5062,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 995,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 索引分片与预筛 从当前基线 451705 调至 564631.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 索引分片与预筛 从当前基线 468258 调至 585322.5，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 564631.25,
+     "value": 468258,
+     "target": 585322.5,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -5093,16 +5093,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 996,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/用户画像与规矩同步/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5115,21 +5115,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 996,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 租约与单写者窗口 从当前基线 451705 调至 573665.35，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 租约与单写者窗口 从当前基线 468258 调至 594687.66，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 573665.35,
+     "value": 468258,
+     "target": 594687.66,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -5146,16 +5146,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 997,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/用户画像与规矩同步/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5168,21 +5168,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 997,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 上云判定阈值 从当前基线 451705 调至 582699.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 上云判定阈值 从当前基线 468258 调至 604052.82，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 582699.45,
+     "value": 468258,
+     "target": 604052.82,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -5199,16 +5199,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 998,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/用户画像与规矩同步/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5221,21 +5221,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 998,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 证据与回读断言 从当前基线 451705 调至 591733.55，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 证据与回读断言 从当前基线 468258 调至 613417.98，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 591733.55,
+     "value": 468258,
+     "target": 613417.98,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -5252,16 +5252,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   },
   {
    "shard": 999,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "delivery_quality",
    "plan_id": "delivery_quality/用户画像与规矩同步/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:57:50+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5274,21 +5274,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 999,
-    "batch_id": "b-20270101T160421Z",
-    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=451705（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 SLA 超时兜底 从当前基线 451705 调至 600767.65，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270101T185634Z",
+    "diagnosis": "域[交付与质量]子面[用户画像与规矩同步]在权威源 state/overnight/AUDIT-cloud.jsonl 上当前基线 bytes=468258（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 delivery_quality 上把 用户画像与规矩同步 的 SLA 超时兜底 从当前基线 468258 调至 622783.14，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 451705,
-     "target": 600767.65,
+     "value": 468258,
+     "target": 622783.14,
      "source": "state/overnight/AUDIT-cloud.jsonl",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/AUDIT-cloud.jsonl",
-     "authority_bytes": 451705,
+     "authority_bytes": 468258,
      "metrics": {},
      "keys": []
     },
@@ -5305,12 +5305,12 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:57:50+00:00"
    }
   }
  ],
  "errors": [],
  "zero_credit": true,
  "wb_restart": false,
- "ts": "2027-01-01T16:06:53+00:00"
+ "ts": "2027-01-01T18:57:50+00:00"
 }
