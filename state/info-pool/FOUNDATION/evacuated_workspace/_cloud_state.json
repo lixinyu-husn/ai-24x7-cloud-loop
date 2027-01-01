@@ -1,0 +1,200 @@
+{
+ "state/info-pool/POOL_MANIFEST.json": {
+  "addressable_units": 100000000,
+  "coverage_identity": "10 lines × 10,000,000 logical units = 100,000,000 (接管原一亿逻辑岗位)",
+  "iterated_slots_total": 0,
+  "lanes": 50,
+  "logical_units": 100000000,
+  "materialized_k_items": 0,
+  "physical_concurrent": 0,
+  "physical_lines": 10,
+  "pool": "信息池",
+  "system": "全知系统",
+  "truth_basis": "RULE-335 物理并发/已迭代槽位/逻辑可寻址/物化 K 四分列",
+  "units_per_line": 10000000,
+  "updated_at": "2027-01-01T14:18:26+00:00",
+  "waves_per_line": 200000
+ },
+ "state/info-pool/CLOUD_FUSION.json": {
+  "at": "2027-01-01T14:18:48+00:00",
+  "dedup_k_items": 0,
+  "evolution_candidates": [],
+  "fusion_rule": [
+   "GOAL_LOCK 先验",
+   "内容指纹 sha16 归并",
+   "血缘准入与单域配额<=40%",
+   "B_exit/B_site/B_engine/B_storage 三分",
+   "增量偏置校正",
+   "提示词补丁仅采纳真实失败证据+同批回归+目标锁不漂移"
+  ],
+  "lines": [
+   {
+    "blindspot_class": "",
+    "domain": "",
+    "goal_lock_sha256": "",
+    "inbox_local_p_version": "",
+    "k_delta": 0,
+    "layer": "",
+    "line": 1,
+    "wave": 0
+   },
+   {
+    "blindspot_class": "",
+    "domain": "",
+    "goal_lock_sha256": "",
+    "inbox_local_p_version": "",
+    "k_delta": 0,
+    "layer": "",
+    "line": 2,
+    "wave": 0
+   },
+   {
+    "blindspot_class": "",
+    "domain": "",
+    "goal_lock_sha256": "",
+    "inbox_local_p_version": "",
+    "k_delta": 0,
+    "layer": "",
+    "line": 3,
+    "wave": 0
+   },
+   {
+    "blindspot_class": "",
+    "domain": "",
+    "goal_lock_sha256": "",
+    "inbox_local_p_version": "",
+    "k_delta": 0,
+    "layer": "",
+    "line": 4,
+    "wave": 0
+   },
+   {
+    "blindspot_class": "",
+    "domain": "",
+    "goal_lock_sha256": "",
+    "inbox_local_p_version": "",
+    "k_delta": 0,
+    "layer": "",
+    "line": 5,
+    "wave": 0
+   },
+   {
+    "blindspot_class": "",
+    "domain": "",
+    "goal_lock_sha256": "",
+    "inbox_local_p_version": "",
+    "k_delta": 0,
+    "layer": "",
+    "line": 6,
+    "wave": 0
+   },
+   {
+    "blindspot_class": "",
+    "domain": "",
+    "goal_lock_sha256": "",
+    "inbox_local_p_version": "",
+    "k_delta": 0,
+    "layer": "",
+    "line": 7,
+    "wave": 0
+   },
+   {
+    "blindspot_class": "",
+    "domain": "",
+    "goal_lock_sha256": "",
+    "inbox_local_p_version": "",
+    "k_delta": 0,
+    "layer": "",
+    "line": 8,
+    "wave": 0
+   },
+   {
+    "blindspot_class": "",
+    "domain": "",
+    "goal_lock_sha256": "",
+    "inbox_local_p_version": "",
+    "k_delta": 0,
+    "layer": "",
+    "line": 9,
+    "wave": 0
+   },
+   {
+    "blindspot_class": "",
+    "domain": "",
+    "goal_lock_sha256": "",
+    "inbox_local_p_version": "",
+    "k_delta": 0,
+    "layer": "",
+    "line": 10,
+    "wave": 0
+   }
+  ],
+  "logical_units": 100000000,
+  "physical_lines": 10,
+  "pool": "信息池",
+  "system": "全知系统"
+ },
+ "state/info-pool/WATCHDOG.json": {},
+ "state/info-pool/FUSION/line-07.json": {
+  "at": "2027-01-01T14:18:26+00:00",
+  "blindspot_class": "B_exit",
+  "candidates": [
+   {
+    "class": "B_exit",
+    "evidence": "line-07 wave=1 src=hn http=0 err=B_exit:UnicodeEncodeError",
+    "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
+   }
+  ],
+  "domain": "物理前沿",
+  "goal_lock_sha256": "",
+  "inbox_local_m_version": "",
+  "inbox_local_p_version": "",
+  "iterated_slots_total": 50,
+  "k_delta": 0,
+  "k_items_total": 0,
+  "layer": "实时流",
+  "line": 7,
+  "new_items": [],
+  "pool": "信息池",
+  "system": "全知系统",
+  "wave": 1
+ },
+ "state/info-pool/lines/line-07/STATE.json": {
+  "blindspot_class": "B_exit",
+  "content_type": "",
+  "decode_complete": false,
+  "domain": "物理前沿",
+  "duplicate_fingerprints": 0,
+  "error": "B_exit:UnicodeEncodeError",
+  "goal_lock_sha256": "",
+  "http_status": 0,
+  "inbox_applied_at": "",
+  "inbox_local_m_version": "",
+  "inbox_local_p_version": "",
+  "iterated_slots_total": 50,
+  "k_items_total": 0,
+  "layer": "实时流",
+  "line": 7,
+  "logical_units_assigned": 10000000,
+  "physical_concurrent": 1,
+  "pid_range": [
+   60000000,
+   60000049
+  ],
+  "pool": "信息池",
+  "source": "hn",
+  "system": "全知系统",
+  "updated_at": "2027-01-01T14:18:26+00:00",
+  "url": "https://hn.algolia.com/api/v1/search?query=%E7%89%A9%E7%90%86%E5%89%8D%E6%B2%BF&hitsPerPage=4",
+  "wave": 1
+ },
+ "state/info-pool/lines/line-07/HEARTBEAT.json": {
+  "at": "2027-01-01T14:18:26+00:00",
+  "k_items_total": 0,
+  "line": 7,
+  "pool": "信息池",
+  "status": "B_exit",
+  "system": "全知系统",
+  "wave": 1
+ }
+}
