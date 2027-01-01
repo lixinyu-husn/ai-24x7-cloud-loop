@@ -1,0 +1,17 @@
+{"step":"STEP 0 LOCK","round":"R-M1","ts":"2027-01-01T17:40","result":"PASS","detail":"主对象锁定 M_v（老大原话：是修改这次你给我的提示词），预算三元组 轮次<=3/请求<=96/墙钟<=600s","evidence":"runtime_v4/meta_audit.json"}
+{"step":"STEP 1 LOAD","round":"R-M1","ts":"2027-01-01T17:40","result":"PASS","detail":"回读 M_v v1 / P_v v4 / RULE-349 / SKILL.md 与 10 项本地授权资产，10/10 存在并算 SHA256","evidence":"runtime_v4/meta_audit.json#local_assets"}
+{"step":"STEP 2 EXECUTE","round":"R-M1","ts":"2027-01-01T17:41","result":"PARTIAL","detail":"R4 血缘种子 0（R2 14 条成功响应 outlinks 总数=0，血缘枯竭）；R5 协议降级复测 14 目标 0/14；本地授权面 10 资产真回读完成","evidence":"runtime_v4/rounds.jsonl"}
+{"step":"STEP 3 VERIFY","round":"R-M1","ts":"2027-01-01T17:42","result":"PASS","detail":"盲区协议阶梯对照：14 个同批 B_exit 从无条件 HTTPS->HTTP 降级 0/14，改为保 HTTPS+同域替换后 1/14（260 语义条目，https://www.arin.net/），另 13 仍 B_exit","evidence":"runtime_v4/regression_v2.json"}
+{"step":"STEP 4 AUDIT","round":"R-M1","ts":"2027-01-01T17:41","result":"PASS","detail":"M1~M12 审计 12 项：11 FAIL / 1 PASS；新增 E1~E4 执行器面归属判定","evidence":"runtime_v4/meta_audit.json#meta_audit"}
+{"step":"STEP 5 PATCH","round":"R-M1","ts":"2027-01-01T17:45","result":"PASS","detail":"备份 M_v v1；13 条证据驱动改写落 M_v v2；建 PROMPT_MANIFEST.json 单一指针与 PROMPT_CHANGELOG.md 账本；同步 RULE-349 与 SKILL.md","evidence":"PROMPT_CHANGELOG.md#R-M1"}
+{"step":"STEP 6 COMMIT","round":"R-M1","ts":"2027-01-01T17:46","result":"PASS","detail":"结构回归 12/12 PASS，同批样本 0/14->1/14，M_sha256=13e958188a7034e1，交付点完成，按预算三元组可续跑","evidence":"runtime_v4/regression_v2.json"}
+{"clause":"M1","round":"R-M1","verdict":"FAIL->PASS","detail":"v1 无三层对象与主对象锁定，老大本轮纠正触发；v2 补对象锁定规则与首行报主对象","evidence":"runtime_v4/meta_audit.json"}
+{"clause":"M2","round":"R-M1","verdict":"FAIL->PASS","detail":"v1 无审 M 自身维度；v2 新增 M1~M10","evidence":"runtime_v4/meta_audit.json"}
+{"clause":"M3","round":"R-M1","verdict":"FAIL->PASS","detail":"v1 契约无元面/执行器面；v2 契约补 [元提示词面] 与 [执行器面]","evidence":"runtime_v4/meta_audit.json"}
+{"clause":"M4","round":"R-M1","verdict":"FAIL->PASS","detail":"v1 引用 DEMAND-LOCK 2 处定义 0 处；v2 定义 D1~D12 需求锁并逐条对照","evidence":"runtime_v4/meta_audit.json"}
+{"clause":"M5","round":"R-M1","verdict":"FAIL->PASS","detail":"v1 要求的 PROMPT_CHANGELOG.md 不存在；v2 首次创建并落 13 条四元组","evidence":"PROMPT_CHANGELOG.md"}
+{"clause":"M6","round":"R-M1","verdict":"FAIL->PASS","detail":"v1 三处硬编码版本；v2 建 PROMPT_MANIFEST.json 单一指针，RULE-349/SKILL 只指指针，sha_match=true","evidence":"PROMPT_MANIFEST.json"}
+{"clause":"M7","round":"R-M1","verdict":"FAIL->PASS","detail":"v1 预算未量化；v2 定义轮次<=3/请求<=96/墙钟<=600s","evidence":"runtime_v4/meta_audit.json"}
+{"clause":"M8","round":"R-M1","verdict":"FAIL->PASS","detail":"v1 无元条款执行留痕；v2 新增 meta_exec_log.jsonl（本文件即首轮实例）","evidence":"runtime_v4/meta_exec_log.jsonl"}
+{"clause":"M9","round":"R-M1","verdict":"FAIL->PASS","detail":"v1「立即下一轮」与对话交付冲突、写死 12 层；v2 改按预算续跑与按 P_v 回读层目录","evidence":"runtime_v4/meta_audit.json"}
+{"clause":"M10","round":"R-M1","verdict":"FAIL->PASS","detail":"v1 样例无证据路径；v2 每维度附 runtime_v4/meta_audit.json 与历史报告路径","evidence":"runtime_v4/meta_audit.json"}
