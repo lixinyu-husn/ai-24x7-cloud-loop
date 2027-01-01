@@ -1,14 +1,11 @@
 {
- "cloud_ts": "2027-01-01T15:59:58.992930+00:00",
- "sig": "22d83a16411e7fc7",
+ "cloud_ts": "2027-01-01T16:00:38.439755+00:00",
+ "sig": "8495c28ddb37b259",
  "owner": "WB-TRIAD-C",
  "role": "C",
  "model_mode": "deterministic",
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "rebuild_catalog",
-  "dns_warm"
+  "noop"
  ],
  "catalog_hits": [
   {
@@ -160,32 +157,11 @@
  ],
  "repair_recipes": [
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
-  },
-  {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
   }
  ],
  "verify_required": true,
@@ -194,7 +170,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 2,
+ "heartbeat_age_sec": 4,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
