@@ -2,7 +2,7 @@
  "role": "TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T11:27:57.527824+00:00",
+ "at": "2027-01-01T13:31:08.677888+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-A",
@@ -19,13 +19,13 @@
     "always-on-heal.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/overnight/LAST-TICK-cloud.json": 586,
-    "state/overnight/KEEPALIVE-cloud.json": 586
+    "state/overnight/LAST-TICK-cloud.json": 7967,
+    "state/overnight/KEEPALIVE-cloud.json": 7967
    },
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "TRIAD-A",
@@ -34,12 +34,12 @@
     "triad-keepalive-a.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-A.json": 601
+    "state/triad/TRIAD-A.json": 7982
    },
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "TRIAD-B",
@@ -48,12 +48,12 @@
     "triad-keepalive-b.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-B.json": 589
+    "state/triad/TRIAD-B.json": 7970
    },
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   }
  ],
  "lease_owner": "TRIAD-C",
@@ -82,14 +82,32 @@
   {
    "kind": "sync_heartbeat",
    "target": "state/overnight/LAST-TICK-cloud.json",
-   "result": "healthy",
-   "age_sec": 590
+   "result": "stale",
+   "age_sec": 7974
   },
   {
    "kind": "sync_heartbeat",
    "target": "state/overnight/KEEPALIVE-cloud.json",
-   "result": "healthy",
-   "age_sec": 590
+   "result": "stale",
+   "age_sec": 7974
+  },
+  {
+   "kind": "revive",
+   "target": "WATCH_TARGET:通宵五任务与24x7主循环",
+   "workflow": "overnight-watchdog.yml",
+   "result": "dispatched"
+  },
+  {
+   "kind": "revive",
+   "target": "WATCH_TARGET:通宵五任务与24x7主循环",
+   "workflow": "endless-paint.yml",
+   "result": "dispatched"
+  },
+  {
+   "kind": "revive",
+   "target": "WATCH_TARGET:通宵五任务与24x7主循环",
+   "workflow": "always-on-heal.yml",
+   "result": "dispatched"
   },
   {
    "kind": "state_json",
@@ -121,6 +139,18 @@
    "kind": "workflow",
    "target": "wb-triad-c.yml",
    "result": "healthy"
+  },
+  {
+   "kind": "revive",
+   "target": "TRIAD-A",
+   "workflow": "triad-keepalive-a.yml",
+   "result": "dispatched"
+  },
+  {
+   "kind": "revive",
+   "target": "TRIAD-B",
+   "workflow": "triad-keepalive-b.yml",
+   "result": "dispatched"
   },
   {
    "kind": "workflow",
