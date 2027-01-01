@@ -1,5 +1,12 @@
 {
   "version": 2,
+  "completedTurns": [
+    {
+      "requestId": "01a2cefd36c27a7aa5d65a6826e85fcb",
+      "completedAt": 1798771095632,
+      "detailRef": "cd_d9af5656-940b-45c9-9730-f3d8970a513d.0c7c9c8f-9d99-4d0c-b2a4-b14da27321b1.json"
+    }
+  ],
   "changes": [
     {
       "id": "0dbb36d9-d7d7-4ca0-8e46-8e59d616f851,01a2cefd36c27a7aa5d65a6826e85fcb",
@@ -182,6 +189,64 @@
       "createdAt": 1798769240955,
       "revision": "0c7c9c8f-9d99-4d0c-b2a4-b14da27321b1",
       "detailRef": "cd_d9af5656-940b-45c9-9730-f3d8970a513d.0c7c9c8f-9d99-4d0c-b2a4-b14da27321b1.json",
+      "completedAt": 1798771095632,
+      "turnDiff": true
+    },
+    {
+      "id": "0dbb36d9-d7d7-4ca0-8e46-8e59d616f851,01a2cf25fa137b49b148bcde90c7a078",
+      "conversationId": "0dbb36d9-d7d7-4ca0-8e46-8e59d616f851",
+      "requestId": "01a2cf25fa137b49b148bcde90c7a078",
+      "summary": "6 个文件变更，+438 −0",
+      "files": [
+        {
+          "filePath": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-10-03-50\\fetch_all_deals.py",
+          "action": "create",
+          "additions": 37,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-10-03-50\\probe_pagination.py",
+          "action": "create",
+          "additions": 25,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-10-03-50\\fetch_deals_full.py",
+          "action": "create",
+          "additions": 75,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-10-03-50\\redeem_sa_keys.py",
+          "action": "create",
+          "additions": 127,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-10-03-50\\redeem_sa_keys_v2.py",
+          "action": "create",
+          "additions": 120,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\mzy\\WorkBuddy\\2027-01-01-10-03-50\\resolve_urgent.py",
+          "action": "create",
+          "additions": 54,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        }
+      ],
+      "fileCount": 6,
+      "additions": 438,
+      "deletions": 0,
+      "createdAt": 1798771748739,
+      "revision": "1bad157d-bc38-4d1e-ba12-fd2ee768ff23",
+      "detailRef": "cd_109e8c6c-7ec1-48fb-b257-b0e0f0b6aee6.1bad157d-bc38-4d1e-ba12-fd2ee768ff23.json",
       "turnDiff": true
     }
   ]
