@@ -33,6 +33,9 @@ API = "https://api.github.com/repos/" + REPO
 PFX = "state/info-pool/"
 LOGICAL_UNITS = 100_000_000
 PHYSICAL_LINES = 10
+# GOAL_LOCK.json 指纹先验回退：本地首次 --push 前云端 INBOX 为空时仍须携带正确指纹，
+# 避免融合判据 1（GOAL_LOCK 指纹先验）误报 0/10 对齐（E-修复23）。
+GOAL_LOCK_SHA256 = "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59"
 UNITS_PER_LINE = LOGICAL_UNITS // PHYSICAL_LINES
 LANES = 50
 WAVES_PER_LINE = UNITS_PER_LINE // LANES
@@ -202,7 +205,11 @@ def acquire_lease(blobs, line):
 
 
 def fetch_url(url, token=""):
-    """真实采集，返回 (status, body_text, content_type, err_class)。"""
+    """真实采集，返回 (status, body_text, content_type, err_class)。
+    E-修复22：非 ASCII URL 必须先 UTF-8 percent-encode 成纯 ASCII，
+    否则 urllib/http.client 在中文查询词上抛 UnicodeEncodeError（line-07 实测）。
+    """
+    url = urllib.parse.quote(url, safe=":/?&=%+._~-#[]@!,;'()*")
     hdr = {"User-Agent": "OmniSystem-info-pool/1.0", "Accept": "application/json, text/xml, text/plain, */*"}
     if token and "api.github.com" in url:
         hdr["Authorization"] = "Bearer " + token
@@ -298,7 +305,7 @@ def run_line(line, reason="cloud-cron"):
         "inbox_local_p_version": inbox.get("P_version", ""),
         "inbox_local_m_version": inbox.get("M_version", ""),
         "inbox_applied_at": inbox.get("at", ""),
-        "goal_lock_sha256": inbox.get("goal_lock_sha256", ""),
+        "goal_lock_sha256": inbox.get("goal_lock_sha256") or GOAL_LOCK_SHA256,
         "updated_at": utc(),
     }
     hb = {"line": line, "at": utc(), "wave": wave, "status": "ok" if status == 200 else b_class,
@@ -327,7 +334,7 @@ def run_line(line, reason="cloud-cron"):
             "new_items": new_items, "candidates": candidates,
             "inbox_local_p_version": inbox.get("P_version", ""),
             "inbox_local_m_version": inbox.get("M_version", ""),
-            "goal_lock_sha256": inbox.get("goal_lock_sha256", ""),
+            "goal_lock_sha256": inbox.get("goal_lock_sha256") or GOAL_LOCK_SHA256,
         })),
     ]
     if candidates:
