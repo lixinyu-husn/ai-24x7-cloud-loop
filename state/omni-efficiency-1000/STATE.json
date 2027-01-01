@@ -1,11 +1,11 @@
 {
- "ts": "2027-01-01T05:01:19+00:00",
- "generation": 64,
+ "ts": "2027-01-01T05:01:50+00:00",
+ "generation": 65,
  "batch_id": "b-20270101T045811Z",
  "fuse_delay_sec": 3600,
- "shards_present": 300,
+ "shards_present": 1000,
  "shards_expected": 1000,
- "stale_shards_skipped": 728,
+ "stale_shards_skipped": 0,
  "new_dedup_changes": 0,
  "kb_total": 1000,
  "changes_this_batch": 0,
@@ -25,9 +25,9 @@
  "zero_credit": true,
  "wb_restart": false,
  "fuse_lease": {
-  "owner": "fuse-b-20270101T045753Z",
-  "at": "2027-01-01T05:01:19+00:00",
-  "expires_at": 1798783279.148658,
+  "owner": "fuse-b-20270101T045811Z",
+  "at": "2027-01-01T05:01:50+00:00",
+  "expires_at": 1798783310.836636,
   "ttl": 3600
  }
 }
