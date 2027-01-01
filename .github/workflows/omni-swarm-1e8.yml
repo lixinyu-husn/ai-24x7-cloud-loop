@@ -1,29 +1,20 @@
-name: AI 24x7 Omni 100M Self-Iterating Projects (5m)
+name: 全知系统·信息池接管原一亿逻辑岗位 (5m)
 
 on:
   schedule:
     - cron: '4,14,24,34,44,54 * * * *'
   workflow_dispatch:
-    inputs:
-      cycles:
-        description: '连续执行 cycle 数（CAS 幂等）'
-        required: false
-        default: '1'
-      reason:
-        description: '触发原因'
-        required: false
-        default: 'omni-1e8-dispatch'
 
 permissions:
   contents: write
   actions: write
 
 concurrency:
-  group: ai-24x7-omni-1e8
+  group: omni-pool-billion-takeover
   cancel-in-progress: false
 
 jobs:
-  omni_1e8_cycle:
+  take_over:
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:
@@ -31,11 +22,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: CAS direct driver - 100M wave, fusion, version bump, redeploy
+      - name: 选最落后分线驱动一轮全知系统信息池采集
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python omni_swarm_1e8.py --verify-coverage
-          python omni_direct_driver.py --status
-          python omni_direct_driver.py --tick
-          python omni_direct_driver.py --status
+          LINE=$(python omni_cloud_evolution.py --next-line)
+          python omni_cloud_evolution.py --line "$LINE" --reason billion-takeover
