@@ -1,6 +1,6 @@
 {
  "group": 3,
- "batch_id": "b-20270101T160421Z",
+ "batch_id": "b-20270101T185634Z",
  "range": [
   300,
   400
@@ -11,10 +11,10 @@
   {
    "shard": 300,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/FTS5秒搜/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -27,7 +27,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 300,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[FTS5秒搜]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 retrieval 上把 FTS5秒搜 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -76,16 +76,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 301,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/FTS5秒搜/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -98,7 +98,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 301,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[FTS5秒搜]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 retrieval 上把 FTS5秒搜 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -147,16 +147,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 302,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/FTS5秒搜/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -169,7 +169,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 302,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[FTS5秒搜]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 retrieval 上把 FTS5秒搜 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -218,16 +218,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 303,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/FTS5秒搜/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -240,7 +240,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 303,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[FTS5秒搜]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 retrieval 上把 FTS5秒搜 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -289,16 +289,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 304,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/FTS5秒搜/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -311,7 +311,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 304,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[FTS5秒搜]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 retrieval 上把 FTS5秒搜 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -360,16 +360,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 305,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/FTS5秒搜/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -382,7 +382,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 305,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[FTS5秒搜]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 retrieval 上把 FTS5秒搜 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -431,16 +431,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 306,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/FTS5秒搜/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -453,7 +453,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 306,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[FTS5秒搜]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 retrieval 上把 FTS5秒搜 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -502,16 +502,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 307,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/FTS5秒搜/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -524,7 +524,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 307,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[FTS5秒搜]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 retrieval 上把 FTS5秒搜 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -573,16 +573,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 308,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/FTS5秒搜/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -595,7 +595,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 308,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[FTS5秒搜]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 retrieval 上把 FTS5秒搜 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -644,16 +644,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 309,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/FTS5秒搜/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -666,7 +666,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 309,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[FTS5秒搜]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 retrieval 上把 FTS5秒搜 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -715,16 +715,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 310,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/skill路由表/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -737,7 +737,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 310,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[skill路由表]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 retrieval 上把 skill路由表 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -786,16 +786,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 311,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/skill路由表/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -808,7 +808,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 311,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[skill路由表]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 retrieval 上把 skill路由表 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -857,16 +857,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 312,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/skill路由表/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -879,7 +879,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 312,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[skill路由表]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 retrieval 上把 skill路由表 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -928,16 +928,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 313,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/skill路由表/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -950,7 +950,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 313,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[skill路由表]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 retrieval 上把 skill路由表 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -999,16 +999,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 314,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/skill路由表/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1021,7 +1021,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 314,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[skill路由表]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 retrieval 上把 skill路由表 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -1070,16 +1070,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 315,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/skill路由表/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1092,7 +1092,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 315,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[skill路由表]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 retrieval 上把 skill路由表 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -1141,16 +1141,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 316,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/skill路由表/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1163,7 +1163,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 316,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[skill路由表]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 retrieval 上把 skill路由表 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -1212,16 +1212,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 317,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/skill路由表/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1234,7 +1234,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 317,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[skill路由表]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 retrieval 上把 skill路由表 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -1283,16 +1283,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 318,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/skill路由表/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1305,7 +1305,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 318,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[skill路由表]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 retrieval 上把 skill路由表 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -1354,16 +1354,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 319,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/skill路由表/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1376,7 +1376,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 319,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[skill路由表]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 retrieval 上把 skill路由表 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -1425,16 +1425,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 320,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/归档技能检索/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1447,7 +1447,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 320,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[归档技能检索]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 retrieval 上把 归档技能检索 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -1496,16 +1496,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 321,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/归档技能检索/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1518,7 +1518,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 321,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[归档技能检索]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 retrieval 上把 归档技能检索 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -1567,16 +1567,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 322,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/归档技能检索/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1589,7 +1589,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 322,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[归档技能检索]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 retrieval 上把 归档技能检索 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -1638,16 +1638,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 323,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/归档技能检索/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1660,7 +1660,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 323,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[归档技能检索]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 retrieval 上把 归档技能检索 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -1709,16 +1709,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 324,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/归档技能检索/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1731,7 +1731,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 324,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[归档技能检索]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 retrieval 上把 归档技能检索 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -1780,16 +1780,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 325,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/归档技能检索/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1802,7 +1802,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 325,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[归档技能检索]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 retrieval 上把 归档技能检索 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -1851,16 +1851,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 326,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/归档技能检索/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1873,7 +1873,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 326,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[归档技能检索]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 retrieval 上把 归档技能检索 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -1922,16 +1922,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 327,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/归档技能检索/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1944,7 +1944,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 327,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[归档技能检索]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 retrieval 上把 归档技能检索 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -1993,16 +1993,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 328,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/归档技能检索/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2015,7 +2015,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 328,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[归档技能检索]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 retrieval 上把 归档技能检索 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -2064,16 +2064,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 329,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/归档技能检索/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2086,7 +2086,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 329,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[归档技能检索]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 retrieval 上把 归档技能检索 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -2135,16 +2135,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 330,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/多跳图谱查询/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2157,7 +2157,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 330,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[多跳图谱查询]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 retrieval 上把 多跳图谱查询 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -2206,16 +2206,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 331,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/多跳图谱查询/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2228,7 +2228,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 331,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[多跳图谱查询]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 retrieval 上把 多跳图谱查询 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -2277,16 +2277,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 332,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/多跳图谱查询/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2299,7 +2299,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 332,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[多跳图谱查询]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 retrieval 上把 多跳图谱查询 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -2348,16 +2348,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 333,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/多跳图谱查询/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2370,7 +2370,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 333,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[多跳图谱查询]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 retrieval 上把 多跳图谱查询 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -2419,16 +2419,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 334,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/多跳图谱查询/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2441,7 +2441,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 334,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[多跳图谱查询]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 retrieval 上把 多跳图谱查询 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -2490,16 +2490,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 335,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/多跳图谱查询/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2512,7 +2512,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 335,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[多跳图谱查询]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 retrieval 上把 多跳图谱查询 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -2561,16 +2561,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 336,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/多跳图谱查询/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2583,7 +2583,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 336,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[多跳图谱查询]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 retrieval 上把 多跳图谱查询 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -2632,16 +2632,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 337,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/多跳图谱查询/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2654,7 +2654,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 337,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[多跳图谱查询]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 retrieval 上把 多跳图谱查询 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -2703,16 +2703,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 338,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/多跳图谱查询/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2725,7 +2725,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 338,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[多跳图谱查询]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 retrieval 上把 多跳图谱查询 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -2774,16 +2774,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 339,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/多跳图谱查询/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2796,7 +2796,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 339,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[多跳图谱查询]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 retrieval 上把 多跳图谱查询 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -2845,16 +2845,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 340,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/长会话记忆召回/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2867,7 +2867,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 340,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[长会话记忆召回]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 retrieval 上把 长会话记忆召回 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -2916,16 +2916,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 341,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/长会话记忆召回/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2938,7 +2938,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 341,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[长会话记忆召回]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 retrieval 上把 长会话记忆召回 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -2987,16 +2987,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 342,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/长会话记忆召回/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3009,7 +3009,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 342,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[长会话记忆召回]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 retrieval 上把 长会话记忆召回 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -3058,16 +3058,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 343,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/长会话记忆召回/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3080,7 +3080,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 343,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[长会话记忆召回]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 retrieval 上把 长会话记忆召回 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -3129,16 +3129,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 344,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/长会话记忆召回/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3151,7 +3151,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 344,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[长会话记忆召回]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 retrieval 上把 长会话记忆召回 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -3200,16 +3200,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 345,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/长会话记忆召回/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3222,7 +3222,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 345,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[长会话记忆召回]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 retrieval 上把 长会话记忆召回 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -3271,16 +3271,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 346,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/长会话记忆召回/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3293,7 +3293,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 346,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[长会话记忆召回]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 retrieval 上把 长会话记忆召回 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -3342,16 +3342,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 347,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/长会话记忆召回/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3364,7 +3364,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 347,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[长会话记忆召回]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 retrieval 上把 长会话记忆召回 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -3413,16 +3413,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 348,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/长会话记忆召回/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3435,7 +3435,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 348,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[长会话记忆召回]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 retrieval 上把 长会话记忆召回 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -3484,16 +3484,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 349,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/长会话记忆召回/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3506,7 +3506,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 349,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[长会话记忆召回]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 retrieval 上把 长会话记忆召回 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -3555,16 +3555,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 350,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/资源家底秒查/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3577,7 +3577,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 350,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[资源家底秒查]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 retrieval 上把 资源家底秒查 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -3626,16 +3626,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 351,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/资源家底秒查/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3648,7 +3648,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 351,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[资源家底秒查]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 retrieval 上把 资源家底秒查 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -3697,16 +3697,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 352,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/资源家底秒查/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3719,7 +3719,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 352,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[资源家底秒查]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 retrieval 上把 资源家底秒查 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -3768,16 +3768,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 353,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/资源家底秒查/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3790,7 +3790,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 353,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[资源家底秒查]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 retrieval 上把 资源家底秒查 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -3839,16 +3839,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 354,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/资源家底秒查/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3861,7 +3861,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 354,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[资源家底秒查]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 retrieval 上把 资源家底秒查 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -3910,16 +3910,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 355,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/资源家底秒查/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3932,7 +3932,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 355,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[资源家底秒查]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 retrieval 上把 资源家底秒查 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -3981,16 +3981,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 356,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/资源家底秒查/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4003,7 +4003,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 356,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[资源家底秒查]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 retrieval 上把 资源家底秒查 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -4052,16 +4052,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 357,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/资源家底秒查/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4074,7 +4074,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 357,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[资源家底秒查]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 retrieval 上把 资源家底秒查 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -4123,16 +4123,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 358,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/资源家底秒查/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4145,7 +4145,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 358,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[资源家底秒查]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 retrieval 上把 资源家底秒查 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -4194,16 +4194,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 359,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/资源家底秒查/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4216,7 +4216,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 359,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[资源家底秒查]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 retrieval 上把 资源家底秒查 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -4265,16 +4265,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 360,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/缓存命中优化/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4287,7 +4287,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 360,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[缓存命中优化]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 retrieval 上把 缓存命中优化 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -4336,16 +4336,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 361,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/缓存命中优化/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4358,7 +4358,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 361,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[缓存命中优化]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 retrieval 上把 缓存命中优化 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -4407,16 +4407,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 362,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/缓存命中优化/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4429,7 +4429,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 362,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[缓存命中优化]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 retrieval 上把 缓存命中优化 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -4478,16 +4478,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 363,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/缓存命中优化/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4500,7 +4500,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 363,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[缓存命中优化]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 retrieval 上把 缓存命中优化 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -4549,16 +4549,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 364,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/缓存命中优化/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4571,7 +4571,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 364,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[缓存命中优化]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 retrieval 上把 缓存命中优化 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -4620,16 +4620,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 365,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/缓存命中优化/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4642,7 +4642,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 365,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[缓存命中优化]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 retrieval 上把 缓存命中优化 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -4691,16 +4691,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 366,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/缓存命中优化/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4713,7 +4713,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 366,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[缓存命中优化]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 retrieval 上把 缓存命中优化 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -4762,16 +4762,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 367,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/缓存命中优化/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4784,7 +4784,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 367,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[缓存命中优化]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 retrieval 上把 缓存命中优化 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -4833,16 +4833,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 368,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/缓存命中优化/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4855,7 +4855,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 368,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[缓存命中优化]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 retrieval 上把 缓存命中优化 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -4904,16 +4904,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 369,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/缓存命中优化/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4926,7 +4926,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 369,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[缓存命中优化]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 retrieval 上把 缓存命中优化 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -4975,16 +4975,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 370,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/查询结果排序/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4997,7 +4997,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 370,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[查询结果排序]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 retrieval 上把 查询结果排序 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -5046,16 +5046,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 371,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/查询结果排序/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5068,7 +5068,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 371,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[查询结果排序]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 retrieval 上把 查询结果排序 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -5117,16 +5117,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 372,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/查询结果排序/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5139,7 +5139,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 372,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[查询结果排序]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 retrieval 上把 查询结果排序 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -5188,16 +5188,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 373,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/查询结果排序/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5210,7 +5210,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 373,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[查询结果排序]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 retrieval 上把 查询结果排序 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -5259,16 +5259,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 374,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/查询结果排序/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5281,7 +5281,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 374,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[查询结果排序]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 retrieval 上把 查询结果排序 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -5330,16 +5330,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 375,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/查询结果排序/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5352,7 +5352,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 375,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[查询结果排序]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 retrieval 上把 查询结果排序 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -5401,16 +5401,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 376,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/查询结果排序/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5423,7 +5423,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 376,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[查询结果排序]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 retrieval 上把 查询结果排序 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -5472,16 +5472,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 377,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/查询结果排序/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5494,7 +5494,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 377,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[查询结果排序]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 retrieval 上把 查询结果排序 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -5543,16 +5543,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 378,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/查询结果排序/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5565,7 +5565,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 378,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[查询结果排序]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 retrieval 上把 查询结果排序 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -5614,16 +5614,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 379,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/查询结果排序/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5636,7 +5636,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 379,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[查询结果排序]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 retrieval 上把 查询结果排序 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -5685,16 +5685,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 380,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/语义切片索引/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5707,7 +5707,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 380,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[语义切片索引]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 retrieval 上把 语义切片索引 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -5756,16 +5756,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 381,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/语义切片索引/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5778,7 +5778,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 381,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[语义切片索引]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 retrieval 上把 语义切片索引 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -5827,16 +5827,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 382,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/语义切片索引/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5849,7 +5849,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 382,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[语义切片索引]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 retrieval 上把 语义切片索引 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -5898,16 +5898,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 383,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/语义切片索引/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5920,7 +5920,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 383,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[语义切片索引]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 retrieval 上把 语义切片索引 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -5969,16 +5969,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 384,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/语义切片索引/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5991,7 +5991,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 384,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[语义切片索引]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 retrieval 上把 语义切片索引 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -6040,16 +6040,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 385,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/语义切片索引/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6062,7 +6062,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 385,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[语义切片索引]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 retrieval 上把 语义切片索引 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -6111,16 +6111,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 386,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/语义切片索引/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6133,7 +6133,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 386,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[语义切片索引]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 retrieval 上把 语义切片索引 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -6182,16 +6182,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 387,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/语义切片索引/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6204,7 +6204,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 387,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[语义切片索引]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 retrieval 上把 语义切片索引 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -6253,16 +6253,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 388,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/语义切片索引/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6275,7 +6275,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 388,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[语义切片索引]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 retrieval 上把 语义切片索引 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -6324,16 +6324,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 389,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/语义切片索引/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6346,7 +6346,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 389,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[语义切片索引]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 retrieval 上把 语义切片索引 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -6395,16 +6395,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 390,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/检索延迟压降/cache_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6417,7 +6417,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 390,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[检索延迟压降]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 retrieval 上把 检索延迟压降 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -6466,16 +6466,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 391,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/检索延迟压降/batch_size",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6488,7 +6488,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 391,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[检索延迟压降]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 retrieval 上把 检索延迟压降 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -6537,16 +6537,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 392,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/检索延迟压降/dedup_key",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6559,7 +6559,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 392,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[检索延迟压降]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 retrieval 上把 检索延迟压降 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -6608,16 +6608,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 393,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/检索延迟压降/retry_backoff",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6630,7 +6630,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 393,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[检索延迟压降]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 retrieval 上把 检索延迟压降 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -6679,16 +6679,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 394,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/检索延迟压降/lane_split",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6701,7 +6701,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 394,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[检索延迟压降]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 retrieval 上把 检索延迟压降 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -6750,16 +6750,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 395,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/检索延迟压降/index_shard",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6772,7 +6772,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 395,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[检索延迟压降]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 retrieval 上把 检索延迟压降 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -6821,16 +6821,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 396,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/检索延迟压降/lease_ttl",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6843,7 +6843,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 396,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[检索延迟压降]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 retrieval 上把 检索延迟压降 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -6892,16 +6892,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 397,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/检索延迟压降/offload_threshold",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6914,7 +6914,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 397,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[检索延迟压降]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 retrieval 上把 检索延迟压降 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -6963,16 +6963,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 398,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/检索延迟压降/evidence_check",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6985,7 +6985,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 398,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[检索延迟压降]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 retrieval 上把 检索延迟压降 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -7034,16 +7034,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   },
   {
    "shard": 399,
    "total": 1000,
-   "batch_id": "b-20270101T160421Z",
+   "batch_id": "b-20270101T185634Z",
    "domain": "retrieval",
    "plan_id": "retrieval/检索延迟压降/alert_sla",
-   "ts": "2027-01-01T16:06:53+00:00",
+   "ts": "2027-01-01T18:58:00+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7056,7 +7056,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 399,
-    "batch_id": "b-20270101T160421Z",
+    "batch_id": "b-20270101T185634Z",
     "diagnosis": "域[检索召回]子面[检索延迟压降]在权威源 state/billion/OMNI_SYSTEM.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 retrieval 上把 检索延迟压降 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -7105,12 +7105,12 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:06:53+00:00"
+    "ts": "2027-01-01T18:58:00+00:00"
    }
   }
  ],
  "errors": [],
  "zero_credit": true,
  "wb_restart": false,
- "ts": "2027-01-01T16:06:53+00:00"
+ "ts": "2027-01-01T18:58:00+00:00"
 }
