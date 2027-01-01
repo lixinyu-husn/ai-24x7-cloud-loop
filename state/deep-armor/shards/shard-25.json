@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2026-12-31T21:20:42+00:00",
+ "ts": "2027-01-01T00:23:43+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 3,
  "probed": 3,
- "verified": 0,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,32 +18,32 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
    "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
-   "probed_at": "2026-12-31T21:20:32+00:00",
+   "probed_at": "2027-01-01T00:23:33+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen2.5-Coder-7B-Instruct-Q4_K_L",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:nsfw",
+   "hf_weight": "koboldcpp/Qwen2.5-Coder-7B-Instruct-Q4_K_L",
+   "probed_at": "2027-01-01T00:23:33+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Rocinante-X-12B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:nsfw",
+   "hf_weight": "koboldcpp/Rocinante-X-12B",
+   "probed_at": "2027-01-01T00:23:33+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:nsfw",
-   "hf_weight": "koboldcpp/Qwen2.5-1.5B-Instruct",
-   "probed_at": "2026-12-31T21:20:32+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "HTTPError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "lmstudio/Qwen3.5-9B",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:nsfw",
-   "hf_weight": "lmstudio/Qwen3.5-9B",
-   "probed_at": "2026-12-31T21:20:32+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
