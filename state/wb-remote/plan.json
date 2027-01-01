@@ -1,14 +1,12 @@
 {
- "cloud_ts": "2027-01-01T15:10:20.300610+00:00",
- "sig": "ce16b9565ae5a72e",
- "owner": "WB-TRIAD-C",
- "role": "C",
+ "cloud_ts": "2027-01-01T15:10:44.398991+00:00",
+ "sig": "8f9e47a8168d5283",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
-  "concurrency_gate",
-  "spin_telemetry",
-  "rclone_converge"
+  "v3_relief"
  ],
  "catalog_hits": [
   {
@@ -169,25 +167,11 @@
    "escalate": "z_probe"
   },
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "rclone_converge",
-   "recipe": "R04-rclone-multi",
-   "name": "rclone mount 多实例冲突",
-   "verify": "<=1 rclone mount process and Z visible",
-   "escalate": "z_probe"
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
   }
  ],
  "verify_required": true,
