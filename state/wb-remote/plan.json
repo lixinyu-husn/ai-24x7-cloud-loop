@@ -1,12 +1,11 @@
 {
- "cloud_ts": "2027-01-01T15:12:12.720705+00:00",
- "sig": "4c001b0bfb2c47bf",
- "owner": "WB-TRIAD-C",
- "role": "C",
+ "cloud_ts": "2027-01-01T15:12:49.819735+00:00",
+ "sig": "61bbdee724204b6a",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "rebuild_catalog",
-  "guards_keepalive"
+  "noop"
  ],
  "catalog_hits": [
   {
@@ -158,24 +157,15 @@
  ],
  "repair_recipes": [
   {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
-  },
-  {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
   }
  ],
  "verify_required": true,
- "retry_failed_actions": [
-  "rebuild_catalog"
- ],
+ "retry_failed_actions": [],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
