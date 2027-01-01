@@ -1,0 +1,51 @@
+{
+ "ts": "2027-01-01T18:50:28",
+ "elapsed_sec": 85.32,
+ "endpoints_total": 24,
+ "U_denominator": "12层公开可枚举目录；本批可操作分母=本次枚举的24个跨层端点",
+ "K_unique": 11,
+ "K_semantic_items": 95699,
+ "K_binary_bytes": 0,
+ "K_u": 0,
+ "decoded_complete_count": 11,
+ "partial_decode": [],
+ "exact_dup": 0,
+ "near_dup": 0,
+ "dedup_groups": [],
+ "B_exit": [
+  "invalid_domain:URLError:<urlopen error [Errno 11001] getaddrinfo failed>",
+  "wikipedia_en:URLError:<urlopen error timed out>",
+  "wikipedia_ja:URLError:<urlopen error timed out>",
+  "wikipedia_zh:URLError:<urlopen error timed out>",
+  "wayback_cdx:URLError:<urlopen error timed out>",
+  "dns_google:URLError:<urlopen error timed out>",
+  "hnrss:URLError:<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+  "huggingface:URLError:<urlopen error timed out>",
+  "wikidata:URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>",
+  "ipfs_gw:URLError:<urlopen error timed out>",
+  "uic_wav:URLError:<urlopen error [Errno 11001] getaddrinfo failed>",
+  "wikimedia_png:URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>"
+ ],
+ "B_site": [
+  "openalex:HTTP_429"
+ ],
+ "B_engine": [],
+ "domain_distribution": {
+  "www.example.com": 1,
+  "www.iana.org": 2,
+  "crt.sh": 1,
+  "rdap.org": 1,
+  "www.rssboard.org": 1,
+  "export.arxiv.org": 1,
+  "api.crossref.org": 1,
+  "api.github.com": 1,
+  "pypi.org": 1,
+  "zenodo.org": 1
+ },
+ "single_domain_ratio": 0.1818,
+ "single_domain_quota_40pct_pass": true,
+ "outlinks_total": 2128,
+ "protocol_ladder_tested": 13,
+ "protocol_ladder_recovered": 1,
+ "bottom_line": "NOT_REACHED"
+}
