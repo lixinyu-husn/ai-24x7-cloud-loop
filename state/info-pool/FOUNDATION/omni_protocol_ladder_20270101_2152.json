@@ -1,0 +1,498 @@
+[
+ {
+  "name": "invalid_domain",
+  "original": "https://omni-nonexistent-probe-20270101.invalid/",
+  "orig_error": "URLError:<urlopen error [Errno 11001] getaddrinfo failed>",
+  "orig_B": "B_exit",
+  "step2_same_domain": null,
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_ar",
+  "original": "https://ar.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://ar.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_de",
+  "original": "https://de.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://de.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_en",
+  "original": "https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://en.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_en_alias",
+  "original": "https://en.wikipedia.org/w/api.php?format=json&action=query&meta=siteinfo",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://en.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_es",
+  "original": "https://es.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://es.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_fr",
+  "original": "https://fr.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://fr.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_ja",
+  "original": "https://ja.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://ja.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_ko",
+  "original": "https://ko.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://ko.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_ru",
+  "original": "https://ru.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://ru.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_sw",
+  "original": "https://sw.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://sw.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_vi",
+  "original": "https://vi.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://vi.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikipedia_zh",
+  "original": "https://zh.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://zh.wikipedia.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://en.m.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wayback_cdx_example",
+  "original": "https://web.archive.org/cdx/search/cdx?url=example.com&output=json&limit=5",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://web.archive.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://web.archive.org/web/20200101000000id_/https://example.com/",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wayback_cdx_iana_2020",
+  "original": "https://web.archive.org/cdx/search/cdx?url=iana.org/domains/reserved&from=2020&to=2021&output=json&limit=5",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://web.archive.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://web.archive.org/web/20200101000000id_/https://example.com/",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wayback_cdx_w3_1998",
+  "original": "https://web.archive.org/cdx/search/cdx?url=w3.org&from=1998&to=1999&output=json&limit=5",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://web.archive.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [
+   {
+    "step": 3,
+    "url": "https://web.archive.org/web/20200101000000id_/https://example.com/",
+    "error": "URLError:<urlopen error timed out>"
+   }
+  ],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "cloudflare_doh",
+  "original": "https://cloudflare-dns.com/dns-query?name=example.com&type=A",
+  "orig_error": "URLError:<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://cloudflare-dns.com/",
+   "error": "URLError:<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "dns_google",
+  "original": "https://dns.google/resolve?name=example.com&type=A",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://dns.google/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "activitypub_instance",
+  "original": "https://mastodon.social/api/v1/instance",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://mastodon.social/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "hnrss",
+  "original": "https://hnrss.org/frontpage",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://hnrss.org/",
+   "error": "URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "common_crawl_collinfo",
+  "original": "https://index.commoncrawl.org/collinfo.json",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://index.commoncrawl.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "huggingface",
+  "original": "https://huggingface.co/api/models?limit=3",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://huggingface.co/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "openalex",
+  "original": "https://api.openalex.org/works?per-page=3",
+  "orig_error": "HTTP_429",
+  "orig_B": "B_site",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://api.openalex.org/",
+   "status": 200,
+   "bytes_prefix": 1175,
+   "sha16_prefix": "6bf1ffea189c23ed"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "musicbrainz",
+  "original": "https://musicbrainz.org/ws/2/artist/?query=artist:Bach&fmt=json",
+  "orig_error": "HTTP_503",
+  "orig_B": "B_site",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://musicbrainz.org/",
+   "status": 200,
+   "bytes_prefix": 4096,
+   "sha16_prefix": "fb6f41b3d290688b"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "osm_nominatim",
+  "original": "https://nominatim.openstreetmap.org/search?q=Beijing&format=json&limit=2",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://nominatim.openstreetmap.org/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikidata",
+  "original": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q42&format=json",
+  "orig_error": "URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://www.wikidata.org/",
+   "error": "URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "ipfs_gw",
+  "original": "https://ipfs.io/ipfs/QmT78zSuBmuS4z925WZfrqQ1qHaJ56DQaTfyMUF7F8ff5o",
+  "orig_error": "URLError:<urlopen error timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://ipfs.io/",
+   "error": "URLError:<urlopen error timed out>"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "uic_wav",
+  "original": "https://www2.cs.uic.edu/~i101/SoundFiles/BabyElephantWalk60.wav",
+  "orig_error": "URLError:<urlopen error [Errno 11001] getaddrinfo failed>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://www2.cs.uic.edu/",
+   "error": "URLError:<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ },
+ {
+  "name": "wikimedia_png",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/PNG_transparency_demonstration_1.png/120px-PNG_transparency_demonstration_1.png",
+  "orig_error": "URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>",
+  "orig_B": "B_exit",
+  "step2_same_domain": {
+   "step": 2,
+   "url": "https://upload.wikimedia.org/",
+   "error": "URLError:<urlopen error _ssl.c:1129: The handshake operation timed out>"
+  },
+  "step3_mirror": [],
+  "step4_cloud_exit": "LOCAL_EXIT_ONLY_NO_CLOUD_RUNNER",
+  "https_downgrade_attempted": false
+ }
+]
