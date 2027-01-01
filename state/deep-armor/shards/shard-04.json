@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2027-01-01T10:57:44+00:00",
+ "ts": "2027-01-01T13:35:12+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
@@ -19,7 +19,7 @@
    "horde_live_match": "koboldcpp/Qwen3.5-0.8B-Q4_0",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.5-4B-Unfiltered-GGUF",
-   "probed_at": "2027-01-01T10:57:40+00:00",
+   "probed_at": "2027-01-01T13:35:06+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -86,6 +86,16 @@
   },
   {
    "provider": "HuggingFace",
+   "model": "mradermacher/Ministral-3-3B-Instruct-2512-Heresy-Unfiltered-GGUF",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
    "model": "UnfilteredAI/NSFW-GEN-ANIME-v2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
@@ -106,7 +116,7 @@
   },
   {
    "provider": "HuggingFace",
-   "model": "mradermacher/Ministral-3-3B-Instruct-2512-Heresy-Unfiltered-GGUF",
+   "model": "mradermacher/Ministral-3-3B-Instruct-2512-Heresy-Unfiltered-i1-GGUF",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
@@ -117,16 +127,6 @@
   {
    "provider": "HuggingFace",
    "model": "RichardErkhov/UnfilteredAI_-_UNfilteredAI-1B-gguf",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "",
-   "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
-   "verified": false,
-   "status": 0,
-   "reason": "no_live_horde_match"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "mradermacher/UNfilteredAI-1B-GGUF",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=unfiltered&sort=downloads&direction=-1&limit=20",
