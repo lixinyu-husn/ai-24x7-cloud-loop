@@ -12,12 +12,20 @@ MAX_AGE = 20 * 60
 PFX = E.PFX
 
 
+def fetch_json(rel):
+    import base64
+    try:
+        d = E.api("GET", "/contents/" + rel, retries=3)
+        return json.loads(base64.b64decode(d["content"]).decode("utf-8"))
+    except Exception:
+        return {}
+
+
 def main():
-    base_sha, base_tree, blobs = E.snapshot()
     now = dt.datetime.now(dt.timezone.utc)
     lines, stale = [], []
     for i in range(1, E.PHYSICAL_LINES + 1):
-        hb = E.get_json(blobs, PFX + "lines/line-%02d/HEARTBEAT.json" % i, {})
+        hb = fetch_json(PFX + "lines/line-%02d/HEARTBEAT.json" % i)
         age = 999999
         try:
             age = int((now - dt.datetime.fromisoformat(hb["at"].replace("Z", "+00:00"))).total_seconds())
@@ -42,11 +50,10 @@ def main():
                                          "at": E.utc(), "healthy": E.PHYSICAL_LINES - len(stale),
                                          "lines_total": E.PHYSICAL_LINES, "dispatched": dispatched})),
     ]
-    sha = E.commit_changes(base_sha, base_tree, changes,
-                           "全知系统·信息池守望 healthy=%d/%d dispatched=%s" %
-                           (E.PHYSICAL_LINES - len(stale), E.PHYSICAL_LINES, dispatched))
-    print("WATCHDOG healthy=%d/%d stale=%s dispatched=%s commit=%s" %
-          (E.PHYSICAL_LINES - len(stale), E.PHYSICAL_LINES, stale, dispatched, sha), flush=True)
+    for rel, raw in changes:
+        E.put_contents(rel, raw, "全知系统·信息池守望 " + rel)
+    print("WATCHDOG healthy=%d/%d stale=%s dispatched=%s" %
+          (E.PHYSICAL_LINES - len(stale), E.PHYSICAL_LINES, stale, dispatched), flush=True)
 
 
 if __name__ == "__main__":
