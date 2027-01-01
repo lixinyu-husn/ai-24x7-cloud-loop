@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T02:58:36.491443+00:00",
+ "at": "2027-01-01T03:15:42.894810+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1823
+    997
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    1835
+    2861
    ],
    "stale": true,
    "inactive": [],
@@ -56,9 +56,10 @@
  "actions": [
   "v3_relief",
   "rebuild_catalog",
-  "guards_keepalive"
+  "dns_warm",
+  "z_probe"
  ],
- "sig": "b1fc1b2a26fb7512",
+ "sig": "56f5595b82d90980",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -79,21 +80,24 @@
    "escalate": "z_probe"
   },
   {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
-   "escalate": "noop"
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   }
  ],
- "retry_failed_actions": [
-  "v3_relief",
-  "rebuild_catalog",
-  "guards_keepalive"
- ],
+ "retry_failed_actions": [],
  "catalog_dispositions": {
-  "auto_match": 48,
-  "whitelist_ready": 289,
+  "auto_match": 47,
+  "whitelist_ready": 290,
   "monitored": 0
  },
  "catalog_hits": [
@@ -141,8 +145,7 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and breaker alive",
    "keywords": [
-    "DNS",
-    "alidns"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -154,8 +157,7 @@
    "action": "dns_upstream_fix",
    "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
    "keywords": [
-    "DNS",
-    "alidns"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -250,11 +252,13 @@
  "revivals": [
   {
    "target": "WB-TRIAD-A",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-a.yml",
+   "result": "dispatch_failed:0"
   },
   {
    "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-c.yml",
+   "result": "dispatch_failed:0"
   }
  ],
  "free_model_ok": false,
