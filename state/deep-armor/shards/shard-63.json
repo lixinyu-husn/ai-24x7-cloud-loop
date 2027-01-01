@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "direct_endpoint",
  "arg": "https://api.airforce/v1",
- "ts": "2027-01-01T18:45:53+00:00",
+ "ts": "2027-01-01T18:48:58+00:00",
  "sources": [
   "https://api.airforce/v1/models"
  ],
@@ -13,10 +13,10 @@
  "items": [
   {
    "provider": "DirectEndpoint",
-   "model": "qwen3.8-27b",
+   "model": "gemini-3.6-flash",
    "endpoint": "https://api.airforce/v1/chat/completions",
    "source": "https://api.airforce/v1/models",
-   "probed_at": "2027-01-01T18:45:52+00:00",
+   "probed_at": "2027-01-01T18:48:58+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
