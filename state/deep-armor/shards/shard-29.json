@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-01T06:10:57+00:00",
+ "ts": "2027-01-01T07:20:00+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16",
-   "probed_at": "2027-01-01T06:10:51+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "HTTPError"
+   "probed_at": "2027-01-01T07:19:52+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<|channel>thought\nThe user wants me to reply with \"OK\" only\n(Reasoning budget exceeded)\nTime to"
   },
   {
    "provider": "HuggingFace",
@@ -29,29 +29,29 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
    "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
-   "probed_at": "2027-01-01T06:10:51+00:00",
+   "probed_at": "2027-01-01T07:19:52+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3-0.6B",
+   "model": "koboldcpp/Qwen3.5-0.8B-Q4_0",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/Qwen3-0.6B",
-   "probed_at": "2027-01-01T06:10:51+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "<think>\nOkay, the user wants me to reply with \"OK\n(Reasoning budget exceeded)\nTime to respond now"
+   "hf_weight": "koboldcpp/Qwen3.5-0.8B-Q4_0",
+   "probed_at": "2027-01-01T07:19:52+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+   "model": "Qwen/Qwen3.8-Flash-Next",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
-   "probed_at": "2027-01-01T06:10:51+00:00",
+   "hf_weight": "Qwen/Qwen3.8-Flash-Next",
+   "probed_at": "2027-01-01T07:19:52+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
