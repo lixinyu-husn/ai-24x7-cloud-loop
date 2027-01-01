@@ -1,0 +1,179 @@
+{
+ "ts": "2027-01-01T18:36:22",
+ "elapsed_sec": 16.8,
+ "local": [
+  {
+   "pool": "C:/|local",
+   "tier": "local",
+   "total": 429497774080,
+   "free": 17937059840,
+   "virtual": false
+  },
+  {
+   "pool": "D:/|local",
+   "tier": "local",
+   "total": 592323801088,
+   "free": 51104145408,
+   "virtual": false
+  },
+  {
+   "pool": "E:/|local",
+   "tier": "local",
+   "total": 31452004352,
+   "free": 7111933952,
+   "virtual": false
+  },
+  {
+   "pool": "Z:/|local",
+   "tier": "local",
+   "total": 1125899906842624,
+   "free": 1125899906842624,
+   "virtual": true
+  }
+ ],
+ "Z_write_probe": {
+  "writable": true,
+  "probe_bytes": 18432,
+  "cleanup": "truncated_to_zero"
+ },
+ "remotes_discovered": [
+  "cloud",
+  "onedrive",
+  "drive",
+  "dropbox",
+  "mega",
+  "s3",
+  "r1",
+  "r10",
+  "r11",
+  "r12",
+  "r2",
+  "r3",
+  "r4",
+  "r5",
+  "r6",
+  "r7",
+  "r8",
+  "r9",
+  "freeunion"
+ ],
+ "cloud": [
+  {
+   "pool": "cloud:|rclone",
+   "tier": "cloud",
+   "reachable": true,
+   "writable": false,
+   "error": "2027/01/01 18:36:06 CRITICAL: nothing to read from standard input (stdin)."
+  },
+  {
+   "pool": "onedrive:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "2027/01/01 18:36:06 CRITICAL: Failed to create file system for \"onedrive:\": unable to get drive_id and drive_type - if you are upgrading fro"
+  },
+  {
+   "pool": "drive:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "2027/01/01 18:36:06 NOTICE: drive: This remote uses rclone's shared Google Drive client_id, which will be heavily rate limited from 1st Apri"
+  },
+  {
+   "pool": "dropbox:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "2027/01/01 18:36:06 CRITICAL: Failed to create file system for \"dropbox:\": failed to configure dropbox: empty token found - please run \"rclo"
+  },
+  {
+   "pool": "mega:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "s3:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r1:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r10:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r11:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r12:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r2:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r3:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r4:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r5:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r6:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r7:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r8:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "r9:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  },
+  {
+   "pool": "freeunion:|rclone",
+   "tier": "cloud",
+   "reachable": false,
+   "error": "TIMEOUT"
+  }
+ ],
+ "zfirst_directive": true,
+ "note": "Z: disk_usage 是 WinFsp 虚拟容量，真实可写以 Z_write_probe 与 507 QuotaExhausted 为准"
+}
