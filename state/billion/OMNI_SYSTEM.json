@@ -1,148 +1,148 @@
 {
-  "system_id": "omni-system-gen-000075",
-  "generation": 75,
-  "created_at": "2027-01-01T09:05:23+00:00",
-  "version": "v1.0.390",
-  "previous_system_id": "omni-system-gen-000074",
-  "couplings_since_start": 75,
+  "system_id": "omni-system-gen-000076",
+  "generation": 76,
+  "created_at": "2027-01-01T10:08:34+00:00",
+  "version": "v1.0.397",
+  "previous_system_id": "omni-system-gen-000075",
+  "couplings_since_start": 76,
   "aggregated_scope": {
     "waves": [
-      309,
-      310,
-      311,
-      312,
-      313,
-      314
+      315,
+      316,
+      317,
+      318,
+      319,
+      320
     ],
     "fusions": [
-      309,
-      310,
-      311,
-      312,
-      313,
-      314
+      315,
+      316,
+      317,
+      318,
+      319,
+      320
     ],
     "cycles_aggregated": 6,
     "projects_aggregated": 300,
-    "wave_new_info_items": 7,
-    "global_kb_items": 8839,
+    "wave_new_info_items": 27,
+    "global_kb_items": 8866,
     "global_rules": 992,
     "domain_weights": 32,
     "sources": {
-      "github:ERR:HTTPError": 270,
+      "github:ERR:HTTPError": 208,
       "arxiv": 300,
-      "github:3": 30
+      "github:3": 92
     },
     "top_domains": [
       [
-        "网络安全",
+        "大模型",
         10
       ],
       [
-        "数学基础",
+        "分布式系统",
         10
       ],
       [
-        "软件工程",
+        "物理前沿",
         10
       ],
       [
-        "历史文献",
+        "产品与工具",
         10
       ],
       [
-        "数据工程",
+        "人工智能",
         10
       ],
       [
-        "量子信息",
+        "自动化系统",
         10
       ],
       [
-        "教育学习",
+        "生物信息",
         10
       ],
       [
-        "空间信息",
+        "语言与语义",
         10
       ],
       [
-        "知识图谱",
+        "社会计算",
         10
       ],
       [
-        "演化算法",
+        "开源生态",
         10
       ]
     ],
     "top_operators": [
       [
-        "scan",
+        "read",
         31
       ],
       [
-        "recognize",
+        "trace",
         31
       ],
       [
-        "compare",
+        "complete",
         31
       ],
       [
-        "analogize",
-        31
+        "conflict",
+        29
       ],
       [
-        "evaluate",
-        31
+        "classify",
+        28
       ],
       [
-        "refute",
-        26
+        "abstract",
+        27
       ],
       [
-        "doubt",
-        24
-      ],
-      [
-        "advise",
-        19
+        "concretize",
+        23
       ],
       [
         "summarize",
-        19
+        22
       ],
       [
-        "predict",
-        17
+        "blindspot",
+        21
+      ],
+      [
+        "verify",
+        16
       ]
     ]
   },
   "semantic_digest": [
-    "wave#309 pid=15450 advise 分布式系统 领域=分布式系统",
-    "wave#309 pid=15451 advise 物理前沿 领域=物理前沿",
-    "wave#309 pid=15452 advise 产品与工具 领域=产品与工具",
-    "wave#309 pid=15453 advise 人工智能 领域=人工智能",
-    "wave#309 pid=15454 advise 自动化系统 领域=自动化系统",
-    "wave#309 pid=15455 advise 生物信息 领域=生物信息",
-    "wave#309 pid=15456 advise 语言与语义 领域=语言与语义",
-    "wave#309 pid=15457 advise 社会计算 领域=社会计算",
-    "wave#309 pid=15458 advise 开源生态 领域=开源生态",
-    "wave#309 pid=15459 advise 网络安全 领域=网络安全",
-    "wave#309 pid=15460 advise 数学基础 领域=数学基础",
-    "wave#309 pid=15461 advise 软件工程 领域=软件工程",
-    "wave#309 pid=15462 advise 历史文献 领域=历史文献",
-    "wave#309 pid=15463 advise 数据工程 领域=数据工程",
-    "wave#309 pid=15464 advise 量子信息 领域=量子信息",
-    "wave#309 pid=15465 advise 教育学习 领域=教育学习",
-    "wave#309 pid=15466 advise 空间信息 领域=空间信息",
-    "wave#309 pid=15467 advise 知识图谱 领域=知识图谱",
-    "wave#309 pid=15468 advise 演化算法 领域=演化算法",
-    "wave#309 pid=15469 scan 天文观测 领域=天文观测",
-    "wave#309 pid=15470 scan 机器人 领域=机器人",
-    "wave#309 pid=15471 scan 哲学与方法论 领域=哲学与方法论",
-    "wave#309 pid=15472 scan 算力与芯片 领域=算力与芯片",
-    "wave#309 pid=15473 scan 边缘计算 领域=边缘计算",
+    "wave#315 pid=15750 conflict 算力与芯片 领域=算力与芯片",
+    "wave#315 pid=15751 conflict 边缘计算 领域=边缘计算",
+    "wave#315 pid=15752 conflict 经济与产业 领域=经济与产业",
+    "wave#315 pid=15753 conflict 能源系统 领域=能源系统",
+    "wave#315 pid=15754 conflict 信息科学 领域=信息科学",
+    "wave#315 pid=15755 conflict 认知科学 领域=认知科学",
+    "wave#315 pid=15756 conflict 材料科学 领域=材料科学",
+    "wave#315 pid=15757 conflict 多模态理解 领域=多模态理解",
+    "wave#315 pid=15758 conflict 复杂系统 领域=复杂系统",
+    "wave#315 pid=15759 conflict 大模型 领域=大模型",
+    "wave#315 pid=15760 conflict 分布式系统 领域=分布式系统",
+    "wave#315 pid=15761 conflict 物理前沿 领域=物理前沿",
+    "wave#315 pid=15762 conflict 产品与工具 领域=产品与工具",
+    "wave#315 pid=15763 conflict 人工智能 领域=人工智能",
+    "wave#315 pid=15764 conflict 自动化系统 领域=自动化系统",
+    "wave#315 pid=15765 conflict 生物信息 领域=生物信息",
+    "wave#315 pid=15766 conflict 语言与语义 领域=语言与语义",
+    "wave#315 pid=15767 conflict 社会计算 领域=社会计算",
+    "wave#315 pid=15768 conflict 开源生态 领域=开源生态",
+    "wave#315 pid=15769 conflict 网络安全 领域=网络安全",
+    "wave#315 pid=15770 conflict 数学基础 领域=数学基础",
+    "wave#315 pid=15771 conflict 软件工程 领域=软件工程",
+    "wave#315 pid=15772 conflict 历史文献 领域=历史文献",
+    "wave#315 pid=15773 conflict 数据工程 领域=数据工程",
     "[人工智能|github] REFLEX1A monet-music 本地音乐播放器 无广告 低占用 随封面换色的桌面 端本地音乐播放器 Python FastAPI SQLite",
     "[人工智能|github] asqw77918 Perps-news 多源股市资讯新闻 聚合器 具备人工智能摘要 功能",
     "[人工智能|github] cssmagic Awesome-AI curated list models tools and learning resources for",
@@ -165,15 +165,15 @@
   "replaces": {
     "target": "ALL_100M_SELF_ITERATING_PROJECTS",
     "project_count": 100000000,
-    "previous_system_id": "omni-system-gen-000074",
+    "previous_system_id": "omni-system-gen-000075",
     "mode": "global_omni_system_pointer_swap",
-    "at": "2027-01-01T09:05:23+00:00"
+    "at": "2027-01-01T10:08:34+00:00"
   },
   "recursive_self_improvement": {
     "status": "armed",
-    "recursive_depth": 75,
+    "recursive_depth": 76,
     "next_stage": "wave-execution-on-new-omni-system",
     "loop": "iterate-100M -> hourly-couple -> new-omni-system -> replace-100M -> recurse"
   },
-  "system_hash": "a26dca464637ac5efce603aae3a064ca7814f78798a6df9d433ea4de54908585"
+  "system_hash": "2bfb78e576ff8ab25d7ab18a1cb35d85e436e55ac13b1b82cfe5cde6df1725e3"
 }
