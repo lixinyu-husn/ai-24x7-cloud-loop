@@ -3,35 +3,35 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2027-01-01T18:40:32+00:00",
+ "ts": "2027-01-01T18:47:48+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 1,
+ "verified": 2,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "Qwen/Qwen4-35B-A3B",
+   "model": "koboldcpp/Qwen4-35B-A3B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "Qwen/Qwen4-35B-A3B",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
    "hf_weight": "unsloth/Qwen4-35B-A3B-GGUF",
-   "probed_at": "2027-01-01T18:40:08+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2027-01-01T18:47:26+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
-   "model": "Qwen/Qwen4-35B-A3B",
+   "model": "koboldcpp/Qwen4-35B-A3B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "Qwen/Qwen4-35B-A3B",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
    "hf_weight": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "probed_at": "2027-01-01T18:40:08+00:00",
+   "probed_at": "2027-01-01T18:47:26+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -43,22 +43,22 @@
    "horde_live_match": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
    "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
    "hf_weight": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
-   "probed_at": "2027-01-01T18:40:08+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "<|channel>thought\nThinking Process:\n\n1.  **Analyze the Request\n(Reasoning budget exceeded)\nTime to"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "Qwen/Qwen4-35B-A3B",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "Qwen/Qwen4-35B-A3B",
-   "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
-   "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-   "probed_at": "2027-01-01T18:40:09+00:00",
+   "probed_at": "2027-01-01T18:47:26+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen4-35B-A3B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
+   "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "probed_at": "2027-01-01T18:47:27+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -67,22 +67,22 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
    "hf_weight": "unsloth/Qwen3.8-Flash-Next-GGUF",
-   "probed_at": "2027-01-01T18:40:16+00:00",
+   "probed_at": "2027-01-01T18:47:28+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "Qwen/Qwen4-35B-A3B",
+   "model": "koboldcpp/Qwen4-35B-A3B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "Qwen/Qwen4-35B-A3B",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
    "hf_weight": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-   "probed_at": "2027-01-01T18:40:19+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2027-01-01T18:47:30+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
@@ -91,19 +91,19 @@
    "horde_live_match": "koboldcpp/Inkling-2-Mini",
    "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
    "hf_weight": "unsloth/Inkling-2-Mini-GGUF",
-   "probed_at": "2027-01-01T18:40:20+00:00",
+   "probed_at": "2027-01-01T18:47:34+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "Qwen/Qwen4-35B-A3B",
+   "model": "koboldcpp/Qwen4-35B-A3B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "Qwen/Qwen4-35B-A3B",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
    "hf_weight": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "probed_at": "2027-01-01T18:40:22+00:00",
+   "probed_at": "2027-01-01T18:47:36+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -115,10 +115,10 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
    "hf_weight": "unsloth/Qwen3.8-27B-GGUF",
-   "probed_at": "2027-01-01T18:40:27+00:00",
+   "probed_at": "2027-01-01T18:47:36+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -127,10 +127,10 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
    "hf_weight": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
-   "probed_at": "2027-01-01T18:40:28+00:00",
+   "probed_at": "2027-01-01T18:47:38+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -139,7 +139,7 @@
    "horde_live_match": "koboldcpp/Inkling-2-Mini",
    "source": "https://huggingface.co/api/models?search=GGUF&sort=downloads&direction=-1&limit=20",
    "hf_weight": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-   "probed_at": "2027-01-01T18:40:29+00:00",
+   "probed_at": "2027-01-01T18:47:46+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
