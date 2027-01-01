@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-01T18:51:41+00:00",
+ "ts": "2027-01-01T22:08:18+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 3,
  "probed": 3,
- "verified": 0,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,32 +18,32 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
    "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
-   "probed_at": "2027-01-01T18:51:29+00:00",
+   "probed_at": "2027-01-01T22:08:07+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/mini-magnum-12b-v1.1",
+   "model": "koboldcpp/NVIDIA-Nemotron-3-Nano",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
-   "hf_weight": "koboldcpp/mini-magnum-12b-v1.1",
-   "probed_at": "2027-01-01T18:51:29+00:00",
+   "hf_weight": "koboldcpp/NVIDIA-Nemotron-3-Nano",
+   "probed_at": "2027-01-01T22:08:07+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3-8B",
+   "model": "koboldcpp/Qwen4-35B-A3B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
-   "hf_weight": "koboldcpp/Qwen3-8B",
-   "probed_at": "2027-01-01T18:51:29+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "hf_weight": "koboldcpp/Qwen4-35B-A3B",
+   "probed_at": "2027-01-01T22:08:07+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
   }
  ],
  "zero_credit": true,
