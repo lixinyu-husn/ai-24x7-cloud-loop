@@ -3,23 +3,23 @@
  "total": 100,
  "dimension": "horde_live",
  "arg": null,
- "ts": "2027-01-01T15:57:13+00:00",
+ "ts": "2027-01-01T18:44:48+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 1,
  "probed": 1,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "AI Horde",
-   "model": "koboldcpp/Qwen2.5-Coder-3B-Instruct",
+   "model": "koboldcpp/NVIDIA-Nemotron-3-Nano",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2027-01-01T15:57:11+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-01T18:44:38+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   }
  ],
  "zero_credit": true,
