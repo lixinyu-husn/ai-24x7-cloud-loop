@@ -29,5 +29,5 @@ jobs:
           python-version: '3.12'
       - name: 全知系统 信息池分线 04 真实采集 + 自指进化候选
         env:
-          GITHUB_TOKEN: ${{{{ secrets.GITHUB_TOKEN }}}}
-        run: python omni_cloud_evolution.py --line 04 --reason "${{{{ github.event.inputs.reason || 'cloud-cron' }}}}"
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python omni_cloud_evolution.py --line 04 --reason "${{ github.event.inputs.reason || 'cloud-cron' }}"
