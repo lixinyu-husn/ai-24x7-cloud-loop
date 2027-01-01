@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T02:27:14.923412+00:00",
+ "at": "2027-01-01T02:58:36.491443+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,7 +31,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1748
+    1823
    ],
    "stale": true,
    "inactive": [],
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    1673
+    1835
    ],
    "stale": true,
    "inactive": [],
@@ -56,10 +56,9 @@
  "actions": [
   "v3_relief",
   "rebuild_catalog",
-  "dns_upstream_fix",
   "guards_keepalive"
  ],
- "sig": "6bf637b78412019a",
+ "sig": "b1fc1b2a26fb7512",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -80,13 +79,6 @@
    "escalate": "z_probe"
   },
   {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
-  },
-  {
    "action": "guards_keepalive",
    "recipe": "R24-wb-restart-ban",
    "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
@@ -94,7 +86,11 @@
    "escalate": "noop"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "v3_relief",
+  "rebuild_catalog",
+  "guards_keepalive"
+ ],
  "catalog_dispositions": {
   "auto_match": 48,
   "whitelist_ready": 289,
@@ -254,8 +250,7 @@
  "revivals": [
   {
    "target": "WB-TRIAD-A",
-   "workflow": "wb-triad-a.yml",
-   "result": "dispatch_failed:0"
+   "result": "cooldown_skip"
   },
   {
    "target": "WB-TRIAD-C",
