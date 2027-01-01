@@ -1,0 +1,33 @@
+name: 全知系统·信息池分线 10 (24x7)
+
+on:
+  schedule:
+    - cron: '10,20,30,40,50 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'line-10-dispatch'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: omni-pool-line-10
+  cancel-in-progress: false
+
+jobs:
+  info_pool_line:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 全知系统 信息池分线 10 真实采集 + 自指进化候选
+        env:
+          GITHUB_TOKEN: ${{{{ secrets.GITHUB_TOKEN }}}}
+        run: python omni_cloud_evolution.py --line 10 --reason "${{{{ github.event.inputs.reason || 'cloud-cron' }}}}"
