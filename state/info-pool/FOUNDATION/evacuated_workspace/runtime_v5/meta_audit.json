@@ -1,0 +1,24 @@
+{
+ "round": "R-M2",
+ "main_object": "M_v (v2)",
+ "evidence_files": ["runtime_v5/summary.json", "runtime_v5/rounds.jsonl", "runtime_v4/regression_v2.json"],
+ "info_face": {
+  "e3_same_batch_before": {"semantic_items": 0, "outlinks": 0},
+  "e3_same_batch_after": {"targets": 14, "ok": 13, "semantic_items": 11749, "outlinks": 89, "binary_bytes": 0, "zero_semantic_ok": 0},
+  "lineage_next_hop": {"seeds": 15, "ok": 8, "semantic_items": 1462, "max_domain_share": "3/15=20%"},
+  "protocol_ladder": {"targets": 8, "ok": 0, "B_exit": 8, "B_site": 0},
+  "content_fingerprint_collision": {"url_count": 7, "sha16": "4312acce33c699fb", "items_per_url": 8, "raw_items": 56, "deduped_items": 8, "sample": "https://baike.so.com/doc/10954565-11482446.html"}
+ },
+ "findings": [
+  {"code": "N1", "verdict": "FAIL", "title": "契约四分列与不可缩水目标不一致", "evidence": "第0节要求物理并发/累计真迭代/逻辑寻址/物化记录四分列；第4节[真实性]仅写数量证据URL/路径/SHA256，缺四分列字段"},
+  {"code": "N2", "verdict": "FAIL", "title": "后台24x7常驻预算在MANIFEST中未定义", "evidence": "M_v2第1节称常驻模式由MANIFEST另设，但PROMPT_MANIFEST.json的budget只有单轮三元组，无常驻字段"},
+  {"code": "N3", "verdict": "FAIL", "title": "M1~M10为一次性修订清单而非可复用元审计维度", "evidence": "M1~M10描述列全是v1已修证据；下轮全打勾即无新维度可发现，元审计退化为打勾表"},
+  {"code": "N4", "verdict": "FAIL", "title": "last_delivered轮转锁死风险", "evidence": "MANIFEST last_delivered=M_v；老大连续两轮说修改这次你给我的提示词，若仅按last_delivered锁定将永不审P_v"},
+  {"code": "N5", "verdict": "FAIL", "title": "DEMAND-LOCK状态列无跨会话回读机制", "evidence": "第0节DEMAND-LOCK表仅填写模板，无落盘路径与历史版本字段"},
+  {"code": "N6", "verdict": "PASS", "title": "E3执行器缺陷已由当前执行器修复但未入账", "evidence": "同批14目标修复前0条目/0出链→修复后11749条目/89出链；M_v2与CHANGELOG未记录此E-修复回归结果"},
+  {"code": "N7", "verdict": "FAIL", "title": "内容指纹等价的不同URL未归并（7条K虚增）", "evidence": "7条不同baike.so.com URL响应sha16全同=4312acce33c699fb，每条8条目/7出链，原始56条目应按内容指纹归并为8条目；精确URL去重抓不到模板/镜像页"},
+  {"code": "N8", "verdict": "FAIL", "title": "MANIFEST手工同步无自动校验闸门", "evidence": "make_manifest.py需手工重跑更新sha256，STEP6无自动校验；改完M不跑脚本即sha_match=false"},
+  {"code": "N9", "verdict": "FAIL", "title": "回归脚本缺dry-run前置字段契约自检", "evidence": "meta_loop_r2.py首跑因第43行r[\"url\"]用于4元组触发TypeError，白跑3m59s后才崩，浪费出口请求"}
+ ],
+ "verdict": {"total": 9, "FAIL": 8, "PASS": 1}
+}
