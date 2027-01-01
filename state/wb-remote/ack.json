@@ -1,32 +1,30 @@
 {
- "sig": "aac3a5e1b0ed80c5",
- "cloud_ts": "2027-01-01T10:49:35.554897+00:00",
- "at": "2027-01-01T10:50:10.877607+00:00",
- "owner": "WB-TRIAD-B",
+ "sig": "269098cacce03023",
+ "cloud_ts": "2027-01-01T10:50:22.605928+00:00",
+ "at": "2027-01-01T10:50:50.373357+00:00",
+ "owner": "WB-TRIAD-C",
  "actions": [
   "rebuild_catalog",
-  "concurrency_gate",
-  "spin_telemetry",
-  "v3_relief"
+  "guards_keepalive"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 24,
-   "spin_working_2min": 24,
-   "working_sessions": 8,
-   "active_automation_runs": 1,
+   "spin_2min": 28,
+   "spin_working_2min": 28,
+   "working_sessions": 9,
+   "active_automation_runs": 2,
    "stale_working_sessions": 6,
    "peak_minute_load": 3,
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 59719.3,
-   "monitor_z_age_sec": 176164.0,
-   "breaker_age_sec": 4.5,
-   "spool_files": 18700,
-   "spool_bytes": 2297882802,
+   "monitor_hot_age_sec": 59760.5,
+   "monitor_z_age_sec": 176205.3,
+   "breaker_age_sec": 2.2,
+   "spool_files": 18690,
+   "spool_bytes": 2297877457,
    "local_spin_active": true
   },
   "rebuild_catalog": {
@@ -40,40 +38,11 @@
    },
    "coverage_pct": 100.0
   },
-  "concurrency_gate": {
+  "guards_keepalive": {
    "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 4,
-    "peak_minute": 0,
-    "same_minute_groups": {},
-    "spin_2min": 23,
-    "working_sessions": 8
-   },
-   "after": {
-    "peak_minute_load": 3,
-    "peak_minute": 0,
-    "same_minute_groups": {}
-   },
-   "changes": [
-    {
-     "id": "12071f49-a3db-4523-9e16-294b99ebf8a5",
-     "name": "全知自指提示词进化·每小时",
-     "field": "rrule",
-     "old": "FREQ=HOURLY;INTERVAL=1",
-     "new": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=50",
-     "reason": "hourly_stagger",
-     "applied": true
-    }
-   ],
-   "changed_count": 1,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
-  },
-  "v3_relief": {
-   "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "18"
+   "verified": true,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=4.33398",
+   "delegated_to": "wb_local_repair.py"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
