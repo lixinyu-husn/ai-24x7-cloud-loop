@@ -1,0 +1,32 @@
+{
+ "same_batch_targets": 14,
+ "before_http_downgrade_ok": 0,
+ "after_protocol_ladder_ok": 1,
+ "after_semantic_items": 260,
+ "after_hits": [
+  {
+   "name": "fixed_arin_rest",
+   "url": "https://www.arin.net/",
+   "items": 260
+  }
+ ],
+ "after_blind_side": {
+  "B_exit": 13
+ },
+ "structure_checks": {
+  "M_self_layers": true,
+  "M1_M10": true,
+  "E1_E4": true,
+  "DEMAND_LOCK_def": true,
+  "MANIFEST": true,
+  "CHANGELOG": true,
+  "budget_triplet": true,
+  "meta_exec_log": true,
+  "no_https_downgrade": true,
+  "meta_contract": true,
+  "mount_pointer": true,
+  "sha_match": true
+ },
+ "structure_pass": 12,
+ "structure_total": 12
+}
