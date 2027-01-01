@@ -3,47 +3,58 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-01T05:05:18+00:00",
+ "ts": "2027-01-01T06:07:43+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
- "candidates": 3,
- "probed": 3,
- "verified": 0,
+ "candidates": 4,
+ "probed": 4,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/gemma-4-E4B-it",
+   "model": "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/gemma-4-E4B-it",
-   "probed_at": "2027-01-01T05:05:08+00:00",
+   "hf_weight": "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16",
+   "probed_at": "2027-01-01T06:07:33+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<|channel>thought\n*   Input: \"Reply with OK only.\"\n\n(Reasoning budget exceeded)\nTime to"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/L3-8B-Stheno-v3.2",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:EXL2",
+   "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
+   "probed_at": "2027-01-01T06:07:33+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/mini-magnum-12b-v1.1",
+   "model": "koboldcpp/Qwen3-0.6B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/mini-magnum-12b-v1.1",
-   "probed_at": "2027-01-01T05:05:08+00:00",
+   "hf_weight": "koboldcpp/Qwen3-0.6B",
+   "probed_at": "2027-01-01T06:07:33+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3-8B",
+   "model": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:EXL2",
-   "hf_weight": "koboldcpp/Qwen3-8B",
-   "probed_at": "2027-01-01T05:05:08+00:00",
+   "hf_weight": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+   "probed_at": "2027-01-01T06:07:33+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
