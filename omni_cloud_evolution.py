@@ -50,6 +50,16 @@ DOMAINS = (
     "语言与语义", "多模态理解", "机器人", "软件工程", "产品与工具", "能源系统", "空间信息",
     "社会计算", "复杂系统", "哲学与方法论", "历史文献",
 )
+DOMAINS_EN = (
+    "artificial intelligence", "information science", "knowledge graph", "open source ecosystem",
+    "large language model", "compute chip", "data engineering", "automation system",
+    "cognitive science", "evolutionary algorithm", "cybersecurity", "distributed system",
+    "edge computing", "quantum information", "bioinformatics", "materials science",
+    "astronomy", "mathematics", "physics", "economics", "education",
+    "linguistics semantics", "multimodal understanding", "robotics", "software engineering",
+    "product tools", "energy system", "spatial information", "social computing", "complex system",
+    "philosophy methodology", "historical literature",
+)
 LAYERS = (
     "明面Web", "深网API", "社区评论", "全模态", "元信息", "授权私有面",
     "历史归档", "网络基础设施", "实时流", "非Web互联网", "平台矩阵", "语义与内涵层",
@@ -274,10 +284,12 @@ def run_line(line, reason="cloud-cron"):
     seen = get_json(blobs, lp + "FP_INDEX.json", {})
     wave = int(hist.get("wave", 0)) + 1
     start_pid = (line - 1) * UNITS_PER_LINE + (wave - 1) * LANES
-    domain = DOMAINS[(line * 7 + wave) % len(DOMAINS)]
+    didx = (line * 7 + wave) % len(DOMAINS)
+    domain = DOMAINS[didx]
+    query = DOMAINS_EN[didx] if src_name in ("arxiv", "crossref", "hn", "github") else domain
     layer = LAYERS[(line + wave) % len(LAYERS)]
     src_name, src_tpl = SOURCES[(line + wave) % len(SOURCES)]
-    url = src_tpl.format(q=urllib.parse.quote(domain))
+    url = src_tpl.format(q=urllib.parse.quote(query))
     status, body, ct, err = fetch_url(url, TOKEN)
     items, eng_err = extract_items(src_name, body) if status == 200 else ([], "")
     new_items, dup, fps = [], 0, []
@@ -298,7 +310,7 @@ def run_line(line, reason="cloud-cron"):
         "logical_units_assigned": UNITS_PER_LINE,
         "physical_concurrent": 1, "iterated_slots_total": iterated,
         "k_items_total": k_total, "duplicate_fingerprints": dup,
-        "domain": domain, "layer": layer, "source": src_name,
+        "domain": domain, "query": query, "layer": layer, "source": src_name,
         "url": url, "http_status": status, "content_type": ct,
         "decode_complete": bool(status == 200 and not eng_err),
         "blindspot_class": b_class, "error": err or eng_err,
@@ -320,6 +332,11 @@ def run_line(line, reason="cloud-cron"):
         candidates.append({
             "evidence": "line-%02d wave=%d 指纹重复 %d/%d" % (line, wave, dup, len(items)),
             "class": "E_dedup", "suggestion": "按内容指纹 sha16/SimHash 归并为同一规范键，只计 1 条 K",
+        })
+    if status == 200 and not items:
+        candidates.append({
+            "evidence": "line-%02d wave=%d src=%s http=200 语义条目 0 (query=%s)" % (line, wave, src_name, query),
+            "class": "E_probe", "suggestion": "血缘枯竭换探针：英文库用英文 query，中文源保留中文词项；不得把零新增判为已穷尽",
         })
     changes = [
         lease,
