@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "horde_live",
  "arg": null,
- "ts": "2027-01-01T06:11:04+00:00",
+ "ts": "2027-01-01T07:20:02+00:00",
  "sources": [
   "https://oai.aihorde.net/v1/models"
  ],
@@ -16,10 +16,10 @@
    "model": "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "https://oai.aihorde.net/v1/models",
-   "probed_at": "2027-01-01T06:10:54+00:00",
+   "probed_at": "2027-01-01T07:19:58+00:00",
    "status": 200,
    "verified": true,
-   "sample": "<|channel>thought\nThe user wants me to reply with \"OK\" only\n(Reasoning budget exceeded)\nTime to"
+   "sample": "<|channel>thought\n*   Input: \"Reply with OK only.\"\n\n(Reasoning budget exceeded)\nTime to"
   }
  ],
  "zero_credit": true,
