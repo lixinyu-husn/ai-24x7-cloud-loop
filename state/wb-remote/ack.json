@@ -1,1 +1,66 @@
-{"ts": "2027-01-01 17:36:47", "cloud_ts": "2027-01-01T09:36:29.741640+00:00", "sig": "72a9b214a536134a", "triad_owner": "WB-TRIAD-B", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": false, "receipts": [{"at": "2027-01-01 17:36:45", "action": "v3_relief", "ok": true, "verified": true, "evidence": "relief={'clamped': 130, 'empty_ws': 153, 'mcp_killed': [], 'focus_restored': 0, 'spool_replayed': []} spin_2min=20 breaker=True applied=True", "error": "", "wb_pids": [8700, 9540, 9848, 15672, 15800, 17740, 21152, 21288, 23068, 27112], "wb_untouched": true}, {"at": "2027-01-01 17:36:45", "action": "rebuild_catalog", "ok": true, "verified": false, "evidence": "count=0 coverage=None ", "error": "", "wb_pids": [8700, 9540, 9848, 15672, 15800, 17740, 21152, 21288, 23068, 27112], "wb_untouched": true}, {"at": "2027-01-01 17:36:45", "action": "dns_upstream_fix", "ok": true, "verified": true, "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1", "error": "", "wb_pids": [8700, 9540, 9848, 15672, 15800, 17740, 21152, 21288, 23068, 27112], "wb_untouched": true}, {"at": "2027-01-01 17:36:47", "action": "guards_keepalive", "ok": true, "verified": true, "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'respawned', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=3.904092", "error": "", "wb_pids": [8700, 9540, 9848, 15672, 15800, 17740, 21152, 21288, 23068, 27112], "wb_untouched": true}], "actions": ["v3_relief", "rebuild_catalog", "dns_upstream_fix", "guards_keepalive"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [8700, 9540, 9848, 15672, 15800, 17740, 21152, 21288, 23068, 27112]}
+{
+ "sig": "19e970c85b2952a6",
+ "cloud_ts": "2027-01-01T10:10:46.497338+00:00",
+ "at": "2027-01-01T10:12:05.359350+00:00",
+ "owner": "WB-TRIAD-C",
+ "actions": [
+  "rebuild_catalog",
+  "v3_relief",
+  "dns_upstream_fix",
+  "guards_keepalive"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 24,
+   "spin_working_2min": 24,
+   "working_sessions": 8,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 6,
+   "peak_minute_load": 3,
+   "peak_minute": 0,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 57395.6,
+   "monitor_z_age_sec": 173840.3,
+   "breaker_age_sec": 0.5,
+   "spool_files": 19108,
+   "spool_bytes": 2298140378,
+   "local_spin_active": true
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "16"
+  },
+  "dns_upstream_fix": {
+   "ok": true,
+   "verified": true,
+   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "delegated_to": "wb_local_repair.py"
+  },
+  "guards_keepalive": {
+   "ok": true,
+   "verified": true,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=4.321322",
+   "delegated_to": "wb_local_repair.py"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
