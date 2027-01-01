@@ -1,6 +1,6 @@
 {
  "group": 4,
- "batch_id": "b-20270101T160354Z",
+ "batch_id": "b-20270101T160421Z",
  "range": [
   400,
   500
@@ -11,10 +11,10 @@
   {
    "shard": 400,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/云端matrix分片/cache_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -27,7 +27,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 400,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[云端matrix分片]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 scheduling 上把 云端matrix分片 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -75,16 +75,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 401,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/云端matrix分片/batch_size",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -97,7 +97,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 401,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[云端matrix分片]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 scheduling 上把 云端matrix分片 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -145,16 +145,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 402,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/云端matrix分片/dedup_key",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -167,7 +167,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 402,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[云端matrix分片]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 scheduling 上把 云端matrix分片 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -215,16 +215,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 403,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/云端matrix分片/retry_backoff",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -237,7 +237,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 403,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[云端matrix分片]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 scheduling 上把 云端matrix分片 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -285,16 +285,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 404,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/云端matrix分片/lane_split",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -307,7 +307,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 404,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[云端matrix分片]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 scheduling 上把 云端matrix分片 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -355,16 +355,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 405,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/云端matrix分片/index_shard",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -377,7 +377,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 405,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[云端matrix分片]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 scheduling 上把 云端matrix分片 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -425,16 +425,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 406,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/云端matrix分片/lease_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -447,7 +447,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 406,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[云端matrix分片]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 scheduling 上把 云端matrix分片 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -495,16 +495,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 407,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/云端matrix分片/offload_threshold",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -517,7 +517,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 407,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[云端matrix分片]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 scheduling 上把 云端matrix分片 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -565,16 +565,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 408,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/云端matrix分片/evidence_check",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -587,7 +587,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 408,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[云端matrix分片]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 scheduling 上把 云端matrix分片 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -635,16 +635,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 409,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/云端matrix分片/alert_sla",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -657,7 +657,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 409,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[云端matrix分片]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 scheduling 上把 云端matrix分片 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -705,16 +705,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 410,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/本机分钟触发桥/cache_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -727,7 +727,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 410,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[本机分钟触发桥]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 scheduling 上把 本机分钟触发桥 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -775,16 +775,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 411,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/本机分钟触发桥/batch_size",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -797,7 +797,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 411,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[本机分钟触发桥]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 scheduling 上把 本机分钟触发桥 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -845,16 +845,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 412,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/本机分钟触发桥/dedup_key",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -867,7 +867,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 412,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[本机分钟触发桥]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 scheduling 上把 本机分钟触发桥 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -915,16 +915,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 413,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/本机分钟触发桥/retry_backoff",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -937,7 +937,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 413,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[本机分钟触发桥]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 scheduling 上把 本机分钟触发桥 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -985,16 +985,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 414,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/本机分钟触发桥/lane_split",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1007,7 +1007,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 414,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[本机分钟触发桥]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 scheduling 上把 本机分钟触发桥 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -1055,16 +1055,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 415,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/本机分钟触发桥/index_shard",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1077,7 +1077,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 415,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[本机分钟触发桥]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 scheduling 上把 本机分钟触发桥 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -1125,16 +1125,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 416,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/本机分钟触发桥/lease_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1147,7 +1147,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 416,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[本机分钟触发桥]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 scheduling 上把 本机分钟触发桥 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -1195,16 +1195,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 417,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/本机分钟触发桥/offload_threshold",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1217,7 +1217,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 417,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[本机分钟触发桥]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 scheduling 上把 本机分钟触发桥 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -1265,16 +1265,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 418,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/本机分钟触发桥/evidence_check",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1287,7 +1287,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 418,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[本机分钟触发桥]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 scheduling 上把 本机分钟触发桥 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -1335,16 +1335,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 419,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/本机分钟触发桥/alert_sla",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1357,7 +1357,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 419,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[本机分钟触发桥]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 scheduling 上把 本机分钟触发桥 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -1405,16 +1405,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 420,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/cron错峰/cache_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1427,7 +1427,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 420,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[cron错峰]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 scheduling 上把 cron错峰 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -1475,16 +1475,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 421,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/cron错峰/batch_size",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1497,7 +1497,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 421,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[cron错峰]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 scheduling 上把 cron错峰 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -1545,16 +1545,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 422,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/cron错峰/dedup_key",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1567,7 +1567,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 422,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[cron错峰]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 scheduling 上把 cron错峰 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -1615,16 +1615,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 423,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/cron错峰/retry_backoff",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1637,7 +1637,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 423,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[cron错峰]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 scheduling 上把 cron错峰 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -1685,16 +1685,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 424,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/cron错峰/lane_split",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1707,7 +1707,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 424,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[cron错峰]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 scheduling 上把 cron错峰 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -1755,16 +1755,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 425,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/cron错峰/index_shard",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1777,7 +1777,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 425,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[cron错峰]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 scheduling 上把 cron错峰 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -1825,16 +1825,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 426,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/cron错峰/lease_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1847,7 +1847,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 426,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[cron错峰]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 scheduling 上把 cron错峰 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -1895,16 +1895,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 427,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/cron错峰/offload_threshold",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1917,7 +1917,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 427,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[cron错峰]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 scheduling 上把 cron错峰 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -1965,16 +1965,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 428,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/cron错峰/evidence_check",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1987,7 +1987,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 428,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[cron错峰]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 scheduling 上把 cron错峰 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -2035,16 +2035,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 429,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/cron错峰/alert_sla",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2057,7 +2057,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 429,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[cron错峰]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 scheduling 上把 cron错峰 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -2105,16 +2105,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 430,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/lane并行扇出/cache_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2127,7 +2127,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 430,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[lane并行扇出]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 scheduling 上把 lane并行扇出 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -2175,16 +2175,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 431,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/lane并行扇出/batch_size",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2197,7 +2197,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 431,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[lane并行扇出]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 scheduling 上把 lane并行扇出 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -2245,16 +2245,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 432,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/lane并行扇出/dedup_key",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2267,7 +2267,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 432,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[lane并行扇出]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 scheduling 上把 lane并行扇出 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -2315,16 +2315,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 433,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/lane并行扇出/retry_backoff",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2337,7 +2337,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 433,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[lane并行扇出]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 scheduling 上把 lane并行扇出 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -2385,16 +2385,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 434,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/lane并行扇出/lane_split",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2407,7 +2407,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 434,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[lane并行扇出]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 scheduling 上把 lane并行扇出 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -2455,16 +2455,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 435,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/lane并行扇出/index_shard",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2477,7 +2477,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 435,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[lane并行扇出]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 scheduling 上把 lane并行扇出 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -2525,16 +2525,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 436,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/lane并行扇出/lease_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2547,7 +2547,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 436,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[lane并行扇出]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 scheduling 上把 lane并行扇出 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -2595,16 +2595,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 437,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/lane并行扇出/offload_threshold",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2617,7 +2617,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 437,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[lane并行扇出]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 scheduling 上把 lane并行扇出 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -2665,16 +2665,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 438,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/lane并行扇出/evidence_check",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2687,7 +2687,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 438,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[lane并行扇出]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 scheduling 上把 lane并行扇出 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -2735,16 +2735,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 439,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/lane并行扇出/alert_sla",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2757,7 +2757,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 439,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[lane并行扇出]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 scheduling 上把 lane并行扇出 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -2805,16 +2805,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 440,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/幂等窗口判定/cache_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2827,7 +2827,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 440,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[幂等窗口判定]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 scheduling 上把 幂等窗口判定 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -2875,16 +2875,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 441,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/幂等窗口判定/batch_size",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2897,7 +2897,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 441,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[幂等窗口判定]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 scheduling 上把 幂等窗口判定 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -2945,16 +2945,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 442,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/幂等窗口判定/dedup_key",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2967,7 +2967,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 442,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[幂等窗口判定]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 scheduling 上把 幂等窗口判定 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -3015,16 +3015,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 443,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/幂等窗口判定/retry_backoff",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3037,7 +3037,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 443,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[幂等窗口判定]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 scheduling 上把 幂等窗口判定 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -3085,16 +3085,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 444,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/幂等窗口判定/lane_split",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3107,7 +3107,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 444,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[幂等窗口判定]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 scheduling 上把 幂等窗口判定 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -3155,16 +3155,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 445,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/幂等窗口判定/index_shard",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3177,7 +3177,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 445,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[幂等窗口判定]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 scheduling 上把 幂等窗口判定 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -3225,16 +3225,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 446,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/幂等窗口判定/lease_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3247,7 +3247,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 446,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[幂等窗口判定]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 scheduling 上把 幂等窗口判定 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -3295,16 +3295,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 447,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/幂等窗口判定/offload_threshold",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3317,7 +3317,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 447,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[幂等窗口判定]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 scheduling 上把 幂等窗口判定 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -3365,16 +3365,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 448,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/幂等窗口判定/evidence_check",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3387,7 +3387,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 448,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[幂等窗口判定]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 scheduling 上把 幂等窗口判定 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -3435,16 +3435,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 449,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/幂等窗口判定/alert_sla",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3457,7 +3457,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 449,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[幂等窗口判定]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 scheduling 上把 幂等窗口判定 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -3505,16 +3505,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 450,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/租约单写者/cache_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3527,7 +3527,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 450,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[租约单写者]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 scheduling 上把 租约单写者 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -3575,16 +3575,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 451,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/租约单写者/batch_size",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3597,7 +3597,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 451,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[租约单写者]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 scheduling 上把 租约单写者 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -3645,16 +3645,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 452,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/租约单写者/dedup_key",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3667,7 +3667,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 452,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[租约单写者]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 scheduling 上把 租约单写者 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -3715,16 +3715,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 453,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/租约单写者/retry_backoff",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3737,7 +3737,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 453,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[租约单写者]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 scheduling 上把 租约单写者 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -3785,16 +3785,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 454,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/租约单写者/lane_split",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3807,7 +3807,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 454,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[租约单写者]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 scheduling 上把 租约单写者 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -3855,16 +3855,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 455,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/租约单写者/index_shard",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3877,7 +3877,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 455,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[租约单写者]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 scheduling 上把 租约单写者 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -3925,16 +3925,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 456,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/租约单写者/lease_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3947,7 +3947,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 456,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[租约单写者]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 scheduling 上把 租约单写者 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -3995,16 +3995,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 457,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/租约单写者/offload_threshold",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4017,7 +4017,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 457,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[租约单写者]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 scheduling 上把 租约单写者 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -4065,16 +4065,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 458,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/租约单写者/evidence_check",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4087,7 +4087,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 458,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[租约单写者]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 scheduling 上把 租约单写者 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -4135,16 +4135,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 459,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/租约单写者/alert_sla",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4157,7 +4157,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 459,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[租约单写者]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 scheduling 上把 租约单写者 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -4205,16 +4205,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 460,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/失败重试退避/cache_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4227,7 +4227,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 460,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[失败重试退避]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 scheduling 上把 失败重试退避 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -4275,16 +4275,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 461,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/失败重试退避/batch_size",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4297,7 +4297,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 461,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[失败重试退避]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 scheduling 上把 失败重试退避 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -4345,16 +4345,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 462,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/失败重试退避/dedup_key",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4367,7 +4367,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 462,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[失败重试退避]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 scheduling 上把 失败重试退避 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -4415,16 +4415,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 463,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/失败重试退避/retry_backoff",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4437,7 +4437,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 463,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[失败重试退避]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 scheduling 上把 失败重试退避 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -4485,16 +4485,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 464,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/失败重试退避/lane_split",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4507,7 +4507,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 464,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[失败重试退避]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 scheduling 上把 失败重试退避 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -4555,16 +4555,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 465,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/失败重试退避/index_shard",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4577,7 +4577,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 465,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[失败重试退避]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 scheduling 上把 失败重试退避 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -4625,16 +4625,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 466,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/失败重试退避/lease_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4647,7 +4647,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 466,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[失败重试退避]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 scheduling 上把 失败重试退避 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -4695,16 +4695,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 467,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/失败重试退避/offload_threshold",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4717,7 +4717,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 467,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[失败重试退避]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 scheduling 上把 失败重试退避 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -4765,16 +4765,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 468,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/失败重试退避/evidence_check",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4787,7 +4787,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 468,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[失败重试退避]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 scheduling 上把 失败重试退避 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -4835,16 +4835,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 469,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/失败重试退避/alert_sla",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4857,7 +4857,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 469,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[失败重试退避]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 scheduling 上把 失败重试退避 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -4905,16 +4905,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 470,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/SLA本机兜底/cache_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4927,7 +4927,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 470,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[SLA本机兜底]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 scheduling 上把 SLA本机兜底 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -4975,16 +4975,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 471,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/SLA本机兜底/batch_size",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4997,7 +4997,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 471,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[SLA本机兜底]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 scheduling 上把 SLA本机兜底 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -5045,16 +5045,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 472,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/SLA本机兜底/dedup_key",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5067,7 +5067,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 472,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[SLA本机兜底]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 scheduling 上把 SLA本机兜底 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -5115,16 +5115,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 473,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/SLA本机兜底/retry_backoff",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5137,7 +5137,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 473,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[SLA本机兜底]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 scheduling 上把 SLA本机兜底 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -5185,16 +5185,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 474,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/SLA本机兜底/lane_split",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5207,7 +5207,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 474,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[SLA本机兜底]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 scheduling 上把 SLA本机兜底 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -5255,16 +5255,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 475,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/SLA本机兜底/index_shard",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5277,7 +5277,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 475,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[SLA本机兜底]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 scheduling 上把 SLA本机兜底 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -5325,16 +5325,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 476,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/SLA本机兜底/lease_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5347,7 +5347,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 476,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[SLA本机兜底]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 scheduling 上把 SLA本机兜底 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -5395,16 +5395,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 477,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/SLA本机兜底/offload_threshold",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5417,7 +5417,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 477,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[SLA本机兜底]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 scheduling 上把 SLA本机兜底 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -5465,16 +5465,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 478,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/SLA本机兜底/evidence_check",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5487,7 +5487,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 478,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[SLA本机兜底]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 scheduling 上把 SLA本机兜底 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -5535,16 +5535,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 479,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/SLA本机兜底/alert_sla",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5557,7 +5557,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 479,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[SLA本机兜底]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 scheduling 上把 SLA本机兜底 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -5605,16 +5605,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 480,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/全天候循环环/cache_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5627,7 +5627,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 480,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[全天候循环环]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 scheduling 上把 全天候循环环 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -5675,16 +5675,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 481,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/全天候循环环/batch_size",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5697,7 +5697,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 481,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[全天候循环环]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 scheduling 上把 全天候循环环 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -5745,16 +5745,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 482,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/全天候循环环/dedup_key",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5767,7 +5767,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 482,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[全天候循环环]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 scheduling 上把 全天候循环环 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -5815,16 +5815,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 483,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/全天候循环环/retry_backoff",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5837,7 +5837,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 483,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[全天候循环环]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 scheduling 上把 全天候循环环 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -5885,16 +5885,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 484,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/全天候循环环/lane_split",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5907,7 +5907,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 484,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[全天候循环环]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 scheduling 上把 全天候循环环 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -5955,16 +5955,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 485,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/全天候循环环/index_shard",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5977,7 +5977,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 485,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[全天候循环环]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 scheduling 上把 全天候循环环 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -6025,16 +6025,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 486,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/全天候循环环/lease_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6047,7 +6047,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 486,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[全天候循环环]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 scheduling 上把 全天候循环环 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -6095,16 +6095,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 487,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/全天候循环环/offload_threshold",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6117,7 +6117,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 487,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[全天候循环环]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 scheduling 上把 全天候循环环 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -6165,16 +6165,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 488,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/全天候循环环/evidence_check",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6187,7 +6187,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 488,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[全天候循环环]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 scheduling 上把 全天候循环环 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -6235,16 +6235,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 489,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/全天候循环环/alert_sla",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6257,7 +6257,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 489,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[全天候循环环]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 scheduling 上把 全天候循环环 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -6305,16 +6305,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 490,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/开机自启链/cache_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6327,7 +6327,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 490,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[开机自启链]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 scheduling 上把 开机自启链 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -6375,16 +6375,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 491,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/开机自启链/batch_size",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6397,7 +6397,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 491,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[开机自启链]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 scheduling 上把 开机自启链 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -6445,16 +6445,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 492,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/开机自启链/dedup_key",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6467,7 +6467,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 492,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[开机自启链]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 scheduling 上把 开机自启链 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -6515,16 +6515,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 493,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/开机自启链/retry_backoff",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6537,7 +6537,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 493,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[开机自启链]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 scheduling 上把 开机自启链 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -6585,16 +6585,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 494,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/开机自启链/lane_split",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6607,7 +6607,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 494,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[开机自启链]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 scheduling 上把 开机自启链 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -6655,16 +6655,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 495,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/开机自启链/index_shard",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6677,7 +6677,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 495,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[开机自启链]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 scheduling 上把 开机自启链 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -6725,16 +6725,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 496,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/开机自启链/lease_ttl",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6747,7 +6747,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 496,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[开机自启链]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 scheduling 上把 开机自启链 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -6795,16 +6795,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 497,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/开机自启链/offload_threshold",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6817,7 +6817,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 497,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[开机自启链]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 scheduling 上把 开机自启链 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -6865,16 +6865,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 498,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/开机自启链/evidence_check",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6887,7 +6887,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 498,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[开机自启链]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 scheduling 上把 开机自启链 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -6935,16 +6935,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   },
   {
    "shard": 499,
    "total": 1000,
-   "batch_id": "b-20270101T160354Z",
+   "batch_id": "b-20270101T160421Z",
    "domain": "scheduling",
    "plan_id": "scheduling/开机自启链/alert_sla",
-   "ts": "2027-01-01T16:05:56+00:00",
+   "ts": "2027-01-01T16:06:01+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6957,7 +6957,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 499,
-    "batch_id": "b-20270101T160354Z",
+    "batch_id": "b-20270101T160421Z",
     "diagnosis": "域[调度并发]子面[开机自启链]在权威源 state/billion/HEARTBEAT.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 scheduling 上把 开机自启链 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -7005,12 +7005,12 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T16:05:56+00:00"
+    "ts": "2027-01-01T16:06:01+00:00"
    }
   }
  ],
  "errors": [],
  "zero_credit": true,
  "wb_restart": false,
- "ts": "2027-01-01T16:05:56+00:00"
+ "ts": "2027-01-01T16:06:01+00:00"
 }
