@@ -1,30 +1,27 @@
-name: Omni Ask-Evolve 1e8
+name: 全知系统·信息池十分线云端融合 (1h)
+
 on:
   schedule:
     - cron: '13 * * * *'
   workflow_dispatch:
-    inputs:
-      writer:
-        description: single writer identity
-        required: false
-        default: cloud-dispatch
+
 permissions:
   contents: write
+
 concurrency:
-  group: omni-ask-evolve
+  group: omni-pool-cloud-fusion
   cancel-in-progress: false
+
 jobs:
-  evolve:
+  fuse:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-      - name: 1e8 logical AI ask all-info questions and single-writer apply answer
+          python-version: '3.12'
+      - name: 聚合 10 线成果供本地全知系统融合
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python omni_cloud_ask_evolve.py --writer "${{ github.event.inputs.writer || 'cloud-cron' }}"
+        run: python omni_cloud_evolution.py --fuse-cloud
