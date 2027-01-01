@@ -1,0 +1,90 @@
+{
+ "targets_total": 97,
+ "rounds": {
+  "1": {
+   "targets": 97,
+   "ok": 48,
+   "semantic_items": 19387,
+   "binary_bytes": 0,
+   "partial_decode": 1
+  },
+  "2": {
+   "targets": 15,
+   "ok": 11,
+   "semantic_items": 0,
+   "binary_bytes": 1265269,
+   "partial_decode": 0
+  },
+  "3": {
+   "targets": 24,
+   "ok": 9,
+   "semantic_items": 3023,
+   "binary_bytes": 0,
+   "partial_decode": 0
+  }
+ },
+ "by_layer": {
+  "L1": {
+   "targets": 14,
+   "ok": 6,
+   "failed": 8
+  },
+  "L2": {
+   "targets": 11,
+   "ok": 3,
+   "failed": 8
+  },
+  "L3": {
+   "targets": 13,
+   "ok": 11,
+   "failed": 2
+  },
+  "L4": {
+   "targets": 22,
+   "ok": 11,
+   "failed": 11
+  },
+  "L5": {
+   "targets": 36,
+   "ok": 20,
+   "failed": 16
+  },
+  "L6": {
+   "targets": 7,
+   "ok": 1,
+   "failed": 6
+  },
+  "L7": {
+   "targets": 6,
+   "ok": 0,
+   "failed": 6
+  },
+  "L8": {
+   "targets": 6,
+   "ok": 4,
+   "failed": 2
+  },
+  "L9": {
+   "targets": 4,
+   "ok": 1,
+   "failed": 3
+  },
+  "L11": {
+   "targets": 2,
+   "ok": 0,
+   "failed": 2
+  },
+  "L-X": {
+   "targets": 15,
+   "ok": 11,
+   "failed": 4
+  }
+ },
+ "blind_side": {
+  "B_exit": 31,
+  "B_site": 18
+ },
+ "mirror_recovered": 9,
+ "lineage_hit": 11
+}
+
