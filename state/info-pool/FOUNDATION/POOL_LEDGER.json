@@ -1,0 +1,89 @@
+{
+ "schema": "omni-info-pool-foundation/v1",
+ "updated_at": "2027-01-01T14:35:45+00:00",
+ "root": "Z:\\Outputs\\2027-01-01\\omni-hourly\\info-pool",
+ "snapshot": "Z:\\Outputs\\2027-01-01\\omni-hourly\\_foundation_snapshot",
+ "cloud_prefix": "state/info-pool/FOUNDATION/",
+ "entry_count": 7,
+ "total_bytes": 29541,
+ "entries": {
+  "_harvest_driver_v10.py": {
+   "sha256": "b309da6766861e6f81b646f2567732bd42ca1c7ed86246e87717098ab7eb05eb",
+   "bytes": 8337,
+   "first_seen": "2027-01-01T14:35:45+00:00",
+   "last_verified": "2027-01-01T14:35:45+00:00",
+   "replicas": [
+    "Z-primary",
+    "Z-daily-snapshot",
+    "github-cloud"
+   ]
+  },
+  "_log_selfheal.py": {
+   "sha256": "bde97f26103a3223dfd4d165443dd00396c1a3e2b81c38306590bb0707659a8a",
+   "bytes": 1269,
+   "first_seen": "2027-01-01T14:35:45+00:00",
+   "last_verified": "2027-01-01T14:35:45+00:00",
+   "replicas": [
+    "Z-primary",
+    "Z-daily-snapshot",
+    "github-cloud"
+   ]
+  },
+  "_regression_v10.py": {
+   "sha256": "4427f1a6e5b61c94f756d7f72b29fdc4adc62893a73cbe21d3ff8617a172853c",
+   "bytes": 1271,
+   "first_seen": "2027-01-01T14:35:45+00:00",
+   "last_verified": "2027-01-01T14:35:45+00:00",
+   "replicas": [
+    "Z-primary",
+    "Z-daily-snapshot",
+    "github-cloud"
+   ]
+  },
+  "cloud_fusion_decision.json": {
+   "sha256": "e6ec779fe7abf1f58b5007d3d9ce424454e248c24991210c5739d2d85950caba",
+   "bytes": 5389,
+   "first_seen": "2027-01-01T14:35:45+00:00",
+   "last_verified": "2027-01-01T14:35:45+00:00",
+   "replicas": [
+    "Z-primary",
+    "Z-daily-snapshot",
+    "github-cloud"
+   ]
+  },
+  "local_sync_inbox.json": {
+   "sha256": "1fc0ccea4f436f98690742ca67a9f161da9b7b935b22b51c5f22d9234acb897b",
+   "bytes": 678,
+   "first_seen": "2027-01-01T14:35:45+00:00",
+   "last_verified": "2027-01-01T14:35:45+00:00",
+   "replicas": [
+    "Z-primary",
+    "Z-daily-snapshot",
+    "github-cloud"
+   ]
+  },
+  "omni_harvest_summary_20270101_2222.json": {
+   "sha256": "e92a065a16a7bbd18cd2bb728f79cbb4685da7e042e3ec114c1012406fae215b",
+   "bytes": 7485,
+   "first_seen": "2027-01-01T14:35:45+00:00",
+   "last_verified": "2027-01-01T14:35:45+00:00",
+   "replicas": [
+    "Z-primary",
+    "Z-daily-snapshot",
+    "github-cloud"
+   ]
+  },
+  "omni_harvest_wal_20270101_2222.jsonl": {
+   "sha256": "de431d851f99fc6535c9a4002e5fbff881a308b61e9332094b13738cdc04231b",
+   "bytes": 5112,
+   "first_seen": "2027-01-01T14:35:45+00:00",
+   "last_verified": "2027-01-01T14:35:45+00:00",
+   "replicas": [
+    "Z-primary",
+    "Z-daily-snapshot",
+    "github-cloud"
+   ]
+  }
+ },
+ "history_lines": 1
+}
