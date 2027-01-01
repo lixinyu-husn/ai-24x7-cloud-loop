@@ -1,0 +1,105 @@
+{
+ "ts": "2027-01-01T22:15:31",
+ "elapsed_sec": 28.29,
+ "new_remotes": [],
+ "known_remotes": [
+  "cloud",
+  "drive",
+  "dropbox",
+  "freeunion",
+  "mega",
+  "onedrive",
+  "r1",
+  "r10",
+  "r11",
+  "r12",
+  "r2",
+  "r3",
+  "r4",
+  "r5",
+  "r6",
+  "r7",
+  "r8",
+  "r9",
+  "s3"
+ ],
+ "new_external_drives": [],
+ "known_external_drives": [
+  "Z:"
+ ],
+ "drives": [
+  {
+   "drive": "C:",
+   "free_GB": 29.22,
+   "total_GB": 429.5,
+   "role": "forbidden_local"
+  },
+  {
+   "drive": "D:",
+   "free_GB": 50.93,
+   "total_GB": 592.32,
+   "role": "forbidden_local"
+  },
+  {
+   "drive": "E:",
+   "free_GB": 7.11,
+   "total_GB": 31.45,
+   "role": "forbidden_local"
+  },
+  {
+   "drive": "Z:",
+   "free_GB": 1125899.91,
+   "total_GB": 1125899.91,
+   "role": "external_mount"
+  }
+ ],
+ "forbidden_local": [
+  "C:",
+  "D:",
+  "E:"
+ ],
+ "cloud_mount_status": "C:/  total=429.5GB used=400.3GB free=29.2GB (93.2%)\nD:/  total=592.3GB used=541.4GB free=50.9GB (91.4%)\nZ:/  total=1125899.9GB used=0.0GB free=1125899.9GB (0.0%)\nWinFsp: 已安装\nrclone: True | conf: True\n阿里云盘 WebDAV 桥: 在线\n阿里云盘登录态: 已就绪（refresh_token 自动续期，无需再次扫码）\nZ: 云外置空间: 已挂载（可直接当本地盘使用）",
+ "writable_cloud": [],
+ "primary_write_target": "Z:/Outputs/2027-01-01/omni-hourly",
+ "z_writable": true,
+ "mount_recovery": {
+  "attempted": false,
+  "reason": "Z_ALREADY_WRITABLE",
+  "z_writable": true
+ },
+ "B_storage": null,
+ "expansion_candidates": [
+  {
+   "remote": "onedrive",
+   "action": "rclone config reconnect onedrive:",
+   "note": "授权过期/超时时由本人重授权；有效则下轮自动纳入外部写入链"
+  },
+  {
+   "remote": "drive",
+   "action": "rclone config reconnect drive:",
+   "note": "授权过期/超时时由本人重授权；有效则下轮自动纳入外部写入链"
+  },
+  {
+   "remote": "dropbox",
+   "action": "rclone config reconnect dropbox:",
+   "note": "授权过期/超时时由本人重授权；有效则下轮自动纳入外部写入链"
+  },
+  {
+   "remote": "s3",
+   "action": "rclone config reconnect s3:",
+   "note": "授权过期/超时时由本人重授权；有效则下轮自动纳入外部写入链"
+  },
+  {
+   "remote": "freeunion",
+   "action": "rclone config reconnect freeunion:",
+   "note": "授权过期/超时时由本人重授权；有效则下轮自动纳入外部写入链"
+  },
+  {
+   "remote": "new_cloud",
+   "action": "cloud_mount.py auth onedrive / OpenList 聚合新网盘 / rclone config 新增远端",
+   "note": "发现新免费云空间后写入 rclone.conf，下一轮 discover 自动接管；不代扫码、不花钱"
+  }
+ ],
+ "zero_local_data_policy": true,
+ "goal_unchanged": "获取全互联网一切信息；存储扩张只改外部落点不改目标"
+}
