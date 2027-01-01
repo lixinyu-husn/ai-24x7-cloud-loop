@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-01T05:00:19+00:00",
+ "ts": "2027-01-01T05:05:05+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 3,
  "probed": 3,
- "verified": 2,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
    "hf_weight": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
-   "probed_at": "2027-01-01T05:00:08+00:00",
+   "probed_at": "2027-01-01T05:04:55+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -29,10 +29,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
    "hf_weight": "koboldcpp/Qwen3-0.6B",
-   "probed_at": "2027-01-01T05:00:08+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "<think>\nOkay, the user wants me to reply with \"OK\n(Reasoning budget exceeded)\nTime to respond now"
+   "probed_at": "2027-01-01T05:04:55+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -40,10 +40,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:nsfw",
    "hf_weight": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
-   "probed_at": "2027-01-01T05:00:08+00:00",
+   "probed_at": "2027-01-01T05:04:55+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   }
  ],
  "zero_credit": true,
