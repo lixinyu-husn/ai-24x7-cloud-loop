@@ -1,31 +1,10 @@
 {
-  "version": "1.0",
   "architecture": "cloud_triad_mutual_keepalive",
-  "rule": "每个保活机制覆盖 3 个目标：1 个老大指定项目 + 另外 2 个保活机制",
-  "roles": {
-    "A": "triad-keepalive-a.yml",
-    "B": "triad-keepalive-b.yml",
-    "C": "triad-keepalive-c.yml"
-  },
+  "cooldown_sec": 120,
   "crons": {
     "A": "*/5 * * * *",
     "B": "*/7 * * * *",
     "C": "*/11 * * * *"
-  },
-  "cooldown_sec": 120,
-  "watch_target": {
-    "name": "通宵五任务与24x7主循环",
-    "heartbeat_files": [
-      "state/overnight/LAST-TICK-cloud.json",
-      "state/overnight/KEEPALIVE-cloud.json"
-    ],
-    "max_age_sec": 900,
-    "dispatch_workflows": [
-      "overnight-watchdog.yml",
-      "endless-paint.yml",
-      "always-on-heal.yml"
-    ],
-    "local_commands": []
   },
   "forbidden": [
     "wb_credit_touched",
@@ -33,12 +12,36 @@
     "forbidden_wb_process_touched",
     "cloud_result_auto_restored"
   ],
-  "repair_engine": "triad_repair_engine.py",
   "global_lease": "state/triad/GLOBAL-LEASE.json",
   "repair_capabilities": [
     "sync",
     "wb",
     "sibling_revive",
     "workflow_exact_byte_rebuild"
-  ]
+  ],
+  "repair_engine": "triad_repair_engine.py",
+  "roles": {
+    "A": "triad-keepalive-a.yml",
+    "B": "triad-keepalive-b.yml",
+    "C": "triad-keepalive-c.yml"
+  },
+  "rule": "每个保活机制覆盖 3 个目标：1 个老大指定项目 + 另外 2 个保活机制",
+  "version": "2.0-omni-pool",
+  "watch_target": {
+    "dispatch_workflows": [
+      "omni-evolve-watchdog.yml",
+      "always-on-heal.yml",
+      "omni-evolve-line-01.yml"
+    ],
+    "heartbeat_files": [
+      "state/info-pool/HEARTBEAT.json",
+      "state/info-pool/WATCHDOG.json",
+      "state/info-pool/lines/line-01/HEARTBEAT.json",
+      "state/info-pool/lines/line-10/HEARTBEAT.json",
+      "state/overnight/LAST-TICK-cloud.json"
+    ],
+    "local_commands": [],
+    "max_age_sec": 900,
+    "name": "全知系统·信息池十分线（接管原一亿逻辑岗位）"
+  }
 }
