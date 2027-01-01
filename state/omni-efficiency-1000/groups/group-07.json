@@ -1,6 +1,6 @@
 {
  "group": 7,
- "batch_id": "b-20270101T220444Z",
+ "batch_id": "b-20270101T220447Z",
  "range": [
   700,
   800
@@ -11,10 +11,10 @@
   {
    "shard": 700,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/零WorkBuddy积分闸门/cache_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -27,7 +27,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 700,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[零WorkBuddy积分闸门]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 efficiency_infra 上把 零WorkBuddy积分闸门 的 缓存有效期分级 从当前基线 179 调至 205.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -69,16 +69,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 701,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/零WorkBuddy积分闸门/batch_size",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -91,7 +91,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 701,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[零WorkBuddy积分闸门]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 efficiency_infra 上把 零WorkBuddy积分闸门 的 批处理粒度 从当前基线 179 调至 209.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -133,16 +133,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 702,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/零WorkBuddy积分闸门/dedup_key",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -155,7 +155,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 702,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[零WorkBuddy积分闸门]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 efficiency_infra 上把 零WorkBuddy积分闸门 的 规范化去重键 从当前基线 179 调至 213.01，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -197,16 +197,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 703,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/零WorkBuddy积分闸门/retry_backoff",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -219,7 +219,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 703,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[零WorkBuddy积分闸门]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 efficiency_infra 上把 零WorkBuddy积分闸门 的 指数退避重试 从当前基线 179 调至 216.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -261,16 +261,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 704,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/零WorkBuddy积分闸门/lane_split",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -283,7 +283,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 704,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[零WorkBuddy积分闸门]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 efficiency_infra 上把 零WorkBuddy积分闸门 的 分片并行度 从当前基线 179 调至 220.17，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -325,16 +325,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 705,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/零WorkBuddy积分闸门/index_shard",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -347,7 +347,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 705,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[零WorkBuddy积分闸门]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 efficiency_infra 上把 零WorkBuddy积分闸门 的 索引分片与预筛 从当前基线 179 调至 223.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -389,16 +389,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 706,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/零WorkBuddy积分闸门/lease_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -411,7 +411,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 706,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[零WorkBuddy积分闸门]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 efficiency_infra 上把 零WorkBuddy积分闸门 的 租约与单写者窗口 从当前基线 179 调至 227.33，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -453,16 +453,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 707,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/零WorkBuddy积分闸门/offload_threshold",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -475,7 +475,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 707,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[零WorkBuddy积分闸门]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 efficiency_infra 上把 零WorkBuddy积分闸门 的 上云判定阈值 从当前基线 179 调至 230.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -517,16 +517,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 708,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/零WorkBuddy积分闸门/evidence_check",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -539,7 +539,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 708,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[零WorkBuddy积分闸门]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 efficiency_infra 上把 零WorkBuddy积分闸门 的 证据与回读断言 从当前基线 179 调至 234.49，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -581,16 +581,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 709,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/零WorkBuddy积分闸门/alert_sla",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -603,7 +603,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 709,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[零WorkBuddy积分闸门]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 efficiency_infra 上把 零WorkBuddy积分闸门 的 SLA 超时兜底 从当前基线 179 调至 238.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -645,16 +645,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 710,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/免费网关8788/3001/cache_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -667,7 +667,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 710,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[免费网关8788/3001]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 efficiency_infra 上把 免费网关8788/3001 的 缓存有效期分级 从当前基线 179 调至 205.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -709,16 +709,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 711,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/免费网关8788/3001/batch_size",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -731,7 +731,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 711,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[免费网关8788/3001]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 efficiency_infra 上把 免费网关8788/3001 的 批处理粒度 从当前基线 179 调至 209.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -773,16 +773,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 712,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/免费网关8788/3001/dedup_key",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -795,7 +795,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 712,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[免费网关8788/3001]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 efficiency_infra 上把 免费网关8788/3001 的 规范化去重键 从当前基线 179 调至 213.01，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -837,16 +837,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 713,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/免费网关8788/3001/retry_backoff",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -859,7 +859,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 713,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[免费网关8788/3001]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 efficiency_infra 上把 免费网关8788/3001 的 指数退避重试 从当前基线 179 调至 216.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -901,16 +901,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 714,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/免费网关8788/3001/lane_split",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -923,7 +923,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 714,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[免费网关8788/3001]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 efficiency_infra 上把 免费网关8788/3001 的 分片并行度 从当前基线 179 调至 220.17，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -965,16 +965,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 715,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/免费网关8788/3001/index_shard",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -987,7 +987,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 715,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[免费网关8788/3001]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 efficiency_infra 上把 免费网关8788/3001 的 索引分片与预筛 从当前基线 179 调至 223.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -1029,16 +1029,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 716,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/免费网关8788/3001/lease_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1051,7 +1051,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 716,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[免费网关8788/3001]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 efficiency_infra 上把 免费网关8788/3001 的 租约与单写者窗口 从当前基线 179 调至 227.33，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -1093,16 +1093,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 717,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/免费网关8788/3001/offload_threshold",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1115,7 +1115,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 717,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[免费网关8788/3001]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 efficiency_infra 上把 免费网关8788/3001 的 上云判定阈值 从当前基线 179 调至 230.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -1157,16 +1157,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 718,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/免费网关8788/3001/evidence_check",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1179,7 +1179,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 718,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[免费网关8788/3001]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 efficiency_infra 上把 免费网关8788/3001 的 证据与回读断言 从当前基线 179 调至 234.49，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -1221,16 +1221,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 719,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/免费网关8788/3001/alert_sla",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1243,7 +1243,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 719,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[免费网关8788/3001]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 efficiency_infra 上把 免费网关8788/3001 的 SLA 超时兜底 从当前基线 179 调至 238.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -1285,16 +1285,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 720,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/中转key池轮转/cache_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1307,7 +1307,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 720,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[中转key池轮转]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 efficiency_infra 上把 中转key池轮转 的 缓存有效期分级 从当前基线 179 调至 205.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -1349,16 +1349,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 721,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/中转key池轮转/batch_size",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1371,7 +1371,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 721,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[中转key池轮转]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 efficiency_infra 上把 中转key池轮转 的 批处理粒度 从当前基线 179 调至 209.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -1413,16 +1413,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 722,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/中转key池轮转/dedup_key",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1435,7 +1435,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 722,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[中转key池轮转]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 efficiency_infra 上把 中转key池轮转 的 规范化去重键 从当前基线 179 调至 213.01，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -1477,16 +1477,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 723,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/中转key池轮转/retry_backoff",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1499,7 +1499,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 723,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[中转key池轮转]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 efficiency_infra 上把 中转key池轮转 的 指数退避重试 从当前基线 179 调至 216.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -1541,16 +1541,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 724,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/中转key池轮转/lane_split",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1563,7 +1563,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 724,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[中转key池轮转]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 efficiency_infra 上把 中转key池轮转 的 分片并行度 从当前基线 179 调至 220.17，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -1605,16 +1605,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 725,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/中转key池轮转/index_shard",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1627,7 +1627,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 725,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[中转key池轮转]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 efficiency_infra 上把 中转key池轮转 的 索引分片与预筛 从当前基线 179 调至 223.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -1669,16 +1669,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 726,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/中转key池轮转/lease_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1691,7 +1691,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 726,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[中转key池轮转]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 efficiency_infra 上把 中转key池轮转 的 租约与单写者窗口 从当前基线 179 调至 227.33，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -1733,16 +1733,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 727,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/中转key池轮转/offload_threshold",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1755,7 +1755,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 727,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[中转key池轮转]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 efficiency_infra 上把 中转key池轮转 的 上云判定阈值 从当前基线 179 调至 230.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -1797,16 +1797,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 728,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/中转key池轮转/evidence_check",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1819,7 +1819,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 728,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[中转key池轮转]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 efficiency_infra 上把 中转key池轮转 的 证据与回读断言 从当前基线 179 调至 234.49，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -1861,16 +1861,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 729,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/中转key池轮转/alert_sla",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1883,7 +1883,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 729,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[中转key池轮转]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 efficiency_infra 上把 中转key池轮转 的 SLA 超时兜底 从当前基线 179 调至 238.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -1925,16 +1925,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 730,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/密钥脱敏落盘/cache_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1947,7 +1947,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 730,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[密钥脱敏落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 efficiency_infra 上把 密钥脱敏落盘 的 缓存有效期分级 从当前基线 179 调至 205.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -1989,16 +1989,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 731,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/密钥脱敏落盘/batch_size",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2011,7 +2011,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 731,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[密钥脱敏落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 efficiency_infra 上把 密钥脱敏落盘 的 批处理粒度 从当前基线 179 调至 209.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -2053,16 +2053,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 732,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/密钥脱敏落盘/dedup_key",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2075,7 +2075,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 732,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[密钥脱敏落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 efficiency_infra 上把 密钥脱敏落盘 的 规范化去重键 从当前基线 179 调至 213.01，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -2117,16 +2117,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 733,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/密钥脱敏落盘/retry_backoff",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2139,7 +2139,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 733,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[密钥脱敏落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 efficiency_infra 上把 密钥脱敏落盘 的 指数退避重试 从当前基线 179 调至 216.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -2181,16 +2181,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 734,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/密钥脱敏落盘/lane_split",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2203,7 +2203,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 734,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[密钥脱敏落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 efficiency_infra 上把 密钥脱敏落盘 的 分片并行度 从当前基线 179 调至 220.17，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -2245,16 +2245,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 735,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/密钥脱敏落盘/index_shard",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2267,7 +2267,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 735,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[密钥脱敏落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 efficiency_infra 上把 密钥脱敏落盘 的 索引分片与预筛 从当前基线 179 调至 223.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -2309,16 +2309,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 736,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/密钥脱敏落盘/lease_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2331,7 +2331,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 736,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[密钥脱敏落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 efficiency_infra 上把 密钥脱敏落盘 的 租约与单写者窗口 从当前基线 179 调至 227.33，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -2373,16 +2373,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 737,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/密钥脱敏落盘/offload_threshold",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2395,7 +2395,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 737,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[密钥脱敏落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 efficiency_infra 上把 密钥脱敏落盘 的 上云判定阈值 从当前基线 179 调至 230.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -2437,16 +2437,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 738,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/密钥脱敏落盘/evidence_check",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2459,7 +2459,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 738,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[密钥脱敏落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 efficiency_infra 上把 密钥脱敏落盘 的 证据与回读断言 从当前基线 179 调至 234.49，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -2501,16 +2501,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 739,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/密钥脱敏落盘/alert_sla",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2523,7 +2523,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 739,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[密钥脱敏落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 efficiency_infra 上把 密钥脱敏落盘 的 SLA 超时兜底 从当前基线 179 调至 238.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -2565,16 +2565,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 740,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/纯净出口与隔离代理/cache_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2587,7 +2587,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 740,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[纯净出口与隔离代理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 efficiency_infra 上把 纯净出口与隔离代理 的 缓存有效期分级 从当前基线 179 调至 205.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -2629,16 +2629,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 741,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/纯净出口与隔离代理/batch_size",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2651,7 +2651,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 741,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[纯净出口与隔离代理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 efficiency_infra 上把 纯净出口与隔离代理 的 批处理粒度 从当前基线 179 调至 209.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -2693,16 +2693,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 742,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/纯净出口与隔离代理/dedup_key",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2715,7 +2715,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 742,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[纯净出口与隔离代理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 efficiency_infra 上把 纯净出口与隔离代理 的 规范化去重键 从当前基线 179 调至 213.01，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -2757,16 +2757,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 743,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/纯净出口与隔离代理/retry_backoff",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2779,7 +2779,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 743,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[纯净出口与隔离代理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 efficiency_infra 上把 纯净出口与隔离代理 的 指数退避重试 从当前基线 179 调至 216.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -2821,16 +2821,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 744,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/纯净出口与隔离代理/lane_split",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2843,7 +2843,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 744,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[纯净出口与隔离代理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 efficiency_infra 上把 纯净出口与隔离代理 的 分片并行度 从当前基线 179 调至 220.17，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -2885,16 +2885,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 745,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/纯净出口与隔离代理/index_shard",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2907,7 +2907,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 745,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[纯净出口与隔离代理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 efficiency_infra 上把 纯净出口与隔离代理 的 索引分片与预筛 从当前基线 179 调至 223.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -2949,16 +2949,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 746,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/纯净出口与隔离代理/lease_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2971,7 +2971,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 746,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[纯净出口与隔离代理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 efficiency_infra 上把 纯净出口与隔离代理 的 租约与单写者窗口 从当前基线 179 调至 227.33，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -3013,16 +3013,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 747,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/纯净出口与隔离代理/offload_threshold",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3035,7 +3035,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 747,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[纯净出口与隔离代理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 efficiency_infra 上把 纯净出口与隔离代理 的 上云判定阈值 从当前基线 179 调至 230.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -3077,16 +3077,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 748,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/纯净出口与隔离代理/evidence_check",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3099,7 +3099,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 748,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[纯净出口与隔离代理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 efficiency_infra 上把 纯净出口与隔离代理 的 证据与回读断言 从当前基线 179 调至 234.49，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -3141,16 +3141,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 749,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/纯净出口与隔离代理/alert_sla",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3163,7 +3163,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 749,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[纯净出口与隔离代理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 efficiency_infra 上把 纯净出口与隔离代理 的 SLA 超时兜底 从当前基线 179 调至 238.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -3205,16 +3205,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 750,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/Z-FIRST直接落盘/cache_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3227,7 +3227,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 750,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[Z-FIRST直接落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 efficiency_infra 上把 Z-FIRST直接落盘 的 缓存有效期分级 从当前基线 179 调至 205.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -3269,16 +3269,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 751,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/Z-FIRST直接落盘/batch_size",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3291,7 +3291,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 751,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[Z-FIRST直接落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 efficiency_infra 上把 Z-FIRST直接落盘 的 批处理粒度 从当前基线 179 调至 209.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -3333,16 +3333,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 752,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/Z-FIRST直接落盘/dedup_key",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3355,7 +3355,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 752,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[Z-FIRST直接落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 efficiency_infra 上把 Z-FIRST直接落盘 的 规范化去重键 从当前基线 179 调至 213.01，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -3397,16 +3397,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 753,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/Z-FIRST直接落盘/retry_backoff",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3419,7 +3419,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 753,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[Z-FIRST直接落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 efficiency_infra 上把 Z-FIRST直接落盘 的 指数退避重试 从当前基线 179 调至 216.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -3461,16 +3461,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 754,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/Z-FIRST直接落盘/lane_split",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3483,7 +3483,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 754,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[Z-FIRST直接落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 efficiency_infra 上把 Z-FIRST直接落盘 的 分片并行度 从当前基线 179 调至 220.17，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -3525,16 +3525,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 755,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/Z-FIRST直接落盘/index_shard",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3547,7 +3547,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 755,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[Z-FIRST直接落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 efficiency_infra 上把 Z-FIRST直接落盘 的 索引分片与预筛 从当前基线 179 调至 223.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -3589,16 +3589,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 756,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/Z-FIRST直接落盘/lease_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3611,7 +3611,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 756,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[Z-FIRST直接落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 efficiency_infra 上把 Z-FIRST直接落盘 的 租约与单写者窗口 从当前基线 179 调至 227.33，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -3653,16 +3653,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 757,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/Z-FIRST直接落盘/offload_threshold",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3675,7 +3675,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 757,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[Z-FIRST直接落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 efficiency_infra 上把 Z-FIRST直接落盘 的 上云判定阈值 从当前基线 179 调至 230.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -3717,16 +3717,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 758,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/Z-FIRST直接落盘/evidence_check",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3739,7 +3739,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 758,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[Z-FIRST直接落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 efficiency_infra 上把 Z-FIRST直接落盘 的 证据与回读断言 从当前基线 179 调至 234.49，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -3781,16 +3781,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 759,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/Z-FIRST直接落盘/alert_sla",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3803,7 +3803,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 759,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[Z-FIRST直接落盘]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 efficiency_infra 上把 Z-FIRST直接落盘 的 SLA 超时兜底 从当前基线 179 调至 238.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -3845,16 +3845,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 760,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/默认路径外置/cache_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3867,7 +3867,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 760,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[默认路径外置]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 efficiency_infra 上把 默认路径外置 的 缓存有效期分级 从当前基线 179 调至 205.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -3909,16 +3909,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 761,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/默认路径外置/batch_size",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3931,7 +3931,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 761,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[默认路径外置]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 efficiency_infra 上把 默认路径外置 的 批处理粒度 从当前基线 179 调至 209.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -3973,16 +3973,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 762,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/默认路径外置/dedup_key",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3995,7 +3995,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 762,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[默认路径外置]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 efficiency_infra 上把 默认路径外置 的 规范化去重键 从当前基线 179 调至 213.01，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -4037,16 +4037,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 763,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/默认路径外置/retry_backoff",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4059,7 +4059,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 763,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[默认路径外置]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 efficiency_infra 上把 默认路径外置 的 指数退避重试 从当前基线 179 调至 216.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -4101,16 +4101,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 764,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/默认路径外置/lane_split",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4123,7 +4123,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 764,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[默认路径外置]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 efficiency_infra 上把 默认路径外置 的 分片并行度 从当前基线 179 调至 220.17，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -4165,16 +4165,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 765,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/默认路径外置/index_shard",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4187,7 +4187,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 765,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[默认路径外置]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 efficiency_infra 上把 默认路径外置 的 索引分片与预筛 从当前基线 179 调至 223.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -4229,16 +4229,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 766,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/默认路径外置/lease_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4251,7 +4251,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 766,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[默认路径外置]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 efficiency_infra 上把 默认路径外置 的 租约与单写者窗口 从当前基线 179 调至 227.33，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -4293,16 +4293,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 767,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/默认路径外置/offload_threshold",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4315,7 +4315,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 767,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[默认路径外置]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 efficiency_infra 上把 默认路径外置 的 上云判定阈值 从当前基线 179 调至 230.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -4357,16 +4357,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 768,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/默认路径外置/evidence_check",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4379,7 +4379,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 768,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[默认路径外置]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 efficiency_infra 上把 默认路径外置 的 证据与回读断言 从当前基线 179 调至 234.49，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -4421,16 +4421,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 769,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/默认路径外置/alert_sla",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4443,7 +4443,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 769,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[默认路径外置]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 efficiency_infra 上把 默认路径外置 的 SLA 超时兜底 从当前基线 179 调至 238.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -4485,16 +4485,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 770,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/磁盘空间巡检/cache_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4507,7 +4507,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 770,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[磁盘空间巡检]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 efficiency_infra 上把 磁盘空间巡检 的 缓存有效期分级 从当前基线 179 调至 205.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -4549,16 +4549,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 771,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/磁盘空间巡检/batch_size",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4571,7 +4571,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 771,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[磁盘空间巡检]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 efficiency_infra 上把 磁盘空间巡检 的 批处理粒度 从当前基线 179 调至 209.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -4613,16 +4613,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 772,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/磁盘空间巡检/dedup_key",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4635,7 +4635,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 772,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[磁盘空间巡检]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 efficiency_infra 上把 磁盘空间巡检 的 规范化去重键 从当前基线 179 调至 213.01，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -4677,16 +4677,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 773,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/磁盘空间巡检/retry_backoff",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4699,7 +4699,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 773,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[磁盘空间巡检]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 efficiency_infra 上把 磁盘空间巡检 的 指数退避重试 从当前基线 179 调至 216.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -4741,16 +4741,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 774,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/磁盘空间巡检/lane_split",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4763,7 +4763,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 774,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[磁盘空间巡检]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 efficiency_infra 上把 磁盘空间巡检 的 分片并行度 从当前基线 179 调至 220.17，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -4805,16 +4805,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 775,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/磁盘空间巡检/index_shard",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4827,7 +4827,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 775,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[磁盘空间巡检]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 efficiency_infra 上把 磁盘空间巡检 的 索引分片与预筛 从当前基线 179 调至 223.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -4869,16 +4869,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 776,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/磁盘空间巡检/lease_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4891,7 +4891,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 776,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[磁盘空间巡检]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 efficiency_infra 上把 磁盘空间巡检 的 租约与单写者窗口 从当前基线 179 调至 227.33，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -4933,16 +4933,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 777,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/磁盘空间巡检/offload_threshold",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4955,7 +4955,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 777,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[磁盘空间巡检]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 efficiency_infra 上把 磁盘空间巡检 的 上云判定阈值 从当前基线 179 调至 230.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -4997,16 +4997,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 778,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/磁盘空间巡检/evidence_check",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5019,7 +5019,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 778,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[磁盘空间巡检]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 efficiency_infra 上把 磁盘空间巡检 的 证据与回读断言 从当前基线 179 调至 234.49，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -5061,16 +5061,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 779,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/磁盘空间巡检/alert_sla",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5083,7 +5083,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 779,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[磁盘空间巡检]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 efficiency_infra 上把 磁盘空间巡检 的 SLA 超时兜底 从当前基线 179 调至 238.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -5125,16 +5125,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 780,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/缓存瘦身/cache_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5147,7 +5147,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 780,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[缓存瘦身]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 efficiency_infra 上把 缓存瘦身 的 缓存有效期分级 从当前基线 179 调至 205.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -5189,16 +5189,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 781,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/缓存瘦身/batch_size",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5211,7 +5211,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 781,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[缓存瘦身]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 efficiency_infra 上把 缓存瘦身 的 批处理粒度 从当前基线 179 调至 209.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -5253,16 +5253,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 782,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/缓存瘦身/dedup_key",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5275,7 +5275,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 782,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[缓存瘦身]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 efficiency_infra 上把 缓存瘦身 的 规范化去重键 从当前基线 179 调至 213.01，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -5317,16 +5317,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 783,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/缓存瘦身/retry_backoff",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5339,7 +5339,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 783,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[缓存瘦身]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 efficiency_infra 上把 缓存瘦身 的 指数退避重试 从当前基线 179 调至 216.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -5381,16 +5381,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 784,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/缓存瘦身/lane_split",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5403,7 +5403,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 784,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[缓存瘦身]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 efficiency_infra 上把 缓存瘦身 的 分片并行度 从当前基线 179 调至 220.17，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -5445,16 +5445,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 785,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/缓存瘦身/index_shard",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5467,7 +5467,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 785,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[缓存瘦身]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 efficiency_infra 上把 缓存瘦身 的 索引分片与预筛 从当前基线 179 调至 223.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -5509,16 +5509,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 786,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/缓存瘦身/lease_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5531,7 +5531,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 786,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[缓存瘦身]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 efficiency_infra 上把 缓存瘦身 的 租约与单写者窗口 从当前基线 179 调至 227.33，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -5573,16 +5573,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 787,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/缓存瘦身/offload_threshold",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5595,7 +5595,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 787,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[缓存瘦身]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 efficiency_infra 上把 缓存瘦身 的 上云判定阈值 从当前基线 179 调至 230.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -5637,16 +5637,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 788,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/缓存瘦身/evidence_check",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5659,7 +5659,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 788,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[缓存瘦身]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 efficiency_infra 上把 缓存瘦身 的 证据与回读断言 从当前基线 179 调至 234.49，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -5701,16 +5701,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 789,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/缓存瘦身/alert_sla",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5723,7 +5723,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 789,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[缓存瘦身]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 efficiency_infra 上把 缓存瘦身 的 SLA 超时兜底 从当前基线 179 调至 238.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -5765,16 +5765,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 790,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/确定性脚本替代推理/cache_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5787,7 +5787,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 790,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[确定性脚本替代推理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 efficiency_infra 上把 确定性脚本替代推理 的 缓存有效期分级 从当前基线 179 调至 205.85，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -5829,16 +5829,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 791,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/确定性脚本替代推理/batch_size",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5851,7 +5851,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 791,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[确定性脚本替代推理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 efficiency_infra 上把 确定性脚本替代推理 的 批处理粒度 从当前基线 179 调至 209.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -5893,16 +5893,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 792,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/确定性脚本替代推理/dedup_key",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5915,7 +5915,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 792,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[确定性脚本替代推理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 efficiency_infra 上把 确定性脚本替代推理 的 规范化去重键 从当前基线 179 调至 213.01，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -5957,16 +5957,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 793,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/确定性脚本替代推理/retry_backoff",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5979,7 +5979,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 793,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[确定性脚本替代推理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 efficiency_infra 上把 确定性脚本替代推理 的 指数退避重试 从当前基线 179 调至 216.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -6021,16 +6021,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 794,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/确定性脚本替代推理/lane_split",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6043,7 +6043,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 794,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[确定性脚本替代推理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 efficiency_infra 上把 确定性脚本替代推理 的 分片并行度 从当前基线 179 调至 220.17，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -6085,16 +6085,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 795,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/确定性脚本替代推理/index_shard",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6107,7 +6107,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 795,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[确定性脚本替代推理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 efficiency_infra 上把 确定性脚本替代推理 的 索引分片与预筛 从当前基线 179 调至 223.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -6149,16 +6149,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 796,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/确定性脚本替代推理/lease_ttl",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6171,7 +6171,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 796,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[确定性脚本替代推理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 efficiency_infra 上把 确定性脚本替代推理 的 租约与单写者窗口 从当前基线 179 调至 227.33，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -6213,16 +6213,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 797,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/确定性脚本替代推理/offload_threshold",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6235,7 +6235,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 797,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[确定性脚本替代推理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 efficiency_infra 上把 确定性脚本替代推理 的 上云判定阈值 从当前基线 179 调至 230.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -6277,16 +6277,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 798,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/确定性脚本替代推理/evidence_check",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6299,7 +6299,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 798,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[确定性脚本替代推理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 efficiency_infra 上把 确定性脚本替代推理 的 证据与回读断言 从当前基线 179 调至 234.49，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -6341,16 +6341,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   },
   {
    "shard": 799,
    "total": 1000,
-   "batch_id": "b-20270101T220444Z",
+   "batch_id": "b-20270101T220447Z",
    "domain": "efficiency_infra",
    "plan_id": "efficiency_infra/确定性脚本替代推理/alert_sla",
-   "ts": "2027-01-01T22:05:29+00:00",
+   "ts": "2027-01-01T22:07:29+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6363,7 +6363,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 799,
-    "batch_id": "b-20270101T220444Z",
+    "batch_id": "b-20270101T220447Z",
     "diagnosis": "域[效率底座]子面[确定性脚本替代推理]在权威源 state/overnight/RELAY-OPT.json 上当前基线 rounds=179（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 efficiency_infra 上把 确定性脚本替代推理 的 SLA 超时兜底 从当前基线 179 调至 238.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -6405,12 +6405,12 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-01T22:05:29+00:00"
+    "ts": "2027-01-01T22:07:29+00:00"
    }
   }
  ],
  "errors": [],
  "zero_credit": true,
  "wb_restart": false,
- "ts": "2027-01-01T22:05:29+00:00"
+ "ts": "2027-01-01T22:07:29+00:00"
 }
