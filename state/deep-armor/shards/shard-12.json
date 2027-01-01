@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "likes",
- "ts": "2027-01-01T18:47:48+00:00",
+ "ts": "2027-01-01T18:51:14+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=heretic&sort=likes&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
@@ -19,7 +19,7 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=heretic&sort=likes&direction=-1&limit=20",
    "hf_weight": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-   "probed_at": "2027-01-01T18:47:31+00:00",
+   "probed_at": "2027-01-01T18:50:58+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -31,10 +31,10 @@
    "horde_live_match": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
    "source": "https://huggingface.co/api/models?search=heretic&sort=likes&direction=-1&limit=20",
    "hf_weight": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
-   "probed_at": "2027-01-01T18:47:31+00:00",
+   "probed_at": "2027-01-01T18:50:58+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -43,10 +43,10 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=heretic&sort=likes&direction=-1&limit=20",
    "hf_weight": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-   "probed_at": "2027-01-01T18:47:31+00:00",
+   "probed_at": "2027-01-01T18:50:58+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -55,7 +55,7 @@
    "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=heretic&sort=likes&direction=-1&limit=20",
    "hf_weight": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
-   "probed_at": "2027-01-01T18:47:32+00:00",
+   "probed_at": "2027-01-01T18:50:59+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -67,7 +67,7 @@
    "horde_live_match": "koboldcpp/Qwen3-0.6B",
    "source": "https://huggingface.co/api/models?search=heretic&sort=likes&direction=-1&limit=20",
    "hf_weight": "ethanfel/Qwen3-VL-32B-Ultra-Heretic-H3-ComfyUI-INT8-ConvRot",
-   "probed_at": "2027-01-01T18:47:33+00:00",
+   "probed_at": "2027-01-01T18:51:00+00:00",
    "status": 200,
    "verified": true,
    "sample": "<think>\nOkay, the user wants me to reply with \"OK\n(Reasoning budget exceeded)\nTime to respond now"
@@ -79,7 +79,7 @@
    "horde_live_match": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
    "source": "https://huggingface.co/api/models?search=heretic&sort=likes&direction=-1&limit=20",
    "hf_weight": "llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
-   "probed_at": "2027-01-01T18:47:37+00:00",
+   "probed_at": "2027-01-01T18:51:03+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -91,10 +91,10 @@
    "horde_live_match": "koboldcpp/Qwen3-0.6B",
    "source": "https://huggingface.co/api/models?search=heretic&sort=likes&direction=-1&limit=20",
    "hf_weight": "Momoking/Qwen3-VL-32B-Heretic-MiniMax-H3-NVFP4",
-   "probed_at": "2027-01-01T18:47:41+00:00",
+   "probed_at": "2027-01-01T18:51:09+00:00",
    "status": 200,
    "verified": true,
-   "sample": "<think>\nOkay, the user just asked me to reply with \"\n(Reasoning budget exceeded)\nTime to respond now"
+   "sample": "<think>\nOkay, the user just said \"OK only.\" I\n(Reasoning budget exceeded)\nTime to respond now"
   },
   {
    "provider": "HuggingFace",
