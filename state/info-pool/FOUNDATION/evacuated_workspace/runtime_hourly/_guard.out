@@ -1,0 +1,18 @@
+{
+ "ts": "2027-01-01T22:16:02",
+ "PASS": false,
+ "local_fallback_in_chain": [],
+ "local_data_violations": [
+  {
+   "path": "runtime_hourly\\_disc.out",
+   "bytes": 2884
+  },
+  {
+   "path": "runtime_hourly\\_route.out",
+   "bytes": 732
+  }
+ ],
+ "violation_count": 2,
+ "primary": "Z:/Outputs/2027-01-01/omni-hourly",
+ "self_fix": "运行 storage_autopilot.py evacuate 迁外部并截断本机原件；修 route 删除 local_fallback"
+}
