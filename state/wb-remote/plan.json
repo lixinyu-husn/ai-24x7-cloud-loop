@@ -1,14 +1,14 @@
 {
- "cloud_ts": "2027-01-01T05:32:37.912164+00:00",
- "sig": "0a9fc5a48d92fe11",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2027-01-01T05:32:41.192083+00:00",
+ "sig": "d21391929cdfe75f",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
   "concurrency_gate",
   "spin_telemetry",
-  "dns_warm",
-  "z_probe"
+  "rebuild_catalog",
+  "dns_warm"
  ],
  "catalog_hits": [
   {
@@ -174,18 +174,18 @@
    "escalate": "noop"
   },
   {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
+  },
+  {
    "action": "dns_warm",
    "recipe": "R02-dns-warm",
    "name": "新会话消息发不出去 / DNS 冷缓存",
    "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
    "escalate": "dns_upstream_fix"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
   }
  ],
  "verify_required": true,
