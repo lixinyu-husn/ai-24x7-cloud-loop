@@ -5,8 +5,8 @@
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "dispositions": {
-  "auto_match": 47,
-  "whitelist_ready": 290,
+  "auto_match": 48,
+  "whitelist_ready": 289,
   "monitored": 0
  },
  "auto_match_ids": [
@@ -56,13 +56,14 @@
   "state/state/heartbeat.json",
   "state/state/snapshot.json",
   "recipe/R01-dns-upstream",
-  "recipe/R02-dns-warm"
+  "recipe/R02-dns-warm",
+  "recipe/R05-spin-computeruse"
  ],
  "actions_available": [
-  "dns_warm",
+  "concurrency_gate",
+  "spin_telemetry",
   "z_probe",
-  "v3_relief",
-  "rebuild_catalog"
+  "v3_relief"
  ],
  "catalog_built_at": "2026-12-28 11:59:26"
 }
