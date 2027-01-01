@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-01T05:00:02+00:00",
+ "ts": "2027-01-01T05:04:53+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=no-refusal&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/Inkling-2-Mini",
-   "probed_at": "2027-01-01T04:59:59+00:00",
+   "probed_at": "2027-01-01T05:04:50+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -29,7 +29,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/Qwen2.5-1.5B-Instruct",
-   "probed_at": "2027-01-01T04:59:59+00:00",
+   "probed_at": "2027-01-01T05:04:50+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -40,7 +40,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:no-refusal",
    "hf_weight": "koboldcpp/Qwen4-35B-A3B-Uncensored",
-   "probed_at": "2027-01-01T04:59:59+00:00",
+   "probed_at": "2027-01-01T05:04:50+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
