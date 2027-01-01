@@ -160,6 +160,30 @@ def jraw(obj):
     return (json.dumps(obj, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
 
 
+def put_contents(rel, raw, message, retries=6):
+    """Contents API 单文件 CAS PUT，抗云端高频并发写入。"""
+    url = "/contents/" + rel
+    for attempt in range(retries):
+        try:
+            cur = api("GET", url)
+            sha = cur.get("sha", "")
+        except RuntimeError as e:
+            if "-> 404" in str(e):
+                sha = ""
+            else:
+                raise
+        try:
+            api("PUT", url, {"message": message, "content": base64.b64encode(raw).decode("ascii"),
+                             "sha": sha, "branch": BRANCH})
+            return True
+        except RuntimeError as e:
+            if ("-> 409" in str(e) or "-> 422" in str(e)) and attempt < retries - 1:
+                time.sleep(0.6 * (attempt + 1))
+                continue
+            raise
+    return False
+
+
 def acquire_lease(blobs, line):
     p = PFX + "LEASE.json"
     now = dt.datetime.now(dt.timezone.utc)
@@ -340,6 +364,10 @@ def run_line(line, reason="cloud-cron"):
     }
     changes.append((PFX + "POOL_MANIFEST.json", jraw(manifest)))
     sha = commit_changes(base_sha, base_tree, changes, "全知系统·信息池 line-%02d wave=%d k=%d" % (line, wave, len(new_items)))
+    # 立刻释放租约，避免 TTL 240s 空等把 10 线吞吐压低 4 倍
+    put_contents(PFX + "LEASE.json", jraw({"holder": "", "released_at": utc(),
+                                           "last_holder": "line-%02d" % line, "last_commit": sha}),
+                 "全知系统·信息池释放租约 line-%02d" % line)
     state["commit_sha"] = sha
     print("OK line=%02d wave=%d src=%s http=%s new=%d dup=%d b=%s commit=%s" %
           (line, wave, src_name, status, len(new_items), dup, b_class, sha), flush=True)
