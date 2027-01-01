@@ -1,13 +1,13 @@
 {
- "cloud_ts": "2027-01-01T15:07:57.058262+00:00",
- "sig": "d01128fcfbb79558",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2027-01-01T15:08:29.052431+00:00",
+ "sig": "66b1c5067df0d268",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
+  "rebuild_catalog",
   "dns_warm",
   "z_probe",
-  "rebuild_catalog",
   "dns_upstream_fix"
  ],
  "catalog_hits": [
@@ -160,6 +160,13 @@
  ],
  "repair_recipes": [
   {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
+  },
+  {
    "action": "dns_warm",
    "recipe": "R02-dns-warm",
    "name": "新会话消息发不出去 / DNS 冷缓存",
@@ -172,13 +179,6 @@
    "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
    "verify": "Z:/Outputs visible",
    "escalate": "rclone_converge"
-  },
-  {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
   },
   {
    "action": "dns_upstream_fix",
@@ -194,7 +194,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 11,
+ "heartbeat_age_sec": 5,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
