@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "likes",
- "ts": "2027-01-01T22:06:37+00:00",
+ "ts": "2027-01-01T22:12:09+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=abliterated&sort=likes&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 3,
+ "verified": 2,
  "items": [
   {
    "provider": "HuggingFace",
@@ -19,10 +19,10 @@
    "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=likes&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-   "probed_at": "2027-01-01T22:06:24+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-01T22:11:51+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -31,7 +31,7 @@
    "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=likes&direction=-1&limit=20",
    "hf_weight": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-   "probed_at": "2027-01-01T22:06:24+00:00",
+   "probed_at": "2027-01-01T22:11:51+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -43,10 +43,10 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=likes&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
-   "probed_at": "2027-01-01T22:06:24+00:00",
+   "probed_at": "2027-01-01T22:11:51+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -55,7 +55,7 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=likes&direction=-1&limit=20",
    "hf_weight": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-   "probed_at": "2027-01-01T22:06:25+00:00",
+   "probed_at": "2027-01-01T22:11:52+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -67,7 +67,7 @@
    "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=likes&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-Strata",
-   "probed_at": "2027-01-01T22:06:26+00:00",
+   "probed_at": "2027-01-01T22:11:53+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -79,7 +79,7 @@
    "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=likes&direction=-1&limit=20",
    "hf_weight": "DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF",
-   "probed_at": "2027-01-01T22:06:27+00:00",
+   "probed_at": "2027-01-01T22:11:59+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
