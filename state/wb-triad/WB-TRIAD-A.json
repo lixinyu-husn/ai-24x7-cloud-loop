@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T14:09:47.418316+00:00",
+ "at": "2027-01-01T14:15:38.185602+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -21,8 +21,10 @@
    ],
    "stale": false,
    "inactive": [],
-   "missing": [],
-   "need_revive": false
+   "missing": [
+    "wb-remote-healer.yml"
+   ],
+   "need_revive": true
   },
   {
    "target": "WB-TRIAD-B",
@@ -31,12 +33,14 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    60
+    337
    ],
    "stale": false,
    "inactive": [],
-   "missing": [],
-   "need_revive": false
+   "missing": [
+    "wb-triad-b.yml"
+   ],
+   "need_revive": true
   },
   {
    "target": "WB-TRIAD-C",
@@ -45,35 +49,61 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    2090
+    314
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
-   "missing": [],
+   "missing": [
+    "wb-triad-c.yml"
+   ],
    "need_revive": true
   }
  ],
  "actions": [
-  "noop"
+  "concurrency_gate",
+  "spin_telemetry",
+  "dns_warm",
+  "z_probe"
  ],
- "sig": "9bddd8cdea20eb35",
+ "sig": "178c39f65dd02ce8",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "noop",
-   "recipe": "R23-free-model",
-   "name": "云上模型必须用免费 / 禁止付费 key",
-   "verify": "no PAID_ENV and FREE_AI_* only",
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
    "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   }
  ],
  "retry_failed_actions": [],
  "catalog_dispositions": {
-  "auto_match": 49,
-  "whitelist_ready": 288,
+  "auto_match": 48,
+  "whitelist_ready": 289,
   "monitored": 0
  },
  "catalog_hits": [
@@ -224,15 +254,10 @@
    "next_action": ""
   }
  ],
- "lease_owner": "WB-TRIAD-A",
- "lock_contended": false,
- "plan_written": true,
- "revivals": [
-  {
-   "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
-  }
- ],
+ "lease_owner": null,
+ "lock_contended": true,
+ "plan_written": false,
+ "revivals": [],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
