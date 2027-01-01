@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2027-01-01T08:27:53+00:00",
+ "ts": "2027-01-01T09:34:24+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=heretic&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 6,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
@@ -19,7 +19,7 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=heretic&sort=downloads&direction=-1&limit=20",
    "hf_weight": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-   "probed_at": "2027-01-01T08:27:44+00:00",
+   "probed_at": "2027-01-01T09:34:03+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -31,10 +31,10 @@
    "horde_live_match": "Qwen/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=heretic&sort=downloads&direction=-1&limit=20",
    "hf_weight": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
-   "probed_at": "2027-01-01T08:27:44+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-01T09:34:03+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -43,10 +43,10 @@
    "horde_live_match": "Qwen/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=heretic&sort=downloads&direction=-1&limit=20",
    "hf_weight": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
-   "probed_at": "2027-01-01T08:27:44+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-01T09:34:03+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -55,7 +55,7 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=heretic&sort=downloads&direction=-1&limit=20",
    "hf_weight": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-   "probed_at": "2027-01-01T08:27:45+00:00",
+   "probed_at": "2027-01-01T09:34:04+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -67,7 +67,7 @@
    "horde_live_match": "koboldcpp/Qwen3.5-0.8B-Q4_0",
    "source": "https://huggingface.co/api/models?search=heretic&sort=downloads&direction=-1&limit=20",
    "hf_weight": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
-   "probed_at": "2027-01-01T08:27:45+00:00",
+   "probed_at": "2027-01-01T09:34:05+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -79,10 +79,10 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=heretic&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-GGUF",
-   "probed_at": "2027-01-01T08:27:46+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "\n\nOK"
+   "probed_at": "2027-01-01T09:34:10+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -91,10 +91,10 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=heretic&sort=downloads&direction=-1&limit=20",
    "hf_weight": "therickcain/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-   "probed_at": "2027-01-01T08:27:48+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "\n\nOK"
+   "probed_at": "2027-01-01T09:34:13+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -103,10 +103,10 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=heretic&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Cdfee/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-   "probed_at": "2027-01-01T08:27:49+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "\n\nOK"
+   "probed_at": "2027-01-01T09:34:14+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
