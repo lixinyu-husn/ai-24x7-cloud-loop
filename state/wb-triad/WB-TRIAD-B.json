@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-31T23:56:07.486380+00:00",
+ "at": "2027-01-01T00:22:58.027413+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -31,12 +31,12 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    737
+    2358
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [],
-   "need_revive": false
+   "need_revive": true
   },
   {
    "target": "WB-TRIAD-C",
@@ -45,7 +45,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    4645
+    1582
    ],
    "stale": true,
    "inactive": [],
@@ -54,17 +54,31 @@
   }
  ],
  "actions": [
+  "concurrency_gate",
+  "spin_telemetry",
   "v3_relief",
-  "z_probe",
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "rebuild_catalog"
  ],
- "sig": "a87c7a8c475da2c9",
+ "sig": "38364162a727f4de",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
+  {
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
   {
    "action": "v3_relief",
    "recipe": "R22-speed-memory",
@@ -73,25 +87,11 @@
    "escalate": "guards_keepalive"
   },
   {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
-  },
-  {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
-   "escalate": "noop"
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
  "retry_failed_actions": [],
@@ -248,16 +248,10 @@
    "next_action": ""
   }
  ],
- "lease_owner": "WB-TRIAD-B",
- "lock_contended": false,
- "plan_written": true,
- "revivals": [
-  {
-   "target": "WB-TRIAD-C",
-   "workflow": "wb-triad-c.yml",
-   "result": "dispatch_failed:0"
-  }
- ],
+ "lease_owner": null,
+ "lock_contended": true,
+ "plan_written": false,
+ "revivals": [],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
