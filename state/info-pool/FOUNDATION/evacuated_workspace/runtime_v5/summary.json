@@ -1,0 +1,132 @@
+{
+ "round": "R-M2",
+ "started": "2027-01-01T17:54:14",
+ "main_object": "M_v",
+ "step0": {
+  "main_object": "M_v",
+  "manifest_sha_match": true,
+  "P_sha_match": true,
+  "M_version": "v2",
+  "P_version": "v4"
+ },
+ "e3_regression": {
+  "targets": 14,
+  "ok": 13,
+  "semantic_items": 11749,
+  "binary_bytes": 0,
+  "outlinks": 89,
+  "zero_semantic_ok": 0,
+  "same_10306": 7,
+  "before": {
+   "semantic_items": 0,
+   "outlinks": 0
+  },
+  "sample_outlinks": [
+   [
+    "e3_https_blog_majestic_com",
+    "http://gmpg.org/xfn/11"
+   ],
+   [
+    "e3_https_blog_majestic_com",
+    "http://www.majestic.com/support/forums"
+   ],
+   [
+    "e3_https_blog_majestic_com",
+    "http://www.pinterest.com/majestic_12"
+   ],
+   [
+    "e3_https_blog_majestic_com",
+    "https://api.w.org/"
+   ],
+   [
+    "e3_https_blog_majestic_com",
+    "https://blog.majestic.com"
+   ],
+   [
+    "e3_https_blog_majestic_com",
+    "https://blog.majestic.com/"
+   ]
+  ]
+ },
+ "lineage": {
+  "seeds": 15,
+  "ok": 8,
+  "semantic_items": 1462,
+  "domains": {
+   "gmpg.org": 1,
+   "www.majestic.com": 2,
+   "www.pinterest.com": 1,
+   "api.w.org": 1,
+   "blog.majestic.com": 2,
+   "creativecommons.org": 3,
+   "bsky.app": 1,
+   "creative-commons-shop.fourthwall.com": 1,
+   "fontawesome.com": 1,
+   "giving.gofundme.com": 2
+  }
+ },
+ "ladder": {
+  "targets": 8,
+  "ok": 0,
+  "semantic_items": 0,
+  "hits": [],
+  "blind_side": {
+   "B_exit": 8
+  }
+ },
+ "m2_audit": [
+  {
+   "code": "N1",
+   "title": "契约四分列与不可缩水目标不一致",
+   "verdict": "FAIL",
+   "evidence": "第0节要求物理并发/累计真迭代/逻辑寻址/物化记录四分列；第4节[真实性]仅写「数量证据 URL/路径/SHA256」，缺四分列字段"
+  },
+  {
+   "code": "N2",
+   "title": "后台 24x7 常驻预算在 MANIFEST 中未定义",
+   "verdict": "FAIL",
+   "evidence": "M_v2 第1节称「后台 24x7 常驻模式由 MANIFEST 另设」，但 PROMPT_MANIFEST.json 的 budget 只有单轮三元组，无常驻字段"
+  },
+  {
+   "code": "N3",
+   "title": "M1~M10 为一次性修订清单而非可复用元审计维度",
+   "verdict": "FAIL",
+   "evidence": "M1~M10 的描述列全是 v1 已修证据；下轮全打勾即无新维度可发现，元审计退化为打勾表"
+  },
+  {
+   "code": "N4",
+   "title": "last_delivered 轮转锁死风险",
+   "verdict": "FAIL",
+   "evidence": "MANIFEST last_delivered=M_v；老大连续两轮说「修改这次你给我的提示词」，若仅按 last_delivered 锁定将永不审 P_v，缺双轨留痕与轮转规则"
+  },
+  {
+   "code": "N5",
+   "title": "DEMAND-LOCK 状态列无跨会话回读机制",
+   "verdict": "FAIL",
+   "evidence": "第0节 DEMAND-LOCK 表「本轮对照状态与证据」仅为填写模板，无落盘路径与历史版本字段，跨会话不可回读"
+  },
+  {
+   "code": "N6",
+   "title": "E3 执行器缺陷只写规则未落地修复",
+   "verdict": "PASS",
+   "evidence": "上一轮报告把「修 E3 出链抽取器」列为最高杠杆第1条，但 M_v2 只写规则；本轮同批重测 14 条 semantic_items=11749/outlinks=89，零语义成功=0"
+  },
+  {
+   "code": "N7",
+   "title": "HTTP200 软失败（拦截页/空语义）未分类",
+   "verdict": "FAIL",
+   "evidence": "同批 14 条中 7 条响应恰为 10306 字节且 semantic_items=0（疑似反爬拦截页），仍记 ok=True 算入成功，未归 B_site/B_engine 软失败"
+  },
+  {
+   "code": "N8",
+   "title": "MANIFEST 手工同步无自动校验闸门",
+   "verdict": "FAIL",
+   "evidence": "make_manifest.py 需手工重跑更新 sha256，无 STEP 6 自动校验；改完 M 不跑脚本即 sha_match=false"
+  }
+ ],
+ "m2_verdict": {
+  "total": 8,
+  "FAIL": 7,
+  "PASS": 1
+ }
+}
