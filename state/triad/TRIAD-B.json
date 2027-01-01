@@ -2,7 +2,7 @@
  "role": "TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-01T18:39:09.283822+00:00",
+ "at": "2027-01-01T18:40:06.481193+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-A",
@@ -19,11 +19,11 @@
     "omni-evolve-line-01.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/info-pool/HEARTBEAT.json": 9127,
-    "state/info-pool/WATCHDOG.json": 9128,
+    "state/info-pool/HEARTBEAT.json": 9183,
+    "state/info-pool/WATCHDOG.json": 9183,
     "state/info-pool/lines/line-01/HEARTBEAT.json": null,
-    "state/info-pool/lines/line-10/HEARTBEAT.json": 15369,
-    "state/overnight/LAST-TICK-cloud.json": 8780
+    "state/info-pool/lines/line-10/HEARTBEAT.json": 15424,
+    "state/overnight/LAST-TICK-cloud.json": 8836
    },
    "stale": true,
    "inactive": [],
@@ -37,9 +37,9 @@
     "triad-keepalive-a.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-A.json": 9063
+    "state/triad/TRIAD-A.json": 22
    },
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [
     "triad-keepalive-a.yml"
@@ -53,9 +53,9 @@
     "triad-keepalive-c.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-C.json": 9089
+    "state/triad/TRIAD-C.json": 32
    },
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [
     "triad-keepalive-c.yml"
@@ -90,31 +90,18 @@
    "kind": "sync_heartbeat",
    "target": "state/overnight/LAST-TICK-cloud.json",
    "result": "stale",
-   "age_sec": 8784
+   "age_sec": 8842
   },
   {
    "kind": "sync_heartbeat",
    "target": "state/overnight/KEEPALIVE-cloud.json",
    "result": "stale",
-   "age_sec": 8784
+   "age_sec": 8842
   },
   {
    "kind": "revive",
    "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）",
-   "workflow": "omni-evolve-watchdog.yml",
-   "result": "forbidden_workflow"
-  },
-  {
-   "kind": "revive",
-   "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）",
-   "workflow": "always-on-heal.yml",
-   "result": "dispatched"
-  },
-  {
-   "kind": "revive",
-   "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）",
-   "workflow": "omni-evolve-line-01.yml",
-   "result": "forbidden_workflow"
+   "result": "cooldown_skip"
   },
   {
    "kind": "state_json",
@@ -150,14 +137,12 @@
   {
    "kind": "revive",
    "target": "TRIAD-A",
-   "workflow": "triad-keepalive-a.yml",
-   "result": "dispatched"
+   "result": "cooldown_skip"
   },
   {
    "kind": "revive",
    "target": "TRIAD-C",
-   "workflow": "triad-keepalive-c.yml",
-   "result": "dispatched"
+   "result": "cooldown_skip"
   },
   {
    "kind": "workflow",
