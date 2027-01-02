@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/atom+xml; charset=utf-8",
+  "content_type": "application/json; charset=utf-8",
   "decode_complete": true,
-  "domain": "知识图谱",
+  "domain": "开源生态",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T10:46:39+00:00",
   "inbox_local_m_version": "v23",
   "inbox_local_p_version": "v24",
-  "iterated_slots_total": 650,
-  "k_items_total": 43,
-  "layer": "元信息",
+  "iterated_slots_total": 700,
+  "k_items_total": 47,
+  "layer": "授权私有面",
   "line": 3,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    20000600,
-    20000649
+    20000650,
+    20000699
   ],
   "pool": "信息池",
-  "query": "knowledge graph",
-  "source": "arxiv",
+  "query": "开源生态",
+  "source": "wikipedia",
   "system": "全知系统",
-  "updated_at": "2027-01-02T10:58:44+00:00",
-  "url": "https://export.arxiv.org/api/query?search_query=all:knowledge%20graph&max_results=3",
-  "wave": 13
+  "updated_at": "2027-01-02T11:00:21+00:00",
+  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%BC%80%E6%BA%90%E7%94%9F%E6%80%81&format=json&srlimit=4",
+  "wave": 14
 }
