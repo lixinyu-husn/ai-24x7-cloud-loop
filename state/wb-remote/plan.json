@@ -1,11 +1,11 @@
 {
- "cloud_ts": "2027-01-02T02:30:20.685707+00:00",
- "sig": "41262e034993be7f",
- "owner": "WB-TRIAD-C",
- "role": "C",
+ "cloud_ts": "2027-01-02T02:30:40.090444+00:00",
+ "sig": "0e19199967bbf4e1",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "rebuild_catalog"
+  "noop"
  ],
  "catalog_hits": [
   {
@@ -159,17 +159,15 @@
  ],
  "repair_recipes": [
   {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
+   "escalate": "noop"
   }
  ],
  "verify_required": true,
- "retry_failed_actions": [
-  "rebuild_catalog"
- ],
+ "retry_failed_actions": [],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
