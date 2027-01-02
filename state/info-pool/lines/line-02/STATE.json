@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/json; charset=utf-8",
+  "content_type": "application/json",
   "decode_complete": true,
-  "domain": "复杂系统",
+  "domain": "哲学与方法论",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T10:46:39+00:00",
   "inbox_local_m_version": "v23",
   "inbox_local_p_version": "v24",
-  "iterated_slots_total": 750,
-  "k_items_total": 54,
-  "layer": "授权私有面",
+  "iterated_slots_total": 800,
+  "k_items_total": 55,
+  "layer": "历史归档",
   "line": 2,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    10000700,
-    10000749
+    10000750,
+    10000799
   ],
   "pool": "信息池",
-  "query": "复杂系统",
-  "source": "wikipedia",
+  "query": "philosophy methodology",
+  "source": "hn",
   "system": "全知系统",
-  "updated_at": "2027-01-02T10:56:14+00:00",
-  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%A4%8D%E6%9D%82%E7%B3%BB%E7%BB%9F&format=json&srlimit=4",
-  "wave": 15
+  "updated_at": "2027-01-02T10:57:42+00:00",
+  "url": "https://hn.algolia.com/api/v1/search?query=philosophy%20methodology&hitsPerPage=4",
+  "wave": 16
 }
