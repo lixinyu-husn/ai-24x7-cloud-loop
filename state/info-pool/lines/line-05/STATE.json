@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/json; charset=utf-8",
+  "content_type": "application/atom+xml; charset=utf-8",
   "decode_complete": true,
-  "domain": "认知科学",
+  "domain": "演化算法",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T05:59:21+00:00",
   "inbox_local_m_version": "v17",
   "inbox_local_p_version": "v18",
-  "iterated_slots_total": 250,
-  "k_items_total": 18,
-  "layer": "平台矩阵",
+  "iterated_slots_total": 300,
+  "k_items_total": 21,
+  "layer": "语义与内涵层",
   "line": 5,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    40000200,
-    40000249
+    40000250,
+    40000299
   ],
   "pool": "信息池",
-  "query": "cognitive science",
-  "source": "github",
+  "query": "evolutionary algorithm",
+  "source": "arxiv",
   "system": "全知系统",
-  "updated_at": "2027-01-02T06:07:41+00:00",
-  "url": "https://api.github.com/search/repositories?q=cognitive%20science&sort=updated&per_page=4",
-  "wave": 5
+  "updated_at": "2027-01-02T06:15:29+00:00",
+  "url": "https://export.arxiv.org/api/query?search_query=all:evolutionary%20algorithm&max_results=3",
+  "wave": 6
 }
