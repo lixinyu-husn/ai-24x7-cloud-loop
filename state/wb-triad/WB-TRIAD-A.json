@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T09:53:17.435273+00:00",
+ "at": "2027-01-02T09:57:56.326257+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -33,7 +33,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    113
+    250
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    91
+    144
    ],
    "stale": false,
    "inactive": [],
@@ -62,9 +62,10 @@
  "actions": [
   "concurrency_gate",
   "spin_telemetry",
-  "dns_warm"
+  "dns_warm",
+  "z_probe"
  ],
- "sig": "b3d9ddb1c5384290",
+ "sig": "8f9ac0fef0042c2d",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -90,6 +91,13 @@
    "name": "新会话消息发不出去 / DNS 冷缓存",
    "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
    "escalate": "dns_upstream_fix"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   }
  ],
  "retry_failed_actions": [],
@@ -252,11 +260,13 @@
  "revivals": [
   {
    "target": "WB-REMOTE-HEALER",
-   "result": "cooldown_skip"
+   "workflow": "wb-remote-healer.yml",
+   "result": "dispatch_failed:422"
   },
   {
    "target": "WB-TRIAD-B",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-b.yml",
+   "result": "dispatch_failed:0"
   },
   {
    "target": "WB-TRIAD-C",
