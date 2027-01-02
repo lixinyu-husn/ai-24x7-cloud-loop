@@ -1,14 +1,12 @@
 {
- "cloud_ts": "2027-01-02T03:55:31.762029+00:00",
- "sig": "9b79e8dad16341f2",
+ "cloud_ts": "2027-01-02T03:56:33.379051+00:00",
+ "sig": "b0e0ed6c3c9a5669",
  "owner": "WB-TRIAD-B",
  "role": "B",
  "model_mode": "deterministic",
  "actions": [
   "v3_relief",
-  "rebuild_catalog",
-  "dns_warm",
-  "z_probe"
+  "rclone_converge"
  ],
  "catalog_hits": [
   {
@@ -169,37 +167,20 @@
    "escalate": "guards_keepalive"
   },
   {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
+   "action": "rclone_converge",
+   "recipe": "R04-rclone-multi",
+   "name": "rclone mount 多实例冲突",
+   "verify": "<=1 rclone mount process and Z visible",
    "escalate": "z_probe"
-  },
-  {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
   }
  ],
  "verify_required": true,
- "retry_failed_actions": [
-  "v3_relief",
-  "rebuild_catalog"
- ],
+ "retry_failed_actions": [],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 1355,
+ "heartbeat_age_sec": 1421,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
