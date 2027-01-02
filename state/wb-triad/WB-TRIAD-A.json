@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T02:40:45.745920+00:00",
+ "at": "2027-01-02T02:44:52.311294+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -33,7 +33,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    558
+    217
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    28
+    241
    ],
    "stale": false,
    "inactive": [],
@@ -60,17 +60,31 @@
   }
  ],
  "actions": [
+  "concurrency_gate",
+  "spin_telemetry",
   "dns_warm",
-  "z_probe",
-  "rclone_converge",
-  "dns_upstream_fix"
+  "z_probe"
  ],
- "sig": "d9e4e382ea5c3f3c",
+ "sig": "9d1230e725fc13fe",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
+  {
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
   {
    "action": "dns_warm",
    "recipe": "R02-dns-warm",
@@ -84,20 +98,6 @@
    "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
    "verify": "Z:/Outputs visible",
    "escalate": "rclone_converge"
-  },
-  {
-   "action": "rclone_converge",
-   "recipe": "R04-rclone-multi",
-   "name": "rclone mount 多实例冲突",
-   "verify": "<=1 rclone mount process and Z visible",
-   "escalate": "z_probe"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
   }
  ],
  "retry_failed_actions": [],
@@ -258,11 +258,12 @@
  ],
  "lease_owner": "WB-TRIAD-A",
  "lock_contended": false,
- "plan_written": false,
+ "plan_written": true,
  "revivals": [
   {
    "target": "WB-REMOTE-HEALER",
-   "result": "cooldown_skip"
+   "workflow": "wb-remote-healer.yml",
+   "result": "dispatch_failed:422"
   },
   {
    "target": "WB-TRIAD-B",
@@ -271,7 +272,8 @@
   },
   {
    "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-c.yml",
+   "result": "dispatch_failed:0"
   }
  ],
  "free_model_ok": false,
