@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T12:50:29.216268+00:00",
+ "at": "2027-01-02T12:53:05.407673+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -33,7 +33,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    173
+    160
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    165
+    204
    ],
    "stale": false,
    "inactive": [],
@@ -60,42 +60,26 @@
   }
  ],
  "actions": [
-  "dns_warm",
-  "z_probe",
-  "dns_upstream_fix"
+  "noop"
  ],
- "sig": "05ad792f7deccec0",
+ "sig": "5c43a9a532bb3d3a",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
+   "escalate": "noop"
   }
  ],
  "retry_failed_actions": [],
  "catalog_dispositions": {
-  "auto_match": 49,
-  "whitelist_ready": 288,
+  "auto_match": 48,
+  "whitelist_ready": 289,
   "monitored": 0
  },
  "catalog_hits": [
@@ -260,7 +244,8 @@
   },
   {
    "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-c.yml",
+   "result": "dispatch_failed:0"
   }
  ],
  "free_model_ok": false,
