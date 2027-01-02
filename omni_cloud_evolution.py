@@ -492,7 +492,11 @@ def main():
         return
     if not a.line:
         ap.error("--line 1..10 required (or --status/--next-line/--fuse-cloud/--couple)")
-    run_line(a.line, a.reason)
+    res = run_line(a.line, a.reason)
+    # E-修复29：租约竞争 SKIP 必须非零退出，禁止 GitHub Actions 把零采集标成 success
+    if isinstance(res, dict) and res.get("skipped"):
+        print("LEASE_BLOCKED_FAIL", res.get("reason", ""), flush=True)
+        raise SystemExit(2)
 
 
 if __name__ == "__main__":
