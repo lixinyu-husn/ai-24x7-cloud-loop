@@ -1,20 +1,20 @@
 {
- "sig": "15b81a415d1ef31f",
- "cloud_ts": "2027-01-02T11:51:02.081159+00:00",
- "at": "2027-01-02T11:51:06.188437+00:00",
- "owner": "WB-TRIAD-B",
+ "sig": "99c908eb1bf621e5",
+ "cloud_ts": "2027-01-02T11:51:19.087701+00:00",
+ "at": "2027-01-02T11:51:39.747757+00:00",
+ "owner": "WB-TRIAD-C",
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
+  "rebuild_catalog",
   "v3_relief",
-  "rebuild_catalog"
+  "dns_upstream_fix",
+  "guards_keepalive"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 34,
-   "spin_working_2min": 33,
+   "spin_2min": 28,
+   "spin_working_2min": 27,
    "working_sessions": 8,
    "active_automation_runs": 0,
    "stale_working_sessions": 7,
@@ -22,37 +22,12 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 149787.7,
-   "monitor_z_age_sec": 266232.5,
-   "breaker_age_sec": 2.4,
+   "monitor_hot_age_sec": 149818.0,
+   "monitor_z_age_sec": 266262.8,
+   "breaker_age_sec": 2.6,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
-  },
-  "concurrency_gate": {
-   "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {},
-    "spin_2min": 34,
-    "working_sessions": 8
-   },
-   "after": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
-  },
-  "v3_relief": {
-   "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "11"
   },
   "rebuild_catalog": {
    "ok": true,
@@ -64,6 +39,24 @@
     "state": 3
    },
    "coverage_pct": 100.0
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "11"
+  },
+  "dns_upstream_fix": {
+   "ok": true,
+   "verified": true,
+   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "delegated_to": "wb_local_repair.py"
+  },
+  "guards_keepalive": {
+   "ok": true,
+   "verified": true,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=2.561528",
+   "delegated_to": "wb_local_repair.py"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
