@@ -1,20 +1,20 @@
 {
- "sig": "770fcb9ddcc9aa62",
- "cloud_ts": "2027-01-02T09:50:07.974939+00:00",
- "at": "2027-01-02T09:50:27.975355+00:00",
- "owner": "WB-TRIAD-C",
+ "sig": "8a7e45d7d973d70a",
+ "cloud_ts": "2027-01-02T09:50:46.929152+00:00",
+ "at": "2027-01-02T09:51:04.120769+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
+  "z_probe",
+  "v3_relief",
   "rebuild_catalog",
-  "concurrency_gate",
-  "spin_telemetry",
-  "dns_warm"
+  "dns_upstream_fix"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 30,
-   "spin_working_2min": 29,
+   "spin_2min": 24,
+   "spin_working_2min": 24,
    "working_sessions": 8,
    "active_automation_runs": 1,
    "stale_working_sessions": 7,
@@ -22,12 +22,23 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 142551.0,
-   "monitor_z_age_sec": 258995.8,
-   "breaker_age_sec": 4.7,
+   "monitor_hot_age_sec": 142579.6,
+   "monitor_z_age_sec": 259024.4,
+   "breaker_age_sec": 0.9,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
+  },
+  "z_probe": {
+   "ok": true,
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "14"
   },
   "rebuild_catalog": {
    "ok": true,
@@ -40,61 +51,11 @@
    },
    "coverage_pct": 100.0
   },
-  "concurrency_gate": {
+  "dns_upstream_fix": {
    "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {},
-    "spin_2min": 30,
-    "working_sessions": 8
-   },
-   "after": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
-  },
-  "dns_warm": {
-   "ok": true,
-   "resolved": 6,
-   "total": 6,
-   "details": [
-    {
-     "host": "api.github.com",
-     "ms": 3,
-     "addr": "20.205.243.168"
-    },
-    {
-     "host": "raw.githubusercontent.com",
-     "ms": 0,
-     "addr": "185.199.109.133"
-    },
-    {
-     "host": "pypi.org",
-     "ms": 0,
-     "addr": "151.101.64.223"
-    },
-    {
-     "host": "registry.npmjs.org",
-     "ms": 34,
-     "addr": "104.16.7.34"
-    },
-    {
-     "host": "huggingface.co",
-     "ms": 37,
-     "addr": "199.16.156.11"
-    },
-    {
-     "host": "zzz.wbzai.cn",
-     "ms": 93,
-     "addr": "103.24.218.184"
-    }
-   ]
+   "verified": true,
+   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "delegated_to": "wb_local_repair.py"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
