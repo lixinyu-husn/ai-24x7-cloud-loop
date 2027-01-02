@@ -1,17 +1,17 @@
 {
- "sig": "849ffd6e52c81ddc",
- "cloud_ts": "2027-01-02T12:52:38.744952+00:00",
- "at": "2027-01-02T12:52:47.242631+00:00",
- "owner": "WB-TRIAD-C",
+ "sig": "5c43a9a532bb3d3a",
+ "cloud_ts": "2027-01-02T12:52:54.616562+00:00",
+ "at": "2027-01-02T12:53:11.076135+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "guards_keepalive"
+  "noop"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 76,
-   "spin_working_2min": 76,
+   "spin_2min": 81,
+   "spin_working_2min": 81,
    "working_sessions": 11,
    "active_automation_runs": 1,
    "stale_working_sessions": 7,
@@ -19,18 +19,16 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 153486.4,
-   "monitor_z_age_sec": 269931.1,
-   "breaker_age_sec": 3.3,
+   "monitor_hot_age_sec": 153514.3,
+   "monitor_z_age_sec": 269959.1,
+   "breaker_age_sec": 0.7,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
   },
-  "guards_keepalive": {
+  "noop": {
    "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=6.804607",
-   "delegated_to": "wb_local_repair.py"
+   "mode": "noop"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
