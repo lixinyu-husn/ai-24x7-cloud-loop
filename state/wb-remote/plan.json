@@ -1,12 +1,13 @@
 {
- "cloud_ts": "2027-01-02T09:04:10.167437+00:00",
- "sig": "28fa4d41566eb695",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2027-01-02T09:45:53.534680+00:00",
+ "sig": "ec7276934fe3cde3",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
   "concurrency_gate",
   "spin_telemetry",
+  "rebuild_catalog",
   "dns_warm"
  ],
  "catalog_hits": [
@@ -173,6 +174,13 @@
    "escalate": "noop"
   },
   {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
+  },
+  {
    "action": "dns_warm",
    "recipe": "R02-dns-warm",
    "name": "新会话消息发不出去 / DNS 冷缓存",
@@ -186,7 +194,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 1,
+ "heartbeat_age_sec": 6,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
