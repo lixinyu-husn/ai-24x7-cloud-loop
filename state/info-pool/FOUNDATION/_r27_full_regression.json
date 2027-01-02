@@ -1,0 +1,29 @@
+{
+ "ts": "2027-01-02T17:37:46",
+ "round": "R-P27-V23",
+ "main_object": "P_v",
+ "P27_1": {
+  "canonical_pass": true,
+  "canonical_items": 12,
+  "neg_flat_pass": true,
+  "neg_flat_err": "FLAT_D1_D12_WITHOUT_ITEMS:1",
+  "neg_incomplete_pass": true,
+  "neg_incomplete_err": "ITEMS_INCOMPLETE:D7"
+ },
+ "P27_2": {
+  "harvest_start_fields_ok": true,
+  "harvest_start_neg_ok": true,
+  "wal_active_writer_exit": 3,
+  "wal_active_writer_ok": true,
+  "hs_snapshot": {
+   "wal_path": "Z:\\Outputs\\2027-01-02\\omni-hourly/omni_wal_20270102_173720_p27v.jsonl",
+   "wal_glob": "Z:\\Outputs\\2027-01-02\\omni-hourly/omni_wal_*_p27v.jsonl",
+   "expected_endpoints": 94
+  }
+ },
+ "contract_text_ok": true,
+ "p_title_v23_ok": true,
+ "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+ "goal_lock_unchanged": false,
+ "PASS": true
+}
