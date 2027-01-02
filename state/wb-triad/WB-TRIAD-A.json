@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T07:46:32.821433+00:00",
+ "at": "2027-01-02T07:47:23.859797+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -33,7 +33,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    2486
+    2527
    ],
    "stale": true,
    "inactive": [],
@@ -49,9 +49,9 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    2493
+    59
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [
     "wb-triad-c.yml"
@@ -60,22 +60,14 @@
   }
  ],
  "actions": [
-  "dns_upstream_fix",
   "guards_keepalive"
  ],
- "sig": "c9da27a5eb1fd6b4",
+ "sig": "1b4fb1d47f0eab79",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
-  },
   {
    "action": "guards_keepalive",
    "recipe": "R24-wb-restart-ban",
@@ -84,10 +76,12 @@
    "escalate": "noop"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "guards_keepalive"
+ ],
  "catalog_dispositions": {
-  "auto_match": 48,
-  "whitelist_ready": 289,
+  "auto_match": 49,
+  "whitelist_ready": 288,
   "monitored": 0
  },
  "catalog_hits": [
