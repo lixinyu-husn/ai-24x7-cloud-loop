@@ -375,6 +375,9 @@ def local_cycle():
            "observe": obs, "candidates": cands, "patches": applied,
            "verify": "%d/%d" % (v["passed"], v["total"]), "verify_ok": v["ok"],
            "cloud_fusion_at": last.get("at", ""), "config": {"no_license": True, "vpn_used": False}}
+    with open(os.path.join(BASE, "local_state.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=2)
+    dashboard()
     for fn, obj in (("STATE.json", out), ("LOCAL_SYNC/INBOX.json", {
             "at": out["at"], "goal": GOAL, "truth_intact": out["truth_intact"],
             "cash_orders": obs.get("cash_orders"), "combination_space": obs.get("combination_space"),
@@ -392,8 +395,6 @@ def local_cycle():
             "全知赚钱递归自改进·回合日志")
     except Exception:
         pass
-    with open(os.path.join(BASE, "local_state.json"), "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
     print(json.dumps({"at": out["at"], "verify": out["verify"], "patches": applied,
                       "truth_intact": out["truth_intact"], "candidates": len(cands)},
                      ensure_ascii=False), flush=True)
