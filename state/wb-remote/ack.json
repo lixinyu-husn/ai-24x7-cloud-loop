@@ -1,20 +1,18 @@
 {
- "sig": "2d2c927ddd69e5a5",
- "cloud_ts": "2027-01-02T13:00:57.856611+00:00",
- "at": "2027-01-02T13:01:30.666972+00:00",
- "owner": "WB-TRIAD-B",
+ "sig": "055ee611764a83f7",
+ "cloud_ts": "2027-01-02T13:01:44.858992+00:00",
+ "at": "2027-01-02T13:01:58.437374+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "v3_relief",
-  "rebuild_catalog"
+  "dns_upstream_fix",
+  "guards_keepalive"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 118,
-   "spin_working_2min": 118,
+   "spin_2min": 120,
+   "spin_working_2min": 120,
    "working_sessions": 12,
    "active_automation_runs": 2,
    "stale_working_sessions": 7,
@@ -22,48 +20,24 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 154011.1,
-   "monitor_z_age_sec": 270455.9,
-   "breaker_age_sec": 1.2,
+   "monitor_hot_age_sec": 154038.5,
+   "monitor_z_age_sec": 270483.2,
+   "breaker_age_sec": 10.7,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
   },
-  "concurrency_gate": {
+  "dns_upstream_fix": {
    "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {},
-    "spin_2min": 118,
-    "working_sessions": 12
-   },
-   "after": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+   "verified": true,
+   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "delegated_to": "wb_local_repair.py"
   },
-  "v3_relief": {
+  "guards_keepalive": {
    "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "17"
-  },
-  "rebuild_catalog": {
-   "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
+   "verified": true,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=14.185294",
+   "delegated_to": "wb_local_repair.py"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
