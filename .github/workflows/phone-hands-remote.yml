@@ -1,0 +1,30 @@
+name: Phone Hands Remote (PC-off)
+# 电脑关机、手机息屏锁屏也能被 AI 使用：
+# 云端按序从私密 Gist 派发 phone_tasks.json -> 手机 Termux 代理执行 -> 回传私密 Gist
+# 公开仓库与日志只出现脱敏回执，零 VPN、零公网 IP、零凭据明文
+on:
+  schedule:
+    - cron: '19 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: 'Manual wake reason'
+        required: false
+        default: 'manual'
+concurrency:
+  group: phone-hands-remote
+  cancel-in-progress: false
+permissions:
+  contents: read
+timeout-minutes: 4
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dispatch one queued task (or heartbeat) via private Gist
+        env:
+          PHONE_GIST_ID: ${{ secrets.PHONE_GIST_ID }}
+          PHONE_GIST_TOKEN: ${{ secrets.PHONE_GIST_TOKEN }}
+          PHONE_WAIT: '100'
+        run: python phone_remote_dispatch.py
