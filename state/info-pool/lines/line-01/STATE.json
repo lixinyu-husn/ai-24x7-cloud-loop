@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/json; charset=utf-8",
+  "content_type": "application/json",
   "decode_complete": true,
-  "domain": "物理前沿",
+  "domain": "经济与产业",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T08:43:31+00:00",
   "inbox_local_m_version": "v21",
   "inbox_local_p_version": "v22",
-  "iterated_slots_total": 550,
-  "k_items_total": 35,
-  "layer": "明面Web",
+  "iterated_slots_total": 600,
+  "k_items_total": 39,
+  "layer": "深网API",
   "line": 1,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    500,
-    549
+    550,
+    599
   ],
   "pool": "信息池",
-  "query": "物理前沿",
-  "source": "wikipedia",
+  "query": "economics",
+  "source": "hn",
   "system": "全知系统",
-  "updated_at": "2027-01-02T08:48:08+00:00",
-  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%89%A9%E7%90%86%E5%89%8D%E6%B2%BF&format=json&srlimit=4",
-  "wave": 11
+  "updated_at": "2027-01-02T08:49:05+00:00",
+  "url": "https://hn.algolia.com/api/v1/search?query=economics&hitsPerPage=4",
+  "wave": 12
 }
