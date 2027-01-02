@@ -1,6 +1,6 @@
 {
  "group": 6,
- "batch_id": "b-20270102T035343Z",
+ "batch_id": "b-20270102T044101Z",
  "range": [
   600,
   700
@@ -11,10 +11,10 @@
   {
    "shard": 600,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/1000路分片归总/cache_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -27,7 +27,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 600,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 fusion 上把 1000路分片归总 的 缓存有效期分级 从当前基线 188 调至 216.2，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -41,7 +41,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -51,8 +51,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -65,13 +63,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -92,16 +87,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 601,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/1000路分片归总/batch_size",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -114,7 +109,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 601,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 fusion 上把 1000路分片归总 的 批处理粒度 从当前基线 188 调至 219.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -128,7 +123,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -138,8 +133,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -152,13 +145,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -179,16 +169,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 602,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/1000路分片归总/dedup_key",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -201,7 +191,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 602,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 fusion 上把 1000路分片归总 的 规范化去重键 从当前基线 188 调至 223.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -215,7 +205,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -225,8 +215,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -239,13 +227,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -266,16 +251,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 603,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/1000路分片归总/retry_backoff",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -288,7 +273,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 603,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 fusion 上把 1000路分片归总 的 指数退避重试 从当前基线 188 调至 227.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -302,7 +287,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -312,8 +297,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -326,13 +309,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -353,16 +333,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 604,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/1000路分片归总/lane_split",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -375,7 +355,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 604,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 fusion 上把 1000路分片归总 的 分片并行度 从当前基线 188 调至 231.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -389,7 +369,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -399,8 +379,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -413,13 +391,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -440,16 +415,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 605,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/1000路分片归总/index_shard",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -462,7 +437,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 605,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 fusion 上把 1000路分片归总 的 索引分片与预筛 从当前基线 188 调至 235.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -476,7 +451,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -486,8 +461,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -500,13 +473,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -527,16 +497,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 606,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/1000路分片归总/lease_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -549,7 +519,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 606,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 fusion 上把 1000路分片归总 的 租约与单写者窗口 从当前基线 188 调至 238.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -563,7 +533,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -573,8 +543,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -587,13 +555,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -614,16 +579,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 607,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/1000路分片归总/offload_threshold",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -636,7 +601,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 607,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 fusion 上把 1000路分片归总 的 上云判定阈值 从当前基线 188 调至 242.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -650,7 +615,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -660,8 +625,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -674,13 +637,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -701,16 +661,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 608,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/1000路分片归总/evidence_check",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -723,7 +683,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 608,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 fusion 上把 1000路分片归总 的 证据与回读断言 从当前基线 188 调至 246.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -737,7 +697,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -747,8 +707,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -761,13 +719,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -788,16 +743,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 609,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/1000路分片归总/alert_sla",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -810,7 +765,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 609,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[1000路分片归总]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 fusion 上把 1000路分片归总 的 SLA 超时兜底 从当前基线 188 调至 250.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -824,7 +779,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -834,8 +789,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -848,13 +801,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -875,16 +825,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 610,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/SHA256去重并集/cache_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -897,7 +847,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 610,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[SHA256去重并集]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 fusion 上把 SHA256去重并集 的 缓存有效期分级 从当前基线 188 调至 216.2，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -911,7 +861,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -921,8 +871,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -935,13 +883,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -962,16 +907,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 611,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/SHA256去重并集/batch_size",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -984,7 +929,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 611,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[SHA256去重并集]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 fusion 上把 SHA256去重并集 的 批处理粒度 从当前基线 188 调至 219.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -998,7 +943,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1008,8 +953,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1022,13 +965,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -1049,16 +989,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 612,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/SHA256去重并集/dedup_key",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1071,7 +1011,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 612,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[SHA256去重并集]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 fusion 上把 SHA256去重并集 的 规范化去重键 从当前基线 188 调至 223.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -1085,7 +1025,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1095,8 +1035,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1109,13 +1047,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -1136,16 +1071,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 613,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/SHA256去重并集/retry_backoff",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1158,7 +1093,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 613,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[SHA256去重并集]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 fusion 上把 SHA256去重并集 的 指数退避重试 从当前基线 188 调至 227.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -1172,7 +1107,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1182,8 +1117,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1196,13 +1129,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -1223,16 +1153,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 614,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/SHA256去重并集/lane_split",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1245,7 +1175,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 614,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[SHA256去重并集]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 fusion 上把 SHA256去重并集 的 分片并行度 从当前基线 188 调至 231.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -1259,7 +1189,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1269,8 +1199,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1283,13 +1211,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -1310,16 +1235,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 615,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/SHA256去重并集/index_shard",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1332,7 +1257,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 615,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[SHA256去重并集]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 fusion 上把 SHA256去重并集 的 索引分片与预筛 从当前基线 188 调至 235.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -1346,7 +1271,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1356,8 +1281,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1370,13 +1293,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -1397,16 +1317,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 616,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/SHA256去重并集/lease_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1419,7 +1339,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 616,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[SHA256去重并集]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 fusion 上把 SHA256去重并集 的 租约与单写者窗口 从当前基线 188 调至 238.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -1433,7 +1353,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1443,8 +1363,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1457,13 +1375,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -1484,16 +1399,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 617,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/SHA256去重并集/offload_threshold",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1506,7 +1421,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 617,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[SHA256去重并集]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 fusion 上把 SHA256去重并集 的 上云判定阈值 从当前基线 188 调至 242.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -1520,7 +1435,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1530,8 +1445,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1544,13 +1457,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -1571,16 +1481,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 618,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/SHA256去重并集/evidence_check",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1593,7 +1503,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 618,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[SHA256去重并集]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 fusion 上把 SHA256去重并集 的 证据与回读断言 从当前基线 188 调至 246.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -1607,7 +1517,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1617,8 +1527,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1631,13 +1539,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -1658,16 +1563,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 619,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/SHA256去重并集/alert_sla",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1680,7 +1585,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 619,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[SHA256去重并集]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 fusion 上把 SHA256去重并集 的 SLA 超时兜底 从当前基线 188 调至 250.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -1694,7 +1599,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1704,8 +1609,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1718,13 +1621,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -1745,16 +1645,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 620,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/字段语义合并/cache_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1767,7 +1667,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 620,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[字段语义合并]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 fusion 上把 字段语义合并 的 缓存有效期分级 从当前基线 188 调至 216.2，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -1781,7 +1681,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1791,8 +1691,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1805,13 +1703,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -1832,16 +1727,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 621,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/字段语义合并/batch_size",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1854,7 +1749,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 621,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[字段语义合并]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 fusion 上把 字段语义合并 的 批处理粒度 从当前基线 188 调至 219.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -1868,7 +1763,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1878,8 +1773,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1892,13 +1785,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -1919,16 +1809,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 622,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/字段语义合并/dedup_key",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1941,7 +1831,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 622,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[字段语义合并]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 fusion 上把 字段语义合并 的 规范化去重键 从当前基线 188 调至 223.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -1955,7 +1845,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -1965,8 +1855,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -1979,13 +1867,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2006,16 +1891,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 623,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/字段语义合并/retry_backoff",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2028,7 +1913,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 623,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[字段语义合并]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 fusion 上把 字段语义合并 的 指数退避重试 从当前基线 188 调至 227.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -2042,7 +1927,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -2052,8 +1937,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -2066,13 +1949,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2093,16 +1973,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 624,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/字段语义合并/lane_split",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2115,7 +1995,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 624,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[字段语义合并]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 fusion 上把 字段语义合并 的 分片并行度 从当前基线 188 调至 231.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -2129,7 +2009,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -2139,8 +2019,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -2153,13 +2031,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2180,16 +2055,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 625,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/字段语义合并/index_shard",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2202,7 +2077,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 625,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[字段语义合并]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 fusion 上把 字段语义合并 的 索引分片与预筛 从当前基线 188 调至 235.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -2216,7 +2091,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -2226,8 +2101,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -2240,13 +2113,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2267,16 +2137,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 626,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/字段语义合并/lease_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2289,7 +2159,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 626,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[字段语义合并]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 fusion 上把 字段语义合并 的 租约与单写者窗口 从当前基线 188 调至 238.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -2303,7 +2173,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -2313,8 +2183,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -2327,13 +2195,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2354,16 +2219,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 627,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/字段语义合并/offload_threshold",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2376,7 +2241,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 627,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[字段语义合并]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 fusion 上把 字段语义合并 的 上云判定阈值 从当前基线 188 调至 242.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -2390,7 +2255,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -2400,8 +2265,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -2414,13 +2277,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2441,16 +2301,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 628,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/字段语义合并/evidence_check",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2463,7 +2323,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 628,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[字段语义合并]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 fusion 上把 字段语义合并 的 证据与回读断言 从当前基线 188 调至 246.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -2477,7 +2337,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -2487,8 +2347,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -2501,13 +2359,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2528,16 +2383,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 629,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/字段语义合并/alert_sla",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2550,7 +2405,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 629,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[字段语义合并]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 fusion 上把 字段语义合并 的 SLA 超时兜底 从当前基线 188 调至 250.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -2564,7 +2419,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -2574,8 +2429,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -2588,13 +2441,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2615,16 +2465,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 630,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/CAS冲突裁决/cache_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2637,7 +2487,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 630,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[CAS冲突裁决]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 fusion 上把 CAS冲突裁决 的 缓存有效期分级 从当前基线 188 调至 216.2，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -2651,7 +2501,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -2661,8 +2511,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -2675,13 +2523,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2702,16 +2547,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 631,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/CAS冲突裁决/batch_size",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2724,7 +2569,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 631,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[CAS冲突裁决]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 fusion 上把 CAS冲突裁决 的 批处理粒度 从当前基线 188 调至 219.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -2738,7 +2583,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -2748,8 +2593,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -2762,13 +2605,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2789,16 +2629,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 632,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/CAS冲突裁决/dedup_key",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2811,7 +2651,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 632,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[CAS冲突裁决]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 fusion 上把 CAS冲突裁决 的 规范化去重键 从当前基线 188 调至 223.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -2825,7 +2665,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -2835,8 +2675,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -2849,13 +2687,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2876,16 +2711,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 633,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/CAS冲突裁决/retry_backoff",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2898,7 +2733,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 633,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[CAS冲突裁决]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 fusion 上把 CAS冲突裁决 的 指数退避重试 从当前基线 188 调至 227.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -2912,7 +2747,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -2922,8 +2757,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -2936,13 +2769,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -2963,16 +2793,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 634,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/CAS冲突裁决/lane_split",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2985,7 +2815,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 634,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[CAS冲突裁决]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 fusion 上把 CAS冲突裁决 的 分片并行度 从当前基线 188 调至 231.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -2999,7 +2829,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3009,8 +2839,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3023,13 +2851,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -3050,16 +2875,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 635,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/CAS冲突裁决/index_shard",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3072,7 +2897,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 635,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[CAS冲突裁决]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 fusion 上把 CAS冲突裁决 的 索引分片与预筛 从当前基线 188 调至 235.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -3086,7 +2911,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3096,8 +2921,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3110,13 +2933,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -3137,16 +2957,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 636,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/CAS冲突裁决/lease_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3159,7 +2979,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 636,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[CAS冲突裁决]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 fusion 上把 CAS冲突裁决 的 租约与单写者窗口 从当前基线 188 调至 238.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -3173,7 +2993,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3183,8 +3003,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3197,13 +3015,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -3224,16 +3039,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 637,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/CAS冲突裁决/offload_threshold",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3246,7 +3061,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 637,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[CAS冲突裁决]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 fusion 上把 CAS冲突裁决 的 上云判定阈值 从当前基线 188 调至 242.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -3260,7 +3075,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3270,8 +3085,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3284,13 +3097,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -3311,16 +3121,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 638,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/CAS冲突裁决/evidence_check",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3333,7 +3143,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 638,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[CAS冲突裁决]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 fusion 上把 CAS冲突裁决 的 证据与回读断言 从当前基线 188 调至 246.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -3347,7 +3157,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3357,8 +3167,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3371,13 +3179,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -3398,16 +3203,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 639,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/CAS冲突裁决/alert_sla",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3420,7 +3225,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 639,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[CAS冲突裁决]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 fusion 上把 CAS冲突裁决 的 SLA 超时兜底 从当前基线 188 调至 250.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -3434,7 +3239,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3444,8 +3249,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3458,13 +3261,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -3485,16 +3285,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 640,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/代次与版本号递增/cache_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3507,7 +3307,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 640,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[代次与版本号递增]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 fusion 上把 代次与版本号递增 的 缓存有效期分级 从当前基线 188 调至 216.2，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -3521,7 +3321,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3531,8 +3331,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3545,13 +3343,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -3572,16 +3367,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 641,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/代次与版本号递增/batch_size",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3594,7 +3389,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 641,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[代次与版本号递增]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 fusion 上把 代次与版本号递增 的 批处理粒度 从当前基线 188 调至 219.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -3608,7 +3403,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3618,8 +3413,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3632,13 +3425,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -3659,16 +3449,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 642,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/代次与版本号递增/dedup_key",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3681,7 +3471,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 642,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[代次与版本号递增]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 fusion 上把 代次与版本号递增 的 规范化去重键 从当前基线 188 调至 223.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -3695,7 +3485,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3705,8 +3495,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3719,13 +3507,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -3746,16 +3531,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 643,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/代次与版本号递增/retry_backoff",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3768,7 +3553,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 643,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[代次与版本号递增]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 fusion 上把 代次与版本号递增 的 指数退避重试 从当前基线 188 调至 227.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -3782,7 +3567,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3792,8 +3577,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3806,13 +3589,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -3833,16 +3613,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 644,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/代次与版本号递增/lane_split",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3855,7 +3635,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 644,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[代次与版本号递增]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 fusion 上把 代次与版本号递增 的 分片并行度 从当前基线 188 调至 231.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -3869,7 +3649,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3879,8 +3659,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3893,13 +3671,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -3920,16 +3695,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 645,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/代次与版本号递增/index_shard",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3942,7 +3717,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 645,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[代次与版本号递增]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 fusion 上把 代次与版本号递增 的 索引分片与预筛 从当前基线 188 调至 235.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -3956,7 +3731,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -3966,8 +3741,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -3980,13 +3753,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4007,16 +3777,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 646,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/代次与版本号递增/lease_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4029,7 +3799,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 646,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[代次与版本号递增]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 fusion 上把 代次与版本号递增 的 租约与单写者窗口 从当前基线 188 调至 238.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -4043,7 +3813,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -4053,8 +3823,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -4067,13 +3835,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4094,16 +3859,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 647,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/代次与版本号递增/offload_threshold",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4116,7 +3881,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 647,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[代次与版本号递增]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 fusion 上把 代次与版本号递增 的 上云判定阈值 从当前基线 188 调至 242.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -4130,7 +3895,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -4140,8 +3905,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -4154,13 +3917,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4181,16 +3941,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 648,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/代次与版本号递增/evidence_check",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4203,7 +3963,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 648,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[代次与版本号递增]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 fusion 上把 代次与版本号递增 的 证据与回读断言 从当前基线 188 调至 246.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -4217,7 +3977,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -4227,8 +3987,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -4241,13 +3999,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4268,16 +4023,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 649,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/代次与版本号递增/alert_sla",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4290,7 +4045,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 649,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[代次与版本号递增]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 fusion 上把 代次与版本号递增 的 SLA 超时兜底 从当前基线 188 调至 250.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -4304,7 +4059,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -4314,8 +4069,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -4328,13 +4081,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4355,16 +4105,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 650,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/权威文件镜像/cache_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4377,7 +4127,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 650,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[权威文件镜像]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 fusion 上把 权威文件镜像 的 缓存有效期分级 从当前基线 188 调至 216.2，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -4391,7 +4141,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -4401,8 +4151,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -4415,13 +4163,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4442,16 +4187,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 651,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/权威文件镜像/batch_size",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4464,7 +4209,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 651,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[权威文件镜像]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 fusion 上把 权威文件镜像 的 批处理粒度 从当前基线 188 调至 219.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -4478,7 +4223,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -4488,8 +4233,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -4502,13 +4245,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4529,16 +4269,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 652,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/权威文件镜像/dedup_key",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4551,7 +4291,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 652,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[权威文件镜像]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 fusion 上把 权威文件镜像 的 规范化去重键 从当前基线 188 调至 223.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -4565,7 +4305,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -4575,8 +4315,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -4589,13 +4327,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4616,16 +4351,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 653,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/权威文件镜像/retry_backoff",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4638,7 +4373,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 653,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[权威文件镜像]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 fusion 上把 权威文件镜像 的 指数退避重试 从当前基线 188 调至 227.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -4652,7 +4387,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -4662,8 +4397,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -4676,13 +4409,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4703,16 +4433,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 654,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/权威文件镜像/lane_split",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4725,7 +4455,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 654,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[权威文件镜像]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 fusion 上把 权威文件镜像 的 分片并行度 从当前基线 188 调至 231.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -4739,7 +4469,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -4749,8 +4479,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -4763,13 +4491,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4790,16 +4515,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 655,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/权威文件镜像/index_shard",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4812,7 +4537,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 655,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[权威文件镜像]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 fusion 上把 权威文件镜像 的 索引分片与预筛 从当前基线 188 调至 235.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -4826,7 +4551,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -4836,8 +4561,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -4850,13 +4573,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4877,16 +4597,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 656,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/权威文件镜像/lease_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4899,7 +4619,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 656,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[权威文件镜像]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 fusion 上把 权威文件镜像 的 租约与单写者窗口 从当前基线 188 调至 238.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -4913,7 +4633,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -4923,8 +4643,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -4937,13 +4655,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -4964,16 +4679,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 657,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/权威文件镜像/offload_threshold",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4986,7 +4701,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 657,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[权威文件镜像]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 fusion 上把 权威文件镜像 的 上云判定阈值 从当前基线 188 调至 242.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -5000,7 +4715,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5010,8 +4725,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5024,13 +4737,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -5051,16 +4761,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 658,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/权威文件镜像/evidence_check",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5073,7 +4783,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 658,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[权威文件镜像]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 fusion 上把 权威文件镜像 的 证据与回读断言 从当前基线 188 调至 246.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -5087,7 +4797,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5097,8 +4807,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5111,13 +4819,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -5138,16 +4843,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 659,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/权威文件镜像/alert_sla",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5160,7 +4865,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 659,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[权威文件镜像]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 fusion 上把 权威文件镜像 的 SLA 超时兜底 从当前基线 188 调至 250.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -5174,7 +4879,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5184,8 +4889,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5198,13 +4901,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -5225,16 +4925,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 660,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/冲突隔离保护/cache_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5247,7 +4947,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 660,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[冲突隔离保护]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 fusion 上把 冲突隔离保护 的 缓存有效期分级 从当前基线 188 调至 216.2，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -5261,7 +4961,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5271,8 +4971,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5285,13 +4983,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -5312,16 +5007,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 661,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/冲突隔离保护/batch_size",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5334,7 +5029,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 661,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[冲突隔离保护]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 fusion 上把 冲突隔离保护 的 批处理粒度 从当前基线 188 调至 219.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -5348,7 +5043,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5358,8 +5053,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5372,13 +5065,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -5399,16 +5089,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 662,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/冲突隔离保护/dedup_key",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5421,7 +5111,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 662,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[冲突隔离保护]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 fusion 上把 冲突隔离保护 的 规范化去重键 从当前基线 188 调至 223.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -5435,7 +5125,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5445,8 +5135,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5459,13 +5147,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -5486,16 +5171,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 663,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/冲突隔离保护/retry_backoff",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5508,7 +5193,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 663,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[冲突隔离保护]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 fusion 上把 冲突隔离保护 的 指数退避重试 从当前基线 188 调至 227.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -5522,7 +5207,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5532,8 +5217,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5546,13 +5229,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -5573,16 +5253,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 664,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/冲突隔离保护/lane_split",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5595,7 +5275,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 664,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[冲突隔离保护]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 fusion 上把 冲突隔离保护 的 分片并行度 从当前基线 188 调至 231.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -5609,7 +5289,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5619,8 +5299,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5633,13 +5311,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -5660,16 +5335,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 665,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/冲突隔离保护/index_shard",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5682,7 +5357,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 665,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[冲突隔离保护]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 fusion 上把 冲突隔离保护 的 索引分片与预筛 从当前基线 188 调至 235.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -5696,7 +5371,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5706,8 +5381,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5720,13 +5393,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -5747,16 +5417,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 666,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/冲突隔离保护/lease_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5769,7 +5439,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 666,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[冲突隔离保护]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 fusion 上把 冲突隔离保护 的 租约与单写者窗口 从当前基线 188 调至 238.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -5783,7 +5453,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5793,8 +5463,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5807,13 +5475,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -5834,16 +5499,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 667,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/冲突隔离保护/offload_threshold",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5856,7 +5521,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 667,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[冲突隔离保护]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 fusion 上把 冲突隔离保护 的 上云判定阈值 从当前基线 188 调至 242.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -5870,7 +5535,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5880,8 +5545,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5894,13 +5557,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -5921,16 +5581,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 668,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/冲突隔离保护/evidence_check",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5943,7 +5603,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 668,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[冲突隔离保护]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 fusion 上把 冲突隔离保护 的 证据与回读断言 从当前基线 188 调至 246.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -5957,7 +5617,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -5967,8 +5627,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -5981,13 +5639,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6008,16 +5663,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 669,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/冲突隔离保护/alert_sla",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6030,7 +5685,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 669,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[冲突隔离保护]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 fusion 上把 冲突隔离保护 的 SLA 超时兜底 从当前基线 188 调至 250.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -6044,7 +5699,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -6054,8 +5709,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -6068,13 +5721,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6095,16 +5745,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 670,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/早间开机回流/cache_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6117,7 +5767,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 670,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[早间开机回流]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 fusion 上把 早间开机回流 的 缓存有效期分级 从当前基线 188 调至 216.2，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -6131,7 +5781,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -6141,8 +5791,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -6155,13 +5803,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6182,16 +5827,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 671,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/早间开机回流/batch_size",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6204,7 +5849,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 671,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[早间开机回流]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 fusion 上把 早间开机回流 的 批处理粒度 从当前基线 188 调至 219.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -6218,7 +5863,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -6228,8 +5873,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -6242,13 +5885,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6269,16 +5909,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 672,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/早间开机回流/dedup_key",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6291,7 +5931,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 672,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[早间开机回流]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 fusion 上把 早间开机回流 的 规范化去重键 从当前基线 188 调至 223.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -6305,7 +5945,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -6315,8 +5955,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -6329,13 +5967,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6356,16 +5991,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 673,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/早间开机回流/retry_backoff",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6378,7 +6013,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 673,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[早间开机回流]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 fusion 上把 早间开机回流 的 指数退避重试 从当前基线 188 调至 227.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -6392,7 +6027,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -6402,8 +6037,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -6416,13 +6049,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6443,16 +6073,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 674,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/早间开机回流/lane_split",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6465,7 +6095,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 674,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[早间开机回流]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 fusion 上把 早间开机回流 的 分片并行度 从当前基线 188 调至 231.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -6479,7 +6109,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -6489,8 +6119,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -6503,13 +6131,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6530,16 +6155,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 675,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/早间开机回流/index_shard",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6552,7 +6177,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 675,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[早间开机回流]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 fusion 上把 早间开机回流 的 索引分片与预筛 从当前基线 188 调至 235.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -6566,7 +6191,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -6576,8 +6201,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -6590,13 +6213,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6617,16 +6237,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 676,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/早间开机回流/lease_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6639,7 +6259,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 676,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[早间开机回流]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 fusion 上把 早间开机回流 的 租约与单写者窗口 从当前基线 188 调至 238.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -6653,7 +6273,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -6663,8 +6283,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -6677,13 +6295,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6704,16 +6319,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 677,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/早间开机回流/offload_threshold",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6726,7 +6341,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 677,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[早间开机回流]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 fusion 上把 早间开机回流 的 上云判定阈值 从当前基线 188 调至 242.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -6740,7 +6355,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -6750,8 +6365,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -6764,13 +6377,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6791,16 +6401,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 678,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/早间开机回流/evidence_check",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6813,7 +6423,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 678,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[早间开机回流]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 fusion 上把 早间开机回流 的 证据与回读断言 从当前基线 188 调至 246.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -6827,7 +6437,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -6837,8 +6447,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -6851,13 +6459,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6878,16 +6483,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 679,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/早间开机回流/alert_sla",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6900,7 +6505,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 679,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[早间开机回流]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 fusion 上把 早间开机回流 的 SLA 超时兜底 从当前基线 188 调至 250.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -6914,7 +6519,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -6924,8 +6529,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -6938,13 +6541,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -6965,16 +6565,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 680,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/融合回执与审计/cache_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6987,7 +6587,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 680,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[融合回执与审计]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 fusion 上把 融合回执与审计 的 缓存有效期分级 从当前基线 188 调至 216.2，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -7001,7 +6601,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7011,8 +6611,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7025,13 +6623,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -7052,16 +6647,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 681,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/融合回执与审计/batch_size",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7074,7 +6669,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 681,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[融合回执与审计]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 fusion 上把 融合回执与审计 的 批处理粒度 从当前基线 188 调至 219.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -7088,7 +6683,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7098,8 +6693,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7112,13 +6705,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -7139,16 +6729,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 682,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/融合回执与审计/dedup_key",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7161,7 +6751,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 682,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[融合回执与审计]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 fusion 上把 融合回执与审计 的 规范化去重键 从当前基线 188 调至 223.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -7175,7 +6765,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7185,8 +6775,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7199,13 +6787,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -7226,16 +6811,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 683,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/融合回执与审计/retry_backoff",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7248,7 +6833,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 683,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[融合回执与审计]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 fusion 上把 融合回执与审计 的 指数退避重试 从当前基线 188 调至 227.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -7262,7 +6847,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7272,8 +6857,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7286,13 +6869,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -7313,16 +6893,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 684,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/融合回执与审计/lane_split",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7335,7 +6915,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 684,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[融合回执与审计]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 fusion 上把 融合回执与审计 的 分片并行度 从当前基线 188 调至 231.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -7349,7 +6929,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7359,8 +6939,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7373,13 +6951,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -7400,16 +6975,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 685,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/融合回执与审计/index_shard",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7422,7 +6997,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 685,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[融合回执与审计]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 fusion 上把 融合回执与审计 的 索引分片与预筛 从当前基线 188 调至 235.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -7436,7 +7011,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7446,8 +7021,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7460,13 +7033,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -7487,16 +7057,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 686,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/融合回执与审计/lease_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7509,7 +7079,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 686,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[融合回执与审计]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 fusion 上把 融合回执与审计 的 租约与单写者窗口 从当前基线 188 调至 238.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -7523,7 +7093,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7533,8 +7103,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7547,13 +7115,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -7574,16 +7139,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 687,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/融合回执与审计/offload_threshold",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7596,7 +7161,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 687,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[融合回执与审计]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 fusion 上把 融合回执与审计 的 上云判定阈值 从当前基线 188 调至 242.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -7610,7 +7175,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7620,8 +7185,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7634,13 +7197,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -7661,16 +7221,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 688,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/融合回执与审计/evidence_check",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7683,7 +7243,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 688,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[融合回执与审计]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 fusion 上把 融合回执与审计 的 证据与回读断言 从当前基线 188 调至 246.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -7697,7 +7257,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7707,8 +7267,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7721,13 +7279,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -7748,16 +7303,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 689,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/融合回执与审计/alert_sla",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7770,7 +7325,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 689,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[融合回执与审计]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 fusion 上把 融合回执与审计 的 SLA 超时兜底 从当前基线 188 调至 250.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -7784,7 +7339,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7794,8 +7349,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7808,13 +7361,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -7835,16 +7385,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 690,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/回滚备份校验/cache_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7857,7 +7407,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 690,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[回滚备份校验]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 fusion 上把 回滚备份校验 的 缓存有效期分级 从当前基线 188 调至 216.2，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -7871,7 +7421,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7881,8 +7431,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7895,13 +7443,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -7922,16 +7467,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 691,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/回滚备份校验/batch_size",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7944,7 +7489,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 691,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[回滚备份校验]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 fusion 上把 回滚备份校验 的 批处理粒度 从当前基线 188 调至 219.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -7958,7 +7503,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -7968,8 +7513,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -7982,13 +7525,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -8009,16 +7549,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 692,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/回滚备份校验/dedup_key",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -8031,7 +7571,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 692,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[回滚备份校验]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 fusion 上把 回滚备份校验 的 规范化去重键 从当前基线 188 调至 223.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -8045,7 +7585,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -8055,8 +7595,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -8069,13 +7607,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -8096,16 +7631,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 693,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/回滚备份校验/retry_backoff",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -8118,7 +7653,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 693,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[回滚备份校验]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 fusion 上把 回滚备份校验 的 指数退避重试 从当前基线 188 调至 227.48，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -8132,7 +7667,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -8142,8 +7677,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -8156,13 +7689,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -8183,16 +7713,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 694,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/回滚备份校验/lane_split",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -8205,7 +7735,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 694,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[回滚备份校验]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 fusion 上把 回滚备份校验 的 分片并行度 从当前基线 188 调至 231.24，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -8219,7 +7749,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -8229,8 +7759,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -8243,13 +7771,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -8270,16 +7795,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 695,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/回滚备份校验/index_shard",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -8292,7 +7817,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 695,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[回滚备份校验]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 fusion 上把 回滚备份校验 的 索引分片与预筛 从当前基线 188 调至 235.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -8306,7 +7831,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -8316,8 +7841,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -8330,13 +7853,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -8357,16 +7877,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 696,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/回滚备份校验/lease_ttl",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -8379,7 +7899,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 696,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[回滚备份校验]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 fusion 上把 回滚备份校验 的 租约与单写者窗口 从当前基线 188 调至 238.76，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -8393,7 +7913,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -8403,8 +7923,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -8417,13 +7935,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -8444,16 +7959,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 697,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/回滚备份校验/offload_threshold",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -8466,7 +7981,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 697,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[回滚备份校验]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 fusion 上把 回滚备份校验 的 上云判定阈值 从当前基线 188 调至 242.52，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -8480,7 +7995,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -8490,8 +8005,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -8504,13 +8017,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -8531,16 +8041,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 698,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/回滚备份校验/evidence_check",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -8553,7 +8063,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 698,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[回滚备份校验]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 fusion 上把 回滚备份校验 的 证据与回读断言 从当前基线 188 调至 246.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -8567,7 +8077,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -8577,8 +8087,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -8591,13 +8099,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -8618,16 +8123,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   },
   {
    "shard": 699,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "fusion",
    "plan_id": "fusion/回滚备份校验/alert_sla",
-   "ts": "2027-01-02T03:55:46+00:00",
+   "ts": "2027-01-02T04:42:49+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -8640,7 +8145,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 699,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[融合归总]子面[回滚备份校验]在权威源 state/deep-armor/STATE.json 上当前基线 generation=188（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 fusion 上把 回滚备份校验 的 SLA 超时兜底 从当前基线 188 调至 250.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -8654,7 +8159,7 @@
     },
     "evidence": {
      "authority_file": "state/deep-armor/STATE.json",
-     "authority_bytes": 685,
+     "authority_bytes": 611,
      "metrics": {
       "sources": [
        "local-skill",
@@ -8664,8 +8169,6 @@
        "wb-repair-recipes"
       ],
       "generation": 188,
-      "swarm_shards": 100,
-      "swarm_total": 100,
       "verified_endpoints": 47,
       "models": 172,
       "zero_credit": true,
@@ -8678,13 +8181,10 @@
       "horde_source",
       "level",
       "models",
-      "new_merged_this_hour",
       "new_this_tick",
       "probed_this_tick",
       "providers",
       "sources",
-      "swarm_shards",
-      "swarm_total",
       "target_level",
       "ts",
       "verified_endpoints",
@@ -8705,12 +8205,12 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:46+00:00"
+    "ts": "2027-01-02T04:42:49+00:00"
    }
   }
  ],
  "errors": [],
  "zero_credit": true,
  "wb_restart": false,
- "ts": "2027-01-02T03:55:46+00:00"
+ "ts": "2027-01-02T04:42:49+00:00"
 }
