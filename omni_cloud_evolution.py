@@ -149,26 +149,20 @@ def get_json(blobs, path, default=None):
 
 
 def commit_changes(base_sha, base_tree, changes, message, retries=5):
-    """CAS 原子提交；云端高频并发写入时 409 自动重放最新 tree。"""
+    """E-修复31：逐文件 Contents API CAS PUT，彻底避开高并发下全仓 tree 与
+    PATCH /git/refs/heads/main -> 422 Update is not a fast forward 集体失败。
+    各线写各自 lines/line-NN/ 与 FUSION/line-NN.json 互不冲突；共享文件
+    POOL_MANIFEST.json 由 put_contents 按单文件 sha 乐观锁串行重试。
+    """
     if not changes:
         return None
-    for attempt in range(retries):
-        try:
-            entries = []
-            for rel, raw in changes:
-                b = api("POST", "/git/blobs", {"content": base64.b64encode(raw).decode("ascii"), "encoding": "base64"})
-                entries.append({"path": rel, "mode": "100644", "type": "blob", "sha": b["sha"]})
-            tree = api("POST", "/git/trees", {"base_tree": base_tree, "tree": entries})
-            com = api("POST", "/git/commits", {"message": message, "tree": tree["sha"], "parents": [base_sha]})
-            api("PATCH", "/git/refs/heads/" + BRANCH, {"sha": com["sha"], "force": False})
-            return com["sha"]
-        except RuntimeError as e:
-            if ("-> 409" in str(e) or "not a fast forward" in str(e)) and attempt < retries - 1:
-                base_sha, base_tree, _ = snapshot()
-                time.sleep(0.8 * (attempt + 1))
-                continue
-            raise
-    return None
+    ok = 0
+    for rel, raw in changes:
+        if put_contents(rel, raw, message, retries=max(retries, 6)):
+            ok += 1
+    if ok != len(changes):
+        raise RuntimeError("CONTENTS_CAS_PARTIAL %d/%d" % (ok, len(changes)))
+    return "contents-cas:%d/%d" % (ok, len(changes))
 
 
 def jraw(obj):
