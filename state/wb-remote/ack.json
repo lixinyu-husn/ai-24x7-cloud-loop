@@ -1,54 +1,32 @@
 {
- "sig": "spin_telemetry,concurrency_gate,dns_warm,rclone_converge,z_probe,v3_relief|spin=92|dns=False|z=True|age=1355",
- "cloud_ts": "2027-01-02T04:00:42Z",
- "at": "2027-01-02T04:02:22.922963+00:00",
- "owner": "",
+ "sig": "8dc31bcdf9b9c1b1",
+ "cloud_ts": "2027-01-02T04:39:34.342563+00:00",
+ "at": "2027-01-02T04:40:26.201131+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "spin_telemetry",
-  "concurrency_gate",
   "dns_warm",
-  "rclone_converge",
   "z_probe",
-  "v3_relief"
+  "rebuild_catalog"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 74,
-   "spin_working_2min": 73,
+   "spin_2min": 30,
+   "spin_working_2min": 29,
    "working_sessions": 10,
-   "active_automation_runs": 1,
+   "active_automation_runs": 0,
    "stale_working_sessions": 7,
    "peak_minute_load": 2,
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 121658.0,
-   "monitor_z_age_sec": 238102.8,
-   "breaker_age_sec": 1653.6,
-   "spool_files": 15281,
-   "spool_bytes": 2295683189,
+   "monitor_hot_age_sec": 123914.7,
+   "monitor_z_age_sec": 240359.4,
+   "breaker_age_sec": 3909.6,
+   "spool_files": 14762,
+   "spool_bytes": 2295335683,
    "local_spin_active": true
-  },
-  "concurrency_gate": {
-   "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {},
-    "spin_2min": 72,
-    "working_sessions": 10
-   },
-   "after": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
   },
   "dns_warm": {
    "ok": true,
@@ -57,13 +35,13 @@
    "details": [
     {
      "host": "api.github.com",
-     "ms": 0,
+     "ms": 9,
      "addr": "20.205.243.168"
     },
     {
      "host": "raw.githubusercontent.com",
-     "ms": 0,
-     "addr": "185.199.108.133"
+     "ms": 4,
+     "addr": "185.199.110.133"
     },
     {
      "host": "pypi.org",
@@ -72,37 +50,36 @@
     },
     {
      "host": "registry.npmjs.org",
-     "ms": 0,
-     "addr": "104.16.2.34"
+     "ms": 1,
+     "addr": "104.16.3.34"
     },
     {
      "host": "huggingface.co",
      "ms": 0,
-     "addr": "31.13.87.33"
+     "addr": "128.242.240.218"
     },
     {
      "host": "zzz.wbzai.cn",
-     "ms": 0,
+     "ms": 98,
      "addr": "103.24.218.184"
     }
    ]
-  },
-  "rclone_converge": {
-   "ok": true,
-   "mode": "probe_only",
-   "detail": "rclone binary absent; Z:/ probed instead",
-   "z_visible": true
   },
   "z_probe": {
    "ok": true,
    "bytes": 46,
    "path": "Z:\\Outputs\\.triad\\z-probe.txt"
   },
-  "v3_relief": {
+  "rebuild_catalog": {
    "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "17"
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
