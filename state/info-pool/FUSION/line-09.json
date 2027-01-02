@@ -1,28 +1,24 @@
 {
-  "at": "2027-01-02T10:50:30+00:00",
-  "blindspot_class": "K",
-  "candidates": [],
-  "domain": "边缘计算",
+  "at": "2027-01-02T11:00:28+00:00",
+  "blindspot_class": "B_exit",
+  "candidates": [
+    {
+      "class": "B_exit",
+      "evidence": "line-09 wave=14 src=hn http=0 err=B_exit:TimeoutError",
+      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
+    }
+  ],
+  "domain": "量子信息",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
   "inbox_local_m_version": "v23",
   "inbox_local_p_version": "v24",
-  "iterated_slots_total": 650,
-  "k_delta": 1,
+  "iterated_slots_total": 700,
+  "k_delta": 0,
   "k_items_total": 44,
-  "layer": "平台矩阵",
+  "layer": "语义与内涵层",
   "line": 9,
-  "new_items": [
-    {
-      "domain": "边缘计算",
-      "fp": "445d8170b1bd1ee9",
-      "layer": "平台矩阵",
-      "pid": 80000600,
-      "summary": "",
-      "title": "Weisong Shi",
-      "url": "https://en.wikipedia.org/wiki/Weisong%20Shi"
-    }
-  ],
+  "new_items": [],
   "pool": "信息池",
   "system": "全知系统",
-  "wave": 13
+  "wave": 14
 }
