@@ -4,7 +4,13 @@
  "fuse_due_at": "2027-01-02T05:41:01+00:00",
  "delay_sec": 3600,
  "expected_shards": 1000,
- "fused": false,
+ "fused": true,
  "zero_credit": true,
- "wb_restart": false
+ "wb_restart": false,
+ "fused_at": "2027-01-02T04:42:30+00:00",
+ "fused_report": {
+  "shards_present": 200,
+  "new_dedup_changes": 0,
+  "kb_total": 1000
+ }
 }
