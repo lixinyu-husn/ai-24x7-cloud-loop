@@ -5,19 +5,16 @@
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "dispositions": {
-  "auto_match": 59,
-  "whitelist_ready": 278,
+  "auto_match": 48,
+  "whitelist_ready": 289,
   "monitored": 0
  },
  "auto_match_ids": [
-  "checkpoint/checkpoints/DISK-EXPAND-20261223.md",
-  "checkpoint/checkpoints/QQPRICE-20261226.md",
   "checkpoint/checkpoints/SESSION-MONITOR-20261226.md",
   "checkpoint/checkpoints/TTCLOUD-LOGIN-001.md",
   "checkpoint/checkpoints/WB-BRAIN-SPEED-10000X.md",
   "checkpoint/checkpoints/WB-SESSION-MONITOR-20261227.md",
   "checkpoint/checkpoints/WBSEND-001.md",
-  "checkpoint/checkpoints/Z-PROPFIND-ROOTFIX.md",
   "checkpoint/checkpoints/ZGUARD-001.md",
   "checkpoint/checkpoints/ZMOUNT-20261226.md",
   "dialogue_archive/dialogue-archive/2026-11-23.md",
@@ -37,22 +34,16 @@
   "dialogue_archive/dialogue-archive/2026-12-20.md",
   "dialogue_archive/dialogue-archive/2026-12-21.md",
   "dialogue_archive/dialogue-archive/2026-12-23.md",
-  "dialogue_archive/dialogue-archive/2026-12-24.md",
-  "dialogue_archive/dialogue-archive/2026-12-25.md",
   "dialogue_archive/dialogue-archive/2026-12-26.md",
   "dialogue_archive/dialogue-archive/2026-12-27.md",
-  "skill/bilibili-freeze-rootfix/SKILL.md",
   "skill/campus-autoauth/SKILL.md",
   "skill/campus-portal-fix/SKILL.md",
-  "skill/disk-expander/SKILL.md",
   "skill/isolated-residential-channel/SKILL.md",
-  "skill/local-video-h3-deploy/SKILL.md",
   "skill/muse-zizhu-register/SKILL.md",
   "skill/one-second-sla-guard/SKILL.md",
   "skill/ttcloud-login-fix/SKILL.md",
   "skill/wb-brain-sla-unified/SKILL.md",
   "skill/wb-send-rootfix/SKILL.md",
-  "skill/z-mount-file-loss-fix/SKILL.md",
   "skill/zd-core-guard/SKILL.md",
   "rule/zhudong/anti-hallucination-rules.md",
   "rule/zhudong/anti-hallucination-rules-full.md",
@@ -66,15 +57,13 @@
   "state/state/snapshot.json",
   "recipe/R01-dns-upstream",
   "recipe/R02-dns-warm",
-  "recipe/R03-z-mount-lost",
-  "recipe/R04-rclone-multi",
   "recipe/R05-spin-computeruse"
  ],
  "actions_available": [
-  "concurrency_gate",
-  "spin_telemetry",
+  "v3_relief",
   "rebuild_catalog",
-  "z_probe"
+  "dns_upstream_fix",
+  "guards_keepalive"
  ],
  "catalog_built_at": "2026-12-28 11:59:26"
 }
