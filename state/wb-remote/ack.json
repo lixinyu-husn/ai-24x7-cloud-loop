@@ -1,13 +1,11 @@
 {
- "sig": "ee4032aa7bead608",
- "cloud_ts": "2027-01-02T11:00:50.361035+00:00",
- "at": "2027-01-02T11:01:08.051946+00:00",
- "owner": "WB-TRIAD-B",
+ "sig": "spin_telemetry,concurrency_gate|spin=0|dns=False|z=False|age=1",
+ "cloud_ts": "2027-01-02T11:01:42Z",
+ "at": "2027-01-02T11:01:57.580697+00:00",
+ "owner": "",
  "actions": [
-  "concurrency_gate",
   "spin_telemetry",
-  "v3_relief",
-  "rebuild_catalog"
+  "concurrency_gate"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,9 +20,9 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 146788.0,
-   "monitor_z_age_sec": 263232.8,
-   "breaker_age_sec": 3.6,
+   "monitor_hot_age_sec": 146840.5,
+   "monitor_z_age_sec": 263285.2,
+   "breaker_age_sec": 1.2,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
@@ -47,23 +45,6 @@
    "changes": [],
    "changed_count": 0,
    "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
-  },
-  "v3_relief": {
-   "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "11"
-  },
-  "rebuild_catalog": {
-   "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
