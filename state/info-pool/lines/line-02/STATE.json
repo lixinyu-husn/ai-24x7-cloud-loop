@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/json; charset=utf-8",
+  "content_type": "application/json",
   "decode_complete": true,
-  "domain": "经济与产业",
+  "domain": "教育学习",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T05:31:27+00:00",
   "inbox_local_m_version": "v17",
   "inbox_local_p_version": "v17",
-  "iterated_slots_total": 250,
-  "k_items_total": 18,
-  "layer": "网络基础设施",
+  "iterated_slots_total": 300,
+  "k_items_total": 22,
+  "layer": "实时流",
   "line": 2,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    10000200,
-    10000249
+    10000250,
+    10000299
   ],
   "pool": "信息池",
-  "query": "经济与产业",
-  "source": "wikipedia",
+  "query": "education",
+  "source": "hn",
   "system": "全知系统",
-  "updated_at": "2027-01-02T05:50:37+00:00",
-  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BB%8F%E6%B5%8E%E4%B8%8E%E4%BA%A7%E4%B8%9A&format=json&srlimit=4",
-  "wave": 5
+  "updated_at": "2027-01-02T05:52:38+00:00",
+  "url": "https://hn.algolia.com/api/v1/search?query=education&hitsPerPage=4",
+  "wave": 6
 }
