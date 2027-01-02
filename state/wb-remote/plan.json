@@ -1,11 +1,11 @@
 {
- "cloud_ts": "2027-01-02T09:02:51.237642+00:00",
- "sig": "c192e24883a7e985",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2027-01-02T09:03:41.343792+00:00",
+ "sig": "ceb84d9fa51e43fa",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "guards_keepalive"
+  "noop"
  ],
  "catalog_hits": [
   {
@@ -157,10 +157,10 @@
  ],
  "repair_recipes": [
   {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
   }
  ],
@@ -170,7 +170,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 2,
+ "heartbeat_age_sec": 1,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
