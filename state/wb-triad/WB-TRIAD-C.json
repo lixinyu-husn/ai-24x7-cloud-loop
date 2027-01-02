@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T07:46:03.885110+00:00",
+ "at": "2027-01-02T07:48:25.745894+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,9 +33,9 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    2453
+    45
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [
     "wb-triad-a.yml"
@@ -49,7 +49,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    2457
+    2593
    ],
    "stale": true,
    "inactive": [],
@@ -60,49 +60,23 @@
   }
  ],
  "actions": [
-  "rebuild_catalog",
-  "concurrency_gate",
-  "spin_telemetry",
-  "v3_relief"
+  "noop"
  ],
- "sig": "38e21c8d53d9014b",
+ "sig": "b40293f280f8be33",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
-  },
-  {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
   }
  ],
- "retry_failed_actions": [
-  "rebuild_catalog"
- ],
+ "retry_failed_actions": [],
  "catalog_dispositions": {
   "auto_match": 48,
   "whitelist_ready": 289,
@@ -272,7 +246,8 @@
   },
   {
    "target": "WB-TRIAD-B",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-b.yml",
+   "result": "dispatch_failed:0"
   }
  ],
  "free_model_ok": false,
