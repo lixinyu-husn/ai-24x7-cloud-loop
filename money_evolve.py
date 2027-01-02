@@ -549,6 +549,59 @@ def watchdog():
     return out
 
 
+def dashboard():
+    st = {}
+    try:
+        st = json.load(open(os.path.join(BASE, "local_state.json"), encoding="utf-8"))
+    except Exception:
+        pass
+    obs = st.get("observe", {})
+    patches = st.get("patches", [])
+    rows = "".join("<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (
+        p.get("patch", "-"), p.get("result", "-"), p.get("verify", "-"),
+        ", ".join(p.get("files", [])) or "-") for p in patches) or "<tr><td colspan=4>暂无补丁</td></tr>"
+    log = ""
+    try:
+        lines = open(os.path.join(BASE, "schedule.log"), encoding="utf-8").read().splitlines()[-8:]
+        log = "<br>".join(scrub(x)[:220] for x in lines) or "尚未触发本机定时"
+    except Exception:
+        log = "尚未触发本机定时"
+    html = """<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<title>全知赚钱递归自我改进 · 总控台</title>
+<style>body{font-family:system-ui,'Microsoft YaHei',sans-serif;background:#f6f8fb;color:#182230;margin:0;padding:28px}
+.wrap{max-width:1120px;margin:auto}h1{margin:0 0 6px;font-size:25px}.sub{color:#5b6b80;margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:20px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:16px}.num{font-size:24px;font-weight:800;color:#c0263b}
+.lbl{font-size:12px;color:#64748b;margin-top:4px}table{width:100%%;border-collapse:collapse;background:#fff;border:1px solid #e2e8f0;font-size:13px}
+th,td{padding:9px 12px;border-bottom:1px solid #eef2f7;text-align:left}th{background:#f1f5f9;color:#334155}
+.box{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:16px;margin-top:18px;line-height:1.7;font-size:13px}
+code{background:#f1f5f9;padding:2px 5px;border-radius:4px}</style>
+<div class="wrap"><h1>🗡️ 全知赚钱递归自我改进 · MRSI 总控台</h1>
+<div class="sub">目标锁 %s ｜ 本机每 10 分钟 + 云端 3 分线/融合/守望 ｜ 真值源只读</div>
+<div class="cards">
+<div class="card"><div class="num">¥%.2f / %s 单</div><div class="lbl">真实现金（唯一真值源）</div></div>
+<div class="card"><div class="num">%s</div><div class="lbl">校验通过 %s</div></div>
+<div class="card"><div class="num">%s</div><div class="lbl">组合路径空间</div></div>
+<div class="card"><div class="num">%d / 3</div><div class="lbl">云端物理分线</div></div>
+</div>
+<div class="box"><b>目标锁与硬闸：</b>真值源 sha16=<code>%s</code>；无经营证件（经营码全冻结）、vpn_used=false、补丁白名单 5 文件 + 改前备份 + 全量回归 + 失败回滚。<br>
+<b>活跃通道：</b>%s ｜ <b>冻结通道：</b>%s<br>
+<b>最近证据：</b>%s</div>
+<div class="box"><h3>本机受控补丁记录</h3><table><tr><th>补丁</th><th>结果</th><th>回归</th><th>产物</th></tr>%s</table></div>
+<div class="box"><h3>定时调度日志（末尾）</h3>%s</div>
+</div></html>""" % (
+        GOAL, float(obs.get("cash_cny") or 0.0), obs.get("cash_orders", 0),
+        st.get("verify", "-"), st.get("at", "-"),
+        format(int(obs.get("combination_space") or 0), ","), PHYSICAL_LINES,
+        obs.get("truth_sha16", "-"), ", ".join(obs.get("active_channels", [])) or "-",
+        ", ".join(obs.get("no_license_blocked", [])) or "-",
+        "; ".join(c.get("class", "") for c in st.get("candidates", [])) or "-",
+        rows, log)
+    out = os.path.join(BASE, "dashboard.html")
+    open(out, "w", encoding="utf-8").write(html)
+    return out
+
+
 def selftest():
     h0 = truth_hash()
     checks = []
@@ -575,7 +628,7 @@ def selftest():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["local", "cloud", "fuse", "watchdog", "observe", "status", "selftest"],
+    ap.add_argument("--mode", choices=["local", "cloud", "fuse", "watchdog", "observe", "status", "dashboard", "selftest"],
                     default="local")
     ap.add_argument("--line", type=int, default=1)
     a = ap.parse_args()
@@ -591,6 +644,8 @@ def main():
         print(json.dumps(observe_local(), ensure_ascii=False, indent=2))
     elif a.mode == "status":
         print(json.dumps(get_contents(PFX + "STATE.json")[0], ensure_ascii=False, indent=2))
+    elif a.mode == "dashboard":
+        print(dashboard())
     elif a.mode == "selftest":
         return selftest()
     return 0
