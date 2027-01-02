@@ -1,13 +1,11 @@
 {
- "sig": "38e21c8d53d9014b",
- "cloud_ts": "2027-01-02T07:45:58.880581+00:00",
- "at": "2027-01-02T07:46:16.418144+00:00",
- "owner": "WB-TRIAD-C",
+ "sig": "c9da27a5eb1fd6b4",
+ "cloud_ts": "2027-01-02T07:46:26.618268+00:00",
+ "at": "2027-01-02T07:46:40.718210+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "rebuild_catalog",
-  "concurrency_gate",
-  "spin_telemetry",
-  "v3_relief"
+  "dns_upstream_fix",
+  "guards_keepalive"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,48 +20,24 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 135098.7,
-   "monitor_z_age_sec": 251543.5,
-   "breaker_age_sec": 4.6,
+   "monitor_hot_age_sec": 135122.9,
+   "monitor_z_age_sec": 251567.6,
+   "breaker_age_sec": 1.6,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
   },
-  "rebuild_catalog": {
+  "dns_upstream_fix": {
    "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
+   "verified": true,
+   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "delegated_to": "wb_local_repair.py"
   },
-  "concurrency_gate": {
+  "guards_keepalive": {
    "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {},
-    "spin_2min": 152,
-    "working_sessions": 13
-   },
-   "after": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
-  },
-  "v3_relief": {
-   "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "15"
+   "verified": true,
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=2.639902",
+   "delegated_to": "wb_local_repair.py"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
