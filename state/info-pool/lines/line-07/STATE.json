@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/atom+xml; charset=utf-8",
+  "content_type": "application/json; charset=utf-8",
   "decode_complete": true,
-  "domain": "能源系统",
+  "domain": "空间信息",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T08:43:31+00:00",
   "inbox_local_m_version": "v21",
   "inbox_local_p_version": "v22",
-  "iterated_slots_total": 450,
-  "k_items_total": 21,
-  "layer": "元信息",
+  "iterated_slots_total": 500,
+  "k_items_total": 25,
+  "layer": "授权私有面",
   "line": 7,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    60000400,
-    60000449
+    60000450,
+    60000499
   ],
   "pool": "信息池",
-  "query": "energy system",
-  "source": "arxiv",
+  "query": "空间信息",
+  "source": "wikipedia",
   "system": "全知系统",
-  "updated_at": "2027-01-02T08:49:53+00:00",
-  "url": "https://export.arxiv.org/api/query?search_query=all:energy%20system&max_results=3",
-  "wave": 9
+  "updated_at": "2027-01-02T08:59:46+00:00",
+  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%A9%BA%E9%97%B4%E4%BF%A1%E6%81%AF&format=json&srlimit=4",
+  "wave": 10
 }
