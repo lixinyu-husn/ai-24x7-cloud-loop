@@ -1,13 +1,11 @@
 {
- "sig": "9b79e8dad16341f2",
- "cloud_ts": "2027-01-02T03:55:31.762029+00:00",
- "at": "2027-01-02T03:56:03.661334+00:00",
+ "sig": "b0e0ed6c3c9a5669",
+ "cloud_ts": "2027-01-02T03:56:33.379051+00:00",
+ "at": "2027-01-02T03:56:52.289562+00:00",
  "owner": "WB-TRIAD-B",
  "actions": [
   "v3_relief",
-  "rebuild_catalog",
-  "dns_warm",
-  "z_probe"
+  "rclone_converge"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,11 +20,11 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 121278.8,
-   "monitor_z_age_sec": 237723.6,
-   "breaker_age_sec": 1273.7,
-   "spool_files": 15379,
-   "spool_bytes": 2295743652,
+   "monitor_hot_age_sec": 121331.6,
+   "monitor_z_age_sec": 237776.3,
+   "breaker_age_sec": 1326.5,
+   "spool_files": 15365,
+   "spool_bytes": 2295736134,
    "local_spin_active": true
   },
   "v3_relief": {
@@ -35,58 +33,11 @@
    "never_restart_wb": true,
    "wb_related_process_count": "16"
   },
-  "rebuild_catalog": {
+  "rclone_converge": {
    "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
-   },
-   "coverage_pct": 100.0
-  },
-  "dns_warm": {
-   "ok": true,
-   "resolved": 6,
-   "total": 6,
-   "details": [
-    {
-     "host": "api.github.com",
-     "ms": 0,
-     "addr": "20.205.243.168"
-    },
-    {
-     "host": "raw.githubusercontent.com",
-     "ms": 0,
-     "addr": "185.199.108.133"
-    },
-    {
-     "host": "pypi.org",
-     "ms": 1,
-     "addr": "151.101.64.223"
-    },
-    {
-     "host": "registry.npmjs.org",
-     "ms": 0,
-     "addr": "104.16.2.34"
-    },
-    {
-     "host": "huggingface.co",
-     "ms": 33,
-     "addr": "31.13.87.33"
-    },
-    {
-     "host": "zzz.wbzai.cn",
-     "ms": 83,
-     "addr": "103.24.218.184"
-    }
-   ]
-  },
-  "z_probe": {
-   "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
+   "mode": "probe_only",
+   "detail": "rclone binary absent; Z:/ probed instead",
+   "z_visible": true
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
