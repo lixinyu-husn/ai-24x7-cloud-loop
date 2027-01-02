@@ -1,7 +1,12 @@
 {
-  "at": "2027-01-02T10:48:56+00:00",
+  "at": "2027-01-02T10:50:44+00:00",
   "blindspot_class": "K",
   "candidates": [
+    {
+      "class": "E_dedup",
+      "evidence": "modelscope_events wave=10 指纹全重复",
+      "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
+    },
     {
       "class": "E_ZERO_ORDERS",
       "evidence": "真值源 0 单，缺真实买家付款人",
@@ -10,48 +15,7 @@
   ],
   "inbox_at": "2027-01-02T10:46:18+00:00",
   "line": 2,
-  "new_items": [
-    {
-      "fp": "16b4b0159be25a47",
-      "line": 2,
-      "source": "github_ai_money",
-      "title": "Lucian-haoyue/pcb-cost-doctor",
-      "url": "https://github.com/Lucian-haoyue/pcb-cost-doctor",
-      "wave": 9
-    },
-    {
-      "fp": "5de553cb52f0e595",
-      "line": 2,
-      "source": "github_ai_money",
-      "title": "benethos-hub/officina",
-      "url": "https://github.com/benethos-hub/officina",
-      "wave": 9
-    },
-    {
-      "fp": "f2a576ad5081a9f0",
-      "line": 2,
-      "source": "github_ai_money",
-      "title": "zihengyin5/LocalAgent-Desktop",
-      "url": "https://github.com/zihengyin5/LocalAgent-Desktop",
-      "wave": 9
-    },
-    {
-      "fp": "09170e361ce8ec9c",
-      "line": 2,
-      "source": "github_ai_money",
-      "title": "seeaich/live-status-vscode",
-      "url": "https://github.com/seeaich/live-status-vscode",
-      "wave": 9
-    },
-    {
-      "fp": "0f125513ff355483",
-      "line": 2,
-      "source": "github_ai_money",
-      "title": "SunYi116/autoloop-hub",
-      "url": "https://github.com/SunYi116/autoloop-hub",
-      "wave": 9
-    }
-  ],
-  "source": "github_ai_money",
-  "wave": 9
+  "new_items": [],
+  "source": "modelscope_events",
+  "wave": 10
 }
