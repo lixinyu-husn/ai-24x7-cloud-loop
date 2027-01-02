@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/json; charset=utf-8",
+  "content_type": "application/json",
   "decode_complete": true,
-  "domain": "网络安全",
+  "domain": "分布式系统",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T06:47:16+00:00",
   "inbox_local_m_version": "v18",
   "inbox_local_p_version": "v19",
-  "iterated_slots_total": 350,
-  "k_items_total": 25,
-  "layer": "明面Web",
+  "iterated_slots_total": 400,
+  "k_items_total": 29,
+  "layer": "深网API",
   "line": 5,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    40000300,
-    40000349
+    40000350,
+    40000399
   ],
   "pool": "信息池",
-  "query": "网络安全",
-  "source": "wikipedia",
+  "query": "distributed system",
+  "source": "hn",
   "system": "全知系统",
-  "updated_at": "2027-01-02T06:47:52+00:00",
-  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8&format=json&srlimit=4",
-  "wave": 7
+  "updated_at": "2027-01-02T06:51:44+00:00",
+  "url": "https://hn.algolia.com/api/v1/search?query=distributed%20system&hitsPerPage=4",
+  "wave": 8
 }
