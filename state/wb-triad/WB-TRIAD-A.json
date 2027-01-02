@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T03:54:07.619531+00:00",
+ "at": "2027-01-02T04:41:53.749903+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -33,7 +33,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    447
+    105
    ],
    "stale": false,
    "inactive": [],
@@ -49,9 +49,9 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    129
+    2995
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [
     "wb-triad-c.yml"
@@ -60,33 +60,23 @@
   }
  ],
  "actions": [
-  "v3_relief",
-  "dns_upstream_fix"
+  "noop"
  ],
- "sig": "0a6cf669c79a3edf",
+ "sig": "f93b72958e9fd735",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
+   "escalate": "noop"
   }
  ],
- "retry_failed_actions": [
-  "v3_relief"
- ],
+ "retry_failed_actions": [],
  "catalog_dispositions": {
   "auto_match": 60,
   "whitelist_ready": 277,
