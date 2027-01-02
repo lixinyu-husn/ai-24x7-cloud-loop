@@ -1,46 +1,55 @@
 {
-  "at": "2027-01-02T12:48:37+00:00",
+  "at": "2027-01-02T12:51:57+00:00",
   "blindspot_class": "K",
   "candidates": [],
-  "domain": "产品与工具",
+  "domain": "能源系统",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
   "inbox_local_m_version": "v24",
   "inbox_local_p_version": "v25",
-  "iterated_slots_total": 900,
-  "k_delta": 3,
-  "k_items_total": 60,
-  "layer": "网络基础设施",
+  "iterated_slots_total": 950,
+  "k_delta": 4,
+  "k_items_total": 64,
+  "layer": "实时流",
   "line": 1,
   "new_items": [
     {
-      "domain": "产品与工具",
-      "fp": "6bd9f4e3939e5fc8",
-      "layer": "网络基础设施",
-      "pid": 850,
-      "summary": "",
-      "title": "Software and systems engineering � Tools and methods for product line product management",
-      "url": "https://doi.org/10.3403/30356036u"
+      "domain": "能源系统",
+      "fp": "4061cd5104d193d8",
+      "layer": "实时流",
+      "pid": 900,
+      "summary": "Local home energy management system (HEMS) for Home Assistant. Reuses your Energy dashboard configuration and energy history for easier setup. Plans battery charging and appliance schedules using dyna",
+      "title": "patrickvorgers/open-energy-planner",
+      "url": "https://github.com/patrickvorgers/open-energy-planner"
     },
     {
-      "domain": "产品与工具",
-      "fp": "14223046cf76281b",
-      "layer": "网络基础设施",
-      "pid": 850,
-      "summary": "",
-      "title": "Software and systems engineering � Tools and methods for product line product management",
-      "url": "https://doi.org/10.3403/30356036"
+      "domain": "能源系统",
+      "fp": "11479f05de3e8734",
+      "layer": "实时流",
+      "pid": 900,
+      "summary": "A production-grade time-series forecasting system for the German power grid. Utilizing a Temporal Fusion Transformer (TFT) to predict residual load with 24-hour horizons.",
+      "title": "goravmeghani/Netz-TFT-German-Energy-Grid-Forecaster",
+      "url": "https://github.com/goravmeghani/Netz-TFT-German-Energy-Grid-Forecaster"
     },
     {
-      "domain": "产品与工具",
-      "fp": "f036f078f9be5526",
-      "layer": "网络基础设施",
-      "pid": 850,
-      "summary": "",
-      "title": "Tools to Refine and Screen Product Ideas in New Product Development",
-      "url": "https://doi.org/10.1002/9781118229248.ch8"
+      "domain": "能源系统",
+      "fp": "13631edeca0854b1",
+      "layer": "实时流",
+      "pid": 900,
+      "summary": "Industrial AI solutions architecture for predictive maintenance, operational intelligence, energy optimization, explainable AI and intelligent decision-support systems.",
+      "title": "Habib-AAhsan/industrial-ai-operations",
+      "url": "https://github.com/Habib-AAhsan/industrial-ai-operations"
+    },
+    {
+      "domain": "能源系统",
+      "fp": "2a3959a4d97acd0d",
+      "layer": "实时流",
+      "pid": 900,
+      "summary": "A symbolic aero-structural modeling and simulation framework for Airborne Wind Energy systems.",
+      "title": "OpenSourceAWE/SymbolicAWEModels.jl",
+      "url": "https://github.com/OpenSourceAWE/SymbolicAWEModels.jl"
     }
   ],
   "pool": "信息池",
   "system": "全知系统",
-  "wave": 18
+  "wave": 19
 }
