@@ -1,11 +1,11 @@
 {
-  "at": "2027-01-02T05:49:54+00:00",
-  "dedup_k_items": 29,
+  "at": "2027-01-02T05:56:34+00:00",
+  "dedup_k_items": 27,
   "evolution_candidates": [
     {
       "class": "B_exit",
-      "evidence": "line-08 wave=3 src=arxiv http=0 err=B_exit:TimeoutError",
-      "line": 8,
+      "evidence": "line-07 wave=4 src=arxiv http=0 err=B_exit:TimeoutError",
+      "line": 7,
       "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
     },
     {
@@ -26,33 +26,33 @@
   "lines": [
     {
       "blindspot_class": "K",
-      "domain": "分布式系统",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v17",
-      "k_delta": 4,
-      "layer": "授权私有面",
-      "line": 1,
-      "wave": 4
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "物理前沿",
+      "domain": "边缘计算",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v17",
       "k_delta": 3,
       "layer": "历史归档",
-      "line": 2,
-      "wave": 4
+      "line": 1,
+      "wave": 5
     },
     {
       "blindspot_class": "K",
-      "domain": "产品与工具",
+      "domain": "教育学习",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v16",
+      "inbox_local_p_version": "v17",
       "k_delta": 4,
-      "layer": "网络基础设施",
+      "layer": "实时流",
+      "line": 2,
+      "wave": 6
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "空间信息",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v17",
+      "k_delta": 3,
+      "layer": "非Web互联网",
       "line": 3,
-      "wave": 4
+      "wave": 6
     },
     {
       "blindspot_class": "K",
@@ -85,34 +85,34 @@
       "wave": 4
     },
     {
-      "blindspot_class": "K",
-      "domain": "教育学习",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v16",
-      "k_delta": 4,
-      "layer": "平台矩阵",
-      "line": 7,
-      "wave": 3
-    },
-    {
       "blindspot_class": "B_exit",
-      "domain": "空间信息",
+      "domain": "语言与语义",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v17",
       "k_delta": 0,
       "layer": "语义与内涵层",
-      "line": 8,
-      "wave": 3
+      "line": 7,
+      "wave": 4
     },
     {
       "blindspot_class": "K",
-      "domain": "开源生态",
+      "domain": "社会计算",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v17",
       "k_delta": 4,
-      "layer": "深网API",
-      "line": 9,
+      "layer": "明面Web",
+      "line": 8,
       "wave": 4
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "大模型",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v17",
+      "k_delta": 3,
+      "layer": "社区评论",
+      "line": 9,
+      "wave": 5
     },
     {
       "blindspot_class": "K",
