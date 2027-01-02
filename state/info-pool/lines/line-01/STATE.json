@@ -2,7 +2,7 @@
   "blindspot_class": "K",
   "content_type": "application/json",
   "decode_complete": true,
-  "domain": "经济与产业",
+  "domain": "教育学习",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T08:43:31+00:00",
   "inbox_local_m_version": "v21",
   "inbox_local_p_version": "v22",
-  "iterated_slots_total": 600,
-  "k_items_total": 39,
-  "layer": "深网API",
+  "iterated_slots_total": 650,
+  "k_items_total": 42,
+  "layer": "社区评论",
   "line": 1,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    550,
-    599
+    600,
+    649
   ],
   "pool": "信息池",
-  "query": "economics",
-  "source": "hn",
+  "query": "education",
+  "source": "crossref",
   "system": "全知系统",
-  "updated_at": "2027-01-02T08:49:05+00:00",
-  "url": "https://hn.algolia.com/api/v1/search?query=economics&hitsPerPage=4",
-  "wave": 12
+  "updated_at": "2027-01-02T08:57:24+00:00",
+  "url": "https://api.crossref.org/works?query=education&rows=3",
+  "wave": 13
 }
