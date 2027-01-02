@@ -1,7 +1,26 @@
 {
-  "at": "2027-01-02T06:53:12+00:00",
-  "dedup_k_items": 0,
-  "evolution_candidates": [],
+  "at": "2027-01-02T06:54:23+00:00",
+  "dedup_k_items": 1,
+  "evolution_candidates": [
+    {
+      "class": "E_ZERO_ORDERS",
+      "evidence": "真值源 0 单，缺真实买家付款人",
+      "line": 1,
+      "suggestion": "推进真人实名报名/上架/扫码闸门，禁止自付自收或伪造凭据"
+    },
+    {
+      "class": "E_dedup",
+      "evidence": "github_bounty wave=1 指纹全重复",
+      "line": 3,
+      "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
+    },
+    {
+      "class": "E_ZERO_ORDERS",
+      "evidence": "真值源 0 单，缺真实买家付款人",
+      "line": 3,
+      "suggestion": "推进真人实名报名/上架/扫码闸门，禁止自付自收或伪造凭据"
+    }
+  ],
   "fusion_rule": [
     "目标锁不漂移",
     "内容指纹 sha16 归并",
@@ -13,11 +32,11 @@
   "goal": "MAX_REAL_CASH_WITH_COMPLIANCE_NO_LICENSE",
   "lines": [
     {
-      "blindspot_class": "",
-      "k_delta": 0,
+      "blindspot_class": "K",
+      "k_delta": 1,
       "line": 1,
-      "source": "",
-      "wave": 0
+      "source": "modelscope_events",
+      "wave": 2
     },
     {
       "blindspot_class": "",
@@ -27,11 +46,11 @@
       "wave": 0
     },
     {
-      "blindspot_class": "",
+      "blindspot_class": "K",
       "k_delta": 0,
       "line": 3,
-      "source": "",
-      "wave": 0
+      "source": "github_bounty",
+      "wave": 1
     }
   ],
   "physical_lines": 3,
