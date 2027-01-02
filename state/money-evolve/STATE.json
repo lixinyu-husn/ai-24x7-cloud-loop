@@ -1,17 +1,17 @@
 {
-  "at": "2027-01-02T10:46:18+00:00",
+  "at": "2027-01-02T10:52:44+00:00",
   "candidates": [
-    {
-      "class": "E_dedup",
-      "evidence": "github_bounty wave=12 指纹全重复",
-      "origin": "cloud",
-      "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
-    },
     {
       "class": "E_ZERO_ORDERS",
       "evidence": "真值源 0 单，缺真实买家付款人",
       "origin": "cloud",
       "suggestion": "推进真人实名报名/上架/扫码闸门，禁止自付自收或伪造凭据"
+    },
+    {
+      "class": "E_dedup",
+      "evidence": "github_bounty wave=8 指纹全重复",
+      "origin": "cloud",
+      "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
     },
     {
       "class": "E_ZERO_ORDERS",
@@ -20,7 +20,7 @@
       "patch": "PATCH_REFRESH_PACKS"
     }
   ],
-  "cloud_fusion_at": "2027-01-02T09:56:22+00:00",
+  "cloud_fusion_at": "2027-01-02T10:46:55+00:00",
   "config": {
     "no_license": true,
     "vpn_used": false
@@ -30,9 +30,11 @@
     "active_channels": [
       "alipay_personal_labor"
     ],
-    "at": "2027-01-02T10:42:05+00:00",
+    "at": "2027-01-02T10:52:05+00:00",
+    "atoms": 124,
     "cash_cny": 0.0,
     "cash_orders": 0,
+    "combination_space": 4207929075302400,
     "excluded": 7,
     "goal": "MAX_REAL_CASH_WITH_COMPLIANCE_NO_LICENSE",
     "no_license_blocked": [
@@ -42,7 +44,6 @@
     "projects": 20,
     "truth_intact": true,
     "truth_sha16": "b86402352292af9a",
-    "universe_rc": -1,
     "vpn_used": false
   },
   "patches": [
@@ -53,12 +54,12 @@
         "dashboard.html"
       ],
       "patch": "PATCH_REFRESH_PACKS",
-      "result": "ROLLED_BACK",
-      "verify": "1/2"
+      "result": "ACCEPTED",
+      "verify": "2/2"
     }
   ],
   "truth_intact": true,
   "truth_sha16": "b86402352292af9a",
-  "verify": "1/2",
-  "verify_ok": false
+  "verify": "2/2",
+  "verify_ok": true
 }
