@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T06:47:08.492642+00:00",
+ "at": "2027-01-02T06:48:22.077482+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    95
+    168
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    92
+    165
    ],
    "stale": false,
    "inactive": [],
@@ -62,10 +62,10 @@
  "actions": [
   "rebuild_catalog",
   "guards_keepalive",
-  "concurrency_gate",
-  "spin_telemetry"
+  "v3_relief",
+  "dns_upstream_fix"
  ],
- "sig": "6eebfb5991822f20",
+ "sig": "83a3ec2490a7b4e3",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -86,18 +86,18 @@
    "escalate": "noop"
   },
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
   },
   {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
+   "action": "dns_upstream_fix",
+   "recipe": "R01-dns-upstream",
+   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "escalate": "dns_warm"
   }
  ],
  "retry_failed_actions": [
