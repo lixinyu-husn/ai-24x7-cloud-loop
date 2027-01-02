@@ -98,6 +98,9 @@ def main():
                 hist.append({"id": nonce, "task_id": tid, "ts": receipt["ts"],
                              "rc": receipt["rc"], "out": out[:8000]})
                 patch({"phone_results.jsonl": {"content": json.dumps(hist[-40:], ensure_ascii=False)}})
+                patch({"phone_status.json": {"content": json.dumps(
+                    {"agent": "alive", "last_dispatch": receipt["ts"],
+                     "task_id": tid, "vpn_used": False})}})
                 if has_task:
                     patch({"phone_tasks.json": {"content": json.dumps(rest, ensure_ascii=False)}})
                 break
