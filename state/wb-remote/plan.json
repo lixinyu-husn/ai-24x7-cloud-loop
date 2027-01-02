@@ -1,14 +1,11 @@
 {
- "cloud_ts": "2027-01-02T03:10:14.114690+00:00",
- "sig": "a5035141dbca248b",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2027-01-02T03:10:56.437759+00:00",
+ "sig": "c7438e052f8c5910",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
-  "dns_warm",
-  "z_probe",
-  "rclone_converge",
-  "dns_upstream_fix"
+  "z_probe"
  ],
  "catalog_hits": [
   {
@@ -162,36 +159,17 @@
  ],
  "repair_recipes": [
   {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
-  },
-  {
    "action": "z_probe",
    "recipe": "R03-z-mount-lost",
    "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
    "verify": "Z:/Outputs visible",
    "escalate": "rclone_converge"
-  },
-  {
-   "action": "rclone_converge",
-   "recipe": "R04-rclone-multi",
-   "name": "rclone mount 多实例冲突",
-   "verify": "<=1 rclone mount process and Z visible",
-   "escalate": "z_probe"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
   }
  ],
  "verify_required": true,
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "z_probe"
+ ],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
