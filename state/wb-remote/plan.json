@@ -1,13 +1,14 @@
 {
- "cloud_ts": "2027-01-02T12:04:24.077409+00:00",
- "sig": "a7b1a399fb82b167",
- "owner": "WB-TRIAD-C",
- "role": "C",
+ "cloud_ts": "2027-01-02T12:45:59.160505+00:00",
+ "sig": "ce58c2f9e5a8acec",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
   "concurrency_gate",
-  "spin_telemetry"
+  "spin_telemetry",
+  "v3_relief"
  ],
  "catalog_hits": [
   {
@@ -178,6 +179,13 @@
    "name": "",
    "verify": "",
    "escalate": "noop"
+  },
+  {
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
   }
  ],
  "verify_required": true,
@@ -188,7 +196,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 4,
+ "heartbeat_age_sec": 18,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
