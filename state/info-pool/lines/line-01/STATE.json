@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/json",
+  "content_type": "application/json; charset=utf-8",
   "decode_complete": true,
-  "domain": "网络安全",
+  "domain": "分布式系统",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T04:50:31+00:00",
   "inbox_local_m_version": "v16",
   "inbox_local_p_version": "v17",
-  "iterated_slots_total": 150,
-  "k_items_total": 11,
-  "layer": "元信息",
+  "iterated_slots_total": 200,
+  "k_items_total": 15,
+  "layer": "授权私有面",
   "line": 1,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    100,
-    149
+    150,
+    199
   ],
   "pool": "信息池",
-  "query": "cybersecurity",
-  "source": "crossref",
+  "query": "distributed system",
+  "source": "github",
   "system": "全知系统",
-  "updated_at": "2027-01-02T04:50:43+00:00",
-  "url": "https://api.crossref.org/works?query=cybersecurity&rows=3",
-  "wave": 3
+  "updated_at": "2027-01-02T04:51:42+00:00",
+  "url": "https://api.github.com/search/repositories?q=distributed%20system&sort=updated&per_page=4",
+  "wave": 4
 }
