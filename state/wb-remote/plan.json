@@ -1,14 +1,12 @@
 {
- "cloud_ts": "2027-01-02T06:59:48.997717+00:00",
- "sig": "a71259aa138dbd2b",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2027-01-02T07:00:55.028649+00:00",
+ "sig": "f326950b913ab911",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "rebuild_catalog",
   "v3_relief",
-  "dns_warm",
-  "z_probe"
+  "rebuild_catalog"
  ],
  "catalog_hits": [
   {
@@ -160,13 +158,6 @@
  ],
  "repair_recipes": [
   {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
-  },
-  {
    "action": "v3_relief",
    "recipe": "R22-speed-memory",
    "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
@@ -174,23 +165,17 @@
    "escalate": "guards_keepalive"
   },
   {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
  "verify_required": true,
  "retry_failed_actions": [
-  "rebuild_catalog"
+  "rebuild_catalog",
+  "v3_relief"
  ],
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
