@@ -1,0 +1,28 @@
+{
+  "active_channels": [
+    "alipay_personal_labor"
+  ],
+  "at": "2027-01-02T06:49:19+00:00",
+  "atoms": 117,
+  "cash_orders": 0,
+  "combination_space": 3970384692019200,
+  "goal": "MAX_REAL_CASH_WITH_COMPLIANCE_NO_LICENSE",
+  "no_license_blocked": [
+    "alipay_business_qr",
+    "wechat_sjt"
+  ],
+  "patches": [
+    {
+      "files": [
+        "universe_sample_pack.md",
+        "universe_dashboard.html",
+        "dashboard.html"
+      ],
+      "patch": "PATCH_REFRESH_PACKS",
+      "result": "ACCEPTED",
+      "verify": "3/3"
+    }
+  ],
+  "truth_intact": true,
+  "verify": "3/3"
+}
