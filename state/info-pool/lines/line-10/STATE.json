@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/json",
+  "content_type": "application/json; charset=utf-8",
   "decode_complete": true,
-  "domain": "教育学习",
+  "domain": "语言与语义",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T10:46:39+00:00",
   "inbox_local_m_version": "v23",
   "inbox_local_p_version": "v24",
-  "iterated_slots_total": 700,
-  "k_items_total": 42,
-  "layer": "明面Web",
+  "iterated_slots_total": 750,
+  "k_items_total": 46,
+  "layer": "深网API",
   "line": 10,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    90000650,
-    90000699
+    90000700,
+    90000749
   ],
   "pool": "信息池",
-  "query": "education",
-  "source": "crossref",
+  "query": "linguistics semantics",
+  "source": "github",
   "system": "全知系统",
-  "updated_at": "2027-01-02T10:50:30+00:00",
-  "url": "https://api.crossref.org/works?query=education&rows=3",
-  "wave": 14
+  "updated_at": "2027-01-02T11:01:20+00:00",
+  "url": "https://api.github.com/search/repositories?q=linguistics%20semantics&sort=updated&per_page=4",
+  "wave": 15
 }
