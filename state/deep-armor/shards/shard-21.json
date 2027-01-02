@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-02T02:15:26+00:00",
+ "ts": "2027-01-02T02:30:36+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=abliterated&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:abliterated",
    "hf_weight": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
-   "probed_at": "2027-01-02T02:15:15+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "<|channel>thought\nThinking Process:\n\n1.  **Analyze the Request\n(Reasoning budget exceeded)\nTime to"
+   "probed_at": "2027-01-02T02:30:25+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -29,10 +29,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:abliterated",
    "hf_weight": "koboldcpp/Synchopate-Qwen4-35B-A3B-Abliterated-MaxQ-16GB",
-   "probed_at": "2027-01-02T02:15:15+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2027-01-02T02:30:25+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "The user wants me to reply with \"OK\" only.\n(Reasoning budget exceeded)\nTime to respond now"
   }
  ],
  "zero_credit": true,
