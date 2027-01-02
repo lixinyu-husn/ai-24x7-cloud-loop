@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2027-01-02T02:51:55+00:00",
+ "ts": "2027-01-02T03:09:19+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
@@ -14,15 +14,15 @@
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen4-35B-A3B",
+   "model": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
+   "horde_live_match": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-   "probed_at": "2027-01-02T02:51:44+00:00",
+   "probed_at": "2027-01-02T03:08:58+00:00",
    "status": 200,
    "verified": true,
-   "sample": "OK"
+   "sample": "The user says \"Reply with OK only.\" So I should\n(Reasoning budget exceeded)\nTime to respond now"
   },
   {
    "provider": "HuggingFace",
@@ -31,7 +31,7 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-   "probed_at": "2027-01-02T02:51:44+00:00",
+   "probed_at": "2027-01-02T03:08:58+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -43,58 +43,58 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
-   "probed_at": "2027-01-02T02:51:44+00:00",
+   "probed_at": "2027-01-02T03:08:58+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen4-35B-A3B",
+   "model": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
+   "horde_live_match": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
-   "probed_at": "2027-01-02T02:51:45+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "HTTPError"
+   "probed_at": "2027-01-02T03:08:59+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "The user says \"Reply with OK only.\" So I should\n(Reasoning budget exceeded)\nTime to respond now"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen4-35B-A3B",
+   "model": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
+   "horde_live_match": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
-   "probed_at": "2027-01-02T02:51:46+00:00",
+   "probed_at": "2027-01-02T03:09:03+00:00",
    "status": 200,
    "verified": true,
-   "sample": "OK"
+   "sample": "The user says \"Reply with OK only.\" So I should\n(Reasoning budget exceeded)\nTime to respond now"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen4-35B-A3B",
+   "model": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
+   "horde_live_match": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "SC117/Qwen4-35B-A3B-abliterated-Strata",
-   "probed_at": "2027-01-02T02:51:47+00:00",
+   "probed_at": "2027-01-02T03:09:06+00:00",
    "status": 200,
    "verified": true,
-   "sample": "OK"
+   "sample": "The user says \"Reply with OK only.\" So I should\n(Reasoning budget exceeded)\nTime to respond now"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen4-35B-A3B",
+   "model": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
+   "horde_live_match": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "source": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
-   "probed_at": "2027-01-02T02:51:51+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-02T03:09:08+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
