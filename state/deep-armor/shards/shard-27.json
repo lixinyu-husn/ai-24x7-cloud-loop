@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-02T10:51:02+00:00",
+ "ts": "2027-01-02T11:51:23+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=GGUF&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,29 +18,29 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:GGUF",
    "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
-   "probed_at": "2027-01-02T10:50:51+00:00",
+   "probed_at": "2027-01-02T11:51:13+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen3-0.6B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "source": "horde-live:hf-fallback:GGUF",
+   "hf_weight": "koboldcpp/Qwen3-0.6B",
+   "probed_at": "2027-01-02T11:51:13+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen2.5-Coder-7B-Instruct-Q4_K_L",
+   "model": "koboldcpp/TheDrummer_Rocinante-X-12B-v1-Q4_K_M",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:GGUF",
-   "hf_weight": "koboldcpp/Qwen2.5-Coder-7B-Instruct-Q4_K_L",
-   "probed_at": "2027-01-02T10:50:51+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "source": "horde-live:hf-fallback:GGUF",
-   "hf_weight": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
-   "probed_at": "2027-01-02T10:50:51+00:00",
+   "hf_weight": "koboldcpp/TheDrummer_Rocinante-X-12B-v1-Q4_K_M",
+   "probed_at": "2027-01-02T11:51:13+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
