@@ -2,7 +2,7 @@
   "blindspot_class": "K",
   "content_type": "application/json",
   "decode_complete": true,
-  "domain": "能源系统",
+  "domain": "空间信息",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T05:31:27+00:00",
   "inbox_local_m_version": "v17",
   "inbox_local_p_version": "v17",
-  "iterated_slots_total": 250,
-  "k_items_total": 18,
-  "layer": "实时流",
+  "iterated_slots_total": 300,
+  "k_items_total": 21,
+  "layer": "非Web互联网",
   "line": 3,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    20000200,
-    20000249
+    20000250,
+    20000299
   ],
   "pool": "信息池",
-  "query": "energy system",
-  "source": "hn",
+  "query": "spatial information",
+  "source": "crossref",
   "system": "全知系统",
-  "updated_at": "2027-01-02T05:51:29+00:00",
-  "url": "https://hn.algolia.com/api/v1/search?query=energy%20system&hitsPerPage=4",
-  "wave": 5
+  "updated_at": "2027-01-02T05:53:26+00:00",
+  "url": "https://api.crossref.org/works?query=spatial%20information&rows=3",
+  "wave": 6
 }
