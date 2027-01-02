@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T09:45:38.432242+00:00",
+ "at": "2027-01-02T09:49:39.982909+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -33,9 +33,9 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    2455
+    183
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [
     "wb-triad-b.yml"
@@ -49,9 +49,9 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    2488
+    220
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [
     "wb-triad-c.yml"
@@ -60,17 +60,24 @@
   }
  ],
  "actions": [
+  "rebuild_catalog",
   "concurrency_gate",
   "spin_telemetry",
-  "dns_warm",
-  "z_probe"
+  "dns_warm"
  ],
- "sig": "b981ea29d32d3091",
+ "sig": "b85dc57b16e641cd",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
+  {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
+  },
   {
    "action": "concurrency_gate",
    "recipe": "",
@@ -91,16 +98,11 @@
    "name": "新会话消息发不出去 / DNS 冷缓存",
    "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
    "escalate": "dns_upstream_fix"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "rebuild_catalog"
+ ],
  "catalog_dispositions": {
   "auto_match": 48,
   "whitelist_ready": 289,
