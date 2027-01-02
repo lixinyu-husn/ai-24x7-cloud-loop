@@ -1,29 +1,184 @@
 {
- "cloud_ts": "2027-01-02T13:45:45.704545+00:00",
- "sig": "8dc31bcdf9b9c1b1",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2027-01-02T13:45:49.152326+00:00",
+ "sig": "f8b96234ee4e521b",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "dns_warm",
-  "z_probe",
+  "concurrency_gate",
+  "spin_telemetry",
+  "v3_relief",
   "rebuild_catalog"
  ],
- "catalog_hits": [],
- "repair_recipes": [
+ "catalog_hits": [
   {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
+   "id": "checkpoint/checkpoints/SESSION-MONITOR-20261226.md",
+   "kind": "checkpoint",
+   "title": "id: SESSION-MONITOR-20261226",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
   },
   {
+   "id": "checkpoint/checkpoints/TTCLOUD-LOGIN-001.md",
+   "kind": "checkpoint",
+   "title": "id: TTCLOUD-LOGIN-001",
+   "recipe_id": "R01-dns-upstream",
+   "action": "dns_upstream_fix",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/WB-BRAIN-SPEED-10000X.md",
+   "kind": "checkpoint",
+   "title": "id: WB-BRAIN-SPEED-10000X",
+   "recipe_id": "R22-speed-memory",
+   "action": "v3_relief",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/WB-SESSION-MONITOR-20261227.md",
+   "kind": "checkpoint",
+   "title": "id: WB-SESSION-MONITOR-20261227",
+   "recipe_id": "R05-spin-computeruse",
+   "action": "v3_relief",
+   "verify": "spin_2min <= 30 and breaker alive",
+   "keywords": [
+    "DNS",
+    "alidns"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/WBSEND-001.md",
+   "kind": "checkpoint",
+   "title": "id: WBSEND-001",
+   "recipe_id": "R01-dns-upstream",
+   "action": "dns_upstream_fix",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "keywords": [
+    "DNS",
+    "alidns"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/ZGUARD-001.md",
+   "kind": "checkpoint",
+   "title": "id: ZGUARD-001",
+   "recipe_id": "R15-guard-dead",
+   "action": "guards_keepalive",
+   "verify": "all 8 local guards alive and heartbeat fresh",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/ZMOUNT-20261226.md",
+   "kind": "checkpoint",
+   "title": "id: ZMOUNT-20261226",
+   "recipe_id": "R03-z-mount-lost",
    "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
    "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-23.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-23",
+   "recipe_id": "R11-ui-stall-result",
+   "action": "ui_stall_guard",
+   "verify": "ui_stall_guard alive and renderer stall watch active",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-25.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-25",
+   "recipe_id": "R11-ui-stall-result",
+   "action": "ui_stall_guard",
+   "verify": "ui_stall_guard alive and renderer stall watch active",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-27.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-27",
+   "recipe_id": "R21-lock-screen",
+   "action": "guards_keepalive",
+   "verify": "desktop-shell-guard alive",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-29.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-29",
+   "recipe_id": "R01-dns-upstream",
+   "action": "dns_upstream_fix",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-12-01.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-12-01",
+   "recipe_id": "R02-dns-warm",
+   "action": "dns_warm",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  }
+ ],
+ "repair_recipes": [
+  {
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
   },
   {
    "action": "rebuild_catalog",
@@ -39,7 +194,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 99999,
+ "heartbeat_age_sec": 3,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
