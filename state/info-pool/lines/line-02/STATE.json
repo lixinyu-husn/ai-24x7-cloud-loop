@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/atom+xml; charset=utf-8",
+  "content_type": "application/json; charset=utf-8",
   "decode_complete": true,
-  "domain": "社会计算",
+  "domain": "复杂系统",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T10:46:39+00:00",
   "inbox_local_m_version": "v23",
   "inbox_local_p_version": "v24",
-  "iterated_slots_total": 700,
-  "k_items_total": 50,
-  "layer": "元信息",
+  "iterated_slots_total": 750,
+  "k_items_total": 54,
+  "layer": "授权私有面",
   "line": 2,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    10000650,
-    10000699
+    10000700,
+    10000749
   ],
   "pool": "信息池",
-  "query": "social computing",
-  "source": "arxiv",
+  "query": "复杂系统",
+  "source": "wikipedia",
   "system": "全知系统",
-  "updated_at": "2027-01-02T10:49:06+00:00",
-  "url": "https://export.arxiv.org/api/query?search_query=all:social%20computing&max_results=3",
-  "wave": 14
+  "updated_at": "2027-01-02T10:56:14+00:00",
+  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%A4%8D%E6%9D%82%E7%B3%BB%E7%BB%9F&format=json&srlimit=4",
+  "wave": 15
 }
