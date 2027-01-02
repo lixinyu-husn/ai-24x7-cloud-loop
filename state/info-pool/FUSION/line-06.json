@@ -1,24 +1,55 @@
 {
-  "at": "2027-01-02T06:07:48+00:00",
-  "blindspot_class": "B_exit",
-  "candidates": [
+  "at": "2027-01-02T06:47:41+00:00",
+  "blindspot_class": "K",
+  "candidates": [],
+  "domain": "天文观测",
+  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+  "inbox_local_m_version": "v18",
+  "inbox_local_p_version": "v19",
+  "iterated_slots_total": 300,
+  "k_delta": 4,
+  "k_items_total": 16,
+  "layer": "明面Web",
+  "line": 6,
+  "new_items": [
     {
-      "class": "B_exit",
-      "evidence": "line-06 wave=5 src=arxiv http=0 err=B_exit:TimeoutError",
-      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
+      "domain": "天文观测",
+      "fp": "43dd04f92ecfd559",
+      "layer": "明面Web",
+      "pid": 50000250,
+      "summary": "",
+      "title": "Wang Sichao",
+      "url": "https://en.wikipedia.org/wiki/Wang%20Sichao"
+    },
+    {
+      "domain": "天文观测",
+      "fp": "68eca1b653d685df",
+      "layer": "明面Web",
+      "pid": 50000250,
+      "summary": "",
+      "title": "Solar eclipse of June 11, 1983",
+      "url": "https://en.wikipedia.org/wiki/Solar%20eclipse%20of%20June%2011%2C%201983"
+    },
+    {
+      "domain": "天文观测",
+      "fp": "87b7f82467e783d7",
+      "layer": "明面Web",
+      "pid": 50000250,
+      "summary": "",
+      "title": "Hongmeng project",
+      "url": "https://en.wikipedia.org/wiki/Hongmeng%20project"
+    },
+    {
+      "domain": "天文观测",
+      "fp": "d3fb5f976e6e4c22",
+      "layer": "明面Web",
+      "pid": 50000250,
+      "summary": "",
+      "title": "Zhu Nenghong",
+      "url": "https://en.wikipedia.org/wiki/Zhu%20Nenghong"
     }
   ],
-  "domain": "材料科学",
-  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-  "inbox_local_m_version": "v17",
-  "inbox_local_p_version": "v18",
-  "iterated_slots_total": 250,
-  "k_delta": 0,
-  "k_items_total": 12,
-  "layer": "语义与内涵层",
-  "line": 6,
-  "new_items": [],
   "pool": "信息池",
   "system": "全知系统",
-  "wave": 5
+  "wave": 6
 }
