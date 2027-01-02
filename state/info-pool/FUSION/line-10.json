@@ -1,46 +1,24 @@
 {
-  "at": "2027-01-02T04:52:18+00:00",
+  "at": "2027-01-02T04:54:28+00:00",
   "blindspot_class": "K",
-  "candidates": [],
-  "domain": "边缘计算",
+  "candidates": [
+    {
+      "class": "E_probe",
+      "evidence": "line-10 wave=7 src=wikipedia http=200 语义条目 0 (query=量子信息)",
+      "suggestion": "血缘枯竭换探针：英文库用英文 query，中文源保留中文词项；不得把零新增判为已穷尽"
+    }
+  ],
+  "domain": "量子信息",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
   "inbox_local_m_version": "v16",
   "inbox_local_p_version": "v17",
-  "iterated_slots_total": 300,
-  "k_delta": 3,
+  "iterated_slots_total": 350,
+  "k_delta": 0,
   "k_items_total": 18,
-  "layer": "元信息",
+  "layer": "授权私有面",
   "line": 10,
-  "new_items": [
-    {
-      "domain": "边缘计算",
-      "fp": "9ceb8b56e349e47d",
-      "layer": "元信息",
-      "pid": 90000250,
-      "summary": "",
-      "title": "EdgeFaaS: A Function-based Framework for Edge Computing",
-      "url": "http://arxiv.org/abs/2607.14489v1"
-    },
-    {
-      "domain": "边缘计算",
-      "fp": "0bee5b600a1e43bf",
-      "layer": "元信息",
-      "pid": 90000250,
-      "summary": "",
-      "title": "Edge-state enhanced transport in a 2-dimensional quantum walk",
-      "url": "http://arxiv.org/abs/1411.3958v3"
-    },
-    {
-      "domain": "边缘计算",
-      "fp": "957517c70b800221",
-      "layer": "元信息",
-      "pid": 90000250,
-      "summary": "",
-      "title": "Automating Multi-Tenancy Performance Evaluation on Edge Compute Nodes",
-      "url": "http://arxiv.org/abs/2506.10461v1"
-    }
-  ],
+  "new_items": [],
   "pool": "信息池",
   "system": "全知系统",
-  "wave": 6
+  "wave": 7
 }
