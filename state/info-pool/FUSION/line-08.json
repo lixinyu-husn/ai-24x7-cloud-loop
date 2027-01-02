@@ -1,55 +1,24 @@
 {
-  "at": "2027-01-02T07:48:36+00:00",
-  "blindspot_class": "K",
-  "candidates": [],
-  "domain": "信息科学",
-  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-  "inbox_local_m_version": "v20",
-  "inbox_local_p_version": "v20",
-  "iterated_slots_total": 450,
-  "k_delta": 4,
-  "k_items_total": 29,
-  "layer": "授权私有面",
-  "line": 8,
-  "new_items": [
+  "at": "2027-01-02T09:00:49+00:00",
+  "blindspot_class": "B_exit",
+  "candidates": [
     {
-      "domain": "信息科学",
-      "fp": "9450b58721959fe5",
-      "layer": "授权私有面",
-      "pid": 70000400,
-      "summary": "",
-      "title": "Tsinghua University",
-      "url": "https://en.wikipedia.org/wiki/Tsinghua%20University"
-    },
-    {
-      "domain": "信息科学",
-      "fp": "e010b7f60ac6f806",
-      "layer": "授权私有面",
-      "pid": 70000400,
-      "summary": "",
-      "title": "Yanshan University",
-      "url": "https://en.wikipedia.org/wiki/Yanshan%20University"
-    },
-    {
-      "domain": "信息科学",
-      "fp": "eb7d4b141d483785",
-      "layer": "授权私有面",
-      "pid": 70000400,
-      "summary": "",
-      "title": "Weilaikexuechengbei (Future Science City North) station",
-      "url": "https://en.wikipedia.org/wiki/Weilaikexuechengbei%20%28Future%20Science%20City%20North%29%20station"
-    },
-    {
-      "domain": "信息科学",
-      "fp": "7f87b2da85ab85ed",
-      "layer": "授权私有面",
-      "pid": 70000400,
-      "summary": "",
-      "title": "Peking University",
-      "url": "https://en.wikipedia.org/wiki/Peking%20University"
+      "class": "B_exit",
+      "evidence": "line-08 wave=10 src=hn http=0 err=B_exit:TimeoutError",
+      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
     }
   ],
+  "domain": "知识图谱",
+  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+  "inbox_local_m_version": "v21",
+  "inbox_local_p_version": "v22",
+  "iterated_slots_total": 500,
+  "k_delta": 0,
+  "k_items_total": 29,
+  "layer": "历史归档",
+  "line": 8,
+  "new_items": [],
   "pool": "信息池",
   "system": "全知系统",
-  "wave": 9
+  "wave": 10
 }
