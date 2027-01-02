@@ -1,1 +1,91 @@
-{"ts": "2027-01-02 11:44:25", "cloud_ts": "2027-01-02T03:43:33.472012+00:00", "sig": "531a94b62745fad4", "triad_owner": "WB-TRIAD-A", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": true, "receipts": [{"at": "2027-01-02 11:44:24", "action": "dns_warm", "ok": true, "verified": true, "evidence": "warm=4 bad=[]", "error": "", "wb_pids": [15816, 18988, 19984, 20212, 20612, 21624, 23696, 24836, 25024, 26508, 28944, 29600, 32960, 33728, 34580], "wb_untouched": true}, {"at": "2027-01-02 11:44:24", "action": "z_probe", "ok": true, "verified": true, "evidence": "Z:/Outputs visible=True", "error": "", "wb_pids": [15816, 18988, 19984, 20212, 20612, 21624, 23696, 24836, 25024, 26508, 28944, 29600, 32960, 33728, 34580], "wb_untouched": true}], "actions": ["dns_warm", "z_probe"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [15816, 18988, 19984, 20212, 20612, 21624, 23696, 24836, 25024, 26508, 28944, 29600, 32960, 33728, 34580]}
+{
+ "sig": "79f6764726558ebe",
+ "cloud_ts": "2027-01-02T03:40:19.467560+00:00",
+ "at": "2027-01-02T03:45:08.083324+00:00",
+ "owner": "WB-TRIAD-A",
+ "actions": [
+  "dns_warm",
+  "z_probe",
+  "rclone_converge",
+  "dns_upstream_fix"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 18,
+   "spin_working_2min": 18,
+   "working_sessions": 9,
+   "active_automation_runs": 1,
+   "stale_working_sessions": 7,
+   "peak_minute_load": 2,
+   "peak_minute": 0,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 120408.6,
+   "monitor_z_age_sec": 236853.5,
+   "breaker_age_sec": 403.6,
+   "spool_files": 15572,
+   "spool_bytes": 2295863225,
+   "local_spin_active": true
+  },
+  "dns_warm": {
+   "ok": true,
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 25,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 40,
+     "addr": "185.199.108.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 0,
+     "addr": "151.101.64.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 1,
+     "addr": "104.16.7.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 61,
+     "addr": "202.160.130.52"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 91,
+     "addr": "103.24.218.184"
+    }
+   ]
+  },
+  "z_probe": {
+   "ok": true,
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
+  },
+  "rclone_converge": {
+   "ok": true,
+   "mode": "probe_only",
+   "detail": "rclone binary absent; Z:/ probed instead",
+   "z_visible": true
+  },
+  "dns_upstream_fix": {
+   "ok": true,
+   "verified": true,
+   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "delegated_to": "wb_local_repair.py"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
