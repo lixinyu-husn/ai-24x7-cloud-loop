@@ -1,6 +1,6 @@
 {
  "group": 8,
- "batch_id": "b-20270102T035343Z",
+ "batch_id": "b-20270102T044101Z",
  "range": [
   800,
   900
@@ -11,10 +11,10 @@
   {
    "shard": 800,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/看门狗自愈/cache_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -27,21 +27,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 800,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 automation_bridge 上把 看门狗自愈 的 缓存有效期分级 从当前基线 3483 调至 4005.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 automation_bridge 上把 看门狗自愈 的 缓存有效期分级 从当前基线 3484 调至 4006.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4005.45,
+     "value": 3484,
+     "target": 4006.6,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -70,16 +70,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 801,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/看门狗自愈/batch_size",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -92,21 +92,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 801,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 automation_bridge 上把 看门狗自愈 的 批处理粒度 从当前基线 3483 调至 4075.11，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 automation_bridge 上把 看门狗自愈 的 批处理粒度 从当前基线 3484 调至 4076.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4075.11,
+     "value": 3484,
+     "target": 4076.28,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -135,16 +135,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 802,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/看门狗自愈/dedup_key",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -157,21 +157,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 802,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 automation_bridge 上把 看门狗自愈 的 规范化去重键 从当前基线 3483 调至 4144.77，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 automation_bridge 上把 看门狗自愈 的 规范化去重键 从当前基线 3484 调至 4145.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4144.77,
+     "value": 3484,
+     "target": 4145.96,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -200,16 +200,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 803,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/看门狗自愈/retry_backoff",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -222,21 +222,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 803,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 automation_bridge 上把 看门狗自愈 的 指数退避重试 从当前基线 3483 调至 4214.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 automation_bridge 上把 看门狗自愈 的 指数退避重试 从当前基线 3484 调至 4215.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4214.43,
+     "value": 3484,
+     "target": 4215.64,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -265,16 +265,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 804,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/看门狗自愈/lane_split",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -287,21 +287,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 804,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 automation_bridge 上把 看门狗自愈 的 分片并行度 从当前基线 3483 调至 4284.09，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 automation_bridge 上把 看门狗自愈 的 分片并行度 从当前基线 3484 调至 4285.32，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4284.09,
+     "value": 3484,
+     "target": 4285.32,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -330,16 +330,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 805,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/看门狗自愈/index_shard",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -352,21 +352,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 805,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 automation_bridge 上把 看门狗自愈 的 索引分片与预筛 从当前基线 3483 调至 4353.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 automation_bridge 上把 看门狗自愈 的 索引分片与预筛 从当前基线 3484 调至 4355.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4353.75,
+     "value": 3484,
+     "target": 4355.0,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -395,16 +395,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 806,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/看门狗自愈/lease_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -417,21 +417,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 806,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 automation_bridge 上把 看门狗自愈 的 租约与单写者窗口 从当前基线 3483 调至 4423.41，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 automation_bridge 上把 看门狗自愈 的 租约与单写者窗口 从当前基线 3484 调至 4424.68，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4423.41,
+     "value": 3484,
+     "target": 4424.68,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -460,16 +460,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 807,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/看门狗自愈/offload_threshold",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -482,21 +482,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 807,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 automation_bridge 上把 看门狗自愈 的 上云判定阈值 从当前基线 3483 调至 4493.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 automation_bridge 上把 看门狗自愈 的 上云判定阈值 从当前基线 3484 调至 4494.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4493.07,
+     "value": 3484,
+     "target": 4494.36,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -525,16 +525,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 808,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/看门狗自愈/evidence_check",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -547,21 +547,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 808,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 automation_bridge 上把 看门狗自愈 的 证据与回读断言 从当前基线 3483 调至 4562.73，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 automation_bridge 上把 看门狗自愈 的 证据与回读断言 从当前基线 3484 调至 4564.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4562.73,
+     "value": 3484,
+     "target": 4564.04,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -590,16 +590,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 809,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/看门狗自愈/alert_sla",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -612,21 +612,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 809,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 automation_bridge 上把 看门狗自愈 的 SLA 超时兜底 从当前基线 3483 调至 4632.39，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[看门狗自愈]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 automation_bridge 上把 看门狗自愈 的 SLA 超时兜底 从当前基线 3484 调至 4633.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4632.39,
+     "value": 3484,
+     "target": 4633.72,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -655,16 +655,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 810,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/心跳与活性探测/cache_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -677,21 +677,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 810,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 automation_bridge 上把 心跳与活性探测 的 缓存有效期分级 从当前基线 3483 调至 4005.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 automation_bridge 上把 心跳与活性探测 的 缓存有效期分级 从当前基线 3484 调至 4006.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4005.45,
+     "value": 3484,
+     "target": 4006.6,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -720,16 +720,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 811,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/心跳与活性探测/batch_size",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -742,21 +742,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 811,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 automation_bridge 上把 心跳与活性探测 的 批处理粒度 从当前基线 3483 调至 4075.11，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 automation_bridge 上把 心跳与活性探测 的 批处理粒度 从当前基线 3484 调至 4076.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4075.11,
+     "value": 3484,
+     "target": 4076.28,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -785,16 +785,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 812,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/心跳与活性探测/dedup_key",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -807,21 +807,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 812,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 automation_bridge 上把 心跳与活性探测 的 规范化去重键 从当前基线 3483 调至 4144.77，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 automation_bridge 上把 心跳与活性探测 的 规范化去重键 从当前基线 3484 调至 4145.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4144.77,
+     "value": 3484,
+     "target": 4145.96,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -850,16 +850,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 813,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/心跳与活性探测/retry_backoff",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -872,21 +872,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 813,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 automation_bridge 上把 心跳与活性探测 的 指数退避重试 从当前基线 3483 调至 4214.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 automation_bridge 上把 心跳与活性探测 的 指数退避重试 从当前基线 3484 调至 4215.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4214.43,
+     "value": 3484,
+     "target": 4215.64,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -915,16 +915,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 814,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/心跳与活性探测/lane_split",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -937,21 +937,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 814,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 automation_bridge 上把 心跳与活性探测 的 分片并行度 从当前基线 3483 调至 4284.09，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 automation_bridge 上把 心跳与活性探测 的 分片并行度 从当前基线 3484 调至 4285.32，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4284.09,
+     "value": 3484,
+     "target": 4285.32,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -980,16 +980,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 815,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/心跳与活性探测/index_shard",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1002,21 +1002,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 815,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 automation_bridge 上把 心跳与活性探测 的 索引分片与预筛 从当前基线 3483 调至 4353.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 automation_bridge 上把 心跳与活性探测 的 索引分片与预筛 从当前基线 3484 调至 4355.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4353.75,
+     "value": 3484,
+     "target": 4355.0,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1045,16 +1045,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 816,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/心跳与活性探测/lease_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1067,21 +1067,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 816,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 automation_bridge 上把 心跳与活性探测 的 租约与单写者窗口 从当前基线 3483 调至 4423.41，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 automation_bridge 上把 心跳与活性探测 的 租约与单写者窗口 从当前基线 3484 调至 4424.68，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4423.41,
+     "value": 3484,
+     "target": 4424.68,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1110,16 +1110,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 817,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/心跳与活性探测/offload_threshold",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1132,21 +1132,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 817,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 automation_bridge 上把 心跳与活性探测 的 上云判定阈值 从当前基线 3483 调至 4493.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 automation_bridge 上把 心跳与活性探测 的 上云判定阈值 从当前基线 3484 调至 4494.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4493.07,
+     "value": 3484,
+     "target": 4494.36,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1175,16 +1175,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 818,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/心跳与活性探测/evidence_check",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1197,21 +1197,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 818,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 automation_bridge 上把 心跳与活性探测 的 证据与回读断言 从当前基线 3483 调至 4562.73，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 automation_bridge 上把 心跳与活性探测 的 证据与回读断言 从当前基线 3484 调至 4564.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4562.73,
+     "value": 3484,
+     "target": 4564.04,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1240,16 +1240,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 819,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/心跳与活性探测/alert_sla",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1262,21 +1262,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 819,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 automation_bridge 上把 心跳与活性探测 的 SLA 超时兜底 从当前基线 3483 调至 4632.39，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[心跳与活性探测]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 automation_bridge 上把 心跳与活性探测 的 SLA 超时兜底 从当前基线 3484 调至 4633.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4632.39,
+     "value": 3484,
+     "target": 4633.72,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1305,16 +1305,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 820,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/弹窗守护/cache_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1327,21 +1327,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 820,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 automation_bridge 上把 弹窗守护 的 缓存有效期分级 从当前基线 3483 调至 4005.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 automation_bridge 上把 弹窗守护 的 缓存有效期分级 从当前基线 3484 调至 4006.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4005.45,
+     "value": 3484,
+     "target": 4006.6,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1370,16 +1370,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 821,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/弹窗守护/batch_size",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1392,21 +1392,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 821,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 automation_bridge 上把 弹窗守护 的 批处理粒度 从当前基线 3483 调至 4075.11，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 automation_bridge 上把 弹窗守护 的 批处理粒度 从当前基线 3484 调至 4076.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4075.11,
+     "value": 3484,
+     "target": 4076.28,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1435,16 +1435,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 822,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/弹窗守护/dedup_key",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1457,21 +1457,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 822,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 automation_bridge 上把 弹窗守护 的 规范化去重键 从当前基线 3483 调至 4144.77，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 automation_bridge 上把 弹窗守护 的 规范化去重键 从当前基线 3484 调至 4145.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4144.77,
+     "value": 3484,
+     "target": 4145.96,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1500,16 +1500,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 823,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/弹窗守护/retry_backoff",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1522,21 +1522,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 823,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 automation_bridge 上把 弹窗守护 的 指数退避重试 从当前基线 3483 调至 4214.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 automation_bridge 上把 弹窗守护 的 指数退避重试 从当前基线 3484 调至 4215.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4214.43,
+     "value": 3484,
+     "target": 4215.64,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1565,16 +1565,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 824,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/弹窗守护/lane_split",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1587,21 +1587,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 824,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 automation_bridge 上把 弹窗守护 的 分片并行度 从当前基线 3483 调至 4284.09，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 automation_bridge 上把 弹窗守护 的 分片并行度 从当前基线 3484 调至 4285.32，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4284.09,
+     "value": 3484,
+     "target": 4285.32,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1630,16 +1630,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 825,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/弹窗守护/index_shard",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1652,21 +1652,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 825,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 automation_bridge 上把 弹窗守护 的 索引分片与预筛 从当前基线 3483 调至 4353.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 automation_bridge 上把 弹窗守护 的 索引分片与预筛 从当前基线 3484 调至 4355.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4353.75,
+     "value": 3484,
+     "target": 4355.0,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1695,16 +1695,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 826,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/弹窗守护/lease_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1717,21 +1717,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 826,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 automation_bridge 上把 弹窗守护 的 租约与单写者窗口 从当前基线 3483 调至 4423.41，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 automation_bridge 上把 弹窗守护 的 租约与单写者窗口 从当前基线 3484 调至 4424.68，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4423.41,
+     "value": 3484,
+     "target": 4424.68,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1760,16 +1760,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 827,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/弹窗守护/offload_threshold",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1782,21 +1782,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 827,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 automation_bridge 上把 弹窗守护 的 上云判定阈值 从当前基线 3483 调至 4493.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 automation_bridge 上把 弹窗守护 的 上云判定阈值 从当前基线 3484 调至 4494.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4493.07,
+     "value": 3484,
+     "target": 4494.36,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1825,16 +1825,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 828,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/弹窗守护/evidence_check",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1847,21 +1847,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 828,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 automation_bridge 上把 弹窗守护 的 证据与回读断言 从当前基线 3483 调至 4562.73，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 automation_bridge 上把 弹窗守护 的 证据与回读断言 从当前基线 3484 调至 4564.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4562.73,
+     "value": 3484,
+     "target": 4564.04,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1890,16 +1890,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 829,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/弹窗守护/alert_sla",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1912,21 +1912,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 829,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 automation_bridge 上把 弹窗守护 的 SLA 超时兜底 从当前基线 3483 调至 4632.39，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[弹窗守护]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 automation_bridge 上把 弹窗守护 的 SLA 超时兜底 从当前基线 3484 调至 4633.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4632.39,
+     "value": 3484,
+     "target": 4633.72,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -1955,16 +1955,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 830,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/常驻守护进程/cache_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1977,21 +1977,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 830,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 automation_bridge 上把 常驻守护进程 的 缓存有效期分级 从当前基线 3483 调至 4005.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 automation_bridge 上把 常驻守护进程 的 缓存有效期分级 从当前基线 3484 调至 4006.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4005.45,
+     "value": 3484,
+     "target": 4006.6,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2020,16 +2020,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 831,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/常驻守护进程/batch_size",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2042,21 +2042,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 831,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 automation_bridge 上把 常驻守护进程 的 批处理粒度 从当前基线 3483 调至 4075.11，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 automation_bridge 上把 常驻守护进程 的 批处理粒度 从当前基线 3484 调至 4076.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4075.11,
+     "value": 3484,
+     "target": 4076.28,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2085,16 +2085,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 832,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/常驻守护进程/dedup_key",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2107,21 +2107,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 832,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 automation_bridge 上把 常驻守护进程 的 规范化去重键 从当前基线 3483 调至 4144.77，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 automation_bridge 上把 常驻守护进程 的 规范化去重键 从当前基线 3484 调至 4145.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4144.77,
+     "value": 3484,
+     "target": 4145.96,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2150,16 +2150,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 833,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/常驻守护进程/retry_backoff",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2172,21 +2172,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 833,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 automation_bridge 上把 常驻守护进程 的 指数退避重试 从当前基线 3483 调至 4214.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 automation_bridge 上把 常驻守护进程 的 指数退避重试 从当前基线 3484 调至 4215.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4214.43,
+     "value": 3484,
+     "target": 4215.64,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2215,16 +2215,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 834,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/常驻守护进程/lane_split",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2237,21 +2237,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 834,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 automation_bridge 上把 常驻守护进程 的 分片并行度 从当前基线 3483 调至 4284.09，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 automation_bridge 上把 常驻守护进程 的 分片并行度 从当前基线 3484 调至 4285.32，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4284.09,
+     "value": 3484,
+     "target": 4285.32,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2280,16 +2280,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 835,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/常驻守护进程/index_shard",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2302,21 +2302,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 835,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 automation_bridge 上把 常驻守护进程 的 索引分片与预筛 从当前基线 3483 调至 4353.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 automation_bridge 上把 常驻守护进程 的 索引分片与预筛 从当前基线 3484 调至 4355.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4353.75,
+     "value": 3484,
+     "target": 4355.0,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2345,16 +2345,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 836,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/常驻守护进程/lease_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2367,21 +2367,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 836,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 automation_bridge 上把 常驻守护进程 的 租约与单写者窗口 从当前基线 3483 调至 4423.41，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 automation_bridge 上把 常驻守护进程 的 租约与单写者窗口 从当前基线 3484 调至 4424.68，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4423.41,
+     "value": 3484,
+     "target": 4424.68,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2410,16 +2410,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 837,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/常驻守护进程/offload_threshold",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2432,21 +2432,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 837,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 automation_bridge 上把 常驻守护进程 的 上云判定阈值 从当前基线 3483 调至 4493.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 automation_bridge 上把 常驻守护进程 的 上云判定阈值 从当前基线 3484 调至 4494.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4493.07,
+     "value": 3484,
+     "target": 4494.36,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2475,16 +2475,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 838,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/常驻守护进程/evidence_check",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2497,21 +2497,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 838,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 automation_bridge 上把 常驻守护进程 的 证据与回读断言 从当前基线 3483 调至 4562.73，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 automation_bridge 上把 常驻守护进程 的 证据与回读断言 从当前基线 3484 调至 4564.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4562.73,
+     "value": 3484,
+     "target": 4564.04,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2540,16 +2540,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 839,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/常驻守护进程/alert_sla",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2562,21 +2562,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 839,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 automation_bridge 上把 常驻守护进程 的 SLA 超时兜底 从当前基线 3483 调至 4632.39，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[常驻守护进程]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 automation_bridge 上把 常驻守护进程 的 SLA 超时兜底 从当前基线 3484 调至 4633.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4632.39,
+     "value": 3484,
+     "target": 4633.72,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2605,16 +2605,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 840,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/异常告警分级/cache_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2627,21 +2627,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 840,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 automation_bridge 上把 异常告警分级 的 缓存有效期分级 从当前基线 3483 调至 4005.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 automation_bridge 上把 异常告警分级 的 缓存有效期分级 从当前基线 3484 调至 4006.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4005.45,
+     "value": 3484,
+     "target": 4006.6,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2670,16 +2670,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 841,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/异常告警分级/batch_size",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2692,21 +2692,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 841,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 automation_bridge 上把 异常告警分级 的 批处理粒度 从当前基线 3483 调至 4075.11，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 automation_bridge 上把 异常告警分级 的 批处理粒度 从当前基线 3484 调至 4076.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4075.11,
+     "value": 3484,
+     "target": 4076.28,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2735,16 +2735,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 842,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/异常告警分级/dedup_key",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2757,21 +2757,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 842,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 automation_bridge 上把 异常告警分级 的 规范化去重键 从当前基线 3483 调至 4144.77，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 automation_bridge 上把 异常告警分级 的 规范化去重键 从当前基线 3484 调至 4145.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4144.77,
+     "value": 3484,
+     "target": 4145.96,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2800,16 +2800,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 843,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/异常告警分级/retry_backoff",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2822,21 +2822,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 843,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 automation_bridge 上把 异常告警分级 的 指数退避重试 从当前基线 3483 调至 4214.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 automation_bridge 上把 异常告警分级 的 指数退避重试 从当前基线 3484 调至 4215.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4214.43,
+     "value": 3484,
+     "target": 4215.64,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2865,16 +2865,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 844,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/异常告警分级/lane_split",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2887,21 +2887,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 844,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 automation_bridge 上把 异常告警分级 的 分片并行度 从当前基线 3483 调至 4284.09，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 automation_bridge 上把 异常告警分级 的 分片并行度 从当前基线 3484 调至 4285.32，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4284.09,
+     "value": 3484,
+     "target": 4285.32,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2930,16 +2930,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 845,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/异常告警分级/index_shard",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2952,21 +2952,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 845,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 automation_bridge 上把 异常告警分级 的 索引分片与预筛 从当前基线 3483 调至 4353.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 automation_bridge 上把 异常告警分级 的 索引分片与预筛 从当前基线 3484 调至 4355.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4353.75,
+     "value": 3484,
+     "target": 4355.0,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -2995,16 +2995,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 846,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/异常告警分级/lease_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3017,21 +3017,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 846,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 automation_bridge 上把 异常告警分级 的 租约与单写者窗口 从当前基线 3483 调至 4423.41，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 automation_bridge 上把 异常告警分级 的 租约与单写者窗口 从当前基线 3484 调至 4424.68，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4423.41,
+     "value": 3484,
+     "target": 4424.68,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3060,16 +3060,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 847,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/异常告警分级/offload_threshold",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3082,21 +3082,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 847,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 automation_bridge 上把 异常告警分级 的 上云判定阈值 从当前基线 3483 调至 4493.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 automation_bridge 上把 异常告警分级 的 上云判定阈值 从当前基线 3484 调至 4494.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4493.07,
+     "value": 3484,
+     "target": 4494.36,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3125,16 +3125,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 848,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/异常告警分级/evidence_check",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3147,21 +3147,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 848,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 automation_bridge 上把 异常告警分级 的 证据与回读断言 从当前基线 3483 调至 4562.73，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 automation_bridge 上把 异常告警分级 的 证据与回读断言 从当前基线 3484 调至 4564.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4562.73,
+     "value": 3484,
+     "target": 4564.04,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3190,16 +3190,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 849,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/异常告警分级/alert_sla",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3212,21 +3212,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 849,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 automation_bridge 上把 异常告警分级 的 SLA 超时兜底 从当前基线 3483 调至 4632.39，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[异常告警分级]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 automation_bridge 上把 异常告警分级 的 SLA 超时兜底 从当前基线 3484 调至 4633.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4632.39,
+     "value": 3484,
+     "target": 4633.72,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3255,16 +3255,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 850,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/断线重连/cache_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3277,21 +3277,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 850,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 automation_bridge 上把 断线重连 的 缓存有效期分级 从当前基线 3483 调至 4005.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 automation_bridge 上把 断线重连 的 缓存有效期分级 从当前基线 3484 调至 4006.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4005.45,
+     "value": 3484,
+     "target": 4006.6,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3320,16 +3320,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 851,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/断线重连/batch_size",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3342,21 +3342,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 851,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 automation_bridge 上把 断线重连 的 批处理粒度 从当前基线 3483 调至 4075.11，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 automation_bridge 上把 断线重连 的 批处理粒度 从当前基线 3484 调至 4076.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4075.11,
+     "value": 3484,
+     "target": 4076.28,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3385,16 +3385,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 852,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/断线重连/dedup_key",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3407,21 +3407,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 852,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 automation_bridge 上把 断线重连 的 规范化去重键 从当前基线 3483 调至 4144.77，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 automation_bridge 上把 断线重连 的 规范化去重键 从当前基线 3484 调至 4145.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4144.77,
+     "value": 3484,
+     "target": 4145.96,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3450,16 +3450,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 853,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/断线重连/retry_backoff",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3472,21 +3472,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 853,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 automation_bridge 上把 断线重连 的 指数退避重试 从当前基线 3483 调至 4214.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 automation_bridge 上把 断线重连 的 指数退避重试 从当前基线 3484 调至 4215.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4214.43,
+     "value": 3484,
+     "target": 4215.64,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3515,16 +3515,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 854,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/断线重连/lane_split",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3537,21 +3537,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 854,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 automation_bridge 上把 断线重连 的 分片并行度 从当前基线 3483 调至 4284.09，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 automation_bridge 上把 断线重连 的 分片并行度 从当前基线 3484 调至 4285.32，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4284.09,
+     "value": 3484,
+     "target": 4285.32,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3580,16 +3580,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 855,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/断线重连/index_shard",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3602,21 +3602,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 855,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 automation_bridge 上把 断线重连 的 索引分片与预筛 从当前基线 3483 调至 4353.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 automation_bridge 上把 断线重连 的 索引分片与预筛 从当前基线 3484 调至 4355.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4353.75,
+     "value": 3484,
+     "target": 4355.0,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3645,16 +3645,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 856,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/断线重连/lease_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3667,21 +3667,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 856,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 automation_bridge 上把 断线重连 的 租约与单写者窗口 从当前基线 3483 调至 4423.41，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 automation_bridge 上把 断线重连 的 租约与单写者窗口 从当前基线 3484 调至 4424.68，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4423.41,
+     "value": 3484,
+     "target": 4424.68,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3710,16 +3710,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 857,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/断线重连/offload_threshold",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3732,21 +3732,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 857,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 automation_bridge 上把 断线重连 的 上云判定阈值 从当前基线 3483 调至 4493.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 automation_bridge 上把 断线重连 的 上云判定阈值 从当前基线 3484 调至 4494.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4493.07,
+     "value": 3484,
+     "target": 4494.36,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3775,16 +3775,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 858,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/断线重连/evidence_check",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3797,21 +3797,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 858,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 automation_bridge 上把 断线重连 的 证据与回读断言 从当前基线 3483 调至 4562.73，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 automation_bridge 上把 断线重连 的 证据与回读断言 从当前基线 3484 调至 4564.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4562.73,
+     "value": 3484,
+     "target": 4564.04,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3840,16 +3840,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 859,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/断线重连/alert_sla",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3862,21 +3862,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 859,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 automation_bridge 上把 断线重连 的 SLA 超时兜底 从当前基线 3483 调至 4632.39，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[断线重连]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 automation_bridge 上把 断线重连 的 SLA 超时兜底 从当前基线 3484 调至 4633.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4632.39,
+     "value": 3484,
+     "target": 4633.72,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3905,16 +3905,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 860,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/任务状态同步/cache_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3927,21 +3927,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 860,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 automation_bridge 上把 任务状态同步 的 缓存有效期分级 从当前基线 3483 调至 4005.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 automation_bridge 上把 任务状态同步 的 缓存有效期分级 从当前基线 3484 调至 4006.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4005.45,
+     "value": 3484,
+     "target": 4006.6,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -3970,16 +3970,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 861,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/任务状态同步/batch_size",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3992,21 +3992,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 861,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 automation_bridge 上把 任务状态同步 的 批处理粒度 从当前基线 3483 调至 4075.11，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 automation_bridge 上把 任务状态同步 的 批处理粒度 从当前基线 3484 调至 4076.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4075.11,
+     "value": 3484,
+     "target": 4076.28,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4035,16 +4035,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 862,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/任务状态同步/dedup_key",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4057,21 +4057,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 862,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 automation_bridge 上把 任务状态同步 的 规范化去重键 从当前基线 3483 调至 4144.77，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 automation_bridge 上把 任务状态同步 的 规范化去重键 从当前基线 3484 调至 4145.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4144.77,
+     "value": 3484,
+     "target": 4145.96,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4100,16 +4100,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 863,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/任务状态同步/retry_backoff",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4122,21 +4122,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 863,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 automation_bridge 上把 任务状态同步 的 指数退避重试 从当前基线 3483 调至 4214.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 automation_bridge 上把 任务状态同步 的 指数退避重试 从当前基线 3484 调至 4215.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4214.43,
+     "value": 3484,
+     "target": 4215.64,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4165,16 +4165,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 864,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/任务状态同步/lane_split",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4187,21 +4187,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 864,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 automation_bridge 上把 任务状态同步 的 分片并行度 从当前基线 3483 调至 4284.09，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 automation_bridge 上把 任务状态同步 的 分片并行度 从当前基线 3484 调至 4285.32，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4284.09,
+     "value": 3484,
+     "target": 4285.32,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4230,16 +4230,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 865,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/任务状态同步/index_shard",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4252,21 +4252,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 865,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 automation_bridge 上把 任务状态同步 的 索引分片与预筛 从当前基线 3483 调至 4353.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 automation_bridge 上把 任务状态同步 的 索引分片与预筛 从当前基线 3484 调至 4355.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4353.75,
+     "value": 3484,
+     "target": 4355.0,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4295,16 +4295,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 866,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/任务状态同步/lease_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4317,21 +4317,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 866,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 automation_bridge 上把 任务状态同步 的 租约与单写者窗口 从当前基线 3483 调至 4423.41，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 automation_bridge 上把 任务状态同步 的 租约与单写者窗口 从当前基线 3484 调至 4424.68，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4423.41,
+     "value": 3484,
+     "target": 4424.68,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4360,16 +4360,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 867,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/任务状态同步/offload_threshold",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4382,21 +4382,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 867,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 automation_bridge 上把 任务状态同步 的 上云判定阈值 从当前基线 3483 调至 4493.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 automation_bridge 上把 任务状态同步 的 上云判定阈值 从当前基线 3484 调至 4494.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4493.07,
+     "value": 3484,
+     "target": 4494.36,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4425,16 +4425,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 868,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/任务状态同步/evidence_check",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4447,21 +4447,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 868,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 automation_bridge 上把 任务状态同步 的 证据与回读断言 从当前基线 3483 调至 4562.73，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 automation_bridge 上把 任务状态同步 的 证据与回读断言 从当前基线 3484 调至 4564.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4562.73,
+     "value": 3484,
+     "target": 4564.04,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4490,16 +4490,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 869,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/任务状态同步/alert_sla",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4512,21 +4512,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 869,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 automation_bridge 上把 任务状态同步 的 SLA 超时兜底 从当前基线 3483 调至 4632.39，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[任务状态同步]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 automation_bridge 上把 任务状态同步 的 SLA 超时兜底 从当前基线 3484 调至 4633.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4632.39,
+     "value": 3484,
+     "target": 4633.72,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4555,16 +4555,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 870,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/跨设备接力/cache_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4577,21 +4577,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 870,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 automation_bridge 上把 跨设备接力 的 缓存有效期分级 从当前基线 3483 调至 4005.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 automation_bridge 上把 跨设备接力 的 缓存有效期分级 从当前基线 3484 调至 4006.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4005.45,
+     "value": 3484,
+     "target": 4006.6,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4620,16 +4620,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 871,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/跨设备接力/batch_size",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4642,21 +4642,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 871,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 automation_bridge 上把 跨设备接力 的 批处理粒度 从当前基线 3483 调至 4075.11，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 automation_bridge 上把 跨设备接力 的 批处理粒度 从当前基线 3484 调至 4076.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4075.11,
+     "value": 3484,
+     "target": 4076.28,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4685,16 +4685,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 872,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/跨设备接力/dedup_key",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4707,21 +4707,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 872,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 automation_bridge 上把 跨设备接力 的 规范化去重键 从当前基线 3483 调至 4144.77，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 automation_bridge 上把 跨设备接力 的 规范化去重键 从当前基线 3484 调至 4145.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4144.77,
+     "value": 3484,
+     "target": 4145.96,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4750,16 +4750,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 873,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/跨设备接力/retry_backoff",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4772,21 +4772,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 873,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 automation_bridge 上把 跨设备接力 的 指数退避重试 从当前基线 3483 调至 4214.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 automation_bridge 上把 跨设备接力 的 指数退避重试 从当前基线 3484 调至 4215.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4214.43,
+     "value": 3484,
+     "target": 4215.64,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4815,16 +4815,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 874,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/跨设备接力/lane_split",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4837,21 +4837,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 874,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 automation_bridge 上把 跨设备接力 的 分片并行度 从当前基线 3483 调至 4284.09，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 automation_bridge 上把 跨设备接力 的 分片并行度 从当前基线 3484 调至 4285.32，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4284.09,
+     "value": 3484,
+     "target": 4285.32,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4880,16 +4880,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 875,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/跨设备接力/index_shard",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4902,21 +4902,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 875,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 automation_bridge 上把 跨设备接力 的 索引分片与预筛 从当前基线 3483 调至 4353.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 automation_bridge 上把 跨设备接力 的 索引分片与预筛 从当前基线 3484 调至 4355.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4353.75,
+     "value": 3484,
+     "target": 4355.0,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -4945,16 +4945,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 876,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/跨设备接力/lease_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4967,21 +4967,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 876,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 automation_bridge 上把 跨设备接力 的 租约与单写者窗口 从当前基线 3483 调至 4423.41，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 automation_bridge 上把 跨设备接力 的 租约与单写者窗口 从当前基线 3484 调至 4424.68，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4423.41,
+     "value": 3484,
+     "target": 4424.68,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5010,16 +5010,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 877,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/跨设备接力/offload_threshold",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5032,21 +5032,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 877,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 automation_bridge 上把 跨设备接力 的 上云判定阈值 从当前基线 3483 调至 4493.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 automation_bridge 上把 跨设备接力 的 上云判定阈值 从当前基线 3484 调至 4494.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4493.07,
+     "value": 3484,
+     "target": 4494.36,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5075,16 +5075,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 878,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/跨设备接力/evidence_check",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5097,21 +5097,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 878,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 automation_bridge 上把 跨设备接力 的 证据与回读断言 从当前基线 3483 调至 4562.73，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 automation_bridge 上把 跨设备接力 的 证据与回读断言 从当前基线 3484 调至 4564.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4562.73,
+     "value": 3484,
+     "target": 4564.04,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5140,16 +5140,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 879,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/跨设备接力/alert_sla",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5162,21 +5162,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 879,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 automation_bridge 上把 跨设备接力 的 SLA 超时兜底 从当前基线 3483 调至 4632.39，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[跨设备接力]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 automation_bridge 上把 跨设备接力 的 SLA 超时兜底 从当前基线 3484 调至 4633.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4632.39,
+     "value": 3484,
+     "target": 4633.72,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5205,16 +5205,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 880,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/健康探针/cache_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5227,21 +5227,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 880,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 automation_bridge 上把 健康探针 的 缓存有效期分级 从当前基线 3483 调至 4005.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 automation_bridge 上把 健康探针 的 缓存有效期分级 从当前基线 3484 调至 4006.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4005.45,
+     "value": 3484,
+     "target": 4006.6,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5270,16 +5270,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 881,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/健康探针/batch_size",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5292,21 +5292,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 881,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 automation_bridge 上把 健康探针 的 批处理粒度 从当前基线 3483 调至 4075.11，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 automation_bridge 上把 健康探针 的 批处理粒度 从当前基线 3484 调至 4076.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4075.11,
+     "value": 3484,
+     "target": 4076.28,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5335,16 +5335,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 882,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/健康探针/dedup_key",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5357,21 +5357,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 882,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 automation_bridge 上把 健康探针 的 规范化去重键 从当前基线 3483 调至 4144.77，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 automation_bridge 上把 健康探针 的 规范化去重键 从当前基线 3484 调至 4145.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4144.77,
+     "value": 3484,
+     "target": 4145.96,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5400,16 +5400,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 883,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/健康探针/retry_backoff",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5422,21 +5422,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 883,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 automation_bridge 上把 健康探针 的 指数退避重试 从当前基线 3483 调至 4214.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 automation_bridge 上把 健康探针 的 指数退避重试 从当前基线 3484 调至 4215.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4214.43,
+     "value": 3484,
+     "target": 4215.64,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5465,16 +5465,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 884,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/健康探针/lane_split",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5487,21 +5487,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 884,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 automation_bridge 上把 健康探针 的 分片并行度 从当前基线 3483 调至 4284.09，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 automation_bridge 上把 健康探针 的 分片并行度 从当前基线 3484 调至 4285.32，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4284.09,
+     "value": 3484,
+     "target": 4285.32,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5530,16 +5530,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 885,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/健康探针/index_shard",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5552,21 +5552,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 885,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 automation_bridge 上把 健康探针 的 索引分片与预筛 从当前基线 3483 调至 4353.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 automation_bridge 上把 健康探针 的 索引分片与预筛 从当前基线 3484 调至 4355.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4353.75,
+     "value": 3484,
+     "target": 4355.0,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5595,16 +5595,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 886,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/健康探针/lease_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5617,21 +5617,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 886,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 automation_bridge 上把 健康探针 的 租约与单写者窗口 从当前基线 3483 调至 4423.41，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 automation_bridge 上把 健康探针 的 租约与单写者窗口 从当前基线 3484 调至 4424.68，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4423.41,
+     "value": 3484,
+     "target": 4424.68,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5660,16 +5660,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 887,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/健康探针/offload_threshold",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5682,21 +5682,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 887,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 automation_bridge 上把 健康探针 的 上云判定阈值 从当前基线 3483 调至 4493.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 automation_bridge 上把 健康探针 的 上云判定阈值 从当前基线 3484 调至 4494.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4493.07,
+     "value": 3484,
+     "target": 4494.36,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5725,16 +5725,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 888,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/健康探针/evidence_check",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5747,21 +5747,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 888,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 automation_bridge 上把 健康探针 的 证据与回读断言 从当前基线 3483 调至 4562.73，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 automation_bridge 上把 健康探针 的 证据与回读断言 从当前基线 3484 调至 4564.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4562.73,
+     "value": 3484,
+     "target": 4564.04,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5790,16 +5790,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 889,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/健康探针/alert_sla",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5812,21 +5812,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 889,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 automation_bridge 上把 健康探针 的 SLA 超时兜底 从当前基线 3483 调至 4632.39，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[健康探针]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 automation_bridge 上把 健康探针 的 SLA 超时兜底 从当前基线 3484 调至 4633.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4632.39,
+     "value": 3484,
+     "target": 4633.72,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5855,16 +5855,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 890,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/僵尸进程清扫/cache_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5877,21 +5877,21 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 890,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 automation_bridge 上把 僵尸进程清扫 的 缓存有效期分级 从当前基线 3483 调至 4005.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 automation_bridge 上把 僵尸进程清扫 的 缓存有效期分级 从当前基线 3484 调至 4006.6，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4005.45,
+     "value": 3484,
+     "target": 4006.6,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5920,16 +5920,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 891,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/僵尸进程清扫/batch_size",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5942,21 +5942,21 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 891,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 automation_bridge 上把 僵尸进程清扫 的 批处理粒度 从当前基线 3483 调至 4075.11，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 automation_bridge 上把 僵尸进程清扫 的 批处理粒度 从当前基线 3484 调至 4076.28，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4075.11,
+     "value": 3484,
+     "target": 4076.28,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -5985,16 +5985,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 892,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/僵尸进程清扫/dedup_key",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6007,21 +6007,21 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 892,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 automation_bridge 上把 僵尸进程清扫 的 规范化去重键 从当前基线 3483 调至 4144.77，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 automation_bridge 上把 僵尸进程清扫 的 规范化去重键 从当前基线 3484 调至 4145.96，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4144.77,
+     "value": 3484,
+     "target": 4145.96,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -6050,16 +6050,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 893,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/僵尸进程清扫/retry_backoff",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6072,21 +6072,21 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 893,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 automation_bridge 上把 僵尸进程清扫 的 指数退避重试 从当前基线 3483 调至 4214.43，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 automation_bridge 上把 僵尸进程清扫 的 指数退避重试 从当前基线 3484 调至 4215.64，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4214.43,
+     "value": 3484,
+     "target": 4215.64,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -6115,16 +6115,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 894,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/僵尸进程清扫/lane_split",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6137,21 +6137,21 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 894,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 automation_bridge 上把 僵尸进程清扫 的 分片并行度 从当前基线 3483 调至 4284.09，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 automation_bridge 上把 僵尸进程清扫 的 分片并行度 从当前基线 3484 调至 4285.32，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4284.09,
+     "value": 3484,
+     "target": 4285.32,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -6180,16 +6180,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 895,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/僵尸进程清扫/index_shard",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6202,21 +6202,21 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 895,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 automation_bridge 上把 僵尸进程清扫 的 索引分片与预筛 从当前基线 3483 调至 4353.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 automation_bridge 上把 僵尸进程清扫 的 索引分片与预筛 从当前基线 3484 调至 4355.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4353.75,
+     "value": 3484,
+     "target": 4355.0,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -6245,16 +6245,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 896,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/僵尸进程清扫/lease_ttl",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6267,21 +6267,21 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 896,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 automation_bridge 上把 僵尸进程清扫 的 租约与单写者窗口 从当前基线 3483 调至 4423.41，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 automation_bridge 上把 僵尸进程清扫 的 租约与单写者窗口 从当前基线 3484 调至 4424.68，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4423.41,
+     "value": 3484,
+     "target": 4424.68,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -6310,16 +6310,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 897,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/僵尸进程清扫/offload_threshold",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6332,21 +6332,21 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 897,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 automation_bridge 上把 僵尸进程清扫 的 上云判定阈值 从当前基线 3483 调至 4493.07，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 automation_bridge 上把 僵尸进程清扫 的 上云判定阈值 从当前基线 3484 调至 4494.36，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4493.07,
+     "value": 3484,
+     "target": 4494.36,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -6375,16 +6375,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 898,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/僵尸进程清扫/evidence_check",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6397,21 +6397,21 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 898,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 automation_bridge 上把 僵尸进程清扫 的 证据与回读断言 从当前基线 3483 调至 4562.73，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 automation_bridge 上把 僵尸进程清扫 的 证据与回读断言 从当前基线 3484 调至 4564.04，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4562.73,
+     "value": 3484,
+     "target": 4564.04,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -6440,16 +6440,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   },
   {
    "shard": 899,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "automation_bridge",
    "plan_id": "automation_bridge/僵尸进程清扫/alert_sla",
-   "ts": "2027-01-02T03:55:04+00:00",
+   "ts": "2027-01-02T04:41:38+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6462,21 +6462,21 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 899,
-    "batch_id": "b-20270102T035343Z",
-    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3483（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 automation_bridge 上把 僵尸进程清扫 的 SLA 超时兜底 从当前基线 3483 调至 4632.39，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T044101Z",
+    "diagnosis": "域[自动化链路]子面[僵尸进程清扫]在权威源 state/overnight/LAST-TICK-cloud.json 上当前基线 bytes=3484（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 automation_bridge 上把 僵尸进程清扫 的 SLA 超时兜底 从当前基线 3484 调至 4633.72，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "bytes",
-     "value": 3483,
-     "target": 4632.39,
+     "value": 3484,
+     "target": 4633.72,
      "source": "state/overnight/LAST-TICK-cloud.json",
      "source_status": "api_ok"
     },
     "evidence": {
      "authority_file": "state/overnight/LAST-TICK-cloud.json",
-     "authority_bytes": 3483,
+     "authority_bytes": 3484,
      "metrics": {},
      "keys": [
       "at",
@@ -6505,12 +6505,12 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:55:04+00:00"
+    "ts": "2027-01-02T04:41:38+00:00"
    }
   }
  ],
  "errors": [],
  "zero_credit": true,
  "wb_restart": false,
- "ts": "2027-01-02T03:55:04+00:00"
+ "ts": "2027-01-02T04:41:38+00:00"
 }
