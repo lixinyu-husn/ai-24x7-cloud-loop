@@ -1,11 +1,17 @@
 {
-  "at": "2027-01-02T06:54:23+00:00",
+  "at": "2027-01-02T06:55:54+00:00",
   "dedup_k_items": 1,
   "evolution_candidates": [
     {
       "class": "E_ZERO_ORDERS",
       "evidence": "真值源 0 单，缺真实买家付款人",
       "line": 1,
+      "suggestion": "推进真人实名报名/上架/扫码闸门，禁止自付自收或伪造凭据"
+    },
+    {
+      "class": "E_ZERO_ORDERS",
+      "evidence": "真值源 0 单，缺真实买家付款人",
+      "line": 2,
       "suggestion": "推进真人实名报名/上架/扫码闸门，禁止自付自收或伪造凭据"
     },
     {
@@ -39,11 +45,11 @@
       "wave": 2
     },
     {
-      "blindspot_class": "",
+      "blindspot_class": "K",
       "k_delta": 0,
       "line": 2,
-      "source": "",
-      "wave": 0
+      "source": "modelscope_events",
+      "wave": 1
     },
     {
       "blindspot_class": "K",
