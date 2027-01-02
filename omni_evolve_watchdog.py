@@ -35,7 +35,9 @@ def main():
         if age > MAX_AGE:
             stale.append(i)
     dispatched = []
-    for i in stale:
+    # E-修复30：每 5 分钟最多 dispatch 1 条缺线，避免多线同时抢租约互相 SKIP
+    pick = sorted(stale, key=lambda n: (n - now.minute) % E.PHYSICAL_LINES)[:1]
+    for i in pick:
         try:
             E.api("POST", "/actions/workflows/omni-evolve-line-%02d.yml/dispatches" % i, {"ref": E.BRANCH})
             dispatched.append(i)
