@@ -1,0 +1,29 @@
+name: 全知赚钱递归自改进·分线 02 (20m)
+on:
+  schedule:
+    - cron: '27 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: '触发原因'
+        required: false
+        default: 'money-evolve-dispatch'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: money-evolve-line-02
+  cancel-in-progress: false
+jobs:
+  evolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 赚钱公开源采集 + 盲区三分 + 进化候选 + CAS 落云
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python money_evolve.py --mode cloud --line 2
