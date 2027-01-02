@@ -1,4 +1,4 @@
-s-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
+: "triad-keepalive-b.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
 {"at": "2027-01-02T03:40:41.642441+00:00", "role": "B", "lease": false, "repairs": []}
 {"at": "2027-01-02T03:41:04.341572+00:00", "role": "C", "lease": "TRIAD-C", "repairs": [{"kind": "revive", "target": "TRIAD-A", "workflow": "triad-keepalive-a.yml", "result": "dispatched"}]}
 {"at": "2027-01-02T03:41:41.631675+00:00", "role": "A", "lease": false, "repairs": []}
@@ -100,3 +100,4 @@ s-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-B",
 {"at": "2027-01-02T11:54:58.705772+00:00", "role": "C", "lease": "TRIAD-C", "repairs": [{"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}]}
 {"at": "2027-01-02T11:55:31.615820+00:00", "role": "A", "lease": "TRIAD-A", "repairs": []}
 {"at": "2027-01-02T11:55:53.838826+00:00", "role": "C", "lease": "TRIAD-C", "repairs": []}
+{"at": "2027-01-02T11:57:33.245046+00:00", "role": "C", "lease": false, "repairs": []}
