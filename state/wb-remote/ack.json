@@ -1,1 +1,73 @@
-{"ts": "2027-01-02 17:53:56", "cloud_ts": "2027-01-02T09:53:40.350926+00:00", "sig": "165262782b4a46dc", "triad_owner": "WB-TRIAD-C", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": true, "receipts": [{"at": "2027-01-02 17:53:56", "action": "noop", "ok": true, "verified": true, "evidence": "no symptom", "error": "", "wb_pids": [15012, 15128, 22756, 39980, 42888, 50056, 59372, 74780], "wb_untouched": true}], "actions": ["noop"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [15012, 15128, 22756, 39980, 42888, 50056, 59372, 74780]}
+{
+ "sig": "0c72f22ee841a68a",
+ "cloud_ts": "2027-01-02T09:57:47.217066+00:00",
+ "at": "2027-01-02T09:57:54.205501+00:00",
+ "owner": "WB-TRIAD-B",
+ "actions": [
+  "concurrency_gate",
+  "spin_telemetry",
+  "v3_relief",
+  "rebuild_catalog"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 24,
+   "spin_working_2min": 24,
+   "working_sessions": 8,
+   "active_automation_runs": 1,
+   "stale_working_sessions": 7,
+   "peak_minute_load": 2,
+   "peak_minute": 0,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 142996.7,
+   "monitor_z_age_sec": 259441.4,
+   "breaker_age_sec": 4.3,
+   "spool_files": 0,
+   "spool_bytes": 0,
+   "local_spin_active": true
+  },
+  "concurrency_gate": {
+   "ok": true,
+   "mode": "applied",
+   "before": {
+    "peak_minute_load": 2,
+    "peak_minute": 0,
+    "same_minute_groups": {},
+    "spin_2min": 24,
+    "working_sessions": 8
+   },
+   "after": {
+    "peak_minute_load": 2,
+    "peak_minute": 0,
+    "same_minute_groups": {}
+   },
+   "changes": [],
+   "changed_count": 0,
+   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "14"
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
