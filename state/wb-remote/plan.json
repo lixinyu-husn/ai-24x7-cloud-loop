@@ -1,12 +1,14 @@
 {
- "cloud_ts": "2027-01-02T03:54:39.879085+00:00",
- "sig": "0a6cf669c79a3edf",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2027-01-02T03:54:59.021825+00:00",
+ "sig": "7c9387e3a3652ff5",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
   "v3_relief",
-  "dns_upstream_fix"
+  "concurrency_gate",
+  "spin_telemetry",
+  "rebuild_catalog"
  ],
  "catalog_hits": [
   {
@@ -167,11 +169,25 @@
    "escalate": "guards_keepalive"
   },
   {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
  "verify_required": true,
