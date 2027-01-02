@@ -1,6 +1,6 @@
 {
  "group": 5,
- "batch_id": "b-20270102T044101Z",
+ "batch_id": "b-20270102T045034Z",
  "range": [
   500,
   600
@@ -11,10 +11,10 @@
   {
    "shard": 500,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/50路池评分选路/cache_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -27,15 +27,15 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 500,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 cloud_fleet 上把 50路池评分选路 的 缓存有效期分级 从当前基线 223 调至 256.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 cloud_fleet 上把 50路池评分选路 的 缓存有效期分级 从当前基线 225 调至 258.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 256.45,
+     "value": 225,
+     "target": 258.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -43,7 +43,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -65,16 +65,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 501,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/50路池评分选路/batch_size",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -87,15 +87,15 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 501,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 cloud_fleet 上把 50路池评分选路 的 批处理粒度 从当前基线 223 调至 260.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 cloud_fleet 上把 50路池评分选路 的 批处理粒度 从当前基线 225 调至 263.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 260.91,
+     "value": 225,
+     "target": 263.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -103,7 +103,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -125,16 +125,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 502,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/50路池评分选路/dedup_key",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -147,15 +147,15 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 502,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 cloud_fleet 上把 50路池评分选路 的 规范化去重键 从当前基线 223 调至 265.37，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 cloud_fleet 上把 50路池评分选路 的 规范化去重键 从当前基线 225 调至 267.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 265.37,
+     "value": 225,
+     "target": 267.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -163,7 +163,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -185,16 +185,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 503,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/50路池评分选路/retry_backoff",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -207,15 +207,15 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 503,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 cloud_fleet 上把 50路池评分选路 的 指数退避重试 从当前基线 223 调至 269.83，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 cloud_fleet 上把 50路池评分选路 的 指数退避重试 从当前基线 225 调至 272.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 269.83,
+     "value": 225,
+     "target": 272.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -223,7 +223,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -245,16 +245,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 504,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/50路池评分选路/lane_split",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -267,15 +267,15 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 504,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 cloud_fleet 上把 50路池评分选路 的 分片并行度 从当前基线 223 调至 274.29，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 cloud_fleet 上把 50路池评分选路 的 分片并行度 从当前基线 225 调至 276.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 274.29,
+     "value": 225,
+     "target": 276.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -283,7 +283,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -305,16 +305,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 505,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/50路池评分选路/index_shard",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -327,15 +327,15 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 505,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 cloud_fleet 上把 50路池评分选路 的 索引分片与预筛 从当前基线 223 调至 278.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 cloud_fleet 上把 50路池评分选路 的 索引分片与预筛 从当前基线 225 调至 281.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 278.75,
+     "value": 225,
+     "target": 281.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -343,7 +343,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -365,16 +365,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 506,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/50路池评分选路/lease_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -387,15 +387,15 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 506,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 cloud_fleet 上把 50路池评分选路 的 租约与单写者窗口 从当前基线 223 调至 283.21，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 cloud_fleet 上把 50路池评分选路 的 租约与单写者窗口 从当前基线 225 调至 285.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 283.21,
+     "value": 225,
+     "target": 285.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -403,7 +403,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -425,16 +425,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 507,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/50路池评分选路/offload_threshold",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -447,15 +447,15 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 507,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 cloud_fleet 上把 50路池评分选路 的 上云判定阈值 从当前基线 223 调至 287.67，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 cloud_fleet 上把 50路池评分选路 的 上云判定阈值 从当前基线 225 调至 290.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 287.67,
+     "value": 225,
+     "target": 290.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -463,7 +463,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -485,16 +485,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 508,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/50路池评分选路/evidence_check",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -507,15 +507,15 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 508,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 cloud_fleet 上把 50路池评分选路 的 证据与回读断言 从当前基线 223 调至 292.13，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 cloud_fleet 上把 50路池评分选路 的 证据与回读断言 从当前基线 225 调至 294.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 292.13,
+     "value": 225,
+     "target": 294.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -523,7 +523,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -545,16 +545,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 509,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/50路池评分选路/alert_sla",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -567,15 +567,15 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 509,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 cloud_fleet 上把 50路池评分选路 的 SLA 超时兜底 从当前基线 223 调至 296.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[50路池评分选路]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 cloud_fleet 上把 50路池评分选路 的 SLA 超时兜底 从当前基线 225 调至 299.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 296.59,
+     "value": 225,
+     "target": 299.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -583,7 +583,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -605,16 +605,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 510,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/GitHub Actions runner/cache_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -627,15 +627,15 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 510,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 缓存有效期分级 从当前基线 223 调至 256.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 缓存有效期分级 从当前基线 225 调至 258.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 256.45,
+     "value": 225,
+     "target": 258.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -643,7 +643,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -665,16 +665,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 511,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/GitHub Actions runner/batch_size",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -687,15 +687,15 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 511,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 批处理粒度 从当前基线 223 调至 260.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 批处理粒度 从当前基线 225 调至 263.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 260.91,
+     "value": 225,
+     "target": 263.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -703,7 +703,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -725,16 +725,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 512,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/GitHub Actions runner/dedup_key",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -747,15 +747,15 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 512,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 规范化去重键 从当前基线 223 调至 265.37，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 规范化去重键 从当前基线 225 调至 267.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 265.37,
+     "value": 225,
+     "target": 267.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -763,7 +763,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -785,16 +785,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 513,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/GitHub Actions runner/retry_backoff",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -807,15 +807,15 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 513,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 指数退避重试 从当前基线 223 调至 269.83，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 指数退避重试 从当前基线 225 调至 272.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 269.83,
+     "value": 225,
+     "target": 272.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -823,7 +823,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -845,16 +845,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 514,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/GitHub Actions runner/lane_split",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -867,15 +867,15 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 514,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 分片并行度 从当前基线 223 调至 274.29，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 分片并行度 从当前基线 225 调至 276.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 274.29,
+     "value": 225,
+     "target": 276.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -883,7 +883,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -905,16 +905,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 515,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/GitHub Actions runner/index_shard",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -927,15 +927,15 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 515,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 索引分片与预筛 从当前基线 223 调至 278.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 索引分片与预筛 从当前基线 225 调至 281.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 278.75,
+     "value": 225,
+     "target": 281.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -943,7 +943,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -965,16 +965,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 516,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/GitHub Actions runner/lease_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -987,15 +987,15 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 516,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 租约与单写者窗口 从当前基线 223 调至 283.21，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 租约与单写者窗口 从当前基线 225 调至 285.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 283.21,
+     "value": 225,
+     "target": 285.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1003,7 +1003,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1025,16 +1025,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 517,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/GitHub Actions runner/offload_threshold",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1047,15 +1047,15 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 517,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 上云判定阈值 从当前基线 223 调至 287.67，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 上云判定阈值 从当前基线 225 调至 290.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 287.67,
+     "value": 225,
+     "target": 290.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1063,7 +1063,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1085,16 +1085,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 518,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/GitHub Actions runner/evidence_check",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1107,15 +1107,15 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 518,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 证据与回读断言 从当前基线 223 调至 292.13，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 证据与回读断言 从当前基线 225 调至 294.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 292.13,
+     "value": 225,
+     "target": 294.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1123,7 +1123,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1145,16 +1145,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 519,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/GitHub Actions runner/alert_sla",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1167,15 +1167,15 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 519,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 SLA 超时兜底 从当前基线 223 调至 296.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[GitHub Actions runner]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 cloud_fleet 上把 GitHub Actions runner 的 SLA 超时兜底 从当前基线 225 调至 299.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 296.59,
+     "value": 225,
+     "target": 299.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1183,7 +1183,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1205,16 +1205,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 520,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/并发上限调度/cache_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1227,15 +1227,15 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 520,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 cloud_fleet 上把 并发上限调度 的 缓存有效期分级 从当前基线 223 调至 256.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 cloud_fleet 上把 并发上限调度 的 缓存有效期分级 从当前基线 225 调至 258.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 256.45,
+     "value": 225,
+     "target": 258.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1243,7 +1243,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1265,16 +1265,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 521,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/并发上限调度/batch_size",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1287,15 +1287,15 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 521,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 cloud_fleet 上把 并发上限调度 的 批处理粒度 从当前基线 223 调至 260.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 cloud_fleet 上把 并发上限调度 的 批处理粒度 从当前基线 225 调至 263.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 260.91,
+     "value": 225,
+     "target": 263.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1303,7 +1303,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1325,16 +1325,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 522,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/并发上限调度/dedup_key",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1347,15 +1347,15 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 522,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 cloud_fleet 上把 并发上限调度 的 规范化去重键 从当前基线 223 调至 265.37，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 cloud_fleet 上把 并发上限调度 的 规范化去重键 从当前基线 225 调至 267.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 265.37,
+     "value": 225,
+     "target": 267.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1363,7 +1363,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1385,16 +1385,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 523,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/并发上限调度/retry_backoff",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1407,15 +1407,15 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 523,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 cloud_fleet 上把 并发上限调度 的 指数退避重试 从当前基线 223 调至 269.83，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 cloud_fleet 上把 并发上限调度 的 指数退避重试 从当前基线 225 调至 272.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 269.83,
+     "value": 225,
+     "target": 272.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1423,7 +1423,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1445,16 +1445,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 524,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/并发上限调度/lane_split",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1467,15 +1467,15 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 524,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 cloud_fleet 上把 并发上限调度 的 分片并行度 从当前基线 223 调至 274.29，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 cloud_fleet 上把 并发上限调度 的 分片并行度 从当前基线 225 调至 276.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 274.29,
+     "value": 225,
+     "target": 276.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1483,7 +1483,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1505,16 +1505,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 525,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/并发上限调度/index_shard",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1527,15 +1527,15 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 525,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 cloud_fleet 上把 并发上限调度 的 索引分片与预筛 从当前基线 223 调至 278.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 cloud_fleet 上把 并发上限调度 的 索引分片与预筛 从当前基线 225 调至 281.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 278.75,
+     "value": 225,
+     "target": 281.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1543,7 +1543,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1565,16 +1565,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 526,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/并发上限调度/lease_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1587,15 +1587,15 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 526,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 cloud_fleet 上把 并发上限调度 的 租约与单写者窗口 从当前基线 223 调至 283.21，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 cloud_fleet 上把 并发上限调度 的 租约与单写者窗口 从当前基线 225 调至 285.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 283.21,
+     "value": 225,
+     "target": 285.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1603,7 +1603,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1625,16 +1625,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 527,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/并发上限调度/offload_threshold",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1647,15 +1647,15 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 527,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 cloud_fleet 上把 并发上限调度 的 上云判定阈值 从当前基线 223 调至 287.67，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 cloud_fleet 上把 并发上限调度 的 上云判定阈值 从当前基线 225 调至 290.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 287.67,
+     "value": 225,
+     "target": 290.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1663,7 +1663,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1685,16 +1685,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 528,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/并发上限调度/evidence_check",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1707,15 +1707,15 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 528,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 cloud_fleet 上把 并发上限调度 的 证据与回读断言 从当前基线 223 调至 292.13，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 cloud_fleet 上把 并发上限调度 的 证据与回读断言 从当前基线 225 调至 294.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 292.13,
+     "value": 225,
+     "target": 294.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1723,7 +1723,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1745,16 +1745,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 529,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/并发上限调度/alert_sla",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1767,15 +1767,15 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 529,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 cloud_fleet 上把 并发上限调度 的 SLA 超时兜底 从当前基线 223 调至 296.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[并发上限调度]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 cloud_fleet 上把 并发上限调度 的 SLA 超时兜底 从当前基线 225 调至 299.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 296.59,
+     "value": 225,
+     "target": 299.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1783,7 +1783,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1805,16 +1805,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 530,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云上扩容判定/cache_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1827,15 +1827,15 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 530,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 cloud_fleet 上把 云上扩容判定 的 缓存有效期分级 从当前基线 223 调至 256.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 cloud_fleet 上把 云上扩容判定 的 缓存有效期分级 从当前基线 225 调至 258.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 256.45,
+     "value": 225,
+     "target": 258.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1843,7 +1843,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1865,16 +1865,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 531,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云上扩容判定/batch_size",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1887,15 +1887,15 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 531,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 cloud_fleet 上把 云上扩容判定 的 批处理粒度 从当前基线 223 调至 260.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 cloud_fleet 上把 云上扩容判定 的 批处理粒度 从当前基线 225 调至 263.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 260.91,
+     "value": 225,
+     "target": 263.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1903,7 +1903,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1925,16 +1925,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 532,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云上扩容判定/dedup_key",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1947,15 +1947,15 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 532,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 cloud_fleet 上把 云上扩容判定 的 规范化去重键 从当前基线 223 调至 265.37，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 cloud_fleet 上把 云上扩容判定 的 规范化去重键 从当前基线 225 调至 267.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 265.37,
+     "value": 225,
+     "target": 267.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -1963,7 +1963,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -1985,16 +1985,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 533,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云上扩容判定/retry_backoff",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2007,15 +2007,15 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 533,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 cloud_fleet 上把 云上扩容判定 的 指数退避重试 从当前基线 223 调至 269.83，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 cloud_fleet 上把 云上扩容判定 的 指数退避重试 从当前基线 225 调至 272.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 269.83,
+     "value": 225,
+     "target": 272.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2023,7 +2023,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2045,16 +2045,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 534,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云上扩容判定/lane_split",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2067,15 +2067,15 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 534,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 cloud_fleet 上把 云上扩容判定 的 分片并行度 从当前基线 223 调至 274.29，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 cloud_fleet 上把 云上扩容判定 的 分片并行度 从当前基线 225 调至 276.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 274.29,
+     "value": 225,
+     "target": 276.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2083,7 +2083,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2105,16 +2105,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 535,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云上扩容判定/index_shard",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2127,15 +2127,15 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 535,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 cloud_fleet 上把 云上扩容判定 的 索引分片与预筛 从当前基线 223 调至 278.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 cloud_fleet 上把 云上扩容判定 的 索引分片与预筛 从当前基线 225 调至 281.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 278.75,
+     "value": 225,
+     "target": 281.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2143,7 +2143,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2165,16 +2165,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 536,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云上扩容判定/lease_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2187,15 +2187,15 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 536,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 cloud_fleet 上把 云上扩容判定 的 租约与单写者窗口 从当前基线 223 调至 283.21，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 cloud_fleet 上把 云上扩容判定 的 租约与单写者窗口 从当前基线 225 调至 285.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 283.21,
+     "value": 225,
+     "target": 285.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2203,7 +2203,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2225,16 +2225,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 537,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云上扩容判定/offload_threshold",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2247,15 +2247,15 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 537,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 cloud_fleet 上把 云上扩容判定 的 上云判定阈值 从当前基线 223 调至 287.67，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 cloud_fleet 上把 云上扩容判定 的 上云判定阈值 从当前基线 225 调至 290.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 287.67,
+     "value": 225,
+     "target": 290.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2263,7 +2263,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2285,16 +2285,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 538,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云上扩容判定/evidence_check",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2307,15 +2307,15 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 538,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 cloud_fleet 上把 云上扩容判定 的 证据与回读断言 从当前基线 223 调至 292.13，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 cloud_fleet 上把 云上扩容判定 的 证据与回读断言 从当前基线 225 调至 294.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 292.13,
+     "value": 225,
+     "target": 294.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2323,7 +2323,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2345,16 +2345,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 539,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云上扩容判定/alert_sla",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2367,15 +2367,15 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 539,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 cloud_fleet 上把 云上扩容判定 的 SLA 超时兜底 从当前基线 223 调至 296.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云上扩容判定]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 cloud_fleet 上把 云上扩容判定 的 SLA 超时兜底 从当前基线 225 调至 299.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 296.59,
+     "value": 225,
+     "target": 299.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2383,7 +2383,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2405,16 +2405,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 540,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/回执必回本机/cache_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2427,15 +2427,15 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 540,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 cloud_fleet 上把 回执必回本机 的 缓存有效期分级 从当前基线 223 调至 256.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 cloud_fleet 上把 回执必回本机 的 缓存有效期分级 从当前基线 225 调至 258.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 256.45,
+     "value": 225,
+     "target": 258.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2443,7 +2443,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2465,16 +2465,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 541,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/回执必回本机/batch_size",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2487,15 +2487,15 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 541,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 cloud_fleet 上把 回执必回本机 的 批处理粒度 从当前基线 223 调至 260.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 cloud_fleet 上把 回执必回本机 的 批处理粒度 从当前基线 225 调至 263.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 260.91,
+     "value": 225,
+     "target": 263.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2503,7 +2503,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2525,16 +2525,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 542,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/回执必回本机/dedup_key",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2547,15 +2547,15 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 542,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 cloud_fleet 上把 回执必回本机 的 规范化去重键 从当前基线 223 调至 265.37，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 cloud_fleet 上把 回执必回本机 的 规范化去重键 从当前基线 225 调至 267.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 265.37,
+     "value": 225,
+     "target": 267.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2563,7 +2563,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2585,16 +2585,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 543,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/回执必回本机/retry_backoff",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2607,15 +2607,15 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 543,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 cloud_fleet 上把 回执必回本机 的 指数退避重试 从当前基线 223 调至 269.83，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 cloud_fleet 上把 回执必回本机 的 指数退避重试 从当前基线 225 调至 272.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 269.83,
+     "value": 225,
+     "target": 272.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2623,7 +2623,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2645,16 +2645,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 544,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/回执必回本机/lane_split",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2667,15 +2667,15 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 544,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 cloud_fleet 上把 回执必回本机 的 分片并行度 从当前基线 223 调至 274.29，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 cloud_fleet 上把 回执必回本机 的 分片并行度 从当前基线 225 调至 276.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 274.29,
+     "value": 225,
+     "target": 276.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2683,7 +2683,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2705,16 +2705,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 545,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/回执必回本机/index_shard",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2727,15 +2727,15 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 545,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 cloud_fleet 上把 回执必回本机 的 索引分片与预筛 从当前基线 223 调至 278.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 cloud_fleet 上把 回执必回本机 的 索引分片与预筛 从当前基线 225 调至 281.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 278.75,
+     "value": 225,
+     "target": 281.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2743,7 +2743,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2765,16 +2765,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 546,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/回执必回本机/lease_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2787,15 +2787,15 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 546,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 cloud_fleet 上把 回执必回本机 的 租约与单写者窗口 从当前基线 223 调至 283.21，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 cloud_fleet 上把 回执必回本机 的 租约与单写者窗口 从当前基线 225 调至 285.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 283.21,
+     "value": 225,
+     "target": 285.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2803,7 +2803,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2825,16 +2825,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 547,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/回执必回本机/offload_threshold",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2847,15 +2847,15 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 547,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 cloud_fleet 上把 回执必回本机 的 上云判定阈值 从当前基线 223 调至 287.67，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 cloud_fleet 上把 回执必回本机 的 上云判定阈值 从当前基线 225 调至 290.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 287.67,
+     "value": 225,
+     "target": 290.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2863,7 +2863,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2885,16 +2885,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 548,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/回执必回本机/evidence_check",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2907,15 +2907,15 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 548,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 cloud_fleet 上把 回执必回本机 的 证据与回读断言 从当前基线 223 调至 292.13，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 cloud_fleet 上把 回执必回本机 的 证据与回读断言 从当前基线 225 调至 294.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 292.13,
+     "value": 225,
+     "target": 294.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2923,7 +2923,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -2945,16 +2945,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 549,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/回执必回本机/alert_sla",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2967,15 +2967,15 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 549,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 cloud_fleet 上把 回执必回本机 的 SLA 超时兜底 从当前基线 223 调至 296.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[回执必回本机]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 cloud_fleet 上把 回执必回本机 的 SLA 超时兜底 从当前基线 225 调至 299.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 296.59,
+     "value": 225,
+     "target": 299.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -2983,7 +2983,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3005,16 +3005,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 550,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/隔离通道注册/cache_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3027,15 +3027,15 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 550,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 cloud_fleet 上把 隔离通道注册 的 缓存有效期分级 从当前基线 223 调至 256.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 cloud_fleet 上把 隔离通道注册 的 缓存有效期分级 从当前基线 225 调至 258.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 256.45,
+     "value": 225,
+     "target": 258.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3043,7 +3043,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3052,7 +3052,7 @@
       "rounds"
      ]
     },
-    "impact_score": 62.22,
+    "impact_score": 62.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -3065,16 +3065,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 551,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/隔离通道注册/batch_size",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3087,15 +3087,15 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 551,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 cloud_fleet 上把 隔离通道注册 的 批处理粒度 从当前基线 223 调至 260.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 cloud_fleet 上把 隔离通道注册 的 批处理粒度 从当前基线 225 调至 263.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 260.91,
+     "value": 225,
+     "target": 263.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3103,7 +3103,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3112,7 +3112,7 @@
       "rounds"
      ]
     },
-    "impact_score": 63.72,
+    "impact_score": 63.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -3125,16 +3125,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 552,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/隔离通道注册/dedup_key",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3147,15 +3147,15 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 552,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 cloud_fleet 上把 隔离通道注册 的 规范化去重键 从当前基线 223 调至 265.37，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 cloud_fleet 上把 隔离通道注册 的 规范化去重键 从当前基线 225 调至 267.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 265.37,
+     "value": 225,
+     "target": 267.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3163,7 +3163,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3185,16 +3185,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 553,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/隔离通道注册/retry_backoff",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3207,15 +3207,15 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 553,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 cloud_fleet 上把 隔离通道注册 的 指数退避重试 从当前基线 223 调至 269.83，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 cloud_fleet 上把 隔离通道注册 的 指数退避重试 从当前基线 225 调至 272.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 269.83,
+     "value": 225,
+     "target": 272.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3223,7 +3223,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3245,16 +3245,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 554,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/隔离通道注册/lane_split",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3267,15 +3267,15 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 554,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 cloud_fleet 上把 隔离通道注册 的 分片并行度 从当前基线 223 调至 274.29，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 cloud_fleet 上把 隔离通道注册 的 分片并行度 从当前基线 225 调至 276.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 274.29,
+     "value": 225,
+     "target": 276.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3283,7 +3283,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3305,16 +3305,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 555,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/隔离通道注册/index_shard",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3327,15 +3327,15 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 555,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 cloud_fleet 上把 隔离通道注册 的 索引分片与预筛 从当前基线 223 调至 278.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 cloud_fleet 上把 隔离通道注册 的 索引分片与预筛 从当前基线 225 调至 281.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 278.75,
+     "value": 225,
+     "target": 281.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3343,7 +3343,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3365,16 +3365,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 556,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/隔离通道注册/lease_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3387,15 +3387,15 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 556,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 cloud_fleet 上把 隔离通道注册 的 租约与单写者窗口 从当前基线 223 调至 283.21，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 cloud_fleet 上把 隔离通道注册 的 租约与单写者窗口 从当前基线 225 调至 285.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 283.21,
+     "value": 225,
+     "target": 285.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3403,7 +3403,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3425,16 +3425,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 557,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/隔离通道注册/offload_threshold",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3447,15 +3447,15 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 557,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 cloud_fleet 上把 隔离通道注册 的 上云判定阈值 从当前基线 223 调至 287.67，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 cloud_fleet 上把 隔离通道注册 的 上云判定阈值 从当前基线 225 调至 290.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 287.67,
+     "value": 225,
+     "target": 290.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3463,7 +3463,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3485,16 +3485,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 558,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/隔离通道注册/evidence_check",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3507,15 +3507,15 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 558,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 cloud_fleet 上把 隔离通道注册 的 证据与回读断言 从当前基线 223 调至 292.13，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 cloud_fleet 上把 隔离通道注册 的 证据与回读断言 从当前基线 225 调至 294.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 292.13,
+     "value": 225,
+     "target": 294.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3523,7 +3523,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3545,16 +3545,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 559,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/隔离通道注册/alert_sla",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3567,15 +3567,15 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 559,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 cloud_fleet 上把 隔离通道注册 的 SLA 超时兜底 从当前基线 223 调至 296.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[隔离通道注册]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 cloud_fleet 上把 隔离通道注册 的 SLA 超时兜底 从当前基线 225 调至 299.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 296.59,
+     "value": 225,
+     "target": 299.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3583,7 +3583,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3605,16 +3605,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 560,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/多lane failover/cache_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3627,15 +3627,15 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 560,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 cloud_fleet 上把 多lane failover 的 缓存有效期分级 从当前基线 223 调至 256.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 cloud_fleet 上把 多lane failover 的 缓存有效期分级 从当前基线 225 调至 258.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 256.45,
+     "value": 225,
+     "target": 258.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3643,7 +3643,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3652,7 +3652,7 @@
       "rounds"
      ]
     },
-    "impact_score": 59.22,
+    "impact_score": 59.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -3665,16 +3665,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 561,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/多lane failover/batch_size",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3687,15 +3687,15 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 561,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 cloud_fleet 上把 多lane failover 的 批处理粒度 从当前基线 223 调至 260.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 cloud_fleet 上把 多lane failover 的 批处理粒度 从当前基线 225 调至 263.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 260.91,
+     "value": 225,
+     "target": 263.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3703,7 +3703,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3712,7 +3712,7 @@
       "rounds"
      ]
     },
-    "impact_score": 60.72,
+    "impact_score": 60.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -3725,16 +3725,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 562,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/多lane failover/dedup_key",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3747,15 +3747,15 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 562,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 cloud_fleet 上把 多lane failover 的 规范化去重键 从当前基线 223 调至 265.37，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 cloud_fleet 上把 多lane failover 的 规范化去重键 从当前基线 225 调至 267.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 265.37,
+     "value": 225,
+     "target": 267.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3763,7 +3763,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3772,7 +3772,7 @@
       "rounds"
      ]
     },
-    "impact_score": 62.22,
+    "impact_score": 62.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -3785,16 +3785,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 563,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/多lane failover/retry_backoff",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3807,15 +3807,15 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 563,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 cloud_fleet 上把 多lane failover 的 指数退避重试 从当前基线 223 调至 269.83，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 cloud_fleet 上把 多lane failover 的 指数退避重试 从当前基线 225 调至 272.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 269.83,
+     "value": 225,
+     "target": 272.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3823,7 +3823,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3832,7 +3832,7 @@
       "rounds"
      ]
     },
-    "impact_score": 63.72,
+    "impact_score": 63.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -3845,16 +3845,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 564,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/多lane failover/lane_split",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3867,15 +3867,15 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 564,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 cloud_fleet 上把 多lane failover 的 分片并行度 从当前基线 223 调至 274.29，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 cloud_fleet 上把 多lane failover 的 分片并行度 从当前基线 225 调至 276.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 274.29,
+     "value": 225,
+     "target": 276.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3883,7 +3883,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3905,16 +3905,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 565,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/多lane failover/index_shard",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3927,15 +3927,15 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 565,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 cloud_fleet 上把 多lane failover 的 索引分片与预筛 从当前基线 223 调至 278.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 cloud_fleet 上把 多lane failover 的 索引分片与预筛 从当前基线 225 调至 281.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 278.75,
+     "value": 225,
+     "target": 281.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -3943,7 +3943,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -3965,16 +3965,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 566,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/多lane failover/lease_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3987,15 +3987,15 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 566,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 cloud_fleet 上把 多lane failover 的 租约与单写者窗口 从当前基线 223 调至 283.21，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 cloud_fleet 上把 多lane failover 的 租约与单写者窗口 从当前基线 225 调至 285.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 283.21,
+     "value": 225,
+     "target": 285.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4003,7 +4003,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4025,16 +4025,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 567,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/多lane failover/offload_threshold",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4047,15 +4047,15 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 567,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 cloud_fleet 上把 多lane failover 的 上云判定阈值 从当前基线 223 调至 287.67，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 cloud_fleet 上把 多lane failover 的 上云判定阈值 从当前基线 225 调至 290.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 287.67,
+     "value": 225,
+     "target": 290.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4063,7 +4063,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4085,16 +4085,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 568,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/多lane failover/evidence_check",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4107,15 +4107,15 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 568,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 cloud_fleet 上把 多lane failover 的 证据与回读断言 从当前基线 223 调至 292.13，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 cloud_fleet 上把 多lane failover 的 证据与回读断言 从当前基线 225 调至 294.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 292.13,
+     "value": 225,
+     "target": 294.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4123,7 +4123,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4145,16 +4145,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 569,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/多lane failover/alert_sla",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4167,15 +4167,15 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 569,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 cloud_fleet 上把 多lane failover 的 SLA 超时兜底 从当前基线 223 调至 296.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[多lane failover]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 cloud_fleet 上把 多lane failover 的 SLA 超时兜底 从当前基线 225 调至 299.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 296.59,
+     "value": 225,
+     "target": 299.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4183,7 +4183,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4205,16 +4205,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 570,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/成本与积分守恒/cache_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4227,15 +4227,15 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 570,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 cloud_fleet 上把 成本与积分守恒 的 缓存有效期分级 从当前基线 223 调至 256.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 cloud_fleet 上把 成本与积分守恒 的 缓存有效期分级 从当前基线 225 调至 258.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 256.45,
+     "value": 225,
+     "target": 258.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4243,7 +4243,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4252,7 +4252,7 @@
       "rounds"
      ]
     },
-    "impact_score": 56.22,
+    "impact_score": 56.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -4265,16 +4265,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 571,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/成本与积分守恒/batch_size",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4287,15 +4287,15 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 571,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 cloud_fleet 上把 成本与积分守恒 的 批处理粒度 从当前基线 223 调至 260.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 cloud_fleet 上把 成本与积分守恒 的 批处理粒度 从当前基线 225 调至 263.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 260.91,
+     "value": 225,
+     "target": 263.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4303,7 +4303,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4312,7 +4312,7 @@
       "rounds"
      ]
     },
-    "impact_score": 57.72,
+    "impact_score": 57.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -4325,16 +4325,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 572,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/成本与积分守恒/dedup_key",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4347,15 +4347,15 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 572,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 cloud_fleet 上把 成本与积分守恒 的 规范化去重键 从当前基线 223 调至 265.37，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 cloud_fleet 上把 成本与积分守恒 的 规范化去重键 从当前基线 225 调至 267.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 265.37,
+     "value": 225,
+     "target": 267.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4363,7 +4363,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4372,7 +4372,7 @@
       "rounds"
      ]
     },
-    "impact_score": 59.22,
+    "impact_score": 59.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -4385,16 +4385,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 573,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/成本与积分守恒/retry_backoff",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4407,15 +4407,15 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 573,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 cloud_fleet 上把 成本与积分守恒 的 指数退避重试 从当前基线 223 调至 269.83，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 cloud_fleet 上把 成本与积分守恒 的 指数退避重试 从当前基线 225 调至 272.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 269.83,
+     "value": 225,
+     "target": 272.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4423,7 +4423,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4432,7 +4432,7 @@
       "rounds"
      ]
     },
-    "impact_score": 60.72,
+    "impact_score": 60.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -4445,16 +4445,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 574,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/成本与积分守恒/lane_split",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4467,15 +4467,15 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 574,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 cloud_fleet 上把 成本与积分守恒 的 分片并行度 从当前基线 223 调至 274.29，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 cloud_fleet 上把 成本与积分守恒 的 分片并行度 从当前基线 225 调至 276.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 274.29,
+     "value": 225,
+     "target": 276.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4483,7 +4483,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4492,7 +4492,7 @@
       "rounds"
      ]
     },
-    "impact_score": 62.22,
+    "impact_score": 62.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -4505,16 +4505,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 575,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/成本与积分守恒/index_shard",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4527,15 +4527,15 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 575,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 cloud_fleet 上把 成本与积分守恒 的 索引分片与预筛 从当前基线 223 调至 278.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 cloud_fleet 上把 成本与积分守恒 的 索引分片与预筛 从当前基线 225 调至 281.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 278.75,
+     "value": 225,
+     "target": 281.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4543,7 +4543,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4552,7 +4552,7 @@
       "rounds"
      ]
     },
-    "impact_score": 63.72,
+    "impact_score": 63.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -4565,16 +4565,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 576,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/成本与积分守恒/lease_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4587,15 +4587,15 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 576,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 cloud_fleet 上把 成本与积分守恒 的 租约与单写者窗口 从当前基线 223 调至 283.21，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 cloud_fleet 上把 成本与积分守恒 的 租约与单写者窗口 从当前基线 225 调至 285.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 283.21,
+     "value": 225,
+     "target": 285.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4603,7 +4603,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4625,16 +4625,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 577,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/成本与积分守恒/offload_threshold",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4647,15 +4647,15 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 577,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 cloud_fleet 上把 成本与积分守恒 的 上云判定阈值 从当前基线 223 调至 287.67，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 cloud_fleet 上把 成本与积分守恒 的 上云判定阈值 从当前基线 225 调至 290.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 287.67,
+     "value": 225,
+     "target": 290.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4663,7 +4663,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4685,16 +4685,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 578,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/成本与积分守恒/evidence_check",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4707,15 +4707,15 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 578,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 cloud_fleet 上把 成本与积分守恒 的 证据与回读断言 从当前基线 223 调至 292.13，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 cloud_fleet 上把 成本与积分守恒 的 证据与回读断言 从当前基线 225 调至 294.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 292.13,
+     "value": 225,
+     "target": 294.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4723,7 +4723,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4745,16 +4745,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 579,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/成本与积分守恒/alert_sla",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4767,15 +4767,15 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 579,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 cloud_fleet 上把 成本与积分守恒 的 SLA 超时兜底 从当前基线 223 调至 296.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[成本与积分守恒]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 cloud_fleet 上把 成本与积分守恒 的 SLA 超时兜底 从当前基线 225 调至 299.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 296.59,
+     "value": 225,
+     "target": 299.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4783,7 +4783,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4805,16 +4805,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 580,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云端状态快照/cache_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4827,15 +4827,15 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 580,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 cloud_fleet 上把 云端状态快照 的 缓存有效期分级 从当前基线 223 调至 256.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 cloud_fleet 上把 云端状态快照 的 缓存有效期分级 从当前基线 225 调至 258.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 256.45,
+     "value": 225,
+     "target": 258.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4843,7 +4843,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4852,7 +4852,7 @@
       "rounds"
      ]
     },
-    "impact_score": 53.22,
+    "impact_score": 53.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -4865,16 +4865,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 581,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云端状态快照/batch_size",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4887,15 +4887,15 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 581,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 cloud_fleet 上把 云端状态快照 的 批处理粒度 从当前基线 223 调至 260.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 cloud_fleet 上把 云端状态快照 的 批处理粒度 从当前基线 225 调至 263.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 260.91,
+     "value": 225,
+     "target": 263.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4903,7 +4903,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4912,7 +4912,7 @@
       "rounds"
      ]
     },
-    "impact_score": 54.72,
+    "impact_score": 54.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -4925,16 +4925,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 582,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云端状态快照/dedup_key",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4947,15 +4947,15 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 582,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 cloud_fleet 上把 云端状态快照 的 规范化去重键 从当前基线 223 调至 265.37，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 cloud_fleet 上把 云端状态快照 的 规范化去重键 从当前基线 225 调至 267.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 265.37,
+     "value": 225,
+     "target": 267.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -4963,7 +4963,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -4972,7 +4972,7 @@
       "rounds"
      ]
     },
-    "impact_score": 56.22,
+    "impact_score": 56.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -4985,16 +4985,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 583,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云端状态快照/retry_backoff",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5007,15 +5007,15 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 583,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 cloud_fleet 上把 云端状态快照 的 指数退避重试 从当前基线 223 调至 269.83，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 cloud_fleet 上把 云端状态快照 的 指数退避重试 从当前基线 225 调至 272.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 269.83,
+     "value": 225,
+     "target": 272.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5023,7 +5023,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5032,7 +5032,7 @@
       "rounds"
      ]
     },
-    "impact_score": 57.72,
+    "impact_score": 57.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5045,16 +5045,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 584,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云端状态快照/lane_split",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5067,15 +5067,15 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 584,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 cloud_fleet 上把 云端状态快照 的 分片并行度 从当前基线 223 调至 274.29，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 cloud_fleet 上把 云端状态快照 的 分片并行度 从当前基线 225 调至 276.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 274.29,
+     "value": 225,
+     "target": 276.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5083,7 +5083,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5092,7 +5092,7 @@
       "rounds"
      ]
     },
-    "impact_score": 59.22,
+    "impact_score": 59.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5105,16 +5105,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 585,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云端状态快照/index_shard",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5127,15 +5127,15 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 585,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 cloud_fleet 上把 云端状态快照 的 索引分片与预筛 从当前基线 223 调至 278.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 cloud_fleet 上把 云端状态快照 的 索引分片与预筛 从当前基线 225 调至 281.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 278.75,
+     "value": 225,
+     "target": 281.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5143,7 +5143,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5152,7 +5152,7 @@
       "rounds"
      ]
     },
-    "impact_score": 60.72,
+    "impact_score": 60.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5165,16 +5165,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 586,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云端状态快照/lease_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5187,15 +5187,15 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 586,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 cloud_fleet 上把 云端状态快照 的 租约与单写者窗口 从当前基线 223 调至 283.21，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 cloud_fleet 上把 云端状态快照 的 租约与单写者窗口 从当前基线 225 调至 285.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 283.21,
+     "value": 225,
+     "target": 285.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5203,7 +5203,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5212,7 +5212,7 @@
       "rounds"
      ]
     },
-    "impact_score": 62.22,
+    "impact_score": 62.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5225,16 +5225,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 587,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云端状态快照/offload_threshold",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5247,15 +5247,15 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 587,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 cloud_fleet 上把 云端状态快照 的 上云判定阈值 从当前基线 223 调至 287.67，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 cloud_fleet 上把 云端状态快照 的 上云判定阈值 从当前基线 225 调至 290.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 287.67,
+     "value": 225,
+     "target": 290.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5263,7 +5263,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5272,7 +5272,7 @@
       "rounds"
      ]
     },
-    "impact_score": 63.72,
+    "impact_score": 63.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5285,16 +5285,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 588,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云端状态快照/evidence_check",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5307,15 +5307,15 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 588,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 cloud_fleet 上把 云端状态快照 的 证据与回读断言 从当前基线 223 调至 292.13，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 cloud_fleet 上把 云端状态快照 的 证据与回读断言 从当前基线 225 调至 294.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 292.13,
+     "value": 225,
+     "target": 294.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5323,7 +5323,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5345,16 +5345,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 589,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/云端状态快照/alert_sla",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5367,15 +5367,15 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 589,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 cloud_fleet 上把 云端状态快照 的 SLA 超时兜底 从当前基线 223 调至 296.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[云端状态快照]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 cloud_fleet 上把 云端状态快照 的 SLA 超时兜底 从当前基线 225 调至 299.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 296.59,
+     "value": 225,
+     "target": 299.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5383,7 +5383,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5405,16 +5405,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 590,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/离线补偿队列/cache_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5427,15 +5427,15 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 590,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
-    "change": "在 cloud_fleet 上把 离线补偿队列 的 缓存有效期分级 从当前基线 223 调至 256.45，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
+    "change": "在 cloud_fleet 上把 离线补偿队列 的 缓存有效期分级 从当前基线 225 调至 258.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
     "expected_gain": "重复读取开销下降 30-60%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 256.45,
+     "value": 225,
+     "target": 258.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5443,7 +5443,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5452,7 +5452,7 @@
       "rounds"
      ]
     },
-    "impact_score": 50.22,
+    "impact_score": 50.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5465,16 +5465,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 591,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/离线补偿队列/batch_size",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5487,15 +5487,15 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 591,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
-    "change": "在 cloud_fleet 上把 离线补偿队列 的 批处理粒度 从当前基线 223 调至 260.91，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
+    "change": "在 cloud_fleet 上把 离线补偿队列 的 批处理粒度 从当前基线 225 调至 263.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
     "expected_gain": "单位吞吐提升 20-45%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 260.91,
+     "value": 225,
+     "target": 263.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5503,7 +5503,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5512,7 +5512,7 @@
       "rounds"
      ]
     },
-    "impact_score": 51.72,
+    "impact_score": 51.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5525,16 +5525,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 592,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/离线补偿队列/dedup_key",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5547,15 +5547,15 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 592,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
-    "change": "在 cloud_fleet 上把 离线补偿队列 的 规范化去重键 从当前基线 223 调至 265.37，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
+    "change": "在 cloud_fleet 上把 离线补偿队列 的 规范化去重键 从当前基线 225 调至 267.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
     "expected_gain": "重复融合与重复计算下降 25-70%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 265.37,
+     "value": 225,
+     "target": 267.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5563,7 +5563,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5572,7 +5572,7 @@
       "rounds"
      ]
     },
-    "impact_score": 53.22,
+    "impact_score": 53.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5585,16 +5585,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 593,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/离线补偿队列/retry_backoff",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5607,15 +5607,15 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 593,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
-    "change": "在 cloud_fleet 上把 离线补偿队列 的 指数退避重试 从当前基线 223 调至 269.83，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
+    "change": "在 cloud_fleet 上把 离线补偿队列 的 指数退避重试 从当前基线 225 调至 272.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "expected_gain": "并发冲突失败率下降 50-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 269.83,
+     "value": 225,
+     "target": 272.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5623,7 +5623,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5632,7 +5632,7 @@
       "rounds"
      ]
     },
-    "impact_score": 54.72,
+    "impact_score": 54.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5645,16 +5645,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 594,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/离线补偿队列/lane_split",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5667,15 +5667,15 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 594,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
-    "change": "在 cloud_fleet 上把 离线补偿队列 的 分片并行度 从当前基线 223 调至 274.29，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
+    "change": "在 cloud_fleet 上把 离线补偿队列 的 分片并行度 从当前基线 225 调至 276.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
     "expected_gain": "墙钟耗时下降 20-50%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 274.29,
+     "value": 225,
+     "target": 276.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5683,7 +5683,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5692,7 +5692,7 @@
       "rounds"
      ]
     },
-    "impact_score": 56.22,
+    "impact_score": 56.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5705,16 +5705,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 595,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/离线补偿队列/index_shard",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5727,15 +5727,15 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 595,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
-    "change": "在 cloud_fleet 上把 离线补偿队列 的 索引分片与预筛 从当前基线 223 调至 278.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
+    "change": "在 cloud_fleet 上把 离线补偿队列 的 索引分片与预筛 从当前基线 225 调至 281.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
     "expected_gain": "扫描 I/O 下降 40-80%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 278.75,
+     "value": 225,
+     "target": 281.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5743,7 +5743,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5752,7 +5752,7 @@
       "rounds"
      ]
     },
-    "impact_score": 57.72,
+    "impact_score": 57.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5765,16 +5765,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 596,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/离线补偿队列/lease_ttl",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5787,15 +5787,15 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 596,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
-    "change": "在 cloud_fleet 上把 离线补偿队列 的 租约与单写者窗口 从当前基线 223 调至 283.21，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
+    "change": "在 cloud_fleet 上把 离线补偿队列 的 租约与单写者窗口 从当前基线 225 调至 285.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
     "expected_gain": "覆盖写冲突降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 283.21,
+     "value": 225,
+     "target": 285.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5803,7 +5803,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5812,7 +5812,7 @@
       "rounds"
      ]
     },
-    "impact_score": 59.22,
+    "impact_score": 59.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5825,16 +5825,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 597,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/离线补偿队列/offload_threshold",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5847,15 +5847,15 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 597,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
-    "change": "在 cloud_fleet 上把 离线补偿队列 的 上云判定阈值 从当前基线 223 调至 287.67，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
+    "change": "在 cloud_fleet 上把 离线补偿队列 的 上云判定阈值 从当前基线 225 调至 290.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "expected_gain": "本机负载下降且回执不丢",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 287.67,
+     "value": 225,
+     "target": 290.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5863,7 +5863,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5872,7 +5872,7 @@
       "rounds"
      ]
     },
-    "impact_score": 60.72,
+    "impact_score": 60.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5885,16 +5885,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 598,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/离线补偿队列/evidence_check",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5907,15 +5907,15 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 598,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
-    "change": "在 cloud_fleet 上把 离线补偿队列 的 证据与回读断言 从当前基线 223 调至 292.13，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
+    "change": "在 cloud_fleet 上把 离线补偿队列 的 证据与回读断言 从当前基线 225 调至 294.75，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
     "expected_gain": "虚报与静默损坏降至 0",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 292.13,
+     "value": 225,
+     "target": 294.75,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5923,7 +5923,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5932,7 +5932,7 @@
       "rounds"
      ]
     },
-    "impact_score": 62.22,
+    "impact_score": 62.23,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -5945,16 +5945,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   },
   {
    "shard": 599,
    "total": 1000,
-   "batch_id": "b-20270102T044101Z",
+   "batch_id": "b-20270102T045034Z",
    "domain": "cloud_fleet",
    "plan_id": "cloud_fleet/离线补偿队列/alert_sla",
-   "ts": "2027-01-02T04:42:47+00:00",
+   "ts": "2027-01-02T04:51:46+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5967,15 +5967,15 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 599,
-    "batch_id": "b-20270102T044101Z",
-    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=223（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
-    "change": "在 cloud_fleet 上把 离线补偿队列 的 SLA 超时兜底 从当前基线 223 调至 296.59，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
+    "batch_id": "b-20270102T045034Z",
+    "diagnosis": "域[云池算力]子面[离线补偿队列]在权威源 state/overnight/ARCH-STATE.json 上当前基线 rounds=225（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
+    "change": "在 cloud_fleet 上把 离线补偿队列 的 SLA 超时兜底 从当前基线 225 调至 299.25，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
     "expected_gain": "任务卡死恢复时间缩短 60-90%",
     "baseline": {
      "metric": "rounds",
-     "value": 223,
-     "target": 296.59,
+     "value": 225,
+     "target": 299.25,
      "source": "state/overnight/ARCH-STATE.json",
      "source_status": "api_ok"
     },
@@ -5983,7 +5983,7 @@
      "authority_file": "state/overnight/ARCH-STATE.json",
      "authority_bytes": 403,
      "metrics": {
-      "rounds": 223
+      "rounds": 225
      },
      "keys": [
       "last_at",
@@ -5992,7 +5992,7 @@
       "rounds"
      ]
     },
-    "impact_score": 63.72,
+    "impact_score": 63.73,
     "applied_scope": "shard_private_only",
     "redlines": [
      "zero_workbuddy_credit",
@@ -6005,12 +6005,12 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T04:42:47+00:00"
+    "ts": "2027-01-02T04:51:46+00:00"
    }
   }
  ],
  "errors": [],
  "zero_credit": true,
  "wb_restart": false,
- "ts": "2027-01-02T04:42:47+00:00"
+ "ts": "2027-01-02T04:51:46+00:00"
 }
