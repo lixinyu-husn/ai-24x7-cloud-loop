@@ -2,7 +2,7 @@
  "role": "TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T10:59:07.589861+00:00",
+ "at": "2027-01-02T11:00:41.380487+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-A",
@@ -19,11 +19,11 @@
     "omni-evolve-line-01.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/info-pool/HEARTBEAT.json": 496,
-    "state/info-pool/WATCHDOG.json": 496,
-    "state/info-pool/lines/line-01/HEARTBEAT.json": 178,
-    "state/info-pool/lines/line-10/HEARTBEAT.json": 516,
-    "state/overnight/LAST-TICK-cloud.json": 272
+    "state/info-pool/HEARTBEAT.json": 581,
+    "state/info-pool/WATCHDOG.json": 17,
+    "state/info-pool/lines/line-01/HEARTBEAT.json": 263,
+    "state/info-pool/lines/line-10/HEARTBEAT.json": 602,
+    "state/overnight/LAST-TICK-cloud.json": 357
    },
    "stale": false,
    "inactive": [],
@@ -39,7 +39,7 @@
     "triad-keepalive-a.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-A.json": 1
+    "state/triad/TRIAD-A.json": 3
    },
    "stale": false,
    "inactive": [],
@@ -55,7 +55,7 @@
     "triad-keepalive-c.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-C.json": 67
+    "state/triad/TRIAD-C.json": 73
    },
    "stale": false,
    "inactive": [],
