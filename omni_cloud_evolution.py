@@ -114,10 +114,28 @@ def api(method, path, body=None, retries=6):
                 raw = r.read()
                 return json.loads(raw.decode("utf-8")) if raw else {}
         except urllib.error.HTTPError as e:
-            if e.code in (409, 422, 423, 429, 500, 502, 503) and i < retries - 1:
-                time.sleep(1.2 * (i + 1))
+            body = e.read()[:240]
+            # E-修复34：GitHub installation 限流返回 403（非 429），必须区分「限流」与「权限拒绝」。
+            # 仅对 rate limit 403 做有界等待重试；普通 403 权限错立即抛，不空等。
+            rate_limited = (
+                e.code == 403 and (
+                    str(e.headers.get("X-RateLimit-Remaining", "")) == "0" or
+                    b"rate limit exceeded" in body.lower() or b"rate_limit" in body.lower()
+                )
+            )
+            wait = 0.0
+            if rate_limited:
+                try:
+                    wait = min(45.0, max(2.0, float(e.headers.get("Retry-After", "0"))))
+                except (TypeError, ValueError):
+                    reset = e.headers.get("X-RateLimit-Reset", "")
+                    wait = min(45.0, max(2.0, float(reset) - time.time())) if reset.isdigit() else 4.0
+                print("RATE_LIMIT_WAIT %.1fs %s" % (wait, path[:70]), flush=True)
+            if ((e.code in (409, 422, 423, 429, 500, 502, 503) or rate_limited)
+                    and i < retries - 1):
+                time.sleep(wait if rate_limited else 1.2 * (i + 1))
                 continue
-            raise RuntimeError("API %s %s -> %s: %s" % (method, path[:90], e.code, e.read()[:240]))
+            raise RuntimeError("API %s %s -> %s: %s" % (method, path[:90], e.code, body))
         except Exception:
             if i < retries - 1:
                 time.sleep(1.2 * (i + 1))
@@ -169,9 +187,19 @@ def jraw(obj):
     return (json.dumps(obj, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
 
 
+def blob_sha(raw):
+    """Git blob object sha1；与 Contents API 返回的 sha 同口径，用于写前短路。"""
+    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
+
+
 def put_contents(rel, raw, message, retries=6):
-    """Contents API 单文件 CAS PUT，抗云端高频并发写入。"""
+    """Contents API 单文件 CAS PUT，抗云端高频并发写入。
+
+    E-修复34：先比对远端 blob sha 与待写内容 git blob sha，一致则跳过 PUT，
+    避免 FP_INDEX/POOL_MANIFEST 等未变文件造成写放大与 installation 403 限流。
+    """
     url = "/contents/" + rel
+    want = blob_sha(raw)
     for attempt in range(retries):
         try:
             cur = api("GET", url)
@@ -181,12 +209,14 @@ def put_contents(rel, raw, message, retries=6):
                 sha = ""
             else:
                 raise
+        if sha == want:
+            return "unchanged"
         try:
             api("PUT", url, {"message": message, "content": base64.b64encode(raw).decode("ascii"),
                              "sha": sha, "branch": BRANCH})
             return True
         except RuntimeError as e:
-            if ("-> 409" in str(e) or "-> 422" in str(e)) and attempt < retries - 1:
+            if ("-> 409" in str(e) or "-> 422" in str(e) or "-> 403: rate limit" in str(e).lower()) and attempt < retries - 1:
                 time.sleep(0.6 * (attempt + 1))
                 continue
             raise
@@ -383,11 +413,19 @@ def run_line(line, reason="cloud-cron"):
         "updated_at": utc(),
     }
     changes.append((PFX + "POOL_MANIFEST.json", jraw(manifest)))
-    sha = commit_changes(base_sha, base_tree, changes, "全知系统·信息池 line-%02d wave=%d k=%d" % (line, wave, len(new_items)))
-    # 立刻释放租约，避免 TTL 240s 空等把 10 线吞吐压低 4 倍
-    put_contents(PFX + "LEASE.json", jraw({"holder": "", "released_at": utc(),
-                                           "last_holder": "line-%02d" % line, "last_commit": sha}),
-                 "全知系统·信息池释放租约 line-%02d" % line)
+    sha = None
+    try:
+        sha = commit_changes(base_sha, base_tree, changes, "全知系统·信息池 line-%02d wave=%d k=%d" % (line, wave, len(new_items)))
+    finally:
+        # E-修复34：无论提交成功或异常（含 403 限流），都必须释放租约，
+        # 避免 TTL 240s 空等引发其余 9 线连锁 SKIP；释放失败只留痕，不掩盖原异常。
+        try:
+            put_contents(PFX + "LEASE.json", jraw({"holder": "", "released_at": utc(),
+                                                   "last_holder": "line-%02d" % line,
+                                                   "last_commit": sha or "FAILED"}),
+                         "全知系统·信息池释放租约 line-%02d" % line)
+        except Exception as rel_e:
+            print("LEASE_RELEASE_FAIL line=%02d %s" % (line, str(rel_e)[:160]), flush=True)
     state["commit_sha"] = sha
     print("OK line=%02d wave=%d src=%s http=%s new=%d dup=%d b=%s commit=%s" %
           (line, wave, src_name, status, len(new_items), dup, b_class, sha), flush=True)
