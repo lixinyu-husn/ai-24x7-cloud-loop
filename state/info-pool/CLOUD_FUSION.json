@@ -1,12 +1,12 @@
 {
-  "at": "2027-01-02T09:58:33+00:00",
+  "at": "2027-01-02T10:47:44+00:00",
   "dedup_k_items": 31,
   "evolution_candidates": [
     {
-      "class": "B_exit",
-      "evidence": "line-08 wave=10 src=hn http=0 err=B_exit:TimeoutError",
-      "line": 8,
-      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
+      "class": "E_probe",
+      "evidence": "line-04 wave=13 src=wikipedia http=200 语义条目 0 (query=演化算法)",
+      "line": 4,
+      "suggestion": "血缘枯竭换探针：英文库用英文 query，中文源保留中文词项；不得把零新增判为已穷尽"
     }
   ],
   "fusion_rule": [
@@ -30,13 +30,13 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "能源系统",
+      "domain": "空间信息",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v23",
-      "k_delta": 3,
-      "layer": "社区评论",
+      "k_delta": 4,
+      "layer": "全模态",
       "line": 2,
-      "wave": 12
+      "wave": 13
     },
     {
       "blindspot_class": "K",
@@ -50,13 +50,13 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "认知科学",
+      "domain": "演化算法",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v23",
-      "k_delta": 3,
-      "layer": "元信息",
+      "k_delta": 0,
+      "layer": "授权私有面",
       "line": 4,
-      "wave": 12
+      "wave": 13
     },
     {
       "blindspot_class": "K",
@@ -70,13 +70,13 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "多模态理解",
+      "domain": "机器人",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v23",
-      "k_delta": 4,
-      "layer": "历史归档",
+      "k_delta": 3,
+      "layer": "网络基础设施",
       "line": 6,
-      "wave": 12
+      "wave": 13
     },
     {
       "blindspot_class": "K",
@@ -89,34 +89,34 @@
       "wave": 11
     },
     {
-      "blindspot_class": "B_exit",
-      "domain": "知识图谱",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v22",
-      "k_delta": 0,
-      "layer": "历史归档",
-      "line": 8,
-      "wave": 10
-    },
-    {
       "blindspot_class": "K",
-      "domain": "网络安全",
+      "domain": "开源生态",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v22",
-      "k_delta": 4,
-      "layer": "实时流",
-      "line": 9,
+      "inbox_local_p_version": "v23",
+      "k_delta": 3,
+      "layer": "网络基础设施",
+      "line": 8,
       "wave": 11
     },
     {
       "blindspot_class": "K",
-      "domain": "物理前沿",
+      "domain": "分布式系统",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v23",
       "k_delta": 3,
-      "layer": "平台矩阵",
-      "line": 10,
+      "layer": "非Web互联网",
+      "line": 9,
       "wave": 12
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "经济与产业",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v23",
+      "k_delta": 4,
+      "layer": "语义与内涵层",
+      "line": 10,
+      "wave": 13
     }
   ],
   "logical_units": 100000000,
