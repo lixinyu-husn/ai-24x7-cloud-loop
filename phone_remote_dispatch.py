@@ -222,10 +222,12 @@ def main():
         receipt = {"ts": int(time.time()), "task_id": tid,
                    "ok": False, "reason": "phone_agent_timeout"}
     print("PHONE_REMOTE_RECEIPT", json.dumps(receipt, ensure_ascii=False))
-    patch({"cloud_status.json": {"content": json.dumps(
-        {"ts": int(time.time()), "phone_power": "on", "last_hb_ts": hb_ts,
-         "queued_phone": len(rest), "cloud_executed": len(done_cloud),
-         "last_dispatch": receipt, "vpn_used": False}, ensure_ascii=False)}})
+    # Gist 写限流 100 次/小时：只在有实际任务或状态变化时写 cloud_status
+    if done_cloud or has_task:
+        patch({"cloud_status.json": {"content": json.dumps(
+            {"ts": int(time.time()), "phone_power": "on", "last_hb_ts": hb_ts,
+             "queued_phone": len(rest), "cloud_executed": len(done_cloud),
+             "last_dispatch": receipt, "vpn_used": False}, ensure_ascii=False)}})
     return 0
 
 
