@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T12:55:03.328471+00:00",
+ "at": "2027-01-02T12:55:51.460980+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    102
+    64
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    278
+    55
    ],
    "stale": false,
    "inactive": [],
@@ -61,11 +61,9 @@
  ],
  "actions": [
   "rebuild_catalog",
-  "dns_warm",
-  "z_probe",
-  "dns_upstream_fix"
+  "guards_keepalive"
  ],
- "sig": "680aacf4adcaaaa9",
+ "sig": "f79d4deb4140704e",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -79,25 +77,11 @@
    "escalate": "z_probe"
   },
   {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
+   "action": "guards_keepalive",
+   "recipe": "R24-wb-restart-ban",
+   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
+   "verify": "WB pids snapshot unchanged by repair",
+   "escalate": "noop"
   }
  ],
  "retry_failed_actions": [
@@ -262,18 +246,15 @@
  "revivals": [
   {
    "target": "WB-REMOTE-HEALER",
-   "workflow": "wb-remote-healer.yml",
-   "result": "dispatch_failed:422"
+   "result": "cooldown_skip"
   },
   {
    "target": "WB-TRIAD-A",
-   "workflow": "wb-triad-a.yml",
-   "result": "dispatch_failed:0"
+   "result": "cooldown_skip"
   },
   {
    "target": "WB-TRIAD-B",
-   "workflow": "wb-triad-b.yml",
-   "result": "dispatch_failed:0"
+   "result": "cooldown_skip"
   }
  ],
  "free_model_ok": false,
