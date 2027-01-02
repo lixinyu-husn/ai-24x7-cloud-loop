@@ -1,7 +1,14 @@
 {
-  "at": "2027-01-02T08:57:08+00:00",
-  "dedup_k_items": 33,
-  "evolution_candidates": [],
+  "at": "2027-01-02T09:02:53+00:00",
+  "dedup_k_items": 32,
+  "evolution_candidates": [
+    {
+      "class": "B_exit",
+      "evidence": "line-08 wave=10 src=hn http=0 err=B_exit:TimeoutError",
+      "line": 8,
+      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
+    }
+  ],
   "fusion_rule": [
     "GOAL_LOCK 先验",
     "内容指纹 sha16 归并",
@@ -13,13 +20,13 @@
   "lines": [
     {
       "blindspot_class": "K",
-      "domain": "经济与产业",
+      "domain": "教育学习",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v22",
-      "k_delta": 4,
-      "layer": "深网API",
+      "k_delta": 3,
+      "layer": "社区评论",
       "line": 1,
-      "wave": 12
+      "wave": 13
     },
     {
       "blindspot_class": "K",
@@ -33,83 +40,83 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "历史文献",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v19",
-      "k_delta": 1,
-      "layer": "深网API",
-      "line": 3,
-      "wave": 10
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "数据工程",
+      "domain": "人工智能",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v22",
       "k_delta": 3,
       "layer": "社区评论",
+      "line": 3,
+      "wave": 11
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "自动化系统",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v22",
+      "k_delta": 4,
+      "layer": "全模态",
       "line": 4,
-      "wave": 10
+      "wave": 11
     },
     {
       "blindspot_class": "K",
-      "domain": "量子信息",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v22",
-      "k_delta": 4,
-      "layer": "全模态",
-      "line": 5,
-      "wave": 10
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "经济与产业",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v22",
-      "k_delta": 4,
-      "layer": "全模态",
-      "line": 6,
-      "wave": 9
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "能源系统",
+      "domain": "生物信息",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v22",
       "k_delta": 3,
       "layer": "元信息",
-      "line": 7,
-      "wave": 9
+      "line": 5,
+      "wave": 11
     },
     {
       "blindspot_class": "K",
-      "domain": "信息科学",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v20",
-      "k_delta": 4,
-      "layer": "授权私有面",
-      "line": 8,
-      "wave": 9
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "演化算法",
+      "domain": "语言与语义",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v22",
-      "k_delta": 3,
-      "layer": "网络基础设施",
-      "line": 9,
+      "k_delta": 4,
+      "layer": "授权私有面",
+      "line": 6,
+      "wave": 11
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "空间信息",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v22",
+      "k_delta": 4,
+      "layer": "授权私有面",
+      "line": 7,
+      "wave": 10
+    },
+    {
+      "blindspot_class": "B_exit",
+      "domain": "知识图谱",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v22",
+      "k_delta": 0,
+      "layer": "历史归档",
+      "line": 8,
       "wave": 10
     },
     {
       "blindspot_class": "K",
-      "domain": "材料科学",
+      "domain": "网络安全",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v21",
+      "inbox_local_p_version": "v22",
+      "k_delta": 4,
+      "layer": "实时流",
+      "line": 9,
+      "wave": 11
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "数学基础",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v22",
       "k_delta": 3,
-      "layer": "网络基础设施",
+      "layer": "非Web互联网",
       "line": 10,
-      "wave": 9
+      "wave": 11
     }
   ],
   "logical_units": 100000000,
