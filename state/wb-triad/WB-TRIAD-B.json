@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T07:04:56.218747+00:00",
+ "at": "2027-01-02T07:48:36.382333+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    234
+    62
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    230
+    142
    ],
    "stale": false,
    "inactive": [],
@@ -60,37 +60,42 @@
   }
  ],
  "actions": [
-  "v3_relief",
-  "rebuild_catalog"
+  "rebuild_catalog",
+  "dns_warm",
+  "z_probe"
  ],
- "sig": "05b599f2e67a60ab",
+ "sig": "c2f5f7f97aaee78c",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
-  {
    "action": "rebuild_catalog",
    "recipe": "R20-memory-disk",
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
    "verify": "Z writable and outputs on Z",
    "escalate": "z_probe"
+  },
+  {
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   }
  ],
- "retry_failed_actions": [
-  "v3_relief",
-  "rebuild_catalog"
- ],
+ "retry_failed_actions": [],
  "catalog_dispositions": {
-  "auto_match": 47,
-  "whitelist_ready": 290,
+  "auto_match": 48,
+  "whitelist_ready": 289,
   "monitored": 0
  },
  "catalog_hits": [
@@ -138,7 +143,8 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and breaker alive",
    "keywords": [
-    "DNS"
+    "DNS",
+    "alidns"
    ],
    "next_action": ""
   },
@@ -150,7 +156,8 @@
    "action": "dns_upstream_fix",
    "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
    "keywords": [
-    "DNS"
+    "DNS",
+    "alidns"
    ],
    "next_action": ""
   },
@@ -239,10 +246,24 @@
    "next_action": ""
   }
  ],
- "lease_owner": null,
- "lock_contended": true,
- "plan_written": false,
- "revivals": [],
+ "lease_owner": "WB-TRIAD-B",
+ "lock_contended": false,
+ "plan_written": true,
+ "revivals": [
+  {
+   "target": "WB-REMOTE-HEALER",
+   "result": "cooldown_skip"
+  },
+  {
+   "target": "WB-TRIAD-A",
+   "result": "cooldown_skip"
+  },
+  {
+   "target": "WB-TRIAD-C",
+   "workflow": "wb-triad-c.yml",
+   "result": "dispatch_failed:0"
+  }
+ ],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
