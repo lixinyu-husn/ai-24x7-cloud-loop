@@ -1,6 +1,6 @@
 {
  "group": 2,
- "batch_id": "b-20270102T035343Z",
+ "batch_id": "b-20270102T044101Z",
  "range": [
   200,
   300
@@ -11,10 +11,10 @@
   {
    "shard": 200,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/全局KB写入/cache_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -27,7 +27,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 200,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[全局KB写入]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 knowledge_base 上把 全局KB写入 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -83,16 +83,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 201,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/全局KB写入/batch_size",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -105,7 +105,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 201,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[全局KB写入]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 knowledge_base 上把 全局KB写入 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -161,16 +161,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 202,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/全局KB写入/dedup_key",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -183,7 +183,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 202,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[全局KB写入]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 knowledge_base 上把 全局KB写入 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -239,16 +239,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 203,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/全局KB写入/retry_backoff",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -261,7 +261,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 203,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[全局KB写入]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 knowledge_base 上把 全局KB写入 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -317,16 +317,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 204,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/全局KB写入/lane_split",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -339,7 +339,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 204,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[全局KB写入]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 knowledge_base 上把 全局KB写入 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -395,16 +395,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 205,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/全局KB写入/index_shard",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -417,7 +417,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 205,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[全局KB写入]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 knowledge_base 上把 全局KB写入 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -473,16 +473,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 206,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/全局KB写入/lease_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -495,7 +495,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 206,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[全局KB写入]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 knowledge_base 上把 全局KB写入 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -551,16 +551,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 207,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/全局KB写入/offload_threshold",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -573,7 +573,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 207,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[全局KB写入]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 knowledge_base 上把 全局KB写入 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -629,16 +629,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 208,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/全局KB写入/evidence_check",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -651,7 +651,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 208,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[全局KB写入]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 knowledge_base 上把 全局KB写入 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -707,16 +707,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 209,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/全局KB写入/alert_sla",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -729,7 +729,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 209,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[全局KB写入]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 knowledge_base 上把 全局KB写入 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -785,16 +785,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 210,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/事实条目去重/cache_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -807,7 +807,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 210,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[事实条目去重]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 knowledge_base 上把 事实条目去重 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -863,16 +863,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 211,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/事实条目去重/batch_size",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -885,7 +885,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 211,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[事实条目去重]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 knowledge_base 上把 事实条目去重 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -941,16 +941,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 212,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/事实条目去重/dedup_key",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -963,7 +963,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 212,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[事实条目去重]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 knowledge_base 上把 事实条目去重 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -1019,16 +1019,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 213,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/事实条目去重/retry_backoff",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1041,7 +1041,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 213,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[事实条目去重]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 knowledge_base 上把 事实条目去重 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -1097,16 +1097,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 214,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/事实条目去重/lane_split",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1119,7 +1119,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 214,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[事实条目去重]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 knowledge_base 上把 事实条目去重 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -1175,16 +1175,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 215,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/事实条目去重/index_shard",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1197,7 +1197,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 215,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[事实条目去重]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 knowledge_base 上把 事实条目去重 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -1253,16 +1253,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 216,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/事实条目去重/lease_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1275,7 +1275,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 216,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[事实条目去重]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 knowledge_base 上把 事实条目去重 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -1331,16 +1331,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 217,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/事实条目去重/offload_threshold",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1353,7 +1353,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 217,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[事实条目去重]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 knowledge_base 上把 事实条目去重 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -1409,16 +1409,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 218,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/事实条目去重/evidence_check",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1431,7 +1431,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 218,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[事实条目去重]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 knowledge_base 上把 事实条目去重 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -1487,16 +1487,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 219,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/事实条目去重/alert_sla",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1509,7 +1509,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 219,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[事实条目去重]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 knowledge_base 上把 事实条目去重 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -1565,16 +1565,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 220,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/实体关系图谱/cache_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1587,7 +1587,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 220,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[实体关系图谱]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 knowledge_base 上把 实体关系图谱 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -1643,16 +1643,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 221,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/实体关系图谱/batch_size",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1665,7 +1665,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 221,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[实体关系图谱]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 knowledge_base 上把 实体关系图谱 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -1721,16 +1721,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 222,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/实体关系图谱/dedup_key",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1743,7 +1743,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 222,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[实体关系图谱]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 knowledge_base 上把 实体关系图谱 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -1799,16 +1799,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 223,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/实体关系图谱/retry_backoff",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1821,7 +1821,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 223,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[实体关系图谱]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 knowledge_base 上把 实体关系图谱 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -1877,16 +1877,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 224,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/实体关系图谱/lane_split",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1899,7 +1899,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 224,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[实体关系图谱]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 knowledge_base 上把 实体关系图谱 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -1955,16 +1955,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 225,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/实体关系图谱/index_shard",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -1977,7 +1977,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 225,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[实体关系图谱]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 knowledge_base 上把 实体关系图谱 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -2033,16 +2033,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 226,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/实体关系图谱/lease_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2055,7 +2055,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 226,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[实体关系图谱]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 knowledge_base 上把 实体关系图谱 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -2111,16 +2111,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 227,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/实体关系图谱/offload_threshold",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2133,7 +2133,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 227,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[实体关系图谱]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 knowledge_base 上把 实体关系图谱 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -2189,16 +2189,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 228,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/实体关系图谱/evidence_check",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2211,7 +2211,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 228,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[实体关系图谱]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 knowledge_base 上把 实体关系图谱 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -2267,16 +2267,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 229,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/实体关系图谱/alert_sla",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2289,7 +2289,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 229,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[实体关系图谱]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 knowledge_base 上把 实体关系图谱 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -2345,16 +2345,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 230,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/方法论库/cache_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2367,7 +2367,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 230,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[方法论库]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 knowledge_base 上把 方法论库 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -2423,16 +2423,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 231,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/方法论库/batch_size",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2445,7 +2445,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 231,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[方法论库]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 knowledge_base 上把 方法论库 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -2501,16 +2501,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 232,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/方法论库/dedup_key",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2523,7 +2523,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 232,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[方法论库]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 knowledge_base 上把 方法论库 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -2579,16 +2579,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 233,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/方法论库/retry_backoff",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2601,7 +2601,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 233,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[方法论库]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 knowledge_base 上把 方法论库 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -2657,16 +2657,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 234,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/方法论库/lane_split",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2679,7 +2679,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 234,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[方法论库]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 knowledge_base 上把 方法论库 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -2735,16 +2735,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 235,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/方法论库/index_shard",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2757,7 +2757,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 235,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[方法论库]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 knowledge_base 上把 方法论库 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -2813,16 +2813,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 236,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/方法论库/lease_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2835,7 +2835,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 236,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[方法论库]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 knowledge_base 上把 方法论库 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -2891,16 +2891,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 237,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/方法论库/offload_threshold",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2913,7 +2913,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 237,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[方法论库]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 knowledge_base 上把 方法论库 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -2969,16 +2969,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 238,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/方法论库/evidence_check",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -2991,7 +2991,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 238,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[方法论库]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 knowledge_base 上把 方法论库 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -3047,16 +3047,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 239,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/方法论库/alert_sla",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3069,7 +3069,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 239,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[方法论库]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 knowledge_base 上把 方法论库 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -3125,16 +3125,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 240,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/规则冷热处理/cache_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3147,7 +3147,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 240,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[规则冷热处理]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 knowledge_base 上把 规则冷热处理 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -3203,16 +3203,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 241,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/规则冷热处理/batch_size",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3225,7 +3225,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 241,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[规则冷热处理]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 knowledge_base 上把 规则冷热处理 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -3281,16 +3281,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 242,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/规则冷热处理/dedup_key",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3303,7 +3303,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 242,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[规则冷热处理]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 knowledge_base 上把 规则冷热处理 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -3359,16 +3359,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 243,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/规则冷热处理/retry_backoff",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3381,7 +3381,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 243,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[规则冷热处理]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 knowledge_base 上把 规则冷热处理 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -3437,16 +3437,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 244,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/规则冷热处理/lane_split",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3459,7 +3459,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 244,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[规则冷热处理]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 knowledge_base 上把 规则冷热处理 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -3515,16 +3515,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 245,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/规则冷热处理/index_shard",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3537,7 +3537,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 245,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[规则冷热处理]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 knowledge_base 上把 规则冷热处理 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -3593,16 +3593,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 246,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/规则冷热处理/lease_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3615,7 +3615,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 246,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[规则冷热处理]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 knowledge_base 上把 规则冷热处理 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -3671,16 +3671,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 247,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/规则冷热处理/offload_threshold",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3693,7 +3693,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 247,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[规则冷热处理]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 knowledge_base 上把 规则冷热处理 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -3749,16 +3749,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 248,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/规则冷热处理/evidence_check",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3771,7 +3771,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 248,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[规则冷热处理]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 knowledge_base 上把 规则冷热处理 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -3827,16 +3827,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 249,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/规则冷热处理/alert_sla",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3849,7 +3849,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 249,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[规则冷热处理]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 knowledge_base 上把 规则冷热处理 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -3905,16 +3905,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 250,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/任务账本保鲜/cache_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -3927,7 +3927,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 250,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[任务账本保鲜]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 knowledge_base 上把 任务账本保鲜 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -3983,16 +3983,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 251,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/任务账本保鲜/batch_size",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4005,7 +4005,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 251,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[任务账本保鲜]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 knowledge_base 上把 任务账本保鲜 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -4061,16 +4061,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 252,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/任务账本保鲜/dedup_key",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4083,7 +4083,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 252,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[任务账本保鲜]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 knowledge_base 上把 任务账本保鲜 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -4139,16 +4139,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 253,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/任务账本保鲜/retry_backoff",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4161,7 +4161,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 253,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[任务账本保鲜]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 knowledge_base 上把 任务账本保鲜 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -4217,16 +4217,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 254,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/任务账本保鲜/lane_split",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4239,7 +4239,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 254,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[任务账本保鲜]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 knowledge_base 上把 任务账本保鲜 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -4295,16 +4295,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 255,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/任务账本保鲜/index_shard",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4317,7 +4317,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 255,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[任务账本保鲜]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 knowledge_base 上把 任务账本保鲜 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -4373,16 +4373,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 256,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/任务账本保鲜/lease_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4395,7 +4395,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 256,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[任务账本保鲜]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 knowledge_base 上把 任务账本保鲜 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -4451,16 +4451,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 257,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/任务账本保鲜/offload_threshold",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4473,7 +4473,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 257,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[任务账本保鲜]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 knowledge_base 上把 任务账本保鲜 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -4529,16 +4529,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 258,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/任务账本保鲜/evidence_check",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4551,7 +4551,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 258,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[任务账本保鲜]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 knowledge_base 上把 任务账本保鲜 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -4607,16 +4607,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 259,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/任务账本保鲜/alert_sla",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4629,7 +4629,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 259,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[任务账本保鲜]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 knowledge_base 上把 任务账本保鲜 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -4685,16 +4685,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 260,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/跨会话交接包/cache_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4707,7 +4707,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 260,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[跨会话交接包]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 knowledge_base 上把 跨会话交接包 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -4763,16 +4763,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 261,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/跨会话交接包/batch_size",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4785,7 +4785,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 261,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[跨会话交接包]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 knowledge_base 上把 跨会话交接包 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -4841,16 +4841,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 262,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/跨会话交接包/dedup_key",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4863,7 +4863,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 262,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[跨会话交接包]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 knowledge_base 上把 跨会话交接包 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -4919,16 +4919,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 263,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/跨会话交接包/retry_backoff",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -4941,7 +4941,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 263,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[跨会话交接包]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 knowledge_base 上把 跨会话交接包 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -4997,16 +4997,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 264,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/跨会话交接包/lane_split",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5019,7 +5019,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 264,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[跨会话交接包]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 knowledge_base 上把 跨会话交接包 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -5075,16 +5075,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 265,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/跨会话交接包/index_shard",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5097,7 +5097,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 265,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[跨会话交接包]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 knowledge_base 上把 跨会话交接包 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -5153,16 +5153,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 266,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/跨会话交接包/lease_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5175,7 +5175,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 266,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[跨会话交接包]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 knowledge_base 上把 跨会话交接包 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -5231,16 +5231,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 267,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/跨会话交接包/offload_threshold",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5253,7 +5253,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 267,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[跨会话交接包]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 knowledge_base 上把 跨会话交接包 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -5309,16 +5309,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 268,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/跨会话交接包/evidence_check",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5331,7 +5331,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 268,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[跨会话交接包]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 knowledge_base 上把 跨会话交接包 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -5387,16 +5387,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 269,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/跨会话交接包/alert_sla",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5409,7 +5409,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 269,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[跨会话交接包]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 knowledge_base 上把 跨会话交接包 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -5465,16 +5465,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 270,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/永久指令索引/cache_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5487,7 +5487,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 270,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[永久指令索引]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 knowledge_base 上把 永久指令索引 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -5543,16 +5543,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 271,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/永久指令索引/batch_size",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5565,7 +5565,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 271,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[永久指令索引]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 knowledge_base 上把 永久指令索引 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -5621,16 +5621,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 272,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/永久指令索引/dedup_key",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5643,7 +5643,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 272,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[永久指令索引]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 knowledge_base 上把 永久指令索引 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -5699,16 +5699,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 273,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/永久指令索引/retry_backoff",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5721,7 +5721,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 273,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[永久指令索引]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 knowledge_base 上把 永久指令索引 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -5777,16 +5777,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 274,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/永久指令索引/lane_split",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5799,7 +5799,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 274,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[永久指令索引]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 knowledge_base 上把 永久指令索引 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -5855,16 +5855,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 275,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/永久指令索引/index_shard",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5877,7 +5877,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 275,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[永久指令索引]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 knowledge_base 上把 永久指令索引 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -5933,16 +5933,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 276,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/永久指令索引/lease_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -5955,7 +5955,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 276,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[永久指令索引]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 knowledge_base 上把 永久指令索引 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -6011,16 +6011,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 277,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/永久指令索引/offload_threshold",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6033,7 +6033,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 277,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[永久指令索引]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 knowledge_base 上把 永久指令索引 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -6089,16 +6089,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 278,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/永久指令索引/evidence_check",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6111,7 +6111,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 278,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[永久指令索引]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 knowledge_base 上把 永久指令索引 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -6167,16 +6167,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 279,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/永久指令索引/alert_sla",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6189,7 +6189,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 279,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[永久指令索引]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 knowledge_base 上把 永久指令索引 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -6245,16 +6245,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 280,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/认知信号候选池/cache_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6267,7 +6267,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 280,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[认知信号候选池]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 knowledge_base 上把 认知信号候选池 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -6323,16 +6323,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 281,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/认知信号候选池/batch_size",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6345,7 +6345,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 281,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[认知信号候选池]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 knowledge_base 上把 认知信号候选池 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -6401,16 +6401,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 282,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/认知信号候选池/dedup_key",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6423,7 +6423,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 282,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[认知信号候选池]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 knowledge_base 上把 认知信号候选池 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -6479,16 +6479,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 283,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/认知信号候选池/retry_backoff",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6501,7 +6501,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 283,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[认知信号候选池]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 knowledge_base 上把 认知信号候选池 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -6557,16 +6557,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 284,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/认知信号候选池/lane_split",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6579,7 +6579,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 284,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[认知信号候选池]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 knowledge_base 上把 认知信号候选池 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -6635,16 +6635,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 285,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/认知信号候选池/index_shard",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6657,7 +6657,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 285,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[认知信号候选池]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 knowledge_base 上把 认知信号候选池 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -6713,16 +6713,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 286,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/认知信号候选池/lease_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6735,7 +6735,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 286,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[认知信号候选池]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 knowledge_base 上把 认知信号候选池 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -6791,16 +6791,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 287,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/认知信号候选池/offload_threshold",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6813,7 +6813,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 287,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[认知信号候选池]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 knowledge_base 上把 认知信号候选池 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -6869,16 +6869,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 288,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/认知信号候选池/evidence_check",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6891,7 +6891,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 288,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[认知信号候选池]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 knowledge_base 上把 认知信号候选池 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -6947,16 +6947,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 289,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/认知信号候选池/alert_sla",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -6969,7 +6969,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 289,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[认知信号候选池]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 knowledge_base 上把 认知信号候选池 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -7025,16 +7025,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 290,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/证据链溯源/cache_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7047,7 +7047,7 @@
     "lever": "cache_ttl",
     "lever_cn": "缓存有效期分级",
     "shard": 290,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[证据链溯源]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[缓存有效期分级]：热数据延长缓存、冷数据缩短，按访问频次分层",
     "change": "在 knowledge_base 上把 证据链溯源 的 缓存有效期分级 从当前基线 100000000 调至 115000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "热数据延长缓存、冷数据缩短，按访问频次分层",
@@ -7103,16 +7103,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 291,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/证据链溯源/batch_size",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7125,7 +7125,7 @@
     "lever": "batch_size",
     "lever_cn": "批处理粒度",
     "shard": 291,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[证据链溯源]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[批处理粒度]：按 API 限速与单批耗时自适应放大批次",
     "change": "在 knowledge_base 上把 证据链溯源 的 批处理粒度 从当前基线 100000000 调至 117000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按 API 限速与单批耗时自适应放大批次",
@@ -7181,16 +7181,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 292,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/证据链溯源/dedup_key",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7203,7 +7203,7 @@
     "lever": "dedup_key",
     "lever_cn": "规范化去重键",
     "shard": 292,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[证据链溯源]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[规范化去重键]：以内容 SHA256/规范主键取代原始文本判重",
     "change": "在 knowledge_base 上把 证据链溯源 的 规范化去重键 从当前基线 100000000 调至 119000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "以内容 SHA256/规范主键取代原始文本判重",
@@ -7259,16 +7259,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 293,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/证据链溯源/retry_backoff",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7281,7 +7281,7 @@
     "lever": "retry_backoff",
     "lever_cn": "指数退避重试",
     "shard": 293,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[证据链溯源]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[指数退避重试]：对 409/429/5xx 做退避并设上限，避免互相踩踏",
     "change": "在 knowledge_base 上把 证据链溯源 的 指数退避重试 从当前基线 100000000 调至 121000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "对 409/429/5xx 做退避并设上限，避免互相踩踏",
@@ -7337,16 +7337,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 294,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/证据链溯源/lane_split",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7359,7 +7359,7 @@
     "lever": "lane_split",
     "lever_cn": "分片并行度",
     "shard": 294,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[证据链溯源]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[分片并行度]：按并发上限拆分 lane，避免队列堆积与饿死",
     "change": "在 knowledge_base 上把 证据链溯源 的 分片并行度 从当前基线 100000000 调至 123000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "按并发上限拆分 lane，避免队列堆积与饿死",
@@ -7415,16 +7415,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 295,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/证据链溯源/index_shard",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7437,7 +7437,7 @@
     "lever": "index_shard",
     "lever_cn": "索引分片与预筛",
     "shard": 295,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[证据链溯源]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[索引分片与预筛]：先按前缀/元数据预筛再全量扫描",
     "change": "在 knowledge_base 上把 证据链溯源 的 索引分片与预筛 从当前基线 100000000 调至 125000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "先按前缀/元数据预筛再全量扫描",
@@ -7493,16 +7493,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 296,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/证据链溯源/lease_ttl",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7515,7 +7515,7 @@
     "lever": "lease_ttl",
     "lever_cn": "租约与单写者窗口",
     "shard": 296,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[证据链溯源]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[租约与单写者窗口]：写前抢租约、超时自动释放，保证共享状态零冲突",
     "change": "在 knowledge_base 上把 证据链溯源 的 租约与单写者窗口 从当前基线 100000000 调至 127000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写前抢租约、超时自动释放，保证共享状态零冲突",
@@ -7571,16 +7571,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 297,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/证据链溯源/offload_threshold",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7593,7 +7593,7 @@
     "lever": "offload_threshold",
     "lever_cn": "上云判定阈值",
     "shard": 297,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[证据链溯源]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[上云判定阈值]：仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
     "change": "在 knowledge_base 上把 证据链溯源 的 上云判定阈值 从当前基线 100000000 调至 129000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "仅可共享/可回执的计算直接上云，GUI 与登录态留薄桥",
@@ -7649,16 +7649,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 298,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/证据链溯源/evidence_check",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7671,7 +7671,7 @@
     "lever": "evidence_check",
     "lever_cn": "证据与回读断言",
     "shard": 298,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[证据链溯源]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[证据与回读断言]：写入后回读字节/sha，拿不出证据标未验证",
     "change": "在 knowledge_base 上把 证据链溯源 的 证据与回读断言 从当前基线 100000000 调至 131000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "写入后回读字节/sha，拿不出证据标未验证",
@@ -7727,16 +7727,16 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   },
   {
    "shard": 299,
    "total": 1000,
-   "batch_id": "b-20270102T035343Z",
+   "batch_id": "b-20270102T044101Z",
    "domain": "knowledge_base",
    "plan_id": "knowledge_base/证据链溯源/alert_sla",
-   "ts": "2027-01-02T03:54:48+00:00",
+   "ts": "2027-01-02T04:42:13+00:00",
    "zero_credit": true,
    "wb_restart": false,
    "source_status": "api_ok",
@@ -7749,7 +7749,7 @@
     "lever": "alert_sla",
     "lever_cn": "SLA 超时兜底",
     "shard": 299,
-    "batch_id": "b-20270102T035343Z",
+    "batch_id": "b-20270102T044101Z",
     "diagnosis": "域[知识沉淀]子面[证据链溯源]在权威源 state/billion/COUPLING.json 上当前基线 active_simultaneous=100000000（源状态 api_ok）；杠杆[SLA 超时兜底]：超时立即本机兜底并记入审计，不留半成品",
     "change": "在 knowledge_base 上把 证据链溯源 的 SLA 超时兜底 从当前基线 100000000 调至 133000000.0，并写入本分片私有作用域；涉及共享系统的改动交由融合单写者统一实施",
     "rule": "超时立即本机兜底并记入审计，不留半成品",
@@ -7805,12 +7805,12 @@
     ],
     "zero_credit": true,
     "wb_restart": false,
-    "ts": "2027-01-02T03:54:48+00:00"
+    "ts": "2027-01-02T04:42:13+00:00"
    }
   }
  ],
  "errors": [],
  "zero_credit": true,
  "wb_restart": false,
- "ts": "2027-01-02T03:54:48+00:00"
+ "ts": "2027-01-02T04:42:13+00:00"
 }
