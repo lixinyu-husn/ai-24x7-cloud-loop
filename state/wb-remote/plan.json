@@ -1,35 +1,192 @@
 {
- "cloud_ts": "2027-01-02T04:39:34.342563+00:00",
- "sig": "8dc31bcdf9b9c1b1",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2027-01-02T04:40:01.968517+00:00",
+ "sig": "655fd51c59e49954",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "dns_warm",
-  "z_probe",
-  "rebuild_catalog"
+  "concurrency_gate",
+  "spin_telemetry",
+  "v3_relief",
+  "rclone_converge"
  ],
- "catalog_hits": [],
+ "catalog_hits": [
+  {
+   "id": "checkpoint/checkpoints/DISK-EXPAND-20261223.md",
+   "kind": "checkpoint",
+   "title": "id: DISK-EXPAND-20261223",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/QQPRICE-20261226.md",
+   "kind": "checkpoint",
+   "title": "id: QQPRICE-20261226",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/SESSION-MONITOR-20261226.md",
+   "kind": "checkpoint",
+   "title": "id: SESSION-MONITOR-20261226",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/TTCLOUD-LOGIN-001.md",
+   "kind": "checkpoint",
+   "title": "id: TTCLOUD-LOGIN-001",
+   "recipe_id": "R01-dns-upstream",
+   "action": "dns_upstream_fix",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/WB-BRAIN-SPEED-10000X.md",
+   "kind": "checkpoint",
+   "title": "id: WB-BRAIN-SPEED-10000X",
+   "recipe_id": "R22-speed-memory",
+   "action": "v3_relief",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "keywords": [
+    "DNS",
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/WB-SESSION-MONITOR-20261227.md",
+   "kind": "checkpoint",
+   "title": "id: WB-SESSION-MONITOR-20261227",
+   "recipe_id": "R05-spin-computeruse",
+   "action": "v3_relief",
+   "verify": "spin_2min <= 30 and breaker alive",
+   "keywords": [
+    "DNS",
+    "alidns"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/WBSEND-001.md",
+   "kind": "checkpoint",
+   "title": "id: WBSEND-001",
+   "recipe_id": "R01-dns-upstream",
+   "action": "dns_upstream_fix",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "keywords": [
+    "DNS",
+    "alidns"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/Z-PROPFIND-ROOTFIX.md",
+   "kind": "checkpoint",
+   "title": "id: Z-PROPFIND-ROOTFIX",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/ZGUARD-001.md",
+   "kind": "checkpoint",
+   "title": "id: ZGUARD-001",
+   "recipe_id": "R15-guard-dead",
+   "action": "guards_keepalive",
+   "verify": "all 8 local guards alive and heartbeat fresh",
+   "keywords": [
+    "DNS",
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/ZMOUNT-20261226.md",
+   "kind": "checkpoint",
+   "title": "id: ZMOUNT-20261226",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-23.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-23",
+   "recipe_id": "R11-ui-stall-result",
+   "action": "ui_stall_guard",
+   "verify": "ui_stall_guard alive and renderer stall watch active",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-25.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-25",
+   "recipe_id": "R11-ui-stall-result",
+   "action": "ui_stall_guard",
+   "verify": "ui_stall_guard alive and renderer stall watch active",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  }
+ ],
  "repair_recipes": [
   {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
   },
   {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
   },
   {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
+  },
+  {
+   "action": "rclone_converge",
+   "recipe": "R04-rclone-multi",
+   "name": "rclone mount 多实例冲突",
+   "verify": "<=1 rclone mount process and Z visible",
    "escalate": "z_probe"
   }
  ],
@@ -39,7 +196,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 99999,
+ "heartbeat_age_sec": 4004,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
