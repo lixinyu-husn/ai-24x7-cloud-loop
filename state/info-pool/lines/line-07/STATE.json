@@ -2,7 +2,7 @@
   "blindspot_class": "K",
   "content_type": "application/json",
   "decode_complete": true,
-  "domain": "机器人",
+  "domain": "软件工程",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T06:47:05+00:00",
   "inbox_local_m_version": "v18",
   "inbox_local_p_version": "v19",
-  "iterated_slots_total": 300,
-  "k_items_total": 11,
-  "layer": "深网API",
+  "iterated_slots_total": 350,
+  "k_items_total": 14,
+  "layer": "社区评论",
   "line": 7,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    60000250,
-    60000299
+    60000300,
+    60000349
   ],
   "pool": "信息池",
-  "query": "robotics",
-  "source": "hn",
+  "query": "software engineering",
+  "source": "crossref",
   "system": "全知系统",
-  "updated_at": "2027-01-02T06:47:45+00:00",
-  "url": "https://hn.algolia.com/api/v1/search?query=robotics&hitsPerPage=4",
-  "wave": 6
+  "updated_at": "2027-01-02T06:52:30+00:00",
+  "url": "https://api.crossref.org/works?query=software%20engineering&rows=3",
+  "wave": 7
 }
