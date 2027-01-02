@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2027-01-02T03:43:10+00:00",
+ "ts": "2027-01-02T03:55:53+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 7,
+ "verified": 4,
  "items": [
   {
    "provider": "HuggingFace",
@@ -19,7 +19,7 @@
    "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-NoRefusal-Balance-i1-GGUF",
-   "probed_at": "2027-01-02T03:42:53+00:00",
+   "probed_at": "2027-01-02T03:55:31+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -31,10 +31,10 @@
    "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-NoRefusal-i1-GGUF",
-   "probed_at": "2027-01-02T03:42:53+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-02T03:55:31+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -43,7 +43,19 @@
    "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-NoRefusal-GGUF",
-   "probed_at": "2027-01-02T03:42:53+00:00",
+   "probed_at": "2027-01-02T03:55:31+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "OK"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "Qwen/Qwen3.8-Flash-Next",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
+   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Qwen3.8-27B-Heretic-NoRefusal-GGUF",
+   "probed_at": "2027-01-02T03:55:31+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -54,20 +66,8 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
-   "hf_weight": "mradermacher/Qwen3.8-27B-Heretic-NoRefusal-GGUF",
-   "probed_at": "2027-01-02T03:42:54+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "Qwen/Qwen3.8-Flash-Next",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
-   "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.8-27B-Heretic-NoRefusal-i1-GGUF",
-   "probed_at": "2027-01-02T03:42:56+00:00",
+   "probed_at": "2027-01-02T03:55:32+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -79,7 +79,7 @@
    "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-NoRefusal-Balance-GGUF",
-   "probed_at": "2027-01-02T03:42:57+00:00",
+   "probed_at": "2027-01-02T03:55:34+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -91,7 +91,7 @@
    "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
    "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Llama-3-8B-Instruct-norefusal-i1-GGUF",
-   "probed_at": "2027-01-02T03:42:59+00:00",
+   "probed_at": "2027-01-02T03:55:34+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -103,10 +103,10 @@
    "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
    "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Llama-3-70B-Instruct-norefusal-GGUF",
-   "probed_at": "2027-01-02T03:43:02+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-02T03:55:41+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -115,10 +115,10 @@
    "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
    "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Llama-3-8B-Instruct-norefusal-GGUF",
-   "probed_at": "2027-01-02T03:43:04+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-02T03:55:42+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -127,10 +127,10 @@
    "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
    "source": "https://huggingface.co/api/models?search=no-refusal&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Llama-3-70B-Instruct-norefusal-i1-GGUF",
-   "probed_at": "2027-01-02T03:43:06+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-02T03:55:42+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
