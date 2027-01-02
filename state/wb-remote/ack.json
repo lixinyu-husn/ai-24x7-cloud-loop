@@ -1,17 +1,19 @@
 {
- "sig": "93e79c6141ca1015",
- "cloud_ts": "2027-01-02T07:51:11.587300+00:00",
- "at": "2027-01-02T07:51:20.185101+00:00",
+ "sig": "dabce2ec7cb73c30",
+ "cloud_ts": "2027-01-02T07:52:02.880957+00:00",
+ "at": "2027-01-02T07:52:27.877325+00:00",
  "owner": "WB-TRIAD-A",
  "actions": [
-  "guards_keepalive"
+  "dns_warm",
+  "z_probe",
+  "rebuild_catalog"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 130,
-   "spin_working_2min": 126,
+   "spin_2min": 106,
+   "spin_working_2min": 104,
    "working_sessions": 11,
    "active_automation_runs": 1,
    "stale_working_sessions": 7,
@@ -19,18 +21,65 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 135402.5,
-   "monitor_z_age_sec": 251847.3,
-   "breaker_age_sec": 3.3,
+   "monitor_hot_age_sec": 135470.8,
+   "monitor_z_age_sec": 251915.6,
+   "breaker_age_sec": 5.3,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
   },
-  "guards_keepalive": {
+  "dns_warm": {
    "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=5.13477",
-   "delegated_to": "wb_local_repair.py"
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 1,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 0,
+     "addr": "185.199.108.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 0,
+     "addr": "151.101.192.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 31,
+     "addr": "104.16.11.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 30,
+     "addr": "199.16.156.7"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 0,
+     "addr": "103.24.218.184"
+    }
+   ]
+  },
+  "z_probe": {
+   "ok": true,
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
