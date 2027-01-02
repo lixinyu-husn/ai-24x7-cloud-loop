@@ -2,7 +2,7 @@
  "role": "TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T10:56:54.976790+00:00",
+ "at": "2027-01-02T10:58:21.193915+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-A",
@@ -19,11 +19,11 @@
     "omni-evolve-line-01.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/info-pool/HEARTBEAT.json": 346,
-    "state/info-pool/WATCHDOG.json": 347,
-    "state/info-pool/lines/line-01/HEARTBEAT.json": 29,
-    "state/info-pool/lines/line-10/HEARTBEAT.json": 367,
-    "state/overnight/LAST-TICK-cloud.json": 122
+    "state/info-pool/HEARTBEAT.json": 431,
+    "state/info-pool/WATCHDOG.json": 431,
+    "state/info-pool/lines/line-01/HEARTBEAT.json": 113,
+    "state/info-pool/lines/line-10/HEARTBEAT.json": 451,
+    "state/overnight/LAST-TICK-cloud.json": 207
    },
    "stale": false,
    "inactive": [],
@@ -39,7 +39,7 @@
     "triad-keepalive-a.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-A.json": 5
+    "state/triad/TRIAD-A.json": 10
    },
    "stale": false,
    "inactive": [],
@@ -55,7 +55,7 @@
     "triad-keepalive-c.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-C.json": 8
+    "state/triad/TRIAD-C.json": 2
    },
    "stale": false,
    "inactive": [],
@@ -92,31 +92,18 @@
    "kind": "sync_heartbeat",
    "target": "state/overnight/LAST-TICK-cloud.json",
    "result": "healthy",
-   "age_sec": 127
+   "age_sec": 213
   },
   {
    "kind": "sync_heartbeat",
    "target": "state/overnight/KEEPALIVE-cloud.json",
    "result": "healthy",
-   "age_sec": 128
+   "age_sec": 214
   },
   {
    "kind": "revive",
    "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）",
-   "workflow": "omni-evolve-watchdog.yml",
-   "result": "forbidden_workflow"
-  },
-  {
-   "kind": "revive",
-   "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）",
-   "workflow": "always-on-heal.yml",
-   "result": "dispatched"
-  },
-  {
-   "kind": "revive",
-   "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）",
-   "workflow": "omni-evolve-line-01.yml",
-   "result": "forbidden_workflow"
+   "result": "cooldown_skip"
   },
   {
    "kind": "state_json",
@@ -152,13 +139,13 @@
   {
    "kind": "revive",
    "target": "TRIAD-A",
-   "workflow": "triad-keepalive-a.yml",
-   "result": "dispatched"
+   "result": "cooldown_skip"
   },
   {
    "kind": "revive",
    "target": "TRIAD-C",
-   "result": "cooldown_skip"
+   "workflow": "triad-keepalive-c.yml",
+   "result": "dispatched"
   },
   {
    "kind": "workflow",
