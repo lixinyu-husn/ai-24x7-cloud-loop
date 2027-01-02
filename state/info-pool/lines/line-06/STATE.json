@@ -1,30 +1,30 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/json; charset=utf-8",
+  "content_type": "application/json",
   "decode_complete": true,
-  "domain": "天文观测",
+  "domain": "数学基础",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
   "http_status": 200,
-  "inbox_applied_at": "2027-01-02T06:47:05+00:00",
+  "inbox_applied_at": "2027-01-02T06:47:16+00:00",
   "inbox_local_m_version": "v18",
   "inbox_local_p_version": "v19",
-  "iterated_slots_total": 300,
-  "k_items_total": 16,
-  "layer": "明面Web",
+  "iterated_slots_total": 350,
+  "k_items_total": 20,
+  "layer": "深网API",
   "line": 6,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    50000250,
-    50000299
+    50000300,
+    50000349
   ],
   "pool": "信息池",
-  "query": "天文观测",
-  "source": "wikipedia",
+  "query": "mathematics",
+  "source": "hn",
   "system": "全知系统",
-  "updated_at": "2027-01-02T06:47:41+00:00",
-  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%A4%A9%E6%96%87%E8%A7%82%E6%B5%8B&format=json&srlimit=4",
-  "wave": 6
+  "updated_at": "2027-01-02T06:49:04+00:00",
+  "url": "https://hn.algolia.com/api/v1/search?query=mathematics&hitsPerPage=4",
+  "wave": 7
 }
