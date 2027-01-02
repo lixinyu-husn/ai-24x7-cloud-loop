@@ -72,6 +72,8 @@
   "recipe/R14-send-guard"
  ],
  "actions_available": [
+  "concurrency_gate",
+  "spin_telemetry",
   "v3_relief",
   "rclone_converge"
  ],
