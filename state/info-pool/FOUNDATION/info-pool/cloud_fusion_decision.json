@@ -1,190 +1,280 @@
 {
-  "at": "2027-01-01T14:29:12+00:00",
+  "at": "2027-01-02T07:22:46+00:00",
   "cloud": {
-    "bundle_at": "2027-01-01T14:20:47+00:00",
+    "bundle_at": "2027-01-02T07:04:18+00:00",
     "pool_manifest": {
       "addressable_units": 100000000,
       "coverage_identity": "10 lines × 10,000,000 logical units = 100,000,000 (接管原一亿逻辑岗位)",
-      "iterated_slots_total": 50,
+      "iterated_slots_total": 3850,
       "lanes": 50,
       "logical_units": 100000000,
-      "materialized_k_items": 0,
-      "physical_concurrent": 1,
+      "materialized_k_items": 239,
+      "physical_concurrent": 10,
       "physical_lines": 10,
       "pool": "信息池",
       "system": "全知系统",
       "truth_basis": "RULE-335 物理并发/已迭代槽位/逻辑可寻址/物化 K 四分列",
       "units_per_line": 10000000,
-      "updated_at": "2027-01-01T14:22:49+00:00",
+      "updated_at": "2027-01-02T07:04:52+00:00",
       "waves_per_line": 200000
     },
-    "watchdog": {}
+    "watchdog": {
+      "at": "2027-01-02T06:56:39+00:00",
+      "dispatched": [
+        10
+      ],
+      "healthy": 8,
+      "lines": [
+        {
+          "age_sec": 604,
+          "at": "2027-01-02T06:46:32+00:00",
+          "healthy": true,
+          "line": 1
+        },
+        {
+          "age_sec": 3364,
+          "at": "2027-01-02T06:00:32+00:00",
+          "healthy": false,
+          "line": 2
+        },
+        {
+          "age_sec": 53,
+          "at": "2027-01-02T06:55:43+00:00",
+          "healthy": true,
+          "line": 3
+        },
+        {
+          "age_sec": 19,
+          "at": "2027-01-02T06:56:17+00:00",
+          "healthy": true,
+          "line": 4
+        },
+        {
+          "age_sec": 292,
+          "at": "2027-01-02T06:51:44+00:00",
+          "healthy": true,
+          "line": 5
+        },
+        {
+          "age_sec": 452,
+          "at": "2027-01-02T06:49:04+00:00",
+          "healthy": true,
+          "line": 6
+        },
+        {
+          "age_sec": 238,
+          "at": "2027-01-02T06:52:38+00:00",
+          "healthy": true,
+          "line": 7
+        },
+        {
+          "age_sec": 456,
+          "at": "2027-01-02T06:49:00+00:00",
+          "healthy": true,
+          "line": 8
+        },
+        {
+          "age_sec": 492,
+          "at": "2027-01-02T06:48:24+00:00",
+          "healthy": true,
+          "line": 9
+        },
+        {
+          "age_sec": 7328,
+          "at": "2027-01-02T04:54:28+00:00",
+          "healthy": false,
+          "line": 10
+        }
+      ],
+      "lines_total": 10,
+      "max_age_sec": 1200,
+      "pool": "信息池",
+      "stale": [
+        2,
+        10
+      ],
+      "system": "全知系统"
+    }
   },
   "lines": [
     {
-      "blindspot_class": "",
-      "domain": "",
-      "goal_lock_sha256": "",
-      "heartbeat_at": "",
-      "inbox_m": "",
-      "inbox_p": "",
-      "k_delta": 0,
-      "layer": "",
+      "blindspot_class": "K",
+      "domain": "天文观测",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "heartbeat_at": "2027-01-02T07:04:49+00:00",
+      "inbox_m": "v18",
+      "inbox_p": "v19",
+      "k_delta": 4,
+      "layer": "平台矩阵",
       "line": 1,
-      "wave": 0
-    },
-    {
-      "blindspot_class": "",
-      "domain": "",
-      "goal_lock_sha256": "",
-      "heartbeat_at": "",
-      "inbox_m": "",
-      "inbox_p": "",
-      "k_delta": 0,
-      "layer": "",
-      "line": 2,
-      "wave": 0
-    },
-    {
-      "blindspot_class": "",
-      "domain": "",
-      "goal_lock_sha256": "",
-      "heartbeat_at": "",
-      "inbox_m": "",
-      "inbox_p": "",
-      "k_delta": 0,
-      "layer": "",
-      "line": 3,
-      "wave": 0
-    },
-    {
-      "blindspot_class": "",
-      "domain": "",
-      "goal_lock_sha256": "",
-      "heartbeat_at": "",
-      "inbox_m": "",
-      "inbox_p": "",
-      "k_delta": 0,
-      "layer": "",
-      "line": 4,
-      "wave": 0
-    },
-    {
-      "blindspot_class": "",
-      "domain": "",
-      "goal_lock_sha256": "",
-      "heartbeat_at": "",
-      "inbox_m": "",
-      "inbox_p": "",
-      "k_delta": 0,
-      "layer": "",
-      "line": 5,
-      "wave": 0
-    },
-    {
-      "blindspot_class": "",
-      "domain": "",
-      "goal_lock_sha256": "",
-      "heartbeat_at": "",
-      "inbox_m": "",
-      "inbox_p": "",
-      "k_delta": 0,
-      "layer": "",
-      "line": 6,
-      "wave": 0
-    },
-    {
-      "blindspot_class": "B_exit",
-      "domain": "物理前沿",
-      "goal_lock_sha256": "",
-      "heartbeat_at": "2027-01-01T14:18:26+00:00",
-      "inbox_m": "",
-      "inbox_p": "",
-      "k_delta": 0,
-      "layer": "实时流",
-      "line": 7,
-      "wave": 1
-    },
-    {
-      "blindspot_class": "",
-      "domain": "",
-      "goal_lock_sha256": "",
-      "heartbeat_at": "",
-      "inbox_m": "",
-      "inbox_p": "",
-      "k_delta": 0,
-      "layer": "",
-      "line": 8,
-      "wave": 0
-    },
-    {
-      "blindspot_class": "",
-      "domain": "",
-      "goal_lock_sha256": "",
-      "heartbeat_at": "",
-      "inbox_m": "",
-      "inbox_p": "",
-      "k_delta": 0,
-      "layer": "",
-      "line": 9,
-      "wave": 0
+      "wave": 9
     },
     {
       "blindspot_class": "K",
-      "domain": "自动化系统",
+      "domain": "语言与语义",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "heartbeat_at": "2027-01-01T14:22:48+00:00",
-      "inbox_m": "v10",
-      "inbox_p": "v9",
+      "heartbeat_at": "2027-01-02T07:05:16+00:00",
+      "inbox_m": "v18",
+      "inbox_p": "v19",
+      "k_delta": 3,
+      "layer": "非Web互联网",
+      "line": 2,
+      "wave": 7
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "历史文献",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "heartbeat_at": "2027-01-02T06:56:50+00:00",
+      "inbox_m": "v18",
+      "inbox_p": "v19",
+      "k_delta": 1,
+      "layer": "深网API",
+      "line": 3,
+      "wave": 10
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "大模型",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "heartbeat_at": "2027-01-02T06:56:17+00:00",
+      "inbox_m": "v18",
+      "inbox_p": "v19",
+      "k_delta": 4,
+      "layer": "明面Web",
+      "line": 4,
+      "wave": 8
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "分布式系统",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "heartbeat_at": "2027-01-02T06:51:44+00:00",
+      "inbox_m": "v18",
+      "inbox_p": "v19",
+      "k_delta": 4,
+      "layer": "深网API",
+      "line": 5,
+      "wave": 8
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "数学基础",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "heartbeat_at": "2027-01-02T06:49:04+00:00",
+      "inbox_m": "v18",
+      "inbox_p": "v19",
+      "k_delta": 4,
+      "layer": "深网API",
+      "line": 6,
+      "wave": 7
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "软件工程",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "heartbeat_at": "2027-01-02T06:52:38+00:00",
+      "inbox_m": "v18",
+      "inbox_p": "v19",
+      "k_delta": 3,
+      "layer": "社区评论",
+      "line": 7,
+      "wave": 7
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "人工智能",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "heartbeat_at": "2027-01-02T06:49:00+00:00",
+      "inbox_m": "v18",
+      "inbox_p": "v19",
+      "k_delta": 3,
+      "layer": "元信息",
+      "line": 8,
+      "wave": 8
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "数据工程",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "heartbeat_at": "2027-01-02T06:48:24+00:00",
+      "inbox_m": "v18",
+      "inbox_p": "v19",
+      "k_delta": 3,
+      "layer": "元信息",
+      "line": 9,
+      "wave": 7
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "量子信息",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "heartbeat_at": "2027-01-02T04:54:28+00:00",
+      "inbox_m": "v16",
+      "inbox_p": "v17",
       "k_delta": 0,
-      "layer": "语义与内涵层",
+      "layer": "授权私有面",
       "line": 10,
-      "wave": 1
+      "wave": 7
     }
   ],
   "local": {
-    "M_version": "v10",
-    "P_version": "v10",
+    "M_version": "v20",
+    "P_version": "v20",
     "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-    "last_delivered": "P_v"
+    "last_delivered": "M_v"
   },
   "pool": "信息池",
   "six_fusion_rules": {
     "1_goal_lock_prior": {
-      "lines_aligned": 1,
+      "lines_aligned": 10,
       "lines_total": 10,
       "local_sha": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "pass": false
+      "pass": true,
+      "quarantined_k": 0,
+      "quarantined_lines": []
     },
     "2_content_fingerprint_dedup": {
       "cross_line_dups": 0,
-      "unique_k": 0
+      "unique_k": 29
     },
     "3_lineage_and_domain_quota": {
-      "domain_share": {},
+      "domain_share": {
+        "人工智能": 0.1034,
+        "分布式系统": 0.1379,
+        "历史文献": 0.0345,
+        "大模型": 0.1379,
+        "天文观测": 0.1379,
+        "数学基础": 0.1379,
+        "数据工程": 0.1034,
+        "语言与语义": 0.1034,
+        "软件工程": 0.1034
+      },
       "over_40pct": {}
     },
     "4_blindspot_trichotomy": {
       "B_engine": 0,
-      "B_exit": 1,
+      "B_exit": 0,
       "B_site": 0,
       "B_storage": 0
     },
     "5_increment_bias_correction": {
       "addressable_units": 100000000,
-      "iterated_slots_total": 100,
-      "materialized_k_items": 0,
-      "note": "四分列；不得以逻辑寻址冒充物理并发",
+      "carried_k_prev_rounds": 29,
+      "iterated_slots_total": 3950,
+      "materialized_k_items": 29,
+      "new_k_this_round": 0,
+      "note": "四分列；不得以逻辑寻址冒充物理并发，不得将历史已并入 K 重复计为本轮增量",
       "physical_concurrent": 10
     },
     "6_prompt_patch_admission": {
       "action": "由本地全知系统读本决策后自主判断采纳，仅采纳者升级 P_v/M_v 并 commit",
       "candidates": [
         {
-          "class": "B_exit",
-          "evidence": "line-07 wave=1 src=hn http=0 err=B_exit:UnicodeEncodeError",
-          "line": 7,
-          "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
+          "class": "E_probe",
+          "evidence": "line-10 wave=7 src=wikipedia http=200 语义条目 0 (query=量子信息)",
+          "line": 10,
+          "suggestion": "血缘枯竭换探针：英文库用英文 query，中文源保留中文词项；不得把零新增判为已穷尽"
         }
       ],
       "criteria": [
@@ -196,5 +286,5 @@
     }
   },
   "system": "全知系统",
-  "thinking_brief": "本地全知系统融合思考：先核 GOAL_LOCK 指纹 2b3b7989a698cc1b（1/10 线对齐）；再按 sha16 归并 10 线 K，跨线重复 0 条只计 1；检查单域配额 全部<=40%；汇总 B 三分 {'B_exit': 1, 'B_site': 0, 'B_engine': 0, 'B_storage': 0}；从 1 条云端失败证据中筛选可修缺陷，按 P/M/E/R/A 归属当场自修，然后以融合后的最新提示词再完整运行一次，最后 --push 回传云端 10 线。"
+  "thinking_brief": "本地全知系统融合思考：先核 GOAL_LOCK 指纹 2b3b7989a698cc1b（10/10 线对齐，未对齐线 [] 共 0 条 K 隔离不入账）；再按 sha16 归并已对齐线 K，跨线重复 0 条只计 1，本轮新增 0 条、累计物化 29 条；检查单域配额 全部<=40%；汇总 B 三分 {'B_exit': 0, 'B_site': 0, 'B_engine': 0, 'B_storage': 0}；从 1 条云端失败证据中筛选可修缺陷，按 P/M/E/R/A 归属当场自修，然后以融合后的最新提示词再完整运行一次，最后 --push 回传云端 10 线。"
 }
