@@ -1,0 +1,23 @@
+name: 全知赚钱递归自改进·云端融合 (1h)
+on:
+  schedule:
+    - cron: '13 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: money-evolve-fuse
+  cancel-in-progress: false
+jobs:
+  fuse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 聚合 3 线成果与进化候选供本机递归采纳
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python money_evolve.py --mode fuse
