@@ -286,9 +286,9 @@ def run_line(line, reason="cloud-cron"):
     start_pid = (line - 1) * UNITS_PER_LINE + (wave - 1) * LANES
     didx = (line * 7 + wave) % len(DOMAINS)
     domain = DOMAINS[didx]
+    src_name, src_tpl = SOURCES[(line + wave) % len(SOURCES)]
     query = DOMAINS_EN[didx] if src_name in ("arxiv", "crossref", "hn", "github") else domain
     layer = LAYERS[(line + wave) % len(LAYERS)]
-    src_name, src_tpl = SOURCES[(line + wave) % len(SOURCES)]
     url = src_tpl.format(q=urllib.parse.quote(query))
     status, body, ct, err = fetch_url(url, TOKEN)
     items, eng_err = extract_items(src_name, body) if status == 200 else ([], "")
