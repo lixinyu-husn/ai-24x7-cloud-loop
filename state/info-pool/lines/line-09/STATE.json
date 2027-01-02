@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/atom+xml; charset=utf-8",
+  "content_type": "application/json; charset=utf-8",
   "decode_complete": true,
-  "domain": "信息科学",
+  "domain": "知识图谱",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T03:50:28+00:00",
   "inbox_local_m_version": "v15",
   "inbox_local_p_version": "v15",
-  "iterated_slots_total": 100,
-  "k_items_total": 7,
-  "layer": "语义与内涵层",
+  "iterated_slots_total": 150,
+  "k_items_total": 11,
+  "layer": "明面Web",
   "line": 9,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    80000050,
-    80000099
+    80000100,
+    80000149
   ],
   "pool": "信息池",
-  "query": "information science",
-  "source": "arxiv",
+  "query": "知识图谱",
+  "source": "wikipedia",
   "system": "全知系统",
-  "updated_at": "2027-01-02T03:55:08+00:00",
-  "url": "https://export.arxiv.org/api/query?search_query=all:information%20science&max_results=3",
-  "wave": 2
+  "updated_at": "2027-01-02T03:59:32+00:00",
+  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1&format=json&srlimit=4",
+  "wave": 3
 }
