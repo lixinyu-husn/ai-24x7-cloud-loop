@@ -1,4 +1,4 @@
-ched"}, {"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循环", "workflow": "always-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-A", "workflow": "triad-keepalive-a.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
+ive-a.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
 {"at": "2027-01-01T10:09:03.402081+00:00", "role": "C", "lease": "TRIAD-C", "repairs": []}
 {"at": "2027-01-01T10:10:15.532876+00:00", "role": "A", "lease": false, "repairs": []}
 {"at": "2027-01-01T10:46:27.331628+00:00", "role": "B", "lease": false, "repairs": []}
@@ -88,3 +88,4 @@ ched"}, {"kind": "revive", "target": "WATCH_TARGET:通宵五任务与24x7主循�
 {"at": "2027-01-02T00:33:03.625499+00:00", "role": "C", "lease": false, "repairs": []}
 {"at": "2027-01-02T00:35:03.459039+00:00", "role": "C", "lease": "TRIAD-C", "repairs": [{"kind": "revive", "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）", "workflow": "always-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-A", "workflow": "triad-keepalive-a.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}]}
 {"at": "2027-01-02T00:35:27.713187+00:00", "role": "A", "lease": "TRIAD-A", "repairs": [{"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
+{"at": "2027-01-02T00:35:40.848983+00:00", "role": "B", "lease": "TRIAD-B", "repairs": []}
