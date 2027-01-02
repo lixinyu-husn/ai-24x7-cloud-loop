@@ -1,79 +1,35 @@
 {
- "sig": "05ad792f7deccec0",
- "cloud_ts": "2027-01-02T12:50:21.413182+00:00",
- "at": "2027-01-02T12:50:49.090022+00:00",
- "owner": "WB-TRIAD-A",
+ "sig": "849ffd6e52c81ddc",
+ "cloud_ts": "2027-01-02T12:52:38.744952+00:00",
+ "at": "2027-01-02T12:52:47.242631+00:00",
+ "owner": "WB-TRIAD-C",
  "actions": [
-  "dns_warm",
-  "z_probe",
-  "dns_upstream_fix"
+  "guards_keepalive"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 70,
-   "spin_working_2min": 69,
-   "working_sessions": 10,
+   "spin_2min": 76,
+   "spin_working_2min": 76,
+   "working_sessions": 11,
    "active_automation_runs": 1,
    "stale_working_sessions": 7,
    "peak_minute_load": 2,
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 153372.0,
-   "monitor_z_age_sec": 269816.7,
-   "breaker_age_sec": 1.7,
+   "monitor_hot_age_sec": 153486.4,
+   "monitor_z_age_sec": 269931.1,
+   "breaker_age_sec": 3.3,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
   },
-  "dns_warm": {
-   "ok": true,
-   "resolved": 6,
-   "total": 6,
-   "details": [
-    {
-     "host": "api.github.com",
-     "ms": 2,
-     "addr": "20.205.243.168"
-    },
-    {
-     "host": "raw.githubusercontent.com",
-     "ms": 0,
-     "addr": "185.199.110.133"
-    },
-    {
-     "host": "pypi.org",
-     "ms": 0,
-     "addr": "151.101.128.223"
-    },
-    {
-     "host": "registry.npmjs.org",
-     "ms": 0,
-     "addr": "104.16.8.34"
-    },
-    {
-     "host": "huggingface.co",
-     "ms": 0,
-     "addr": "108.160.165.212"
-    },
-    {
-     "host": "zzz.wbzai.cn",
-     "ms": 0,
-     "addr": "103.24.218.184"
-    }
-   ]
-  },
-  "z_probe": {
-   "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
-  },
-  "dns_upstream_fix": {
+  "guards_keepalive": {
    "ok": true,
    "verified": true,
-   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
+   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=6.804607",
    "delegated_to": "wb_local_repair.py"
   }
  },
