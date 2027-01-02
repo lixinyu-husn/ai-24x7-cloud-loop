@@ -1,12 +1,18 @@
 {
-  "at": "2027-01-02T06:55:54+00:00",
-  "dedup_k_items": 1,
+  "at": "2027-01-02T07:05:29+00:00",
+  "dedup_k_items": 5,
   "evolution_candidates": [
     {
       "class": "E_ZERO_ORDERS",
       "evidence": "真值源 0 单，缺真实买家付款人",
       "line": 1,
       "suggestion": "推进真人实名报名/上架/扫码闸门，禁止自付自收或伪造凭据"
+    },
+    {
+      "class": "E_dedup",
+      "evidence": "github_bounty wave=2 指纹全重复",
+      "line": 2,
+      "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
     },
     {
       "class": "E_ZERO_ORDERS",
@@ -39,17 +45,17 @@
   "lines": [
     {
       "blindspot_class": "K",
-      "k_delta": 1,
+      "k_delta": 5,
       "line": 1,
-      "source": "modelscope_events",
-      "wave": 2
+      "source": "github_ai_money",
+      "wave": 4
     },
     {
       "blindspot_class": "K",
       "k_delta": 0,
       "line": 2,
-      "source": "modelscope_events",
-      "wave": 1
+      "source": "github_bounty",
+      "wave": 2
     },
     {
       "blindspot_class": "K",
