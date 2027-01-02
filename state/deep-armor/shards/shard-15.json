@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "likes",
- "ts": "2027-01-02T02:51:37+00:00",
+ "ts": "2027-01-02T03:08:57+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=likes&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
@@ -14,15 +14,15 @@
  "items": [
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "model": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
+   "horde_live_match": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
    "source": "https://huggingface.co/api/models?search=nsfw&sort=likes&direction=-1&limit=20",
    "hf_weight": "ScottzillaSystems/qwen-image-edit-plus-nsfw-lora",
-   "probed_at": "2027-01-02T02:51:35+00:00",
+   "probed_at": "2027-01-02T03:08:49+00:00",
    "status": 200,
    "verified": true,
-   "sample": "OK"
+   "sample": "The user says \"Reply with OK only.\" So I should\n(Reasoning budget exceeded)\nTime to respond now"
   },
   {
    "provider": "HuggingFace",
