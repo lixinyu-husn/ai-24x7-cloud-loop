@@ -1,4 +1,4 @@
-.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}]}
+iad-keepalive-b.yml", "result": "dispatched"}]}
 {"at": "2027-01-02T02:45:09.899151+00:00", "role": "A", "lease": "TRIAD-A", "repairs": [{"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
 {"at": "2027-01-02T02:45:50.633847+00:00", "role": "B", "lease": "TRIAD-B", "repairs": []}
 {"at": "2027-01-02T02:46:51.227207+00:00", "role": "C", "lease": "TRIAD-C", "repairs": [{"kind": "revive", "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）", "workflow": "always-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-A", "workflow": "triad-keepalive-a.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}]}
@@ -97,3 +97,4 @@
 {"at": "2027-01-02T09:55:24.864208+00:00", "role": "A", "lease": "TRIAD-A", "repairs": [{"kind": "revive", "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）", "workflow": "always-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}]}
 {"at": "2027-01-02T09:57:00.950020+00:00", "role": "C", "lease": "TRIAD-C", "repairs": []}
 {"at": "2027-01-02T10:06:58.807496+00:00", "role": "B", "lease": false, "repairs": []}
+{"at": "2027-01-02T10:45:35.936501+00:00", "role": "C", "lease": false, "repairs": []}
