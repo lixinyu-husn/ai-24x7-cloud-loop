@@ -1,7 +1,13 @@
 {
-  "at": "2027-01-02T10:46:55+00:00",
-  "dedup_k_items": 5,
+  "at": "2027-01-02T10:53:00+00:00",
+  "dedup_k_items": 0,
   "evolution_candidates": [
+    {
+      "class": "E_dedup",
+      "evidence": "github_bounty wave=15 指纹全重复",
+      "line": 1,
+      "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
+    },
     {
       "class": "E_ZERO_ORDERS",
       "evidence": "真值源 0 单，缺真实买家付款人",
@@ -10,7 +16,7 @@
     },
     {
       "class": "E_dedup",
-      "evidence": "github_bounty wave=8 指纹全重复",
+      "evidence": "modelscope_events wave=10 指纹全重复",
       "line": 2,
       "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
     },
@@ -45,17 +51,17 @@
   "lines": [
     {
       "blindspot_class": "K",
-      "k_delta": 5,
+      "k_delta": 0,
       "line": 1,
-      "source": "github_ai_money",
-      "wave": 13
+      "source": "github_bounty",
+      "wave": 15
     },
     {
       "blindspot_class": "K",
       "k_delta": 0,
       "line": 2,
-      "source": "github_bounty",
-      "wave": 8
+      "source": "modelscope_events",
+      "wave": 10
     },
     {
       "blindspot_class": "K",
