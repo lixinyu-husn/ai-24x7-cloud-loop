@@ -1,24 +1,24 @@
 {
-  "at": "2027-01-02T05:51:19+00:00",
-  "blindspot_class": "B_exit",
+  "at": "2027-01-02T06:08:16+00:00",
+  "blindspot_class": "K",
   "candidates": [
     {
-      "class": "B_exit",
-      "evidence": "line-07 wave=4 src=arxiv http=0 err=B_exit:TimeoutError",
-      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
+      "class": "E_probe",
+      "evidence": "line-07 wave=5 src=wikipedia http=200 语义条目 0 (query=多模态理解)",
+      "suggestion": "血缘枯竭换探针：英文库用英文 query，中文源保留中文词项；不得把零新增判为已穷尽"
     }
   ],
-  "domain": "语言与语义",
+  "domain": "多模态理解",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
   "inbox_local_m_version": "v17",
-  "inbox_local_p_version": "v17",
-  "iterated_slots_total": 200,
+  "inbox_local_p_version": "v18",
+  "iterated_slots_total": 250,
   "k_delta": 0,
   "k_items_total": 7,
-  "layer": "语义与内涵层",
+  "layer": "明面Web",
   "line": 7,
   "new_items": [],
   "pool": "信息池",
   "system": "全知系统",
-  "wave": 4
+  "wave": 5
 }
