@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/json; charset=utf-8",
+  "content_type": "application/json",
   "decode_complete": true,
-  "domain": "数据工程",
+  "domain": "自动化系统",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T12:46:16+00:00",
   "inbox_local_m_version": "v24",
   "inbox_local_p_version": "v25",
-  "iterated_slots_total": 700,
-  "k_items_total": 43,
-  "layer": "平台矩阵",
+  "iterated_slots_total": 750,
+  "k_items_total": 47,
+  "layer": "语义与内涵层",
   "line": 8,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    70000650,
-    70000699
+    70000700,
+    70000749
   ],
   "pool": "信息池",
-  "query": "数据工程",
-  "source": "wikipedia",
+  "query": "automation system",
+  "source": "hn",
   "system": "全知系统",
-  "updated_at": "2027-01-02T12:50:07+00:00",
-  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E6%95%B0%E6%8D%AE%E5%B7%A5%E7%A8%8B&format=json&srlimit=4",
-  "wave": 14
+  "updated_at": "2027-01-02T12:58:59+00:00",
+  "url": "https://hn.algolia.com/api/v1/search?query=automation%20system&hitsPerPage=4",
+  "wave": 15
 }
