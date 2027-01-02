@@ -16,10 +16,10 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: read
-timeout-minutes: 4
 jobs:
   dispatch:
     runs-on: ubuntu-latest
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@v4
       - name: Dispatch one queued task (or heartbeat) via private Gist
