@@ -1,17 +1,19 @@
 {
- "sig": "b40293f280f8be33",
- "cloud_ts": "2027-01-02T07:48:16.992772+00:00",
- "at": "2027-01-02T07:48:34.355779+00:00",
- "owner": "WB-TRIAD-C",
+ "sig": "c2f5f7f97aaee78c",
+ "cloud_ts": "2027-01-02T07:48:31.418668+00:00",
+ "at": "2027-01-02T07:49:00.902554+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
-  "noop"
+  "rebuild_catalog",
+  "dns_warm",
+  "z_probe"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 137,
-   "spin_working_2min": 136,
+   "spin_2min": 138,
+   "spin_working_2min": 137,
    "working_sessions": 13,
    "active_automation_runs": 1,
    "stale_working_sessions": 7,
@@ -19,16 +21,65 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 135237.3,
-   "monitor_z_age_sec": 251682.1,
-   "breaker_age_sec": 0.9,
+   "monitor_hot_age_sec": 135263.7,
+   "monitor_z_age_sec": 251708.4,
+   "breaker_age_sec": 4.9,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
   },
-  "noop": {
+  "rebuild_catalog": {
    "ok": true,
-   "mode": "noop"
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  },
+  "dns_warm": {
+   "ok": true,
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 4,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 0,
+     "addr": "185.199.108.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 30,
+     "addr": "151.101.192.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 1,
+     "addr": "104.16.3.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 0,
+     "addr": "31.13.80.169"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 53,
+     "addr": "103.24.218.184"
+    }
+   ]
+  },
+  "z_probe": {
+   "ok": true,
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
