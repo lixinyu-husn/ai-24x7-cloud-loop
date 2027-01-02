@@ -1,6 +1,6 @@
 # 全知中转站批量寻找与免费模型/密钥获取 · 可行方案
 
-更新 2027-01-02T04:56:00+00:00 ｜ 目录 386 站 ｜ 队列 386 站 ｜ 零 key 可见模型站点 3 个
+更新 2027-01-02T05:49:05+00:00 ｜ 目录 388 站 ｜ 队列 388 站 ｜ 零 key 可见模型站点 3 个
 
 ## 一切办法（按阻力递增）
 1. 零注册端点直连：`APIsFreeLLM free-ai`、`AI Horde` 动态 worker；`GET /v1/models` 实证后入池。
@@ -20,9 +20,9 @@
 - [2] 4router.net · needs_manual_or_invite · local:relay_catalog.json
 - [2] 52ccl.net · needs_manual_or_invite · local:relay_catalog.json
 - [2] 8stoken.com · needs_manual_or_invite · local:relay_catalog.json
+- [2] adaptionlabs.ai · needs_manual_or_invite · freellm-dir
 - [2] agentdeals.dev · needs_manual_or_invite · github-topic
 - [2] agentrouter.org · needs_manual_or_invite · local:relay_catalog.json
-- [2] ai-gateway.kilo.ai · needs_manual_or_invite · local:relay_catalog.json
 
 ## 证据源
 - `state/relay-harvest/CATALOG.jsonl`
