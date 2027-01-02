@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-02T02:52:36+00:00",
+ "ts": "2027-01-02T03:13:15+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=AWQ&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
    "hf_weight": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
-   "probed_at": "2027-01-02T02:52:25+00:00",
+   "probed_at": "2027-01-02T03:13:00+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -29,32 +29,32 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
    "hf_weight": "koboldcpp/L3-8B-Stheno-v3.2",
-   "probed_at": "2027-01-02T02:52:25+00:00",
+   "probed_at": "2027-01-02T03:13:00+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Qwen3-0.6B",
+   "model": "koboldcpp/Qwen2.5-Coder-7B-Instruct-Q4_K_L",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "koboldcpp/Qwen3-0.6B",
-   "probed_at": "2027-01-02T02:52:25+00:00",
+   "hf_weight": "koboldcpp/Qwen2.5-Coder-7B-Instruct-Q4_K_L",
+   "probed_at": "2027-01-02T03:13:00+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Synchopate-Qwen4-35B-A3B-Abliterated-MaxQ-16GB",
+   "model": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "koboldcpp/Synchopate-Qwen4-35B-A3B-Abliterated-MaxQ-16GB",
-   "probed_at": "2027-01-02T02:52:26+00:00",
+   "hf_weight": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+   "probed_at": "2027-01-02T03:13:04+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   }
  ],
  "zero_credit": true,
