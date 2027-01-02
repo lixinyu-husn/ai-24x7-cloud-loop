@@ -1,0 +1,53 @@
+{
+  "at": "2027-01-02T06:49:19+00:00",
+  "candidates": [
+    {
+      "class": "E_ZERO_ORDERS",
+      "evidence": "真值源 0 单，需刷新执行包与赛源优先级以推进真人闸门",
+      "origin": "local",
+      "patch": "PATCH_REFRESH_PACKS"
+    }
+  ],
+  "cloud_fusion_at": "",
+  "config": {
+    "no_license": true,
+    "vpn_used": false
+  },
+  "goal": "MAX_REAL_CASH_WITH_COMPLIANCE_NO_LICENSE",
+  "observe": {
+    "active_channels": [
+      "alipay_personal_labor"
+    ],
+    "at": "2027-01-02T06:47:52+00:00",
+    "atoms": 117,
+    "cash_cny": 0.0,
+    "cash_orders": 0,
+    "combination_space": 3970384692019200,
+    "excluded": 7,
+    "goal": "MAX_REAL_CASH_WITH_COMPLIANCE_NO_LICENSE",
+    "no_license_blocked": [
+      "alipay_business_qr",
+      "wechat_sjt"
+    ],
+    "projects": 20,
+    "truth_intact": true,
+    "truth_sha16": "b86402352292af9a",
+    "vpn_used": false
+  },
+  "patches": [
+    {
+      "files": [
+        "universe_sample_pack.md",
+        "universe_dashboard.html",
+        "dashboard.html"
+      ],
+      "patch": "PATCH_REFRESH_PACKS",
+      "result": "ACCEPTED",
+      "verify": "3/3"
+    }
+  ],
+  "truth_intact": true,
+  "truth_sha16": "b86402352292af9a",
+  "verify": "3/3",
+  "verify_ok": true
+}
