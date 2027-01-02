@@ -88,4 +88,4 @@
 {"at": "2027-01-02T04:51:02.145899+00:00", "role": "A", "lease": false, "repairs": []}
 {"at": "2027-01-02T04:53:01.929823+00:00", "role": "C", "lease": "TRIAD-C", "repairs": [{"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}]}
 {"at": "2027-01-02T04:54:36.849360+00:00", "role": "B", "lease": "TRIAD-B", "repairs": [{"kind": "revive", "target": "TRIAD-A", "workflow": "triad-keepalive-a.yml", "result": "dispatched"}]}
-{"at": "2027-01-02T04:57:42.910343+00:00", "role": "A", "lease": false, "repairs": []}
+{"at": "2027-01-02T04:57:46.203363+00:00", "role": "B", "lease": "TRIAD-B", "repairs": [{"kind": "revive", "target": "TRIAD-A", "workflow": "triad-keepalive-a.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
