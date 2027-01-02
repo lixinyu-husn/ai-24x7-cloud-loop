@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "likes",
- "ts": "2027-01-02T03:41:14+00:00",
+ "ts": "2027-01-02T03:53:43+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=nsfw&sort=likes&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
@@ -19,10 +19,10 @@
    "horde_live_match": "koboldcpp/Qwen2.5-1.5B-Instruct",
    "source": "https://huggingface.co/api/models?search=nsfw&sort=likes&direction=-1&limit=20",
    "hf_weight": "ScottzillaSystems/qwen-image-edit-plus-nsfw-lora",
-   "probed_at": "2027-01-02T03:41:10+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-02T03:53:33+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
