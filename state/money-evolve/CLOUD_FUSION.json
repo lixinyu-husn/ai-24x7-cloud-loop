@@ -1,12 +1,24 @@
 {
-  "at": "2027-01-02T09:47:07+00:00",
-  "dedup_k_items": 11,
+  "at": "2027-01-02T09:55:49+00:00",
+  "dedup_k_items": 5,
   "evolution_candidates": [
+    {
+      "class": "E_dedup",
+      "evidence": "modelscope_events wave=11 指纹全重复",
+      "line": 1,
+      "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
+    },
     {
       "class": "E_ZERO_ORDERS",
       "evidence": "真值源 0 单，缺真实买家付款人",
       "line": 1,
       "suggestion": "推进真人实名报名/上架/扫码闸门，禁止自付自收或伪造凭据"
+    },
+    {
+      "class": "E_dedup",
+      "evidence": "modelscope_events wave=7 指纹全重复",
+      "line": 2,
+      "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
     },
     {
       "class": "E_ZERO_ORDERS",
@@ -33,24 +45,24 @@
   "lines": [
     {
       "blindspot_class": "K",
-      "k_delta": 5,
+      "k_delta": 0,
       "line": 1,
-      "source": "github_ai_money",
-      "wave": 10
+      "source": "modelscope_events",
+      "wave": 11
+    },
+    {
+      "blindspot_class": "K",
+      "k_delta": 0,
+      "line": 2,
+      "source": "modelscope_events",
+      "wave": 7
     },
     {
       "blindspot_class": "K",
       "k_delta": 5,
-      "line": 2,
-      "source": "github_ai_money",
-      "wave": 6
-    },
-    {
-      "blindspot_class": "K",
-      "k_delta": 1,
       "line": 3,
-      "source": "modelscope_events",
-      "wave": 3
+      "source": "github_ai_money",
+      "wave": 5
     }
   ],
   "physical_lines": 3,
