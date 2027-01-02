@@ -1,62 +1,94 @@
 {
- "sig": "7f4f1413b84089a9",
- "cloud_ts": "2027-01-02T02:13:22.761313+00:00",
- "at": "2027-01-02T02:16:37.141725+00:00",
- "owner": "WB-TRIAD-C",
+ "sig": "658ce6711f65d5fd",
+ "cloud_ts": "2027-01-02T02:17:00.403264+00:00",
+ "at": "2027-01-02T02:20:21.730380+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "rebuild_catalog",
-  "v3_relief",
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "concurrency_gate",
+  "spin_telemetry",
+  "dns_warm",
+  "z_probe"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 23,
-   "spin_working_2min": 23,
-   "working_sessions": 8,
+   "spin_2min": 47,
+   "spin_working_2min": 46,
+   "working_sessions": 9,
    "active_automation_runs": 1,
    "stale_working_sessions": 7,
    "peak_minute_load": 2,
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 115168.0,
-   "monitor_z_age_sec": 231612.7,
-   "breaker_age_sec": 1.6,
-   "spool_files": 16575,
-   "spool_bytes": 2296505931,
+   "monitor_hot_age_sec": 115496.1,
+   "monitor_z_age_sec": null,
+   "breaker_age_sec": null,
+   "spool_files": 16507,
+   "spool_bytes": 2296457615,
    "local_spin_active": true
   },
-  "rebuild_catalog": {
+  "concurrency_gate": {
    "ok": true,
-   "items": 248,
-   "kinds": {
-    "checkpoint": 122,
-    "skill": 122,
-    "rule": 1,
-    "state": 3
+   "mode": "applied",
+   "before": {
+    "peak_minute_load": 2,
+    "peak_minute": 0,
+    "same_minute_groups": {},
+    "spin_2min": 45,
+    "working_sessions": 9
    },
-   "coverage_pct": 100.0
+   "after": {
+    "peak_minute_load": 2,
+    "peak_minute": 0,
+    "same_minute_groups": {}
+   },
+   "changes": [],
+   "changed_count": 0,
+   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
   },
-  "v3_relief": {
+  "dns_warm": {
    "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "error": "Command '['powershell', '-NoProfile', '-Command', \"(Get-Process | Where-Object {$_.ProcessName -matc"
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 10,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 1,
+     "addr": "185.199.111.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 0,
+     "addr": "151.101.0.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 0,
+     "addr": "104.16.9.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 61,
+     "addr": "199.96.63.177"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 107,
+     "addr": "103.24.218.184"
+    }
+   ]
   },
-  "dns_upstream_fix": {
+  "z_probe": {
    "ok": true,
-   "verified": true,
-   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
-   "delegated_to": "wb_local_repair.py"
-  },
-  "guards_keepalive": {
-   "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=5.191042",
-   "delegated_to": "wb_local_repair.py"
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
