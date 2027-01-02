@@ -1,23 +1,16 @@
 {
- "cloud_ts": "2027-01-02T13:45:43.467575+00:00",
- "sig": "5eff44e8a374a0bc",
- "owner": "WB-TRIAD-C",
- "role": "C",
+ "cloud_ts": "2027-01-02T13:45:45.704545+00:00",
+ "sig": "8dc31bcdf9b9c1b1",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "rebuild_catalog",
   "dns_warm",
-  "z_probe"
+  "z_probe",
+  "rebuild_catalog"
  ],
  "catalog_hits": [],
  "repair_recipes": [
-  {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
-  },
   {
    "action": "dns_warm",
    "recipe": "R02-dns-warm",
@@ -31,6 +24,13 @@
    "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
    "verify": "Z:/Outputs visible",
    "escalate": "rclone_converge"
+  },
+  {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
  "verify_required": true,
