@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T02:31:04.826212+00:00",
+ "at": "2027-01-02T02:40:13.953111+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    47
+    554
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    96
+    540
    ],
    "stale": false,
    "inactive": [],
@@ -60,20 +60,44 @@
   }
  ],
  "actions": [
-  "noop"
+  "concurrency_gate",
+  "spin_telemetry",
+  "v3_relief",
+  "rebuild_catalog"
  ],
- "sig": "f71425c318e6ebd2",
+ "sig": "54b57f1d63419180",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "noop",
-   "recipe": "R23-free-model",
-   "name": "云上模型必须用免费 / 禁止付费 key",
-   "verify": "no PAID_ENV and FREE_AI_* only",
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
    "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
+  },
+  {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
  "retry_failed_actions": [],
@@ -238,15 +262,18 @@
  "revivals": [
   {
    "target": "WB-REMOTE-HEALER",
-   "result": "cooldown_skip"
+   "workflow": "wb-remote-healer.yml",
+   "result": "dispatch_failed:422"
   },
   {
    "target": "WB-TRIAD-A",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-a.yml",
+   "result": "dispatch_failed:0"
   },
   {
    "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-c.yml",
+   "result": "dispatch_failed:0"
   }
  ],
  "free_model_ok": false,
