@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T06:45:36.317582+00:00",
+ "at": "2027-01-02T06:47:55.743592+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,9 +33,9 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1656
+    126
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [
     "wb-triad-a.yml"
@@ -49,7 +49,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    2275
+    2398
    ],
    "stale": true,
    "inactive": [],
@@ -62,10 +62,10 @@
  "actions": [
   "rebuild_catalog",
   "guards_keepalive",
-  "concurrency_gate",
-  "spin_telemetry"
+  "dns_warm",
+  "z_probe"
  ],
- "sig": "ea1ddc131aa9e399",
+ "sig": "3f2726c6e3aff8eb",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -86,18 +86,18 @@
    "escalate": "noop"
   },
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
   },
   {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   }
  ],
  "retry_failed_actions": [
@@ -257,10 +257,24 @@
    "next_action": ""
   }
  ],
- "lease_owner": null,
- "lock_contended": true,
- "plan_written": false,
- "revivals": [],
+ "lease_owner": "WB-TRIAD-C",
+ "lock_contended": false,
+ "plan_written": true,
+ "revivals": [
+  {
+   "target": "WB-REMOTE-HEALER",
+   "result": "cooldown_skip"
+  },
+  {
+   "target": "WB-TRIAD-A",
+   "workflow": "wb-triad-a.yml",
+   "result": "dispatch_failed:0"
+  },
+  {
+   "target": "WB-TRIAD-B",
+   "result": "cooldown_skip"
+  }
+ ],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
