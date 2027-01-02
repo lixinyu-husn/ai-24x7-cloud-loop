@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T03:46:39.239645+00:00",
+ "at": "2027-01-02T03:54:44.086636+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    373
+    36
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    354
+    165
    ],
    "stale": false,
    "inactive": [],
@@ -60,17 +60,24 @@
   }
  ],
  "actions": [
+  "v3_relief",
   "concurrency_gate",
   "spin_telemetry",
-  "v3_relief",
   "rebuild_catalog"
  ],
- "sig": "f811c5c42ae4b18c",
+ "sig": "8bf2e961127eed7e",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
+  {
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
+  },
   {
    "action": "concurrency_gate",
    "recipe": "",
@@ -86,13 +93,6 @@
    "escalate": "noop"
   },
   {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
-  {
    "action": "rebuild_catalog",
    "recipe": "R20-memory-disk",
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
@@ -100,7 +100,9 @@
    "escalate": "z_probe"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "v3_relief"
+ ],
  "catalog_dispositions": {
   "auto_match": 60,
   "whitelist_ready": 277,
