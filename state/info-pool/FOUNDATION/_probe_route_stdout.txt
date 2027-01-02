@@ -1,0 +1,23 @@
+{
+ "ts": "2027-01-02T11:57:03",
+ "primary_write_target": "Z:/Outputs/2027-01-02/omni-hourly",
+ "data_root": "Z:/Outputs/2027-01-02/omni-hourly",
+ "chain": [
+  {
+   "pool": "Z:/Outputs/2027-01-02/omni-hourly",
+   "tier": "zfirst_external",
+   "priority": 1,
+   "policy": "Z-FIRST：信息产物直接落 Z:，C/D/E 永不写入"
+  }
+ ],
+ "local_fallback_allowed": false,
+ "forbidden_local": [
+  "C:/|LOCAL_FORBIDDEN",
+  "D:/|LOCAL_FORBIDDEN",
+  "E:/|LOCAL_FORBIDDEN"
+ ],
+ "external_writable_count": 1,
+ "cloud_writable_count": 0,
+ "B_storage": null,
+ "unbounded_strategy": "每轮主动找新外部存储地方 + 弹性多池路由 + 冷证据外部归档；真实容量按探针回报，不虚报真无限"
+}
