@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/atom+xml; charset=utf-8",
+  "content_type": "application/json; charset=utf-8",
   "decode_complete": true,
-  "domain": "边缘计算",
+  "domain": "量子信息",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T04:50:31+00:00",
   "inbox_local_m_version": "v16",
   "inbox_local_p_version": "v17",
-  "iterated_slots_total": 300,
+  "iterated_slots_total": 350,
   "k_items_total": 18,
-  "layer": "元信息",
+  "layer": "授权私有面",
   "line": 10,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    90000250,
-    90000299
+    90000300,
+    90000349
   ],
   "pool": "信息池",
-  "query": "edge computing",
-  "source": "arxiv",
+  "query": "量子信息",
+  "source": "wikipedia",
   "system": "全知系统",
-  "updated_at": "2027-01-02T04:52:18+00:00",
-  "url": "https://export.arxiv.org/api/query?search_query=all:edge%20computing&max_results=3",
-  "wave": 6
+  "updated_at": "2027-01-02T04:54:28+00:00",
+  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E9%87%8F%E5%AD%90%E4%BF%A1%E6%81%AF&format=json&srlimit=4",
+  "wave": 7
 }
