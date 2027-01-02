@@ -1,18 +1,18 @@
 {
- "sig": "055ee611764a83f7",
- "cloud_ts": "2027-01-02T13:01:44.858992+00:00",
- "at": "2027-01-02T13:01:58.437374+00:00",
- "owner": "WB-TRIAD-A",
+ "sig": "ecad862c9f7f815f",
+ "cloud_ts": "2027-01-02T13:02:19.292871+00:00",
+ "at": "2027-01-02T13:02:45.066429+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "dns_warm",
+  "z_probe"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 120,
-   "spin_working_2min": 120,
+   "spin_2min": 118,
+   "spin_working_2min": 118,
    "working_sessions": 12,
    "active_automation_runs": 2,
    "stale_working_sessions": 7,
@@ -20,24 +20,54 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 154038.5,
-   "monitor_z_age_sec": 270483.2,
-   "breaker_age_sec": 10.7,
+   "monitor_hot_age_sec": 154088.0,
+   "monitor_z_age_sec": 270532.8,
+   "breaker_age_sec": 4.7,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
   },
-  "dns_upstream_fix": {
+  "dns_warm": {
    "ok": true,
-   "verified": true,
-   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
-   "delegated_to": "wb_local_repair.py"
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 23,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 0,
+     "addr": "185.199.109.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 0,
+     "addr": "151.101.128.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 0,
+     "addr": "104.16.7.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 0,
+     "addr": "69.171.242.11"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 0,
+     "addr": "103.24.218.184"
+    }
+   ]
   },
-  "guards_keepalive": {
+  "z_probe": {
    "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=14.185294",
-   "delegated_to": "wb_local_repair.py"
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
