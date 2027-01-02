@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T02:18:33.011345+00:00",
+ "at": "2027-01-02T02:21:27.040302+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -33,7 +33,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    78
+    201
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    66
+    254
    ],
    "stale": false,
    "inactive": [],
@@ -60,29 +60,77 @@
   }
  ],
  "actions": [
-  "noop"
+  "concurrency_gate",
+  "spin_telemetry",
+  "dns_warm",
+  "z_probe"
  ],
- "sig": "09840be32e7325de",
+ "sig": "337d6dd14a37f63f",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "noop",
-   "recipe": "R23-free-model",
-   "name": "云上模型必须用免费 / 禁止付费 key",
-   "verify": "no PAID_ENV and FREE_AI_* only",
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
    "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
+  },
+  {
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   }
  ],
  "retry_failed_actions": [],
  "catalog_dispositions": {
-  "auto_match": 48,
-  "whitelist_ready": 289,
+  "auto_match": 59,
+  "whitelist_ready": 278,
   "monitored": 0
  },
  "catalog_hits": [
+  {
+   "id": "checkpoint/checkpoints/DISK-EXPAND-20261223.md",
+   "kind": "checkpoint",
+   "title": "id: DISK-EXPAND-20261223",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "checkpoint/checkpoints/QQPRICE-20261226.md",
+   "kind": "checkpoint",
+   "title": "id: QQPRICE-20261226",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
   {
    "id": "checkpoint/checkpoints/SESSION-MONITOR-20261226.md",
    "kind": "checkpoint",
@@ -115,7 +163,8 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and no runaway WB-helper processes",
    "keywords": [
-    "DNS"
+    "DNS",
+    "rclone"
    ],
    "next_action": ""
   },
@@ -146,6 +195,18 @@
    "next_action": ""
   },
   {
+   "id": "checkpoint/checkpoints/Z-PROPFIND-ROOTFIX.md",
+   "kind": "checkpoint",
+   "title": "id: Z-PROPFIND-ROOTFIX",
+   "recipe_id": "R03-z-mount-lost",
+   "action": "z_probe",
+   "verify": "Z:/Outputs visible",
+   "keywords": [
+    "rclone"
+   ],
+   "next_action": ""
+  },
+  {
    "id": "checkpoint/checkpoints/ZGUARD-001.md",
    "kind": "checkpoint",
    "title": "id: ZGUARD-001",
@@ -153,7 +214,8 @@
    "action": "guards_keepalive",
    "verify": "all 8 local guards alive and heartbeat fresh",
    "keywords": [
-    "DNS"
+    "DNS",
+    "rclone"
    ],
    "next_action": ""
   },
@@ -192,61 +254,12 @@
     "DNS"
    ],
    "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-11-27.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-11-27",
-   "recipe_id": "R21-lock-screen",
-   "action": "guards_keepalive",
-   "verify": "desktop-shell-guard alive",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-11-29.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-11-29",
-   "recipe_id": "R01-dns-upstream",
-   "action": "dns_upstream_fix",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "dialogue_archive/dialogue-archive/2026-12-01.md",
-   "kind": "dialogue_archive",
-   "title": "对话档案 2026-12-01",
-   "recipe_id": "R02-dns-warm",
-   "action": "dns_warm",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
   }
  ],
- "lease_owner": "WB-TRIAD-A",
- "lock_contended": false,
- "plan_written": true,
- "revivals": [
-  {
-   "target": "WB-REMOTE-HEALER",
-   "result": "cooldown_skip"
-  },
-  {
-   "target": "WB-TRIAD-B",
-   "result": "cooldown_skip"
-  },
-  {
-   "target": "WB-TRIAD-C",
-   "result": "cooldown_skip"
-  }
- ],
+ "lease_owner": null,
+ "lock_contended": true,
+ "plan_written": false,
+ "revivals": [],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
