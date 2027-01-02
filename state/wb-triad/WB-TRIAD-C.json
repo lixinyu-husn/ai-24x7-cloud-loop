@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T02:09:54.903186+00:00",
+ "at": "2027-01-02T02:11:06.557620+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    1795
+    1866
    ],
    "stale": true,
    "inactive": [],
@@ -49,9 +49,9 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    1767
+    89
    ],
-   "stale": true,
+   "stale": false,
    "inactive": [],
    "missing": [
     "wb-triad-b.yml"
@@ -63,9 +63,9 @@
   "concurrency_gate",
   "spin_telemetry",
   "rebuild_catalog",
-  "z_probe"
+  "dns_warm"
  ],
- "sig": "63782c88d64feaf0",
+ "sig": "353dc8ee66702dbe",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -93,44 +93,20 @@
    "escalate": "z_probe"
   },
   {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
   }
  ],
  "retry_failed_actions": [],
  "catalog_dispositions": {
-  "auto_match": 59,
-  "whitelist_ready": 278,
+  "auto_match": 48,
+  "whitelist_ready": 289,
   "monitored": 0
  },
  "catalog_hits": [
-  {
-   "id": "checkpoint/checkpoints/DISK-EXPAND-20261223.md",
-   "kind": "checkpoint",
-   "title": "id: DISK-EXPAND-20261223",
-   "recipe_id": "R03-z-mount-lost",
-   "action": "z_probe",
-   "verify": "Z:/Outputs visible",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "checkpoint/checkpoints/QQPRICE-20261226.md",
-   "kind": "checkpoint",
-   "title": "id: QQPRICE-20261226",
-   "recipe_id": "R03-z-mount-lost",
-   "action": "z_probe",
-   "verify": "Z:/Outputs visible",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": ""
-  },
   {
    "id": "checkpoint/checkpoints/SESSION-MONITOR-20261226.md",
    "kind": "checkpoint",
@@ -163,8 +139,7 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and no runaway WB-helper processes",
    "keywords": [
-    "DNS",
-    "rclone"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -195,18 +170,6 @@
    "next_action": ""
   },
   {
-   "id": "checkpoint/checkpoints/Z-PROPFIND-ROOTFIX.md",
-   "kind": "checkpoint",
-   "title": "id: Z-PROPFIND-ROOTFIX",
-   "recipe_id": "R03-z-mount-lost",
-   "action": "z_probe",
-   "verify": "Z:/Outputs visible",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": ""
-  },
-  {
    "id": "checkpoint/checkpoints/ZGUARD-001.md",
    "kind": "checkpoint",
    "title": "id: ZGUARD-001",
@@ -214,8 +177,7 @@
    "action": "guards_keepalive",
    "verify": "all 8 local guards alive and heartbeat fresh",
    "keywords": [
-    "DNS",
-    "rclone"
+    "DNS"
    ],
    "next_action": ""
   },
@@ -250,6 +212,42 @@
    "recipe_id": "R11-ui-stall-result",
    "action": "ui_stall_guard",
    "verify": "ui_stall_guard alive and renderer stall watch active",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-27.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-27",
+   "recipe_id": "R21-lock-screen",
+   "action": "guards_keepalive",
+   "verify": "desktop-shell-guard alive",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-11-29.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-11-29",
+   "recipe_id": "R01-dns-upstream",
+   "action": "dns_upstream_fix",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "keywords": [
+    "DNS"
+   ],
+   "next_action": ""
+  },
+  {
+   "id": "dialogue_archive/dialogue-archive/2026-12-01.md",
+   "kind": "dialogue_archive",
+   "title": "对话档案 2026-12-01",
+   "recipe_id": "R02-dns-warm",
+   "action": "dns_warm",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
    "keywords": [
     "DNS"
    ],
