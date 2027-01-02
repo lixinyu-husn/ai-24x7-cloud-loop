@@ -1,13 +1,10 @@
 {
- "sig": "16cfe6dd696fa099",
- "cloud_ts": "2027-01-02T11:47:25.630906+00:00",
- "at": "2027-01-02T11:47:34.110004+00:00",
- "owner": "WB-TRIAD-C",
+ "sig": "983356b189852013",
+ "cloud_ts": "2027-01-02T11:48:11.730589+00:00",
+ "at": "2027-01-02T11:48:19.217676+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "dns_warm",
-  "z_probe",
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "noop"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,66 +19,16 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 149575.0,
-   "monitor_z_age_sec": 266019.8,
-   "breaker_age_sec": 3.6,
+   "monitor_hot_age_sec": 149622.5,
+   "monitor_z_age_sec": 266067.2,
+   "breaker_age_sec": 0.7,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
   },
-  "dns_warm": {
+  "noop": {
    "ok": true,
-   "resolved": 6,
-   "total": 6,
-   "details": [
-    {
-     "host": "api.github.com",
-     "ms": 2,
-     "addr": "20.205.243.168"
-    },
-    {
-     "host": "raw.githubusercontent.com",
-     "ms": 34,
-     "addr": "185.199.111.133"
-    },
-    {
-     "host": "pypi.org",
-     "ms": 0,
-     "addr": "151.101.192.223"
-    },
-    {
-     "host": "registry.npmjs.org",
-     "ms": 34,
-     "addr": "104.16.11.34"
-    },
-    {
-     "host": "huggingface.co",
-     "ms": 33,
-     "addr": "199.59.150.45"
-    },
-    {
-     "host": "zzz.wbzai.cn",
-     "ms": 128,
-     "addr": "103.24.218.184"
-    }
-   ]
-  },
-  "z_probe": {
-   "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
-  },
-  "dns_upstream_fix": {
-   "ok": true,
-   "verified": true,
-   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
-   "delegated_to": "wb_local_repair.py"
-  },
-  "guards_keepalive": {
-   "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=1.004516",
-   "delegated_to": "wb_local_repair.py"
+   "mode": "noop"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
