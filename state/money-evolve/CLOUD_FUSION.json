@@ -1,6 +1,6 @@
 {
-  "at": "2027-01-02T08:52:42+00:00",
-  "dedup_k_items": 5,
+  "at": "2027-01-02T09:01:39+00:00",
+  "dedup_k_items": 1,
   "evolution_candidates": [
     {
       "class": "E_dedup",
@@ -16,7 +16,7 @@
     },
     {
       "class": "E_dedup",
-      "evidence": "modelscope_events wave=4 指纹全重复",
+      "evidence": "github_bounty wave=5 指纹全重复",
       "line": 2,
       "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
     },
@@ -54,15 +54,15 @@
       "blindspot_class": "K",
       "k_delta": 0,
       "line": 2,
-      "source": "modelscope_events",
-      "wave": 4
+      "source": "github_bounty",
+      "wave": 5
     },
     {
       "blindspot_class": "K",
-      "k_delta": 5,
+      "k_delta": 1,
       "line": 3,
-      "source": "github_ai_money",
-      "wave": 2
+      "source": "modelscope_events",
+      "wave": 3
     }
   ],
   "physical_lines": 3,
