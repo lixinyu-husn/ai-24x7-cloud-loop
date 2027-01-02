@@ -1,12 +1,18 @@
 {
-  "at": "2027-01-02T04:50:19+00:00",
-  "dedup_k_items": 35,
+  "at": "2027-01-02T05:49:32+00:00",
+  "dedup_k_items": 29,
   "evolution_candidates": [
     {
       "class": "B_exit",
-      "evidence": "line-04 wave=4 src=hn http=0 err=B_exit:TimeoutError",
-      "line": 4,
+      "evidence": "line-08 wave=3 src=arxiv http=0 err=B_exit:TimeoutError",
+      "line": 8,
       "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
+    },
+    {
+      "class": "E_probe",
+      "evidence": "line-10 wave=7 src=wikipedia http=200 语义条目 0 (query=量子信息)",
+      "line": 10,
+      "suggestion": "血缘枯竭换探针：英文库用英文 query，中文源保留中文词项；不得把零新增判为已穷尽"
     }
   ],
   "fusion_rule": [
@@ -20,23 +26,23 @@
   "lines": [
     {
       "blindspot_class": "K",
-      "domain": "演化算法",
+      "domain": "分布式系统",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v15",
+      "inbox_local_p_version": "v17",
       "k_delta": 4,
-      "layer": "全模态",
+      "layer": "授权私有面",
       "line": 1,
-      "wave": 2
+      "wave": 4
     },
     {
       "blindspot_class": "K",
-      "domain": "数学基础",
+      "domain": "物理前沿",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v16",
-      "k_delta": 4,
-      "layer": "授权私有面",
+      "inbox_local_p_version": "v17",
+      "k_delta": 3,
+      "layer": "历史归档",
       "line": 2,
-      "wave": 3
+      "wave": 4
     },
     {
       "blindspot_class": "K",
@@ -49,34 +55,34 @@
       "wave": 4
     },
     {
-      "blindspot_class": "B_exit",
-      "domain": "人工智能",
+      "blindspot_class": "K",
+      "domain": "信息科学",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v16",
-      "k_delta": 0,
-      "layer": "实时流",
+      "inbox_local_p_version": "v17",
+      "k_delta": 3,
+      "layer": "非Web互联网",
       "line": 4,
+      "wave": 5
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "自动化系统",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v17",
+      "k_delta": 3,
+      "layer": "非Web互联网",
+      "line": 5,
       "wave": 4
     },
     {
       "blindspot_class": "K",
-      "domain": "数据工程",
+      "domain": "生物信息",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v16",
+      "inbox_local_p_version": "v17",
       "k_delta": 4,
-      "layer": "实时流",
-      "line": 5,
-      "wave": 3
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "量子信息",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v16",
-      "k_delta": 3,
-      "layer": "非Web互联网",
+      "layer": "平台矩阵",
       "line": 6,
-      "wave": 3
+      "wave": 4
     },
     {
       "blindspot_class": "K",
@@ -89,34 +95,34 @@
       "wave": 3
     },
     {
-      "blindspot_class": "K",
-      "domain": "能源系统",
+      "blindspot_class": "B_exit",
+      "domain": "空间信息",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v16",
-      "k_delta": 4,
-      "layer": "平台矩阵",
+      "inbox_local_p_version": "v17",
+      "k_delta": 0,
+      "layer": "语义与内涵层",
       "line": 8,
-      "wave": 2
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "知识图谱",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v15",
-      "k_delta": 4,
-      "layer": "明面Web",
-      "line": 9,
       "wave": 3
     },
     {
       "blindspot_class": "K",
-      "domain": "分布式系统",
+      "domain": "开源生态",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v16",
+      "inbox_local_p_version": "v17",
       "k_delta": 4,
-      "layer": "全模态",
+      "layer": "深网API",
+      "line": 9,
+      "wave": 4
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "量子信息",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v17",
+      "k_delta": 0,
+      "layer": "授权私有面",
       "line": 10,
-      "wave": 5
+      "wave": 7
     }
   ],
   "logical_units": 100000000,
