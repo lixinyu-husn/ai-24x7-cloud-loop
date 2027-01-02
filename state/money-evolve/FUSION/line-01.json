@@ -1,7 +1,12 @@
 {
-  "at": "2027-01-02T08:46:32+00:00",
+  "at": "2027-01-02T08:47:26+00:00",
   "blindspot_class": "K",
   "candidates": [
+    {
+      "class": "E_dedup",
+      "evidence": "modelscope_events wave=8 指纹全重复",
+      "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
+    },
     {
       "class": "E_ZERO_ORDERS",
       "evidence": "真值源 0 单，缺真实买家付款人",
@@ -10,48 +15,7 @@
   ],
   "inbox_at": "2027-01-02T07:06:09+00:00",
   "line": 1,
-  "new_items": [
-    {
-      "fp": "b83d89e96cde7cef",
-      "line": 1,
-      "source": "github_ai_money",
-      "title": "rossixin/chairbook",
-      "url": "https://github.com/rossixin/chairbook",
-      "wave": 7
-    },
-    {
-      "fp": "a23dcc4cc8b40503",
-      "line": 1,
-      "source": "github_ai_money",
-      "title": "hsnafrr/troupe",
-      "url": "https://github.com/hsnafrr/troupe",
-      "wave": 7
-    },
-    {
-      "fp": "d6d136aef20231c5",
-      "line": 1,
-      "source": "github_ai_money",
-      "title": "surendranb/free-sandboxes",
-      "url": "https://github.com/surendranb/free-sandboxes",
-      "wave": 7
-    },
-    {
-      "fp": "5744e7700c584bca",
-      "line": 1,
-      "source": "github_ai_money",
-      "title": "blagojsk/machinator",
-      "url": "https://github.com/blagojsk/machinator",
-      "wave": 7
-    },
-    {
-      "fp": "7b3e44a0b275bf35",
-      "line": 1,
-      "source": "github_ai_money",
-      "title": "itskeeeyin/ai-containment-tabletop",
-      "url": "https://github.com/itskeeeyin/ai-containment-tabletop",
-      "wave": 7
-    }
-  ],
-  "source": "github_ai_money",
-  "wave": 7
+  "new_items": [],
+  "source": "modelscope_events",
+  "wave": 8
 }
