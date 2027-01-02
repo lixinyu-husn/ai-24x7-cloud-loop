@@ -1,14 +1,12 @@
 {
- "cloud_ts": "2027-01-02T06:58:07.195693+00:00",
- "sig": "11a833ecb82a8c5d",
- "owner": "WB-TRIAD-C",
- "role": "C",
+ "cloud_ts": "2027-01-02T06:59:19.602989+00:00",
+ "sig": "f6e4535c5cf73223",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
   "rebuild_catalog",
-  "concurrency_gate",
-  "spin_telemetry",
-  "dns_upstream_fix"
+  "guards_keepalive"
  ],
  "catalog_hits": [
   {
@@ -167,25 +165,11 @@
    "escalate": "z_probe"
   },
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
+   "action": "guards_keepalive",
+   "recipe": "R24-wb-restart-ban",
+   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
+   "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
   }
  ],
  "verify_required": true,
@@ -196,7 +180,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 168,
+ "heartbeat_age_sec": 300,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
