@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2027-01-02T08:48:15+00:00",
+ "ts": "2027-01-02T09:47:43+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
@@ -19,7 +19,7 @@
    "horde_live_match": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
    "hf_weight": "bartowski/L3-8B-Stheno-v3.2-exl2",
-   "probed_at": "2027-01-02T08:48:07+00:00",
+   "probed_at": "2027-01-02T09:47:32+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -31,7 +31,7 @@
    "horde_live_match": "koboldcpp/Llama-3.2-3B-Instruct",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
    "hf_weight": "blockblockblock/llama-3-70B-Instruct-abliterated-bpw2.25-exl2",
-   "probed_at": "2027-01-02T08:48:07+00:00",
+   "probed_at": "2027-01-02T09:47:32+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -39,16 +39,6 @@
   {
    "provider": "HuggingFace",
    "model": "icefog72/IceWhiskeyRP-7b-8bpw-exl2",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "",
-   "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
-   "verified": false,
-   "status": 0,
-   "reason": "no_live_horde_match"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "blockblockblock/Yi-1.5-34B-Chat-bpw4.8-exl2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
@@ -68,7 +58,7 @@
   },
   {
    "provider": "HuggingFace",
-   "model": "PrunaAI/jth01-Virtuoso-Medium-v2-4.3bpw-exl2-GGUF-smashed",
+   "model": "blockblockblock/Yi-1.5-34B-Chat-bpw4.8-exl2",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
@@ -79,6 +69,16 @@
   {
    "provider": "HuggingFace",
    "model": "PrunaAI/LoneStriker-Meta-Llama-3-70B-Instruct-2.25bpw-h6-exl2-GGUF-smashed",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "PrunaAI/jth01-Virtuoso-Medium-v2-4.3bpw-exl2-GGUF-smashed",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=EXL2&sort=downloads&direction=-1&limit=20",
