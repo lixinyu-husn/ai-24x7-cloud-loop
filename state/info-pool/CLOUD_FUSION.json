@@ -1,13 +1,7 @@
 {
-  "at": "2027-01-02T06:46:39+00:00",
-  "dedup_k_items": 21,
+  "at": "2027-01-02T06:47:55+00:00",
+  "dedup_k_items": 24,
   "evolution_candidates": [
-    {
-      "class": "E_probe",
-      "evidence": "line-01 wave=6 src=wikipedia http=200 语义条目 0 (query=量子信息)",
-      "line": 1,
-      "suggestion": "血缘枯竭换探针：英文库用英文 query，中文源保留中文词项；不得把零新增判为已穷尽"
-    },
     {
       "class": "B_exit",
       "evidence": "line-06 wave=5 src=arxiv http=0 err=B_exit:TimeoutError",
@@ -38,13 +32,13 @@
   "lines": [
     {
       "blindspot_class": "K",
-      "domain": "量子信息",
+      "domain": "生物信息",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v18",
-      "k_delta": 0,
-      "layer": "网络基础设施",
+      "k_delta": 4,
+      "layer": "实时流",
       "line": 1,
-      "wave": 6
+      "wave": 7
     },
     {
       "blindspot_class": "K",
@@ -58,13 +52,13 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "社会计算",
+      "domain": "复杂系统",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v18",
-      "k_delta": 4,
-      "layer": "平台矩阵",
+      "k_delta": 3,
+      "layer": "语义与内涵层",
       "line": 3,
-      "wave": 7
+      "wave": 8
     },
     {
       "blindspot_class": "K",
