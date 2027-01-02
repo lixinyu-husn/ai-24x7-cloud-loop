@@ -1,0 +1,38 @@
+{
+ "ts": "2027-01-02T17:30:57",
+ "round": "R-P27-V23",
+ "fix": "R-修复66 / P27",
+ "evidence": "_r26_finalize.py 17:18:26 把 demand_lock.json 写为顶层扁平 D1~D12，17:29:00 S3 positive=False，17:29:19 preflight PASS=false (demand_lock_12=false)",
+ "before": {
+  "PASS": false,
+  "demand_lock_12": false,
+  "demand_lock_schema_error": "FLAT_D1_D12_WITHOUT_ITEMS:12"
+ },
+ "after": {
+  "PASS": true,
+  "missing_invariants": [],
+  "goal_lock_unchanged": true,
+  "demand_lock_12": true,
+  "demand_lock_schema_error": null,
+  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59"
+ },
+ "negative_flat_only": {
+  "PASS": false,
+  "missing_invariants": [],
+  "goal_lock_unchanged": true,
+  "demand_lock_12": false,
+  "demand_lock_schema_error": "FLAT_D1_D12_WITHOUT_ITEMS:1",
+  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59"
+ },
+ "negative_items_incomplete": {
+  "PASS": false,
+  "missing_invariants": [],
+  "goal_lock_unchanged": true,
+  "demand_lock_12": false,
+  "demand_lock_schema_error": "ITEMS_INCOMPLETE:D7",
+  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59"
+ },
+ "regression_pass": true,
+ "canonical_items_count": 12,
+ "demand_lock_sha256": "8d69272b3bfe6d14ed1a68f65158e3ddd1e43261d7f6161bf9bdc49be0d59ac0"
+}
