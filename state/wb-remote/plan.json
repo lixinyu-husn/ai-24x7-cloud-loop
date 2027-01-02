@@ -1,13 +1,11 @@
 {
- "cloud_ts": "2027-01-02T12:03:18.290719+00:00",
- "sig": "41a49b32006ae026",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2027-01-02T12:03:39.502922+00:00",
+ "sig": "c0f07c837dc5c035",
+ "owner": "WB-TRIAD-C",
+ "role": "C",
  "model_mode": "deterministic",
  "actions": [
-  "rebuild_catalog",
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "rebuild_catalog"
  ],
  "catalog_hits": [
   {
@@ -164,20 +162,6 @@
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
    "verify": "Z writable and outputs on Z",
    "escalate": "z_probe"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
-  },
-  {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
-   "escalate": "noop"
   }
  ],
  "verify_required": true,
