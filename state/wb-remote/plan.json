@@ -1,14 +1,11 @@
 {
- "cloud_ts": "2027-01-02T04:40:01.968517+00:00",
- "sig": "655fd51c59e49954",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2027-01-02T04:40:22.910959+00:00",
+ "sig": "39071ae8f5eb4fb4",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "v3_relief",
-  "rclone_converge"
+  "dns_upstream_fix"
  ],
  "catalog_hits": [
   {
@@ -162,32 +159,11 @@
  ],
  "repair_recipes": [
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
-  {
-   "action": "rclone_converge",
-   "recipe": "R04-rclone-multi",
-   "name": "rclone mount 多实例冲突",
-   "verify": "<=1 rclone mount process and Z visible",
-   "escalate": "z_probe"
+   "action": "dns_upstream_fix",
+   "recipe": "R01-dns-upstream",
+   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
+   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
+   "escalate": "dns_warm"
   }
  ],
  "verify_required": true,
