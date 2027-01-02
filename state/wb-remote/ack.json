@@ -1,32 +1,32 @@
 {
- "sig": "531a94b62745fad4",
- "cloud_ts": "2027-01-02T03:43:33.472012+00:00",
- "at": "2027-01-02T03:45:51.726590+00:00",
- "owner": "WB-TRIAD-A",
+ "sig": "9728ec81006811ee",
+ "cloud_ts": "2027-01-02T03:46:41.452852+00:00",
+ "at": "2027-01-02T03:47:16.805764+00:00",
+ "owner": "WB-TRIAD-C",
  "actions": [
   "concurrency_gate",
   "spin_telemetry",
-  "dns_warm",
-  "z_probe"
+  "rebuild_catalog",
+  "dns_warm"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 40,
-   "spin_working_2min": 38,
-   "working_sessions": 8,
+   "spin_2min": 35,
+   "spin_working_2min": 34,
+   "working_sessions": 9,
    "active_automation_runs": 0,
    "stale_working_sessions": 7,
    "peak_minute_load": 2,
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 120670.4,
-   "monitor_z_age_sec": 237115.2,
-   "breaker_age_sec": 665.2,
-   "spool_files": 15513,
-   "spool_bytes": 2295823162,
+   "monitor_hot_age_sec": 120757.3,
+   "monitor_z_age_sec": 237202.1,
+   "breaker_age_sec": 752.1,
+   "spool_files": 15493,
+   "spool_bytes": 2295810371,
    "local_spin_active": true
   },
   "concurrency_gate": {
@@ -36,8 +36,8 @@
     "peak_minute_load": 2,
     "peak_minute": 0,
     "same_minute_groups": {},
-    "spin_2min": 42,
-    "working_sessions": 8
+    "spin_2min": 35,
+    "working_sessions": 9
    },
    "after": {
     "peak_minute_load": 2,
@@ -48,6 +48,17 @@
    "changed_count": 0,
    "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
   },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  },
   "dns_warm": {
    "ok": true,
    "resolved": 6,
@@ -55,7 +66,7 @@
    "details": [
     {
      "host": "api.github.com",
-     "ms": 1,
+     "ms": 8,
      "addr": "20.205.243.168"
     },
     {
@@ -84,11 +95,6 @@
      "addr": "103.24.218.184"
     }
    ]
-  },
-  "z_probe": {
-   "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
