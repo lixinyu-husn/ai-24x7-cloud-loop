@@ -72,7 +72,10 @@
   "recipe/R14-send-guard"
  ],
  "actions_available": [
-  "noop"
+  "concurrency_gate",
+  "spin_telemetry",
+  "v3_relief",
+  "rebuild_catalog"
  ],
  "catalog_built_at": "2026-12-28 11:59:26"
 }
