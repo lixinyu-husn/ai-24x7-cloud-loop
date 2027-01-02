@@ -1,34 +1,35 @@
 {
- "sig": "82c5b70df08b1df2",
- "cloud_ts": "2027-01-02T02:40:52.407570+00:00",
- "at": "2027-01-02T03:18:26.403323+00:00",
- "owner": "WB-TRIAD-B",
+ "sig": "8fa7b788578fdeb8",
+ "cloud_ts": "2027-01-02T03:11:24.696549+00:00",
+ "at": "2027-01-02T03:29:10.522725+00:00",
+ "owner": "WB-TRIAD-A",
  "actions": [
-  "noop"
+  "z_probe"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 0,
-   "spin_working_2min": 0,
-   "working_sessions": 12,
-   "active_automation_runs": 2,
+   "spin_2min": 68,
+   "spin_working_2min": 67,
+   "working_sessions": 10,
+   "active_automation_runs": 1,
    "stale_working_sessions": 7,
    "peak_minute_load": 2,
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 117112.4,
-   "monitor_z_age_sec": 233564.7,
-   "breaker_age_sec": 481.4,
-   "spool_files": 16217,
-   "spool_bytes": 2296267014,
+   "monitor_hot_age_sec": 119187.8,
+   "monitor_z_age_sec": 235632.6,
+   "breaker_age_sec": null,
+   "spool_files": 15786,
+   "spool_bytes": 2296011136,
    "local_spin_active": true
   },
-  "noop": {
+  "z_probe": {
    "ok": true,
-   "mode": "noop"
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
