@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T04:49:17.965846+00:00",
+ "at": "2027-01-02T04:52:44.281372+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    232
+    111
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    208
+    132
    ],
    "stale": false,
    "inactive": [],
@@ -65,7 +65,7 @@
   "v3_relief",
   "dns_upstream_fix"
  ],
- "sig": "feeaf1ac5a7056ca",
+ "sig": "b760c755bfa0e71c",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
@@ -258,7 +258,7 @@
  ],
  "lease_owner": "WB-TRIAD-C",
  "lock_contended": false,
- "plan_written": true,
+ "plan_written": false,
  "revivals": [
   {
    "target": "WB-REMOTE-HEALER",
