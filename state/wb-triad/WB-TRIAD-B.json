@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T02:22:33.950276+00:00",
+ "at": "2027-01-02T02:24:46.854602+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    50
+    42
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    305
+    47
    ],
    "stale": false,
    "inactive": [],
@@ -60,44 +60,20 @@
   }
  ],
  "actions": [
-  "v3_relief",
-  "z_probe",
-  "rclone_converge",
-  "dns_upstream_fix"
+  "noop"
  ],
- "sig": "64eca51c71e1c970",
+ "sig": "1d78685e591fb481",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
-  {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
-  },
-  {
-   "action": "rclone_converge",
-   "recipe": "R04-rclone-multi",
-   "name": "rclone mount 多实例冲突",
-   "verify": "<=1 rclone mount process and Z visible",
-   "escalate": "z_probe"
-  },
-  {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
+   "escalate": "noop"
   }
  ],
  "retry_failed_actions": [],
