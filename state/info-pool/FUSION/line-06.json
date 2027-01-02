@@ -1,55 +1,24 @@
 {
-  "at": "2027-01-02T04:54:05+00:00",
-  "blindspot_class": "K",
-  "candidates": [],
-  "domain": "生物信息",
-  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-  "inbox_local_m_version": "v16",
-  "inbox_local_p_version": "v17",
-  "iterated_slots_total": 200,
-  "k_delta": 4,
-  "k_items_total": 12,
-  "layer": "平台矩阵",
-  "line": 6,
-  "new_items": [
+  "at": "2027-01-02T06:07:48+00:00",
+  "blindspot_class": "B_exit",
+  "candidates": [
     {
-      "domain": "生物信息",
-      "fp": "a10589dafd71e137",
-      "layer": "平台矩阵",
-      "pid": 50000150,
-      "summary": "Epigenetic pathway-aware attention in scGPT for immune cell-state classification across two breast cancer cohorts with patient-level cross-validation",
-      "title": "gio-delaluz/scEpiGPT",
-      "url": "https://github.com/gio-delaluz/scEpiGPT"
-    },
-    {
-      "domain": "生物信息",
-      "fp": "5774b9e558d51086",
-      "layer": "平台矩阵",
-      "pid": 50000150,
-      "summary": "Comparative analysis of alternative RNA splicing in human pancreatic β cells following HNF1A and A1CF knockout, integrating transcriptomics, differential gene expression and interactive data visualiza",
-      "title": "gbrldvncl/splicemap-t2d",
-      "url": "https://github.com/gbrldvncl/splicemap-t2d"
-    },
-    {
-      "domain": "生物信息",
-      "fp": "1033476bc021e9a1",
-      "layer": "平台矩阵",
-      "pid": 50000150,
-      "summary": "Peptide research API and remote MCP server with a curated scientific catalog, source-grounded AI agent, and research tools.",
-      "title": "utilityincoming/american-peptide",
-      "url": "https://github.com/utilityincoming/american-peptide"
-    },
-    {
-      "domain": "生物信息",
-      "fp": "7961382e91d52704",
-      "layer": "平台矩阵",
-      "pid": 50000150,
-      "summary": "Learning project: QC, variant calling, lineage and genotypic drug-resistance profiling of three M. tuberculosis isolates (public data), with a Snakemake workflow",
-      "title": "ansari-zoya/tb-variant-calling-resistance",
-      "url": "https://github.com/ansari-zoya/tb-variant-calling-resistance"
+      "class": "B_exit",
+      "evidence": "line-06 wave=5 src=arxiv http=0 err=B_exit:TimeoutError",
+      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
     }
   ],
+  "domain": "材料科学",
+  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+  "inbox_local_m_version": "v17",
+  "inbox_local_p_version": "v18",
+  "iterated_slots_total": 250,
+  "k_delta": 0,
+  "k_items_total": 12,
+  "layer": "语义与内涵层",
+  "line": 6,
+  "new_items": [],
   "pool": "信息池",
   "system": "全知系统",
-  "wave": 4
+  "wave": 5
 }
