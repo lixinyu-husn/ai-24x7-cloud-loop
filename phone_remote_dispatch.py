@@ -149,6 +149,26 @@ def main():
              "vpn_used": False}, ensure_ascii=False)}})
         return 0
 
+    # 2.5) 手机开机第一轮已通过 phone_tasks_plain 秒补跑队首：去重出队，避免云端重复下发
+    try:
+        bp = content_of(g, "phone_boot_last", "").strip().split("|", 3)
+        if len(bp) == 4 and bp[0] and bp[2].isdigit():
+            cur = load_json(g, "phone_tasks.json", [])
+            bts = int(cur[0].get("ts") or 0) if cur and isinstance(cur[0], dict) else 0
+            if cur and str(cur[0].get("id")) == bp[0] and int(bp[2]) >= bts:
+                out_b = base64.b64decode(bp[3]).decode("utf-8", errors="replace")
+                hist = load_json(g, "phone_results.jsonl", [])
+                hist.append({"id": "boot-" + bp[0], "task_id": bp[0], "ts": int(bp[2]),
+                             "rc": int(bp[1]) if bp[1].isdigit() else -1,
+                             "out": out_b[:8000]})
+                patch({"phone_results.jsonl": {"content": json.dumps(hist[-40:], ensure_ascii=False)},
+                       "phone_tasks.json": {"content": json.dumps(cur[1:], ensure_ascii=False)}})
+                print("BOOT_DRAIN_RECEIPT", json.dumps(
+                    {"id": bp[0], "rc": int(bp[1]) if bp[1].isdigit() else -1,
+                     "bytes": len(out_b.encode("utf-8"))}, ensure_ascii=False))
+    except Exception:
+        pass
+
     # 3) 手机在线：派发队首任务，等待回执
     g = req(API)  # 重新读取，避免与手机侧并发修改冲突
     tasks = load_json(g, "phone_tasks.json", [])
