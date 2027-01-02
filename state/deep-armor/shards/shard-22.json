@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-02T03:56:47+00:00",
+ "ts": "2027-01-02T04:45:05+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=heretic&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:heretic",
    "hf_weight": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
-   "probed_at": "2027-01-02T03:56:37+00:00",
+   "probed_at": "2027-01-02T04:44:54+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -29,7 +29,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:heretic",
    "hf_weight": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
-   "probed_at": "2027-01-02T03:56:37+00:00",
+   "probed_at": "2027-01-02T04:44:54+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
