@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T06:07:40.535103+00:00",
+ "at": "2027-01-02T06:47:08.492642+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    399
+    95
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    588
+    92
    ],
    "stale": false,
    "inactive": [],
@@ -60,24 +60,17 @@
   }
  ],
  "actions": [
-  "v3_relief",
   "rebuild_catalog",
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "guards_keepalive",
+  "concurrency_gate",
+  "spin_telemetry"
  ],
- "sig": "8418bc1f28066da6",
+ "sig": "6eebfb5991822f20",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
-  {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
   {
    "action": "rebuild_catalog",
    "recipe": "R20-memory-disk",
@@ -86,21 +79,31 @@
    "escalate": "z_probe"
   },
   {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
-  },
-  {
    "action": "guards_keepalive",
    "recipe": "R24-wb-restart-ban",
    "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
    "verify": "WB pids snapshot unchanged by repair",
    "escalate": "noop"
+  },
+  {
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "rebuild_catalog",
+  "guards_keepalive"
+ ],
  "catalog_dispositions": {
   "auto_match": 48,
   "whitelist_ready": 289,
