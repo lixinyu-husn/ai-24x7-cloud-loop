@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T03:51:57.974061+00:00",
+ "at": "2027-01-02T04:43:49.843982+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    351
+    115
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    302
+    167
    ],
    "stale": false,
    "inactive": [],
@@ -60,24 +60,17 @@
   }
  ],
  "actions": [
-  "v3_relief",
   "concurrency_gate",
   "spin_telemetry",
-  "rebuild_catalog"
+  "rebuild_catalog",
+  "dns_warm"
  ],
- "sig": "2394da741f56fd15",
+ "sig": "216a2e0fa8ce4ca1",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
-  {
-   "action": "v3_relief",
-   "recipe": "R22-speed-memory",
-   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
-   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
-   "escalate": "guards_keepalive"
-  },
   {
    "action": "concurrency_gate",
    "recipe": "",
@@ -98,11 +91,16 @@
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
    "verify": "Z writable and outputs on Z",
    "escalate": "z_probe"
+  },
+  {
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
   }
  ],
- "retry_failed_actions": [
-  "v3_relief"
- ],
+ "retry_failed_actions": [],
  "catalog_dispositions": {
   "auto_match": 60,
   "whitelist_ready": 277,
@@ -258,26 +256,10 @@
    "next_action": ""
   }
  ],
- "lease_owner": "WB-TRIAD-C",
- "lock_contended": false,
- "plan_written": true,
- "revivals": [
-  {
-   "target": "WB-REMOTE-HEALER",
-   "workflow": "wb-remote-healer.yml",
-   "result": "dispatch_failed:422"
-  },
-  {
-   "target": "WB-TRIAD-A",
-   "workflow": "wb-triad-a.yml",
-   "result": "dispatch_failed:0"
-  },
-  {
-   "target": "WB-TRIAD-B",
-   "workflow": "wb-triad-b.yml",
-   "result": "dispatch_failed:0"
-  }
- ],
+ "lease_owner": null,
+ "lock_contended": true,
+ "plan_written": false,
+ "revivals": [],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
