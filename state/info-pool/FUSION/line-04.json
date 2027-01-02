@@ -1,24 +1,46 @@
 {
-  "at": "2027-01-02T04:45:56+00:00",
-  "blindspot_class": "B_exit",
-  "candidates": [
-    {
-      "class": "B_exit",
-      "evidence": "line-04 wave=4 src=hn http=0 err=B_exit:TimeoutError",
-      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
-    }
-  ],
-  "domain": "人工智能",
+  "at": "2027-01-02T04:55:07+00:00",
+  "blindspot_class": "K",
+  "candidates": [],
+  "domain": "信息科学",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
   "inbox_local_m_version": "v16",
-  "inbox_local_p_version": "v16",
-  "iterated_slots_total": 200,
-  "k_delta": 0,
-  "k_items_total": 11,
-  "layer": "实时流",
+  "inbox_local_p_version": "v17",
+  "iterated_slots_total": 250,
+  "k_delta": 3,
+  "k_items_total": 14,
+  "layer": "非Web互联网",
   "line": 4,
-  "new_items": [],
+  "new_items": [
+    {
+      "domain": "信息科学",
+      "fp": "ca946a5de439c720",
+      "layer": "非Web互联网",
+      "pid": 30000200,
+      "summary": "",
+      "title": "Library and Information Science",
+      "url": "https://doi.org/10.1108/s1876-056220140000010060"
+    },
+    {
+      "domain": "信息科学",
+      "fp": "258b1134f38e816f",
+      "layer": "非Web互联网",
+      "pid": 30000200,
+      "summary": "",
+      "title": "Library and Information Science",
+      "url": "https://doi.org/10.1108/s1876-056220140000010059"
+    },
+    {
+      "domain": "信息科学",
+      "fp": "a285230e20962a32",
+      "layer": "非Web互联网",
+      "pid": 30000200,
+      "summary": "",
+      "title": "Information science or information service",
+      "url": "https://doi.org/10.1177/016555158701300611"
+    }
+  ],
   "pool": "信息池",
   "system": "全知系统",
-  "wave": 4
+  "wave": 5
 }
