@@ -1,24 +1,46 @@
 {
-  "at": "2027-01-02T11:00:28+00:00",
-  "blindspot_class": "B_exit",
-  "candidates": [
-    {
-      "class": "B_exit",
-      "evidence": "line-09 wave=14 src=hn http=0 err=B_exit:TimeoutError",
-      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
-    }
-  ],
-  "domain": "量子信息",
+  "at": "2027-01-02T11:02:15+00:00",
+  "blindspot_class": "K",
+  "candidates": [],
+  "domain": "生物信息",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
   "inbox_local_m_version": "v23",
   "inbox_local_p_version": "v24",
-  "iterated_slots_total": 700,
-  "k_delta": 0,
-  "k_items_total": 44,
-  "layer": "语义与内涵层",
+  "iterated_slots_total": 750,
+  "k_delta": 3,
+  "k_items_total": 47,
+  "layer": "明面Web",
   "line": 9,
-  "new_items": [],
+  "new_items": [
+    {
+      "domain": "生物信息",
+      "fp": "cff0d69954b4dbb0",
+      "layer": "明面Web",
+      "pid": 80000700,
+      "summary": "",
+      "title": "Cordon Bleu Bioinformatics",
+      "url": "https://doi.org/10.59350/bcqzk-xg241"
+    },
+    {
+      "domain": "生物信息",
+      "fp": "9199e75bbaeb1986",
+      "layer": "明面Web",
+      "pid": 80000700,
+      "summary": "",
+      "title": "Cordon Bleu Bioinformatics",
+      "url": "https://doi.org/10.59350/9792s-rfk50"
+    },
+    {
+      "domain": "生物信息",
+      "fp": "40d7987d9b27854d",
+      "layer": "明面Web",
+      "pid": 80000700,
+      "summary": "",
+      "title": "New classifications for quantum bioinformatics: Q-bioinformatics, QCt-bioinformatics, QCg-bioinformatics, and QCr-bioinformatics",
+      "url": "https://doi.org/10.1093/bib/bbae074"
+    }
+  ],
   "pool": "信息池",
   "system": "全知系统",
-  "wave": 14
+  "wave": 15
 }
