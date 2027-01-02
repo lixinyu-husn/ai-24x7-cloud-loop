@@ -1,11 +1,11 @@
 {
- "cloud_ts": "2027-01-02T04:40:22.910959+00:00",
- "sig": "39071ae8f5eb4fb4",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2027-01-02T04:41:52.683063+00:00",
+ "sig": "14bce81f94a04d36",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "dns_upstream_fix"
+  "noop"
  ],
  "catalog_hits": [
   {
@@ -159,11 +159,11 @@
  ],
  "repair_recipes": [
   {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
+   "escalate": "noop"
   }
  ],
  "verify_required": true,
@@ -172,7 +172,7 @@
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
- "heartbeat_age_sec": 4004,
+ "heartbeat_age_sec": 4140,
  "reason": "deterministic-rule",
  "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
  "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
