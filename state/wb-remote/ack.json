@@ -1,1 +1,73 @@
-{"ts": "2027-01-02 15:52:32", "cloud_ts": "2027-01-02T07:52:02.880957+00:00", "sig": "dabce2ec7cb73c30", "triad_owner": "WB-TRIAD-A", "catalog_total": 337, "catalog_coverage_pct": 100.0, "recipe_coverage_pct": 100.0, "verify_pass": false, "receipts": [{"at": "2027-01-02 15:52:32", "action": "dns_warm", "ok": true, "verified": true, "evidence": "warm=4 bad=[]", "error": "", "wb_pids": [15012, 15128, 22756, 39980, 42888, 50056, 51780, 59372, 66044], "wb_untouched": true}, {"at": "2027-01-02 15:52:32", "action": "z_probe", "ok": true, "verified": true, "evidence": "Z:/Outputs visible=True", "error": "", "wb_pids": [15012, 15128, 22756, 39980, 42888, 50056, 51780, 59372, 66044], "wb_untouched": true}, {"at": "2027-01-02 15:52:32", "action": "rebuild_catalog", "ok": true, "verified": false, "evidence": "count=0 coverage=None ", "error": "", "wb_pids": [15012, 15128, 22756, 39980, 42888, 50056, 51780, 59372, 66044], "wb_untouched": true}], "actions": ["dns_warm", "z_probe", "rebuild_catalog"], "catalog_hits": 12, "reason": "deterministic-rule", "wb_pids_alive": [15012, 15128, 22756, 39980, 42888, 50056, 51780, 59372, 66044]}
+{
+ "sig": "e37f3fb71e0eee5c",
+ "cloud_ts": "2027-01-02T07:54:44.698192+00:00",
+ "at": "2027-01-02T07:55:02.650235+00:00",
+ "owner": "WB-TRIAD-A",
+ "actions": [
+  "rebuild_catalog",
+  "concurrency_gate",
+  "spin_telemetry",
+  "v3_relief"
+ ],
+ "results": {
+  "spin_telemetry": {
+   "ok": true,
+   "mode": "local_readonly_telemetry",
+   "spin_2min": 87,
+   "spin_working_2min": 84,
+   "working_sessions": 10,
+   "active_automation_runs": 0,
+   "stale_working_sessions": 7,
+   "peak_minute_load": 2,
+   "peak_minute": 0,
+   "same_minute_groups": {},
+   "concurrency_storm": true,
+   "monitor_hot_age_sec": 135624.7,
+   "monitor_z_age_sec": 252069.5,
+   "breaker_age_sec": 3.1,
+   "spool_files": 0,
+   "spool_bytes": 0,
+   "local_spin_active": true
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
+  },
+  "concurrency_gate": {
+   "ok": true,
+   "mode": "applied",
+   "before": {
+    "peak_minute_load": 2,
+    "peak_minute": 0,
+    "same_minute_groups": {},
+    "spin_2min": 87,
+    "working_sessions": 10
+   },
+   "after": {
+    "peak_minute_load": 2,
+    "peak_minute": 0,
+    "same_minute_groups": {}
+   },
+   "changes": [],
+   "changed_count": 0,
+   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "18"
+  }
+ },
+ "bridge": "wb_local_repair_bridge/1.0",
+ "forced_reapply": false,
+ "all_ok": true,
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
+}
