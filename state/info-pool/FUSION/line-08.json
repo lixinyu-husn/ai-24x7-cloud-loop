@@ -1,55 +1,24 @@
 {
-  "at": "2027-01-02T04:49:30+00:00",
-  "blindspot_class": "K",
-  "candidates": [],
-  "domain": "能源系统",
-  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-  "inbox_local_m_version": "v16",
-  "inbox_local_p_version": "v16",
-  "iterated_slots_total": 100,
-  "k_delta": 4,
-  "k_items_total": 7,
-  "layer": "平台矩阵",
-  "line": 8,
-  "new_items": [
+  "at": "2027-01-02T04:58:54+00:00",
+  "blindspot_class": "B_exit",
+  "candidates": [
     {
-      "domain": "能源系统",
-      "fp": "ca7b86b0ef46d47d",
-      "layer": "平台矩阵",
-      "pid": 70000050,
-      "summary": "",
-      "title": "Ngoran81/Energy-Converter-System",
-      "url": "https://github.com/Ngoran81/Energy-Converter-System"
-    },
-    {
-      "domain": "能源系统",
-      "fp": "4b0053b01b8e59a5",
-      "layer": "平台矩阵",
-      "pid": 70000050,
-      "summary": "A study of energy consumption in a temperature-monitoring system, comparing continuous operation with duty-cycled operation and investigating the trade-off between energy savings and temperature-readi",
-      "title": "Emdee242/energy_modelling_duty_cycle_research",
-      "url": "https://github.com/Emdee242/energy_modelling_duty_cycle_research"
-    },
-    {
-      "domain": "能源系统",
-      "fp": "4c087ba1f10e1bd7",
-      "layer": "平台矩阵",
-      "pid": 70000050,
-      "summary": "NKTg AI is not a summarization tool. It is a specialized Language Decoding System that uses physical algorithms to measure semantic energy and extract the Core Content — the core logical genetic code ",
-      "title": "NKTgAI/NKTgAI",
-      "url": "https://github.com/NKTgAI/NKTgAI"
-    },
-    {
-      "domain": "能源系统",
-      "fp": "9c584363a7fe046a",
-      "layer": "平台矩阵",
-      "pid": 70000050,
-      "summary": "Energy Manager Alerting System",
-      "title": "ha-energymanager/em-alerts",
-      "url": "https://github.com/ha-energymanager/em-alerts"
+      "class": "B_exit",
+      "evidence": "line-08 wave=3 src=arxiv http=0 err=B_exit:TimeoutError",
+      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
     }
   ],
+  "domain": "空间信息",
+  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+  "inbox_local_m_version": "v16",
+  "inbox_local_p_version": "v17",
+  "iterated_slots_total": 150,
+  "k_delta": 0,
+  "k_items_total": 7,
+  "layer": "语义与内涵层",
+  "line": 8,
+  "new_items": [],
   "pool": "信息池",
   "system": "全知系统",
-  "wave": 2
+  "wave": 3
 }
