@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T07:04:49.595171+00:00",
+ "at": "2027-01-02T07:46:03.885110+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,9 +33,9 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    216
+    2453
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [
     "wb-triad-a.yml"
@@ -49,9 +49,9 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    175
+    2457
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [
     "wb-triad-b.yml"
@@ -60,34 +60,52 @@
   }
  ],
  "actions": [
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "rebuild_catalog",
+  "concurrency_gate",
+  "spin_telemetry",
+  "v3_relief"
  ],
- "sig": "ca5615ef70c6b4eb",
+ "sig": "38e21c8d53d9014b",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   },
   {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
    "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "v3_relief",
+   "recipe": "R22-speed-memory",
+   "name": "整机卡顿 / 内存占用高 / CPU 僵死进程",
+   "verify": "spin_2min <= 30 and no runaway WB-helper processes",
+   "escalate": "guards_keepalive"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "rebuild_catalog"
+ ],
  "catalog_dispositions": {
-  "auto_match": 47,
-  "whitelist_ready": 290,
+  "auto_match": 48,
+  "whitelist_ready": 289,
   "monitored": 0
  },
  "catalog_hits": [
@@ -135,7 +153,8 @@
    "action": "v3_relief",
    "verify": "spin_2min <= 30 and breaker alive",
    "keywords": [
-    "DNS"
+    "DNS",
+    "alidns"
    ],
    "next_action": ""
   },
@@ -147,7 +166,8 @@
    "action": "dns_upstream_fix",
    "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
    "keywords": [
-    "DNS"
+    "DNS",
+    "alidns"
    ],
    "next_action": ""
   },
@@ -242,16 +262,17 @@
  "revivals": [
   {
    "target": "WB-REMOTE-HEALER",
-   "result": "cooldown_skip"
+   "workflow": "wb-remote-healer.yml",
+   "result": "dispatch_failed:422"
   },
   {
    "target": "WB-TRIAD-A",
-   "result": "cooldown_skip"
+   "workflow": "wb-triad-a.yml",
+   "result": "dispatch_failed:0"
   },
   {
    "target": "WB-TRIAD-B",
-   "workflow": "wb-triad-b.yml",
-   "result": "dispatch_failed:0"
+   "result": "cooldown_skip"
   }
  ],
  "free_model_ok": false,
