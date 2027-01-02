@@ -1,30 +1,30 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/atom+xml; charset=utf-8",
+  "content_type": "application/json; charset=utf-8",
   "decode_complete": true,
-  "domain": "认知科学",
+  "domain": "演化算法",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
   "http_status": 200,
-  "inbox_applied_at": "2027-01-02T09:40:35+00:00",
-  "inbox_local_m_version": "v22",
+  "inbox_applied_at": "2027-01-02T09:59:49+00:00",
+  "inbox_local_m_version": "v23",
   "inbox_local_p_version": "v23",
-  "iterated_slots_total": 600,
+  "iterated_slots_total": 650,
   "k_items_total": 38,
-  "layer": "元信息",
+  "layer": "授权私有面",
   "line": 4,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    30000550,
-    30000599
+    30000600,
+    30000649
   ],
   "pool": "信息池",
-  "query": "cognitive science",
-  "source": "arxiv",
+  "query": "演化算法",
+  "source": "wikipedia",
   "system": "全知系统",
-  "updated_at": "2027-01-02T09:48:26+00:00",
-  "url": "https://export.arxiv.org/api/query?search_query=all:cognitive%20science&max_results=3",
-  "wave": 12
+  "updated_at": "2027-01-02T10:00:00+00:00",
+  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E6%BC%94%E5%8C%96%E7%AE%97%E6%B3%95&format=json&srlimit=4",
+  "wave": 13
 }
