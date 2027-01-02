@@ -1,14 +1,14 @@
 {
- "cloud_ts": "2027-01-02T02:25:22.489921+00:00",
- "sig": "2e562d8c4a118997",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2027-01-02T02:25:26.300399+00:00",
+ "sig": "671a4694eccad35d",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
   "concurrency_gate",
   "spin_telemetry",
-  "rebuild_catalog",
-  "dns_warm"
+  "dns_warm",
+  "rebuild_catalog"
  ],
  "catalog_hits": [
   {
@@ -176,18 +176,18 @@
    "escalate": "noop"
   },
   {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
-  },
-  {
    "action": "dns_warm",
    "recipe": "R02-dns-warm",
    "name": "新会话消息发不出去 / DNS 冷缓存",
    "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
    "escalate": "dns_upstream_fix"
+  },
+  {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
  "verify_required": true,
