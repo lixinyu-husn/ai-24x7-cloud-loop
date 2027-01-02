@@ -1,128 +1,46 @@
 {
- "cloud_ts": "2027-01-02T04:00:42Z",
- "sig": "spin_telemetry,concurrency_gate,dns_warm,rclone_converge,z_probe,v3_relief|spin=92|dns=False|z=True|age=1355",
+ "cloud_ts": "2027-01-02T04:39:34.342563+00:00",
+ "sig": "8dc31bcdf9b9c1b1",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "spin_telemetry",
-  "concurrency_gate",
   "dns_warm",
-  "rclone_converge",
   "z_probe",
-  "v3_relief"
+  "rebuild_catalog"
  ],
- "catalog_hits": [
+ "catalog_hits": [],
+ "repair_recipes": [
   {
-   "id": "checkpoints/DISK-EXPAND-20261223.md",
-   "kind": "checkpoint",
-   "title": "id: DISK-EXPAND-20261223",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": "按需加挂第二云盘消除云盘单点；装大件前先清 Z: 旧归档或扩容"
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
   },
   {
-   "id": "checkpoints/QQPRICE-20261226.md",
-   "kind": "checkpoint",
-   "title": "id: QQPRICE-20261226",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": "A路需老大提供QQ6.6-7.0离线包+专用测试小号才继续；B路老大给关键词+确认后直接用新版QQNT自写引擎qq_batch_join_api.py加群"
+   "action": "z_probe",
+   "recipe": "R03-z-mount-lost",
+   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
+   "verify": "Z:/Outputs visible",
+   "escalate": "rclone_converge"
   },
   {
-   "id": "checkpoints/SESSION-MONITOR-20261226.md",
-   "kind": "checkpoint",
-   "title": "id: SESSION-MONITOR-20261226",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": "继续每3分钟零积分监测；大脑判据按RULE-269六层取证；check项修后验rc=0且耗时小于6s；残余dnscrypt live=1待管理员用 Z:/Outputs/2026-12-26/session-monitor/dnscrypt-proxy.toml.candidate-admin 替换"
-  },
-  {
-   "id": "checkpoints/TTCLOUD-LOGIN-001.md",
-   "kind": "checkpoint",
-   "title": "id: TTCLOUD-LOGIN-001",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": "老大本人点一次登录按钮即可(不代点以免抢鼠标);若仍超时说明客户端绕过内核直连,再查Dart层DNS"
-  },
-  {
-   "id": "checkpoints/WB-BRAIN-SPEED-10000X.md",
-   "kind": "checkpoint",
-   "title": "id: WB-BRAIN-SPEED-10000X",
-   "keywords": [
-    "DNS",
-    "rclone"
-   ],
-   "next_action": "新会话SessionStart自动恢复HANDOFF.md后续做；观察云盘配额507并待扩容后C4转绿"
-  },
-  {
-   "id": "checkpoints/WB-SESSION-MONITOR-20261227.md",
-   "kind": "checkpoint",
-   "title": "id: WB-SESSION-MONITOR-20261227",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": "新会话resume：1管理员跑wb_rootfix_v4.ps1剔除alidns-doh；2写wb_spin_breaker.pyw本地常驻空转熔断；3复用ai-24x7-cloud-loop云端workflows+free_model_guard做记忆驱动持续修复本机，免费模型，绝不重启WB"
-  },
-  {
-   "id": "checkpoints/WBSEND-001.md",
-   "kind": "checkpoint",
-   "title": "id: WBSEND-001",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": "管理员权限执行已修复的Z:/Outputs/2026-12-26/wb-send-fix/wb_send_fix_admin.ps1以消除alidns-doh证书哈希失配，验收live≥2/critical=0"
-  },
-  {
-   "id": "checkpoints/Z-PROPFIND-ROOTFIX.md",
-   "kind": "checkpoint",
-   "title": "id: Z-PROPFIND-ROOTFIX",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": "老大确认后清理Z盘/Offload可再生pip缓存或旧归档释放配额,或加挂第二云盘消除单点"
-  },
-  {
-   "id": "checkpoints/ZGUARD-001.md",
-   "kind": "checkpoint",
-   "title": "id: ZGUARD-001",
-   "keywords": [
-    "DNS",
-    "rclone"
-   ],
-   "next_action": "观察Z:/Outputs/2026-12-26/core-guard/logs/core_guard_heartbeat.json心跳新鲜度(<35s)与spool.pending_bytes=0；有管理员权限时执行已修复stamp的wb_send_fix_admin.ps1"
-  },
-  {
-   "id": "checkpoints/ZMOUNT-20261226.md",
-   "kind": "checkpoint",
-   "title": "id: ZMOUNT-20261226",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": "若再出现发不出消息：先看 Z:/ 是否可读、cloud_mount.log 尾行、watch 进程数是否=1；dnscrypt live=1 需管理员替换 toml（备份在 Z）"
-  },
-  {
-   "id": "bilibili-freeze-rootfix/SKILL.md",
-   "kind": "skill",
-   "title": "name: bilibili-freeze-rootfix",
-   "keywords": [
-    "rclone"
-   ],
-   "next_action": ""
-  },
-  {
-   "id": "campus-autoauth/SKILL.md",
-   "kind": "skill",
-   "title": "name: campus-autoauth",
-   "keywords": [
-    "DNS"
-   ],
-   "next_action": ""
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
   }
  ],
- "heartbeat_age_sec": 1355,
- "reason": "deterministic historical-catalog match",
- "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table"
+ "verify_required": true,
+ "retry_failed_actions": [],
+ "catalog_total": 337,
+ "catalog_coverage_pct": 100.0,
+ "recipe_coverage_pct": 100.0,
+ "recipe_count": 24,
+ "heartbeat_age_sec": 99999,
+ "reason": "deterministic-rule",
+ "conflict_guard": "LOCK.json SHA-CAS lease 180s + action cooldown 180s + bridge local mutex",
+ "redline": "never kill/restart WorkBuddy-app.exe; never write sessions table; never switch model"
 }
