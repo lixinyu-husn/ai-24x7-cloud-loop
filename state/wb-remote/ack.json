@@ -1,12 +1,10 @@
 {
- "sig": "24898565f5bbd050",
- "cloud_ts": "2027-01-02T10:57:44.763723+00:00",
- "at": "2027-01-02T10:58:05.832846+00:00",
+ "sig": "e0bc6e5211816c67",
+ "cloud_ts": "2027-01-02T10:58:29.859420+00:00",
+ "at": "2027-01-02T10:58:51.391952+00:00",
  "owner": "WB-TRIAD-C",
  "actions": [
-  "z_probe",
-  "dns_upstream_fix",
-  "guards_keepalive"
+  "noop"
  ],
  "results": {
   "spin_telemetry": {
@@ -21,29 +19,16 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 146608.1,
-   "monitor_z_age_sec": 263052.8,
-   "breaker_age_sec": 2.6,
+   "monitor_hot_age_sec": 146654.5,
+   "monitor_z_age_sec": 263099.3,
+   "breaker_age_sec": 1.1,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
   },
-  "z_probe": {
+  "noop": {
    "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
-  },
-  "dns_upstream_fix": {
-   "ok": true,
-   "verified": true,
-   "evidence": "alidns_removed=True admin_fix_ready=False cmd=C:/Users/mzy/Apps/wb-speedfix/wb_rootfix_v4.ps1",
-   "delegated_to": "wb_local_repair.py"
-  },
-  "guards_keepalive": {
-   "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=4.800931",
-   "delegated_to": "wb_local_repair.py"
+   "mode": "noop"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
