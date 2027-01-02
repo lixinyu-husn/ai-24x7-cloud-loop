@@ -2,7 +2,7 @@
  "role": "TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T03:13:40.592342+00:00",
+ "at": "2027-01-02T03:39:34.630715+00:00",
  "guards": [
   "WATCH_TARGET",
   "TRIAD-A",
@@ -19,11 +19,11 @@
     "omni-evolve-line-01.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/info-pool/HEARTBEAT.json": 486,
-    "state/info-pool/WATCHDOG.json": 487,
-    "state/info-pool/lines/line-01/HEARTBEAT.json": 1168,
-    "state/info-pool/lines/line-10/HEARTBEAT.json": 428,
-    "state/overnight/LAST-TICK-cloud.json": 40
+    "state/info-pool/HEARTBEAT.json": 2050,
+    "state/info-pool/WATCHDOG.json": 2050,
+    "state/info-pool/lines/line-01/HEARTBEAT.json": 2731,
+    "state/info-pool/lines/line-10/HEARTBEAT.json": 1992,
+    "state/overnight/LAST-TICK-cloud.json": 168
    },
    "stale": true,
    "inactive": [],
@@ -37,9 +37,9 @@
     "triad-keepalive-a.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-A.json": 21
+    "state/triad/TRIAD-A.json": 1069
    },
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [
     "triad-keepalive-a.yml"
@@ -53,9 +53,9 @@
     "triad-keepalive-b.yml"
    ],
    "heartbeat_ages_sec": {
-    "state/triad/TRIAD-B.json": 45
+    "state/triad/TRIAD-B.json": 1609
    },
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [
     "triad-keepalive-b.yml"
@@ -63,103 +63,9 @@
    "need_revive": true
   }
  ],
- "lease_owner": "TRIAD-C",
- "lock_contended": false,
- "repair_receipts": [
-  {
-   "kind": "state_json",
-   "target": "state/triad/WATCH_TARGET.json",
-   "result": "healthy"
-  },
-  {
-   "kind": "workflow",
-   "target": "overnight-watchdog.yml",
-   "result": "healthy"
-  },
-  {
-   "kind": "workflow",
-   "target": "endless-paint.yml",
-   "result": "healthy"
-  },
-  {
-   "kind": "workflow",
-   "target": "always-on-heal.yml",
-   "result": "healthy"
-  },
-  {
-   "kind": "sync_heartbeat",
-   "target": "state/overnight/LAST-TICK-cloud.json",
-   "result": "healthy",
-   "age_sec": 44
-  },
-  {
-   "kind": "sync_heartbeat",
-   "target": "state/overnight/KEEPALIVE-cloud.json",
-   "result": "healthy",
-   "age_sec": 45
-  },
-  {
-   "kind": "revive",
-   "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）",
-   "result": "cooldown_skip"
-  },
-  {
-   "kind": "state_json",
-   "target": "state/wb-remote/plan.json",
-   "result": "healthy"
-  },
-  {
-   "kind": "wb_catalog",
-   "target": "wb_problem_catalog.json",
-   "result": "healthy",
-   "items": 248
-  },
-  {
-   "kind": "workflow",
-   "target": "wb-remote-healer.yml",
-   "result": "healthy"
-  },
-  {
-   "kind": "workflow",
-   "target": "wb-triad-a.yml",
-   "result": "healthy"
-  },
-  {
-   "kind": "workflow",
-   "target": "wb-triad-b.yml",
-   "result": "healthy"
-  },
-  {
-   "kind": "workflow",
-   "target": "wb-triad-c.yml",
-   "result": "healthy"
-  },
-  {
-   "kind": "revive",
-   "target": "TRIAD-A",
-   "result": "cooldown_skip"
-  },
-  {
-   "kind": "revive",
-   "target": "TRIAD-B",
-   "result": "cooldown_skip"
-  },
-  {
-   "kind": "workflow",
-   "target": "triad-keepalive-a.yml",
-   "result": "healthy"
-  },
-  {
-   "kind": "workflow",
-   "target": "triad-keepalive-b.yml",
-   "result": "healthy"
-  },
-  {
-   "kind": "workflow",
-   "target": "triad-keepalive-c.yml",
-   "result": "healthy"
-  }
- ],
+ "lease_owner": false,
+ "lock_contended": true,
+ "repair_receipts": [],
  "repair_capabilities": [
   "sync",
   "wb",
