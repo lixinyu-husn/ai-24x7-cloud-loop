@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-B",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T11:58:52.014272+00:00",
+ "at": "2027-01-02T11:59:33.919722+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    83
+    125
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    56
+    98
    ],
    "stale": false,
    "inactive": [],
@@ -60,15 +60,23 @@
   }
  ],
  "actions": [
+  "rebuild_catalog",
   "dns_upstream_fix",
   "guards_keepalive"
  ],
- "sig": "565b2e309d6a8371",
+ "sig": "5f776d93a77033e1",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
+  {
+   "action": "rebuild_catalog",
+   "recipe": "R20-memory-disk",
+   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
+   "verify": "Z writable and outputs on Z",
+   "escalate": "z_probe"
+  },
   {
    "action": "dns_upstream_fix",
    "recipe": "R01-dns-upstream",
@@ -84,7 +92,9 @@
    "escalate": "noop"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "rebuild_catalog"
+ ],
  "catalog_dispositions": {
   "auto_match": 48,
   "whitelist_ready": 289,
