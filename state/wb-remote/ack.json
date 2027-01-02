@@ -1,13 +1,13 @@
 {
- "sig": "7c118b4890ad9489",
- "cloud_ts": "2027-01-02T11:57:49.707499+00:00",
- "at": "2027-01-02T11:58:00.563862+00:00",
- "owner": "WB-TRIAD-C",
+ "sig": "e8a2ff9e6d4a58a1",
+ "cloud_ts": "2027-01-02T11:58:10.332156+00:00",
+ "at": "2027-01-02T11:58:26.642147+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
+  "v3_relief",
   "rebuild_catalog",
-  "guards_keepalive",
-  "concurrency_gate",
-  "spin_telemetry"
+  "dns_warm",
+  "z_probe"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,12 +22,18 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 150203.8,
-   "monitor_z_age_sec": 266648.6,
-   "breaker_age_sec": 3.5,
+   "monitor_hot_age_sec": 150227.3,
+   "monitor_z_age_sec": 266672.1,
+   "breaker_age_sec": 5.0,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "14"
   },
   "rebuild_catalog": {
    "ok": true,
@@ -40,30 +46,47 @@
    },
    "coverage_pct": 100.0
   },
-  "guards_keepalive": {
+  "dns_warm": {
    "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=3.311812",
-   "delegated_to": "wb_local_repair.py"
+   "resolved": 6,
+   "total": 6,
+   "details": [
+    {
+     "host": "api.github.com",
+     "ms": 28,
+     "addr": "20.205.243.168"
+    },
+    {
+     "host": "raw.githubusercontent.com",
+     "ms": 1,
+     "addr": "185.199.111.133"
+    },
+    {
+     "host": "pypi.org",
+     "ms": 0,
+     "addr": "151.101.192.223"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "ms": 33,
+     "addr": "104.16.10.34"
+    },
+    {
+     "host": "huggingface.co",
+     "ms": 34,
+     "addr": "23.225.141.210"
+    },
+    {
+     "host": "zzz.wbzai.cn",
+     "ms": 86,
+     "addr": "103.24.218.184"
+    }
+   ]
   },
-  "concurrency_gate": {
+  "z_probe": {
    "ok": true,
-   "mode": "applied",
-   "before": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {},
-    "spin_2min": 24,
-    "working_sessions": 8
-   },
-   "after": {
-    "peak_minute_load": 2,
-    "peak_minute": 0,
-    "same_minute_groups": {}
-   },
-   "changes": [],
-   "changed_count": 0,
-   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+   "bytes": 46,
+   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
