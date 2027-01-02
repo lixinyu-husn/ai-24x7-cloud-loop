@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T03:12:37.191435+00:00",
+ "at": "2027-01-02T03:40:44.270309+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,9 +33,9 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    130
+    1743
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [
     "wb-triad-a.yml"
@@ -49,9 +49,9 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    468
+    1762
    ],
-   "stale": false,
+   "stale": true,
    "inactive": [],
    "missing": [
     "wb-triad-b.yml"
@@ -60,28 +60,26 @@
   }
  ],
  "actions": [
-  "z_probe"
+  "noop"
  ],
- "sig": "c7438e052f8c5910",
+ "sig": "ff0d704940c51a72",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "z_probe",
-   "recipe": "R03-z-mount-lost",
-   "name": "Z: 云挂载盘消失 / 不可见 / Z-FIRST 落盘失败",
-   "verify": "Z:/Outputs visible",
-   "escalate": "rclone_converge"
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
+   "escalate": "noop"
   }
  ],
- "retry_failed_actions": [
-  "z_probe"
- ],
+ "retry_failed_actions": [],
  "catalog_dispositions": {
-  "auto_match": 59,
-  "whitelist_ready": 278,
+  "auto_match": 60,
+  "whitelist_ready": 277,
   "monitored": 0
  },
  "catalog_hits": [
@@ -234,10 +232,23 @@
    "next_action": ""
   }
  ],
- "lease_owner": null,
- "lock_contended": true,
- "plan_written": false,
- "revivals": [],
+ "lease_owner": "WB-TRIAD-C",
+ "lock_contended": false,
+ "plan_written": true,
+ "revivals": [
+  {
+   "target": "WB-REMOTE-HEALER",
+   "result": "cooldown_skip"
+  },
+  {
+   "target": "WB-TRIAD-A",
+   "result": "cooldown_skip"
+  },
+  {
+   "target": "WB-TRIAD-B",
+   "result": "cooldown_skip"
+  }
+ ],
  "free_model_ok": false,
  "forbidden_wb_process_touched": false,
  "wb_credit_touched": false,
