@@ -1,0 +1,55 @@
+RECEIPT foundation_check exit=0 stdout=2327 retries=0 producer=hourly_evolution_runner.run-receipt
+SEAL_SCAN 255 files in 4.65s (ledger=251)
+SEAL_TODO added=4 changed=0 restored=0 unrecovered=0
+SEAL_SYNC 4/4 snap=4 cloud=4
+{
+ "ts": "2027-01-02T09:48:59+00:00",
+ "round": 72,
+ "seal": {
+  "ok": true,
+  "ts": "2027-01-02T09:41:28+00:00",
+  "entries": 255,
+  "total_bytes": 4944038,
+  "added": 4,
+  "changed": 0,
+  "missing": [],
+  "corrupted": [],
+  "restored": [],
+  "snapshot_synced": 4,
+  "cloud_synced": 4,
+  "unrecovered": []
+ },
+ "verify": {
+  "ok": true,
+  "ts": "2027-01-02T09:48:41+00:00",
+  "checked": 255,
+  "full": true,
+  "sha_readback_count": 255,
+  "set_only_count": 0,
+  "missing": [],
+  "repaired": [],
+  "bad": []
+ },
+ "space": {
+  "ts": "2027-01-02T09:48:59+00:00",
+  "root": "Z:\\Outputs\\2027-01-02\\omni-hourly",
+  "z_writable": true,
+  "z_readback_ok": true,
+  "mount_recovery": {
+   "attempted": false,
+   "reason": "Z_ALREADY_WRITABLE"
+  },
+  "files": 256,
+  "total_bytes": 4950301,
+  "prev_files": 251,
+  "prev_total_bytes": 4929599,
+  "space_loss": false,
+  "space_judgment": {
+   "space_loss": false,
+   "reason": "OK",
+   "missing_ledger": [],
+   "zero_or_missing": [],
+   "size_mismatch": [],
+   "legitimate_changed": [
+    "_r27_evac_evidence.py",
+    "_r27_probe_after
