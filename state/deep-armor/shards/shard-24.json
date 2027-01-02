@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-02T02:31:06+00:00",
+ "ts": "2027-01-02T02:44:20+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=unfiltered&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 4,
  "probed": 4,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "koboldcpp/gemma-4-E4B-it-Q4_K_M",
-   "probed_at": "2027-01-02T02:30:54+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-02T02:44:09+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -29,10 +29,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "koboldcpp/mini-magnum-12b-v1.1",
-   "probed_at": "2027-01-02T02:30:54+00:00",
+   "probed_at": "2027-01-02T02:44:09+00:00",
    "status": 0,
    "verified": false,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -40,7 +40,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "koboldcpp/Qwen3-8B",
-   "probed_at": "2027-01-02T02:30:54+00:00",
+   "probed_at": "2027-01-02T02:44:09+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -51,7 +51,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "Qwen/Qwen4-35B-A3B",
-   "probed_at": "2027-01-02T02:30:55+00:00",
+   "probed_at": "2027-01-02T02:44:10+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
