@@ -1,55 +1,24 @@
 {
-  "at": "2027-01-02T04:48:20+00:00",
-  "blindspot_class": "K",
-  "candidates": [],
-  "domain": "教育学习",
-  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-  "inbox_local_m_version": "v16",
-  "inbox_local_p_version": "v16",
-  "iterated_slots_total": 150,
-  "k_delta": 4,
-  "k_items_total": 7,
-  "layer": "平台矩阵",
-  "line": 7,
-  "new_items": [
+  "at": "2027-01-02T05:51:19+00:00",
+  "blindspot_class": "B_exit",
+  "candidates": [
     {
-      "domain": "教育学习",
-      "fp": "9c9c96b6bb611514",
-      "layer": "平台矩阵",
-      "pid": 60000100,
-      "summary": "A three-page restaurant website template in plain HTML: video hero, two menus, and a booking form. Tailwind and daisyUI, nothing to install.",
-      "title": "dadiletta/studio-bistro",
-      "url": "https://github.com/dadiletta/studio-bistro"
-    },
-    {
-      "domain": "教育学习",
-      "fp": "b61c7c17a754cd53",
-      "layer": "平台矩阵",
-      "pid": 60000100,
-      "summary": "🚉 SymboLine 符號車站｜邏輯・數學・程式語言・通訊碼與記譜法的分級互動學習站｜6 月台・65 路線・420 符號・SRS 複習・4 實驗室 - graded interactive learning for formal & semi-formal notation systems",
-      "title": "Galen-Chu/ECodeProgramLang",
-      "url": "https://github.com/Galen-Chu/ECodeProgramLang"
-    },
-    {
-      "domain": "教育学习",
-      "fp": "e6222e1158ec8b9b",
-      "layer": "平台矩阵",
-      "pid": 60000100,
-      "summary": "For education purpose ",
-      "title": "abayworld19-debug/Coolboy.-Com",
-      "url": "https://github.com/abayworld19-debug/Coolboy.-Com"
-    },
-    {
-      "domain": "教育学习",
-      "fp": "8b73de45b7e15080",
-      "layer": "平台矩阵",
-      "pid": 60000100,
-      "summary": "",
-      "title": "amocahealth/python-oop-education",
-      "url": "https://github.com/amocahealth/python-oop-education"
+      "class": "B_exit",
+      "evidence": "line-07 wave=4 src=arxiv http=0 err=B_exit:TimeoutError",
+      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
     }
   ],
+  "domain": "语言与语义",
+  "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+  "inbox_local_m_version": "v17",
+  "inbox_local_p_version": "v17",
+  "iterated_slots_total": 200,
+  "k_delta": 0,
+  "k_items_total": 7,
+  "layer": "语义与内涵层",
+  "line": 7,
+  "new_items": [],
   "pool": "信息池",
   "system": "全知系统",
-  "wave": 3
+  "wave": 4
 }
