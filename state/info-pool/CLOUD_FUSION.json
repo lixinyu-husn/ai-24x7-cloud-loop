@@ -1,19 +1,7 @@
 {
-  "at": "2027-01-02T06:47:55+00:00",
-  "dedup_k_items": 24,
+  "at": "2027-01-02T06:54:32+00:00",
+  "dedup_k_items": 30,
   "evolution_candidates": [
-    {
-      "class": "B_exit",
-      "evidence": "line-06 wave=5 src=arxiv http=0 err=B_exit:TimeoutError",
-      "line": 6,
-      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
-    },
-    {
-      "class": "E_probe",
-      "evidence": "line-07 wave=5 src=wikipedia http=200 语义条目 0 (query=多模态理解)",
-      "line": 7,
-      "suggestion": "血缘枯竭换探针：英文库用英文 query，中文源保留中文词项；不得把零新增判为已穷尽"
-    },
     {
       "class": "E_probe",
       "evidence": "line-10 wave=7 src=wikipedia http=200 语义条目 0 (query=量子信息)",
@@ -62,63 +50,63 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "知识图谱",
+      "domain": "开源生态",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v18",
-      "k_delta": 4,
-      "layer": "平台矩阵",
-      "line": 4,
-      "wave": 6
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "演化算法",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v18",
+      "inbox_local_p_version": "v19",
       "k_delta": 3,
       "layer": "语义与内涵层",
+      "line": 4,
+      "wave": 7
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "分布式系统",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v19",
+      "k_delta": 4,
+      "layer": "深网API",
       "line": 5,
-      "wave": 6
+      "wave": 8
     },
     {
-      "blindspot_class": "B_exit",
-      "domain": "材料科学",
+      "blindspot_class": "K",
+      "domain": "数学基础",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v18",
-      "k_delta": 0,
-      "layer": "语义与内涵层",
+      "inbox_local_p_version": "v19",
+      "k_delta": 4,
+      "layer": "深网API",
       "line": 6,
-      "wave": 5
+      "wave": 7
     },
     {
       "blindspot_class": "K",
-      "domain": "多模态理解",
+      "domain": "软件工程",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v18",
-      "k_delta": 0,
-      "layer": "明面Web",
-      "line": 7,
-      "wave": 5
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "哲学与方法论",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v18",
+      "inbox_local_p_version": "v19",
       "k_delta": 3,
       "layer": "社区评论",
-      "line": 8,
-      "wave": 6
+      "line": 7,
+      "wave": 7
     },
     {
       "blindspot_class": "K",
-      "domain": "算力与芯片",
+      "domain": "人工智能",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v18",
-      "k_delta": 4,
-      "layer": "全模态",
+      "inbox_local_p_version": "v19",
+      "k_delta": 3,
+      "layer": "元信息",
+      "line": 8,
+      "wave": 8
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "数据工程",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v19",
+      "k_delta": 3,
+      "layer": "元信息",
       "line": 9,
-      "wave": 6
+      "wave": 7
     },
     {
       "blindspot_class": "K",
