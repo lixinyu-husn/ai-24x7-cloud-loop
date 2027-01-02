@@ -1,8 +1,4 @@
-"}]}
-{"at": "2027-01-02T03:05:17.629836+00:00", "role": "A", "lease": "TRIAD-A", "repairs": [{"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}]}
-{"at": "2027-01-02T03:06:30.005210+00:00", "role": "C", "lease": "TRIAD-C", "repairs": []}
-{"at": "2027-01-02T03:06:47.931152+00:00", "role": "B", "lease": "TRIAD-B", "repairs": []}
-{"at": "2027-01-02T03:09:57.824771+00:00", "role": "C", "lease": false, "repairs": []}
+ "role": "C", "lease": false, "repairs": []}
 {"at": "2027-01-02T03:12:45.332970+00:00", "role": "B", "lease": "TRIAD-B", "repairs": []}
 {"at": "2027-01-02T03:13:09.547262+00:00", "role": "A", "lease": "TRIAD-A", "repairs": []}
 {"at": "2027-01-02T03:13:40.592342+00:00", "role": "C", "lease": "TRIAD-C", "repairs": []}
@@ -100,3 +96,4 @@
 {"at": "2027-01-02T11:02:50.432196+00:00", "role": "A", "lease": "TRIAD-A", "repairs": [{"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
 {"at": "2027-01-02T11:45:36.524579+00:00", "role": "B", "lease": false, "repairs": []}
 {"at": "2027-01-02T11:45:56.894522+00:00", "role": "A", "lease": "TRIAD-A", "repairs": [{"kind": "revive", "target": "WATCH_TARGET:全知系统·信息池十分线（接管原一亿逻辑岗位）", "workflow": "always-on-heal.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-B", "workflow": "triad-keepalive-b.yml", "result": "dispatched"}, {"kind": "revive", "target": "TRIAD-C", "workflow": "triad-keepalive-c.yml", "result": "dispatched"}]}
+{"at": "2027-01-02T11:46:38.535235+00:00", "role": "B", "lease": "TRIAD-B", "repairs": [{"kind": "revive", "target": "TRIAD-A", "workflow": "triad-keepalive-a.yml", "result": "dispatched"}]}
