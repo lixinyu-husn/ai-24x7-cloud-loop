@@ -1,11 +1,13 @@
 {
- "cloud_ts": "2027-01-02T09:03:41.343792+00:00",
- "sig": "ceb84d9fa51e43fa",
- "owner": "WB-TRIAD-B",
- "role": "B",
+ "cloud_ts": "2027-01-02T09:04:10.167437+00:00",
+ "sig": "28fa4d41566eb695",
+ "owner": "WB-TRIAD-A",
+ "role": "A",
  "model_mode": "deterministic",
  "actions": [
-  "noop"
+  "concurrency_gate",
+  "spin_telemetry",
+  "dns_warm"
  ],
  "catalog_hits": [
   {
@@ -157,11 +159,25 @@
  ],
  "repair_recipes": [
   {
-   "action": "noop",
-   "recipe": "R23-free-model",
-   "name": "云上模型必须用免费 / 禁止付费 key",
-   "verify": "no PAID_ENV and FREE_AI_* only",
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
    "escalate": "noop"
+  },
+  {
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
   }
  ],
  "verify_required": true,
