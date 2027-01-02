@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/json; charset=utf-8",
+  "content_type": "application/atom+xml; charset=utf-8",
   "decode_complete": true,
-  "domain": "材料科学",
+  "domain": "天文观测",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T11:47:51+00:00",
   "inbox_local_m_version": "v24",
   "inbox_local_p_version": "v24",
-  "iterated_slots_total": 800,
-  "k_items_total": 51,
-  "layer": "深网API",
+  "iterated_slots_total": 850,
+  "k_items_total": 54,
+  "layer": "社区评论",
   "line": 9,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    80000750,
-    80000799
+    80000800,
+    80000849
   ],
   "pool": "信息池",
-  "query": "materials science",
-  "source": "github",
+  "query": "astronomy",
+  "source": "arxiv",
   "system": "全知系统",
-  "updated_at": "2027-01-02T11:48:35+00:00",
-  "url": "https://api.github.com/search/repositories?q=materials%20science&sort=updated&per_page=4",
-  "wave": 16
+  "updated_at": "2027-01-02T12:00:00+00:00",
+  "url": "https://export.arxiv.org/api/query?search_query=all:astronomy&max_results=3",
+  "wave": 17
 }
