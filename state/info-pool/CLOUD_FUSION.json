@@ -1,14 +1,7 @@
 {
-  "at": "2027-01-02T07:47:06+00:00",
-  "dedup_k_items": 29,
-  "evolution_candidates": [
-    {
-      "class": "E_probe",
-      "evidence": "line-10 wave=7 src=wikipedia http=200 语义条目 0 (query=量子信息)",
-      "line": 10,
-      "suggestion": "血缘枯竭换探针：英文库用英文 query，中文源保留中文词项；不得把零新增判为已穷尽"
-    }
-  ],
+  "at": "2027-01-02T07:56:25+00:00",
+  "dedup_k_items": 32,
+  "evolution_candidates": [],
   "fusion_rule": [
     "GOAL_LOCK 先验",
     "内容指纹 sha16 归并",
@@ -30,13 +23,13 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "语言与语义",
+      "domain": "机器人",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v18",
+      "inbox_local_p_version": "v20",
       "k_delta": 3,
-      "layer": "非Web互联网",
+      "layer": "语义与内涵层",
       "line": 2,
-      "wave": 7
+      "wave": 9
     },
     {
       "blindspot_class": "K",
@@ -50,13 +43,13 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "大模型",
+      "domain": "算力与芯片",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v19",
-      "k_delta": 4,
-      "layer": "明面Web",
+      "inbox_local_p_version": "v20",
+      "k_delta": 3,
+      "layer": "深网API",
       "line": 4,
-      "wave": 8
+      "wave": 9
     },
     {
       "blindspot_class": "K",
@@ -70,13 +63,13 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "数学基础",
+      "domain": "物理前沿",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v19",
-      "k_delta": 4,
-      "layer": "深网API",
+      "inbox_local_p_version": "v20",
+      "k_delta": 3,
+      "layer": "社区评论",
       "line": 6,
-      "wave": 7
+      "wave": 8
     },
     {
       "blindspot_class": "K",
@@ -90,13 +83,13 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "人工智能",
+      "domain": "信息科学",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v19",
-      "k_delta": 3,
-      "layer": "元信息",
+      "inbox_local_p_version": "v20",
+      "k_delta": 4,
+      "layer": "授权私有面",
       "line": 8,
-      "wave": 8
+      "wave": 9
     },
     {
       "blindspot_class": "K",
@@ -110,13 +103,13 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "量子信息",
+      "domain": "生物信息",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v17",
-      "k_delta": 0,
-      "layer": "授权私有面",
+      "inbox_local_p_version": "v20",
+      "k_delta": 4,
+      "layer": "历史归档",
       "line": 10,
-      "wave": 7
+      "wave": 8
     }
   ],
   "logical_units": 100000000,
