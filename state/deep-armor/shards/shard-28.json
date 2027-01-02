@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-02T00:16:16+00:00",
+ "ts": "2027-01-02T00:37:22+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=AWQ&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 4,
  "probed": 4,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
    "hf_weight": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
-   "probed_at": "2027-01-02T00:16:06+00:00",
+   "probed_at": "2027-01-02T00:37:11+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -29,10 +29,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
    "hf_weight": "koboldcpp/Llama-3.2-3B-Instruct",
-   "probed_at": "2027-01-02T00:16:06+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-02T00:37:11+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "TimeoutError"
   },
   {
    "provider": "HuggingFace",
@@ -40,18 +40,18 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
    "hf_weight": "koboldcpp/Qwen3-0.6B",
-   "probed_at": "2027-01-02T00:16:06+00:00",
+   "probed_at": "2027-01-02T00:37:11+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/Synchopate-Qwen4-35B-A3B-Abliterated-MaxQ-16GB",
+   "model": "lmstudio/Qwen3.5-9B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:AWQ",
-   "hf_weight": "koboldcpp/Synchopate-Qwen4-35B-A3B-Abliterated-MaxQ-16GB",
-   "probed_at": "2027-01-02T00:16:07+00:00",
+   "hf_weight": "lmstudio/Qwen3.5-9B",
+   "probed_at": "2027-01-02T00:37:12+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
