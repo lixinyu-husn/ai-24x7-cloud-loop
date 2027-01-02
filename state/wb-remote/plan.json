@@ -1,12 +1,11 @@
 {
- "cloud_ts": "2027-01-02T09:58:44.347477+00:00",
- "sig": "7990f9c77ac2f555",
- "owner": "WB-TRIAD-A",
- "role": "A",
+ "cloud_ts": "2027-01-02T09:59:17.126745+00:00",
+ "sig": "153fc09fac1c7e4e",
+ "owner": "WB-TRIAD-B",
+ "role": "B",
  "model_mode": "deterministic",
  "actions": [
-  "rebuild_catalog",
-  "guards_keepalive"
+  "rebuild_catalog"
  ],
  "catalog_hits": [
   {
@@ -163,13 +162,6 @@
    "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
    "verify": "Z writable and outputs on Z",
    "escalate": "z_probe"
-  },
-  {
-   "action": "guards_keepalive",
-   "recipe": "R24-wb-restart-ban",
-   "name": "禁止重启/关闭 WorkBuddy 客户端 / 进程保护",
-   "verify": "WB pids snapshot unchanged by repair",
-   "escalate": "noop"
   }
  ],
  "verify_required": true,
