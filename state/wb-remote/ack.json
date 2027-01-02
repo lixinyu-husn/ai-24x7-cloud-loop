@@ -1,31 +1,58 @@
 {
- "sig": "536437b030000972",
- "cloud_ts": "2027-01-02T12:48:52.109584+00:00",
- "at": "2027-01-02T12:49:10.484428+00:00",
- "owner": "WB-TRIAD-A",
+ "sig": "b85d58ef815b2c73",
+ "cloud_ts": "2027-01-02T12:49:59.873222+00:00",
+ "at": "2027-01-02T12:50:24.399460+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
-  "rebuild_catalog",
-  "guards_keepalive"
+  "concurrency_gate",
+  "spin_telemetry",
+  "v3_relief",
+  "rebuild_catalog"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 71,
-   "spin_working_2min": 70,
-   "working_sessions": 9,
-   "active_automation_runs": 0,
+   "spin_2min": 69,
+   "spin_working_2min": 68,
+   "working_sessions": 10,
+   "active_automation_runs": 1,
    "stale_working_sessions": 7,
    "peak_minute_load": 2,
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 153270.3,
-   "monitor_z_age_sec": 269715.1,
-   "breaker_age_sec": 0.6,
+   "monitor_hot_age_sec": 153345.3,
+   "monitor_z_age_sec": 269790.0,
+   "breaker_age_sec": 5.2,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
+  },
+  "concurrency_gate": {
+   "ok": true,
+   "mode": "applied",
+   "before": {
+    "peak_minute_load": 2,
+    "peak_minute": 0,
+    "same_minute_groups": {},
+    "spin_2min": 69,
+    "working_sessions": 10
+   },
+   "after": {
+    "peak_minute_load": 2,
+    "peak_minute": 0,
+    "same_minute_groups": {}
+   },
+   "changes": [],
+   "changed_count": 0,
+   "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
+  },
+  "v3_relief": {
+   "ok": true,
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "15"
   },
   "rebuild_catalog": {
    "ok": true,
@@ -37,12 +64,6 @@
     "state": 3
    },
    "coverage_pct": 100.0
-  },
-  "guards_keepalive": {
-   "ok": true,
-   "verified": true,
-   "evidence": "guards={'wb_model_default_fix.py': 'alive', 'wb_model_failover.pyw': 'alive', 'wb_spin_breaker.pyw': 'alive', 'wb_cloud_bridge.pyw': 'alive', 'wb_send_guard.py': 'alive', 'desktop-shell-guard.pyw': 'alive', 'popup-guard.pyw': 'alive'} hb_age=4.165165",
-   "delegated_to": "wb_local_repair.py"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
