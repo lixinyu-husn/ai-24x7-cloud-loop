@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-C",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T02:22:07.106610+00:00",
+ "at": "2027-01-02T02:23:09.313255+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-A",
@@ -33,7 +33,7 @@
     "wb-triad-a.yml"
    ],
    "ages_sec": [
-    199
+    93
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    228
+    91
    ],
    "stale": false,
    "inactive": [],
@@ -60,44 +60,20 @@
   }
  ],
  "actions": [
-  "concurrency_gate",
-  "spin_telemetry",
-  "rebuild_catalog",
-  "dns_warm"
+  "noop"
  ],
- "sig": "9882391fc931f510",
+ "sig": "30da538123f71948",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
   {
-   "action": "concurrency_gate",
-   "recipe": "",
-   "name": "",
-   "verify": "",
+   "action": "noop",
+   "recipe": "R23-free-model",
+   "name": "云上模型必须用免费 / 禁止付费 key",
+   "verify": "no PAID_ENV and FREE_AI_* only",
    "escalate": "noop"
-  },
-  {
-   "action": "spin_telemetry",
-   "recipe": "",
-   "name": "",
-   "verify": "",
-   "escalate": "noop"
-  },
-  {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
-  },
-  {
-   "action": "dns_warm",
-   "recipe": "R02-dns-warm",
-   "name": "新会话消息发不出去 / DNS 冷缓存",
-   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
-   "escalate": "dns_upstream_fix"
   }
  ],
  "retry_failed_actions": [],
@@ -262,18 +238,15 @@
  "revivals": [
   {
    "target": "WB-REMOTE-HEALER",
-   "workflow": "wb-remote-healer.yml",
-   "result": "dispatch_failed:422"
+   "result": "cooldown_skip"
   },
   {
    "target": "WB-TRIAD-A",
-   "workflow": "wb-triad-a.yml",
-   "result": "dispatch_failed:0"
+   "result": "cooldown_skip"
   },
   {
    "target": "WB-TRIAD-B",
-   "workflow": "wb-triad-b.yml",
-   "result": "dispatch_failed:0"
+   "result": "cooldown_skip"
   }
  ],
  "free_model_ok": false,
