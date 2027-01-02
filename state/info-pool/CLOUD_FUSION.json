@@ -1,14 +1,7 @@
 {
-  "at": "2027-01-02T02:29:52+00:00",
-  "dedup_k_items": 0,
-  "evolution_candidates": [
-    {
-      "class": "B_exit",
-      "evidence": "line-07 wave=1 src=hn http=0 err=B_exit:UnicodeEncodeError",
-      "line": 7,
-      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
-    }
-  ],
+  "at": "2027-01-02T03:07:10+00:00",
+  "dedup_k_items": 13,
+  "evolution_candidates": [],
   "fusion_rule": [
     "GOAL_LOCK 先验",
     "内容指纹 sha16 归并",
@@ -19,14 +12,14 @@
   ],
   "lines": [
     {
-      "blindspot_class": "",
-      "domain": "",
-      "goal_lock_sha256": "",
-      "inbox_local_p_version": "",
-      "k_delta": 0,
-      "layer": "",
+      "blindspot_class": "K",
+      "domain": "认知科学",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v13",
+      "k_delta": 4,
+      "layer": "社区评论",
       "line": 1,
-      "wave": 0
+      "wave": 1
     },
     {
       "blindspot_class": "",
@@ -39,14 +32,14 @@
       "wave": 0
     },
     {
-      "blindspot_class": "",
-      "domain": "",
-      "goal_lock_sha256": "",
-      "inbox_local_p_version": "",
-      "k_delta": 0,
-      "layer": "",
+      "blindspot_class": "K",
+      "domain": "多模态理解",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v13",
+      "k_delta": 3,
+      "layer": "元信息",
       "line": 3,
-      "wave": 0
+      "wave": 1
     },
     {
       "blindspot_class": "",
@@ -79,24 +72,24 @@
       "wave": 0
     },
     {
-      "blindspot_class": "B_exit",
-      "domain": "物理前沿",
-      "goal_lock_sha256": "",
-      "inbox_local_p_version": "",
-      "k_delta": 0,
-      "layer": "实时流",
+      "blindspot_class": "K",
+      "domain": "经济与产业",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v13",
+      "k_delta": 3,
+      "layer": "非Web互联网",
       "line": 7,
-      "wave": 1
+      "wave": 2
     },
     {
-      "blindspot_class": "",
-      "domain": "",
-      "goal_lock_sha256": "",
-      "inbox_local_p_version": "",
-      "k_delta": 0,
-      "layer": "",
+      "blindspot_class": "K",
+      "domain": "产品与工具",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v13",
+      "k_delta": 3,
+      "layer": "非Web互联网",
       "line": 8,
-      "wave": 0
+      "wave": 1
     },
     {
       "blindspot_class": "",
