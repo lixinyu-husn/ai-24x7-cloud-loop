@@ -5,8 +5,8 @@
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "dispositions": {
-  "auto_match": 59,
-  "whitelist_ready": 278,
+  "auto_match": 60,
+  "whitelist_ready": 277,
   "monitored": 0
  },
  "auto_match_ids": [
@@ -68,10 +68,14 @@
   "recipe/R02-dns-warm",
   "recipe/R03-z-mount-lost",
   "recipe/R04-rclone-multi",
-  "recipe/R05-spin-computeruse"
+  "recipe/R05-spin-computeruse",
+  "recipe/R14-send-guard"
  ],
  "actions_available": [
-  "z_probe"
+  "concurrency_gate",
+  "spin_telemetry",
+  "v3_relief",
+  "rebuild_catalog"
  ],
  "catalog_built_at": "2026-12-28 11:59:26"
 }
