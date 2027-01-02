@@ -3,7 +3,7 @@ export WECOM_CLI_CONFIG_DIR='C:\Users\mzy\.workbuddy\connectors\8ccc4b7f-cd5b-44
 unset WECOM_CLI_BASE_URL 2>/dev/null || true
 unset WECOM_CLI_AUTH_ENDPOINT 2>/dev/null || true
 unset WECOM_CLI_ADDITIONAL_HEADERS 2>/dev/null || true
-export WECOM_CLI_ADDITIONAL_HEADERS_AGENT_TICKET='{"X-WeCom-Agent-Ticket":"agt1-XmprDWbIjNv-MYKNVuJygLDITsvsK8ooSTCgJCyXBxxRTdZgkKI8jl_4CusCLtwR9hUinegDeaAQMlRS4M5c6cSnP76rILkzvESwqf9lO1PceBDTHWTakOn1opcHMvurgIdNQM1COkvdgWwwZLh4sED2vAq6rXePJPJ31RBWJEU"}'
+export WECOM_CLI_ADDITIONAL_HEADERS_AGENT_TICKET='{"X-WeCom-Agent-Ticket":"agt1-KYTIzOcQvk2irXN0hJpZt1ZyrsNUbnyc5DU5LbbJBmwiqaIURLlW4PGw2C2q4VAdTqzxzNP1Pd_7MbCZc8oGGEdpWCfRqkWMWPrdWfuudntLlt99IV64aISyjMooWIxqn2mi2H4EuCHpkH0Eef5zMhfoa1dXsFU05UkA93BDhfM"}'
 export WECOM_CLI_ADDITIONAL_HEADERS_CUSTOMER_USERID='{"X-WeCom-Customer-Userid":"8ccc4b7f-cd5b-4412-a401-dafb5fb673d6"}'
 unset WECOM_CLI_ADDITIONAL_HEADERS_ENTERPRISE_ID 2>/dev/null || true
 export WECOM_CLI_ADDITIONAL_HEADERS_ENTERPRISE_TYPE='{"X-WeCom-Enterprise-Type":"3"}'

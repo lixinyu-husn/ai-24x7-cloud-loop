@@ -1,271 +1,385 @@
 [
- {
-  "id": "cn:auto",
-  "name": "积分池·Auto自动路由（不切号·自动换积分）",
-  "vendor": "custom",
-  "url": "http://127.0.0.1:17899/v1/chat/completions",
-  "api": "openai-chat",
-  "useCustomProtocol": true,
-  "supportsToolCall": true,
-  "supportsImages": false,
-  "supportsReasoning": true,
-  "onlyReasoning": false,
-  "reasoning": {
-   "defaultEffort": "medium",
-   "supportedEfforts": [
-    "low",
-    "medium",
-    "high"
-   ],
-   "canDisableThinking": true
+  {
+    "id": "cn:auto",
+    "name": "积分池·Auto自动路由（不切号·自动换积分）",
+    "vendor": "custom",
+    "url": "http://127.0.0.1:17899/v1/chat/completions",
+    "api": "openai-chat",
+    "useCustomProtocol": true,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": true,
+    "onlyReasoning": false,
+    "reasoning": {
+      "defaultEffort": "medium",
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "canDisableThinking": true
+    },
+    "maxInputTokens": 200000,
+    "maxOutputTokens": 8192,
+    "disabled": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJ3c2FJT2YzVXNwNTdDYTJkIiwiYXV0aFRhZyI6IkNLc01FRGoxVjYvMVVtZjQweHRtUVE9PSIsImNpcGhlcnRleHQiOiI3em15T2lzZVAySEdWdDA9In0="
+    }
   },
-  "maxInputTokens": 200000,
-  "maxOutputTokens": 8192,
-  "disabled": false,
-  "apiKey": "pojia-local"
- },
- {
-  "id": "cn:hy4flash-free",
-  "name": "积分池·Hy4闪免费",
-  "vendor": "custom",
-  "url": "http://127.0.0.1:17899/v1/chat/completions",
-  "api": "openai-chat",
-  "useCustomProtocol": true,
-  "supportsToolCall": true,
-  "supportsImages": false,
-  "supportsReasoning": true,
-  "onlyReasoning": false,
-  "reasoning": {
-   "defaultEffort": "low",
-   "supportedEfforts": [
-    "low",
-    "medium",
-    "high"
-   ],
-   "canDisableThinking": true
+  {
+    "id": "cn:hy4flash-free",
+    "name": "积分池·Hy4闪免费",
+    "vendor": "custom",
+    "url": "http://127.0.0.1:17899/v1/chat/completions",
+    "api": "openai-chat",
+    "useCustomProtocol": true,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": true,
+    "onlyReasoning": false,
+    "reasoning": {
+      "defaultEffort": "low",
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "canDisableThinking": true
+    },
+    "maxInputTokens": 200000,
+    "maxOutputTokens": 4096,
+    "disabled": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJsWFhLbmVyT1Q5NnFFWWtWIiwiYXV0aFRhZyI6InBYcEhDTnFZSFI2YjNIUjNRLzdOTlE9PSIsImNpcGhlcnRleHQiOiIveTMxRE5aaGVzMWpsUEU9In0="
+    }
   },
-  "maxInputTokens": 200000,
-  "maxOutputTokens": 4096,
-  "disabled": false,
-  "apiKey": "pojia-local"
- },
- {
-  "id": "cn:hy4.1-flash-paid",
-  "name": "积分池·Hy4.1闪(付费积分)",
-  "vendor": "custom",
-  "url": "http://127.0.0.1:17899/v1/chat/completions",
-  "api": "openai-chat",
-  "useCustomProtocol": true,
-  "supportsToolCall": true,
-  "supportsImages": false,
-  "supportsReasoning": true,
-  "onlyReasoning": false,
-  "reasoning": {
-   "defaultEffort": "medium",
-   "supportedEfforts": [
-    "low",
-    "medium",
-    "high"
-   ],
-   "canDisableThinking": true
+  {
+    "id": "cn:hy4.1-flash-paid",
+    "name": "积分池·Hy4.1闪(付费积分)",
+    "vendor": "custom",
+    "url": "http://127.0.0.1:17899/v1/chat/completions",
+    "api": "openai-chat",
+    "useCustomProtocol": true,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": true,
+    "onlyReasoning": false,
+    "reasoning": {
+      "defaultEffort": "medium",
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "canDisableThinking": true
+    },
+    "maxInputTokens": 200000,
+    "maxOutputTokens": 8192,
+    "disabled": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiI4d0dyRGNRcDZYNFRMbFJqIiwiYXV0aFRhZyI6ImhQVXFpWEk0QUJEQnRDN1BQc3RhcFE9PSIsImNpcGhlcnRleHQiOiJkc013UGtzMjl2a2dDTVE9In0="
+    }
   },
-  "maxInputTokens": 200000,
-  "maxOutputTokens": 8192,
-  "disabled": false,
-  "apiKey": "pojia-local"
- },
- {
-  "id": "cn:deepseek-v4.1-flash",
-  "name": "积分池·DeepSeek V4.1 Flash",
-  "vendor": "custom",
-  "url": "http://127.0.0.1:17899/v1/chat/completions",
-  "api": "openai-chat",
-  "useCustomProtocol": true,
-  "supportsToolCall": true,
-  "supportsImages": false,
-  "supportsReasoning": true,
-  "onlyReasoning": false,
-  "reasoning": {
-   "defaultEffort": "medium",
-   "supportedEfforts": [
-    "low",
-    "medium",
-    "high"
-   ],
-   "canDisableThinking": true
+  {
+    "id": "cn:deepseek-v4.1-flash",
+    "name": "积分池·DeepSeek V4.1 Flash",
+    "vendor": "custom",
+    "url": "http://127.0.0.1:17899/v1/chat/completions",
+    "api": "openai-chat",
+    "useCustomProtocol": true,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": true,
+    "onlyReasoning": false,
+    "reasoning": {
+      "defaultEffort": "medium",
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "canDisableThinking": true
+    },
+    "maxInputTokens": 200000,
+    "maxOutputTokens": 8192,
+    "disabled": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJNQzFGRDdwUnNpS015TUhVIiwiYXV0aFRhZyI6Ik8yaUJndDJ5WitDRU9aRit6cVlUMUE9PSIsImNpcGhlcnRleHQiOiJuRWhzMzFNcFk5SnFHa009In0="
+    }
   },
-  "maxInputTokens": 200000,
-  "maxOutputTokens": 8192,
-  "disabled": false,
-  "apiKey": "pojia-local"
- },
- {
-  "id": "cn:glm-5.4",
-  "name": "积分池·GLM-5.4",
-  "vendor": "custom",
-  "url": "http://127.0.0.1:17899/v1/chat/completions",
-  "api": "openai-chat",
-  "useCustomProtocol": true,
-  "supportsToolCall": true,
-  "supportsImages": false,
-  "supportsReasoning": true,
-  "onlyReasoning": false,
-  "reasoning": {
-   "defaultEffort": "medium",
-   "supportedEfforts": [
-    "low",
-    "medium",
-    "high"
-   ],
-   "canDisableThinking": true
+  {
+    "id": "cn:glm-5.4",
+    "name": "积分池·GLM-5.4",
+    "vendor": "custom",
+    "url": "http://127.0.0.1:17899/v1/chat/completions",
+    "api": "openai-chat",
+    "useCustomProtocol": true,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": true,
+    "onlyReasoning": false,
+    "reasoning": {
+      "defaultEffort": "medium",
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "canDisableThinking": true
+    },
+    "maxInputTokens": 200000,
+    "maxOutputTokens": 8192,
+    "disabled": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJlNWpFdDV5SjRrNVY3c2ZwIiwiYXV0aFRhZyI6IlVHZDRsOWQ2STBVV3hZa0RuTERHSUE9PSIsImNpcGhlcnRleHQiOiJxelJaQThZOHRWL2Y5YWM9In0="
+    }
   },
-  "maxInputTokens": 200000,
-  "maxOutputTokens": 8192,
-  "disabled": false,
-  "apiKey": "pojia-local"
- },
- {
-  "id": "cn:kimi-k3.1-pro",
-  "name": "积分池·Kimi K3.1 Pro",
-  "vendor": "custom",
-  "url": "http://127.0.0.1:17899/v1/chat/completions",
-  "api": "openai-chat",
-  "useCustomProtocol": true,
-  "supportsToolCall": true,
-  "supportsImages": false,
-  "supportsReasoning": true,
-  "onlyReasoning": false,
-  "reasoning": {
-   "defaultEffort": "high",
-   "supportedEfforts": [
-    "low",
-    "medium",
-    "high"
-   ],
-   "canDisableThinking": true
+  {
+    "id": "cn:kimi-k3.1-pro",
+    "name": "积分池·Kimi K3.1 Pro",
+    "vendor": "custom",
+    "url": "http://127.0.0.1:17899/v1/chat/completions",
+    "api": "openai-chat",
+    "useCustomProtocol": true,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": true,
+    "onlyReasoning": false,
+    "reasoning": {
+      "defaultEffort": "high",
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "canDisableThinking": true
+    },
+    "maxInputTokens": 200000,
+    "maxOutputTokens": 16384,
+    "disabled": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJwVWFIVm1VV2N4NFh5QVdtIiwiYXV0aFRhZyI6Ik5OV2oxQXlFMU9nOEtwaDQrZ2M3REE9PSIsImNpcGhlcnRleHQiOiJmdzc5QlA2elV0MmRmeUE9In0="
+    }
   },
-  "maxInputTokens": 200000,
-  "maxOutputTokens": 16384,
-  "disabled": false,
-  "apiKey": "pojia-local"
- },
- {
-  "id": "cn:minimax-m4",
-  "name": "积分池·MiniMax M4",
-  "vendor": "custom",
-  "url": "http://127.0.0.1:17899/v1/chat/completions",
-  "api": "openai-chat",
-  "useCustomProtocol": true,
-  "supportsToolCall": true,
-  "supportsImages": false,
-  "supportsReasoning": true,
-  "onlyReasoning": false,
-  "reasoning": {
-   "defaultEffort": "medium",
-   "supportedEfforts": [
-    "low",
-    "medium",
-    "high"
-   ],
-   "canDisableThinking": true
+  {
+    "id": "cn:minimax-m4",
+    "name": "积分池·MiniMax M4",
+    "vendor": "custom",
+    "url": "http://127.0.0.1:17899/v1/chat/completions",
+    "api": "openai-chat",
+    "useCustomProtocol": true,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": true,
+    "onlyReasoning": false,
+    "reasoning": {
+      "defaultEffort": "medium",
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "canDisableThinking": true
+    },
+    "maxInputTokens": 200000,
+    "maxOutputTokens": 8192,
+    "disabled": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiIyQk1FWCt2ckZZdk1MekxPIiwiYXV0aFRhZyI6ImJQclJTeklZT2pTNDczZ3Z6d3dpdUE9PSIsImNpcGhlcnRleHQiOiJvZkRXNFM4d0wrRzFoems9In0="
+    }
   },
-  "maxInputTokens": 200000,
-  "maxOutputTokens": 8192,
-  "disabled": false,
-  "apiKey": "pojia-local"
- },
- {
-  "id": "xingchi/gpt-6.3-astra-brain",
-  "name": "大脑 · 真·ChatGPT 6.3 Astra（Pixel 排行榜最多人用 · 唯一模型）",
-  "vendor": "custom",
-  "url": "http://127.0.0.1:17899/v1/chat/completions",
-  "api": "openai-chat",
-  "useCustomProtocol": true,
-  "supportsToolCall": true,
-  "supportsImages": false,
-  "supportsReasoning": true,
-  "onlyReasoning": false,
-  "reasoning": {
-   "defaultEffort": "high",
-   "supportedEfforts": [
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max"
-   ],
-   "canDisableThinking": false
+  {
+    "id": "xingchi/gpt-6.3-astra-brain",
+    "name": "大脑 · 真·ChatGPT 6.3 Astra（Pixel 排行榜最多人用 · 唯一模型）",
+    "vendor": "custom",
+    "url": "http://127.0.0.1:17899/v1/chat/completions",
+    "api": "openai-chat",
+    "useCustomProtocol": true,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": true,
+    "onlyReasoning": false,
+    "reasoning": {
+      "defaultEffort": "high",
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "canDisableThinking": false
+    },
+    "maxInputTokens": 960000,
+    "maxOutputTokens": 32768,
+    "disabled": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJpa1JCV1lNSGFzT1YybmlBIiwiYXV0aFRhZyI6InQ0c0hKZ3U3M0RZQlA1czBYdXVveXc9PSIsImNpcGhlcnRleHQiOiJPV1ZoSUpQcXFYNisrMGc9In0="
+    }
   },
-  "maxInputTokens": 960000,
-  "maxOutputTokens": 32768,
-  "disabled": false,
-  "apiKey": "pojia-local"
- },
- {
-  "id": "uncensored/auto",
-  "name": "破甲·全知路由(多引擎自动切换·低拒绝)",
-  "vendor": "custom",
-  "api": "openai-chat",
-  "apiKey": "pojia-local",
-  "url": "http://127.0.0.1:17899/v1/chat/completions",
-  "useCustomProtocol": true,
-  "isDefault": true,
-  "disabled": false,
-  "supportsToolCall": false,
-  "supportsImages": false,
-  "supportsReasoning": false,
-  "onlyReasoning": false,
-  "maxInputTokens": 32768,
-  "maxOutputTokens": 4096,
-  "tags": [
-   "custom"
-  ],
-  "aliases": [
-   "uncensored/auto"
-  ]
- },
- {
-  "id": "uncensored/free-ai",
-  "name": "无审查·FreeAI(零注册直连·低拒绝)",
-  "vendor": "custom",
-  "api": "openai-chat",
-  "apiKey": "free",
-  "url": "https://api.apillmfree.com/v1/chat/completions",
-  "useCustomProtocol": true,
-  "disabled": false,
-  "supportsToolCall": false,
-  "supportsImages": false,
-  "supportsReasoning": false,
-  "onlyReasoning": false,
-  "maxInputTokens": 32768,
-  "maxOutputTokens": 4096,
-  "tags": [
-   "custom"
-  ],
-  "aliases": [
-   "uncensored/free-ai"
-  ]
- },
- {
-  "id": "uncensored/horde-heretic",
-  "name": "无审查·Horde Heretic(匿名key·低拒绝)",
-  "vendor": "custom",
-  "api": "openai-chat",
-  "apiKey": "0000000000",
-  "url": "https://oai.aihorde.net/v1/chat/completions",
-  "useCustomProtocol": true,
-  "disabled": false,
-  "supportsToolCall": false,
-  "supportsImages": false,
-  "supportsReasoning": false,
-  "onlyReasoning": false,
-  "maxInputTokens": 8192,
-  "maxOutputTokens": 1024,
-  "tags": [
-   "custom"
-  ],
-  "aliases": [
-   "uncensored/horde-heretic"
-  ]
- }
+  {
+    "id": "uncensored/auto",
+    "name": "破甲·全知路由(多引擎自动切换·低拒绝)",
+    "vendor": "custom",
+    "api": "openai-chat",
+    "url": "http://127.0.0.1:18901/v1/chat/completions",
+    "useCustomProtocol": true,
+    "isDefault": false,
+    "disabled": false,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": false,
+    "onlyReasoning": false,
+    "maxInputTokens": 32768,
+    "maxOutputTokens": 4096,
+    "tags": [
+      "custom"
+    ],
+    "aliases": [
+      "uncensored/auto"
+    ],
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJrN21WdDJOQU9qcFczMWo0IiwiYXV0aFRhZyI6Inp5cUE3SDRyUlZxZ3pSNG1wU2pLcFE9PSIsImNpcGhlcnRleHQiOiI1SUtCS1FkU2p6Sk9XZjQ9In0="
+    }
+  },
+  {
+    "id": "uncensored/free-ai",
+    "name": "无审查·FreeAI(零注册直连·低拒绝)",
+    "vendor": "custom",
+    "api": "openai-chat",
+    "url": "http://127.0.0.1:18901/v1/chat/completions",
+    "useCustomProtocol": true,
+    "disabled": false,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": false,
+    "onlyReasoning": false,
+    "maxInputTokens": 32768,
+    "maxOutputTokens": 4096,
+    "tags": [
+      "custom"
+    ],
+    "aliases": [
+      "uncensored/free-ai"
+    ],
+    "isDefault": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiI4ZWE1Z3JVVGpjM0Y1SmhNIiwiYXV0aFRhZyI6InBrSi85aks4cVYwWVFJY2lDdml2L3c9PSIsImNpcGhlcnRleHQiOiIrbmFxY2c9PSJ9"
+    }
+  },
+  {
+    "id": "uncensored/horde-heretic",
+    "name": "无审查·Horde Heretic(匿名key·低拒绝)",
+    "vendor": "custom",
+    "api": "openai-chat",
+    "url": "http://127.0.0.1:18901/v1/chat/completions",
+    "useCustomProtocol": true,
+    "disabled": false,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": false,
+    "onlyReasoning": false,
+    "maxInputTokens": 8192,
+    "maxOutputTokens": 4096,
+    "tags": [
+      "custom"
+    ],
+    "aliases": [
+      "uncensored/horde-heretic"
+    ],
+    "isDefault": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJzYnNFMTZBZENwNGt0QTc5IiwiYXV0aFRhZyI6IktCdThaVmRzZ20wV0JhNTVWRmJ1alE9PSIsImNpcGhlcnRleHQiOiJvSjBnYXZIVi9VYXUwQT09In0="
+    }
+  },
+  {
+    "id": "uncensored/hub",
+    "name": "破甲·总和(免费自动切换·拒答/中断换下一个直到输出)",
+    "vendor": "custom",
+    "api": "openai-chat",
+    "url": "http://127.0.0.1:18901/v1/chat/completions",
+    "useCustomProtocol": true,
+    "disabled": false,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": false,
+    "onlyReasoning": false,
+    "maxInputTokens": 32768,
+    "maxOutputTokens": 4096,
+    "tags": [
+      "custom"
+    ],
+    "aliases": [
+      "uncensored/hub",
+      "uncensored/auto-failover"
+    ],
+    "isDefault": true,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJKa0owREJjcHF4UEYrTjJlIiwiYXV0aFRhZyI6IlFSU3ZneWlFektIWGx4YUNOVjZCZXc9PSIsImNpcGhlcnRleHQiOiJ4MXJRckpRYms5cEdla0k9In0="
+    }
+  },
+  {
+    "id": "uncensored/abliteratedai",
+    "name": "无审查·AbliteratedAI(公开试用·6个abliterated)",
+    "vendor": "custom",
+    "api": "openai-chat",
+    "url": "http://127.0.0.1:18901/v1/chat/completions",
+    "useCustomProtocol": true,
+    "disabled": false,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": false,
+    "onlyReasoning": false,
+    "maxInputTokens": 32768,
+    "maxOutputTokens": 4096,
+    "tags": [
+      "custom"
+    ],
+    "aliases": [
+      "uncensored/abliteratedai"
+    ],
+    "isDefault": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiI5SmRXWW5oUUFzSzc1SEF1IiwiYXV0aFRhZyI6IjZHUjZiOW9iVVJNVm5lMHBRL3R0c1E9PSIsImNpcGhlcnRleHQiOiJGdzRxVno1d3dJL1pNK1k9In0="
+    }
+  },
+  {
+    "id": "uncensored/hf-aryatyara",
+    "name": "无审查·HF Aryatyara(免key·128K)",
+    "vendor": "custom",
+    "api": "openai-chat",
+    "url": "http://127.0.0.1:18901/v1/chat/completions",
+    "useCustomProtocol": true,
+    "disabled": false,
+    "supportsToolCall": true,
+    "supportsImages": false,
+    "supportsReasoning": false,
+    "onlyReasoning": false,
+    "maxInputTokens": 32768,
+    "maxOutputTokens": 4096,
+    "tags": [
+      "custom"
+    ],
+    "aliases": [
+      "uncensored/hf-aryatyara"
+    ],
+    "isDefault": false,
+    "apiKey": {
+      "$wbEncrypted": 1,
+      "envelope": "eyJzdWl0ZSI6MSwia2V5SWQiOiI5MTI3ZGVhMWI0NDAyMGE3Iiwibm9uY2UiOiJCdm5YMjhNcE1HaFQrN2ErIiwiYXV0aFRhZyI6Ik5OYjBKbU5QaFgwa0hSM2k2L09NcVE9PSIsImNpcGhlcnRleHQiOiJIV2NnNURwMEgrcGpCRm89In0="
+    }
+  }
 ]
