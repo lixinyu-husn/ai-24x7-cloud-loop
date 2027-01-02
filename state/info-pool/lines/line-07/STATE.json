@@ -1,8 +1,8 @@
 {
   "blindspot_class": "K",
-  "content_type": "application/json",
+  "content_type": "application/json; charset=utf-8",
   "decode_complete": true,
-  "domain": "知识图谱",
+  "domain": "开源生态",
   "duplicate_fingerprints": 0,
   "error": "",
   "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
@@ -10,21 +10,21 @@
   "inbox_applied_at": "2027-01-02T12:46:16+00:00",
   "inbox_local_m_version": "v24",
   "inbox_local_p_version": "v25",
-  "iterated_slots_total": 850,
-  "k_items_total": 50,
-  "layer": "明面Web",
+  "iterated_slots_total": 900,
+  "k_items_total": 54,
+  "layer": "深网API",
   "line": 7,
   "logical_units_assigned": 10000000,
   "physical_concurrent": 1,
   "pid_range": [
-    60000800,
-    60000849
+    60000850,
+    60000899
   ],
   "pool": "信息池",
-  "query": "knowledge graph",
-  "source": "crossref",
+  "query": "open source ecosystem",
+  "source": "github",
   "system": "全知系统",
-  "updated_at": "2027-01-02T12:58:20+00:00",
-  "url": "https://api.crossref.org/works?query=knowledge%20graph&rows=3",
-  "wave": 17
+  "updated_at": "2027-01-02T13:00:00+00:00",
+  "url": "https://api.github.com/search/repositories?q=open%20source%20ecosystem&sort=updated&per_page=4",
+  "wave": 18
 }
