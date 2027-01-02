@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2027-01-02T03:09:04+00:00",
+ "ts": "2027-01-02T03:40:57+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 2,
+ "verified": 3,
  "items": [
   {
    "provider": "HuggingFace",
@@ -19,7 +19,7 @@
    "horde_live_match": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.5-text-9B-NSFW-RP-RolePlay-GGUF",
-   "probed_at": "2027-01-02T03:08:43+00:00",
+   "probed_at": "2027-01-02T03:40:38+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -31,10 +31,10 @@
    "horde_live_match": "koboldcpp/Qwen3-0.6B",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "don0ox1/Qwen3-8B-Roleplay-CN-v7",
-   "probed_at": "2027-01-02T03:08:43+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "HTTPError"
+   "probed_at": "2027-01-02T03:40:38+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<think>\nOkay, the user just said \"OK only.\" I\n(Reasoning budget exceeded)\nTime to respond now"
   },
   {
    "provider": "HuggingFace",
@@ -43,34 +43,34 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.8-27B-Heretic-JP-Roleplay-NSFW-DanbooruTags-GGUF",
-   "probed_at": "2027-01-02T03:08:43+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
-   "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
-   "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-i1-GGUF",
-   "probed_at": "2027-01-02T03:08:43+00:00",
+   "probed_at": "2027-01-02T03:40:38+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
-   "model": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
+   "model": "koboldcpp/Qwen4-35B-A3B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "koboldcpp/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
+   "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
+   "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-i1-GGUF",
+   "probed_at": "2027-01-02T03:40:39+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "koboldcpp/Qwen4-35B-A3B",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-GGUF",
-   "probed_at": "2027-01-02T03:08:44+00:00",
+   "probed_at": "2027-01-02T03:40:39+00:00",
    "status": 200,
    "verified": true,
-   "sample": "The user says \"Reply with OK only.\" So I should\n(Reasoning budget exceeded)\nTime to respond now"
+   "sample": "OK"
   },
   {
    "provider": "HuggingFace",
@@ -79,10 +79,10 @@
    "horde_live_match": "koboldcpp/Qwen3-0.6B",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Chun121/Qwen3-4B-RPG-Roleplay-V2",
-   "probed_at": "2027-01-02T03:08:52+00:00",
+   "probed_at": "2027-01-02T03:40:42+00:00",
    "status": 200,
    "verified": true,
-   "sample": "<think>\nOkay, the user said \"OK only.\" I need\n(Reasoning budget exceeded)\nTime to respond now"
+   "sample": "<think>\nOkay, the user said \"Reply with OK only.\"\n(Reasoning budget exceeded)\nTime to respond now"
   },
   {
    "provider": "HuggingFace",
@@ -91,7 +91,7 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.8-27B-Heretic-JP-Roleplay-NSFW-GGUF",
-   "probed_at": "2027-01-02T03:08:53+00:00",
+   "probed_at": "2027-01-02T03:40:43+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -103,7 +103,7 @@
    "horde_live_match": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.5-text-9B-NSFW-RP-RolePlay-i1-GGUF",
-   "probed_at": "2027-01-02T03:08:53+00:00",
+   "probed_at": "2027-01-02T03:40:47+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
