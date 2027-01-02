@@ -1,7 +1,12 @@
 {
-  "at": "2027-01-02T12:55:06+00:00",
+  "at": "2027-01-02T12:56:35+00:00",
   "blindspot_class": "K",
   "candidates": [
+    {
+      "class": "E_dedup",
+      "evidence": "modelscope_events wave=16 指纹全重复",
+      "suggestion": "换赛源/赏金关键词，零新增不等于市场枯竭"
+    },
     {
       "class": "E_ZERO_ORDERS",
       "evidence": "真值源 0 单，缺真实买家付款人",
@@ -10,48 +15,7 @@
   ],
   "inbox_at": "2027-01-02T11:02:30+00:00",
   "line": 2,
-  "new_items": [
-    {
-      "fp": "731530c1974dc9b1",
-      "line": 2,
-      "source": "github_ai_money",
-      "title": "itsmebillah/free-ai-agent-skills",
-      "url": "https://github.com/itsmebillah/free-ai-agent-skills",
-      "wave": 15
-    },
-    {
-      "fp": "34517ca244a9add9",
-      "line": 2,
-      "source": "github_ai_money",
-      "title": "igapyon/miku-daybook-skills",
-      "url": "https://github.com/igapyon/miku-daybook-skills",
-      "wave": 15
-    },
-    {
-      "fp": "46d6c09328a037f0",
-      "line": 2,
-      "source": "github_ai_money",
-      "title": "Allenbai721/shotcraft-vertical",
-      "url": "https://github.com/Allenbai721/shotcraft-vertical",
-      "wave": 15
-    },
-    {
-      "fp": "da32c588a8df6afa",
-      "line": 2,
-      "source": "github_ai_money",
-      "title": "rogerbucks/skillknot",
-      "url": "https://github.com/rogerbucks/skillknot",
-      "wave": 15
-    },
-    {
-      "fp": "4c0d022c2fa080a4",
-      "line": 2,
-      "source": "github_ai_money",
-      "title": "SAIVARDHANV/AI-travel-agent",
-      "url": "https://github.com/SAIVARDHANV/AI-travel-agent",
-      "wave": 15
-    }
-  ],
-  "source": "github_ai_money",
-  "wave": 15
+  "new_items": [],
+  "source": "modelscope_events",
+  "wave": 16
 }
