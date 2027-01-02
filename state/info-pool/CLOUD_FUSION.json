@@ -1,7 +1,14 @@
 {
-  "at": "2027-01-02T04:41:32+00:00",
-  "dedup_k_items": 33,
-  "evolution_candidates": [],
+  "at": "2027-01-02T04:50:19+00:00",
+  "dedup_k_items": 35,
+  "evolution_candidates": [
+    {
+      "class": "B_exit",
+      "evidence": "line-04 wave=4 src=hn http=0 err=B_exit:TimeoutError",
+      "line": 4,
+      "suggestion": "走协议阶梯（HTTPS 原端点→同域规范路径→镜像→云端出口），禁止 HTTPS→HTTP 降级"
+    }
+  ],
   "fusion_rule": [
     "GOAL_LOCK 先验",
     "内容指纹 sha16 归并",
@@ -33,63 +40,63 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "软件工程",
+      "domain": "产品与工具",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v15",
-      "k_delta": 3,
-      "layer": "历史归档",
+      "inbox_local_p_version": "v16",
+      "k_delta": 4,
+      "layer": "网络基础设施",
       "line": 3,
+      "wave": 4
+    },
+    {
+      "blindspot_class": "B_exit",
+      "domain": "人工智能",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v16",
+      "k_delta": 0,
+      "layer": "实时流",
+      "line": 4,
+      "wave": 4
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "数据工程",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v16",
+      "k_delta": 4,
+      "layer": "实时流",
+      "line": 5,
       "wave": 3
     },
     {
       "blindspot_class": "K",
-      "domain": "复杂系统",
+      "domain": "量子信息",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v13",
-      "k_delta": 4,
-      "layer": "授权私有面",
-      "line": 4,
-      "wave": 1
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "算力与芯片",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v15",
-      "k_delta": 4,
-      "layer": "网络基础设施",
-      "line": 5,
-      "wave": 2
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "分布式系统",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v15",
-      "k_delta": 1,
-      "layer": "网络基础设施",
+      "inbox_local_p_version": "v16",
+      "k_delta": 3,
+      "layer": "非Web互联网",
       "line": 6,
-      "wave": 1
+      "wave": 3
     },
     {
       "blindspot_class": "K",
-      "domain": "经济与产业",
+      "domain": "教育学习",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v13",
-      "k_delta": 3,
-      "layer": "非Web互联网",
+      "inbox_local_p_version": "v16",
+      "k_delta": 4,
+      "layer": "平台矩阵",
       "line": 7,
-      "wave": 2
+      "wave": 3
     },
     {
       "blindspot_class": "K",
-      "domain": "产品与工具",
+      "domain": "能源系统",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v13",
-      "k_delta": 3,
-      "layer": "非Web互联网",
+      "inbox_local_p_version": "v16",
+      "k_delta": 4,
+      "layer": "平台矩阵",
       "line": 8,
-      "wave": 1
+      "wave": 2
     },
     {
       "blindspot_class": "K",
@@ -103,13 +110,13 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "网络安全",
+      "domain": "分布式系统",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v15",
-      "k_delta": 3,
-      "layer": "社区评论",
+      "inbox_local_p_version": "v16",
+      "k_delta": 4,
+      "layer": "全模态",
       "line": 10,
-      "wave": 4
+      "wave": 5
     }
   ],
   "logical_units": 100000000,
