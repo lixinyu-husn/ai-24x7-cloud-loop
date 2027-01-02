@@ -1,0 +1,53 @@
+{
+ "round": "R-M26-V22",
+ "ts": "2027-01-02T17:18:26",
+ "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+ "D1": {
+  "status": "部分",
+  "evidence": "本轮 K=20、云端融合 unique_k=32/new_k=29；U 分母持续扩张不可穷尽"
+ },
+ "D2": {
+  "status": "方向",
+  "evidence": "无限/全部/一切只作方向，底线 NOT_REACHED"
+ },
+ "D3": {
+  "status": "部分",
+  "evidence": "40 端点流式全量解码，语义 4,506,732，partial_decode=0；12 层目录持续回读"
+ },
+ "D4": {
+  "status": "部分",
+  "evidence": "语义条目 4,506,732 / 出链 947，WAL sha256 71514c0b..."
+ },
+ "D5": {
+  "status": "部分",
+  "evidence": "文本/结构化/二进制字节分列；全模态子模态完成度分报，未宣称全模态"
+ },
+ "D6": {
+  "status": "受结构边界限制",
+  "evidence": "B_exit=20 / B_site=0 / B_engine=0，逐条命名并四步阶梯复测 23 次"
+ },
+ "D7": {
+  "status": "部分",
+  "evidence": "六路递归扩张，出链 947，严格血缘保留"
+ },
+ "D8": {
+  "status": "部分",
+  "evidence": "云端融合 new_k=29/carried_k=3 编译入本轮探针面"
+ },
+ "D9": {
+  "status": "满足",
+  "evidence": "断点续跑结算 P25-1 exit=0，统一回执与每小时常驻"
+ },
+ "D10": {
+  "status": "满足",
+  "evidence": "M v21→v22 真实失败证据驱动改写并 commit"
+ },
+ "D11": {
+  "status": "满足",
+  "evidence": "WAL 85,301 B sha256 71514c0b...、底账 231 条目逐字节回读"
+ },
+ "D12": {
+  "status": "满足",
+  "evidence": "全知系统/cloud_fusion/storage_autopilot/foundation/self_heal 组合执行，零积分"
+ }
+}
