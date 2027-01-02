@@ -1,6 +1,6 @@
 {
-  "at": "2027-01-02T03:54:29+00:00",
-  "dedup_k_items": 31,
+  "at": "2027-01-02T04:40:35+00:00",
+  "dedup_k_items": 32,
   "evolution_candidates": [],
   "fusion_rule": [
     "GOAL_LOCK 先验",
@@ -13,33 +13,33 @@
   "lines": [
     {
       "blindspot_class": "K",
-      "domain": "认知科学",
-      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v13",
-      "k_delta": 4,
-      "layer": "社区评论",
-      "line": 1,
-      "wave": 1
-    },
-    {
-      "blindspot_class": "K",
-      "domain": "材料科学",
+      "domain": "演化算法",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v15",
       "k_delta": 4,
       "layer": "全模态",
-      "line": 2,
-      "wave": 1
+      "line": 1,
+      "wave": 2
     },
     {
       "blindspot_class": "K",
-      "domain": "机器人",
+      "domain": "天文观测",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v15",
-      "k_delta": 4,
-      "layer": "授权私有面",
-      "line": 3,
+      "k_delta": 3,
+      "layer": "元信息",
+      "line": 2,
       "wave": 2
+    },
+    {
+      "blindspot_class": "K",
+      "domain": "软件工程",
+      "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
+      "inbox_local_p_version": "v15",
+      "k_delta": 3,
+      "layer": "历史归档",
+      "line": 3,
+      "wave": 3
     },
     {
       "blindspot_class": "K",
@@ -53,13 +53,13 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "大模型",
+      "domain": "算力与芯片",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
       "inbox_local_p_version": "v15",
-      "k_delta": 3,
-      "layer": "历史归档",
+      "k_delta": 4,
+      "layer": "网络基础设施",
       "line": 5,
-      "wave": 1
+      "wave": 2
     },
     {
       "blindspot_class": "K",
@@ -93,23 +93,23 @@
     },
     {
       "blindspot_class": "K",
-      "domain": "人工智能",
+      "domain": "知识图谱",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v13",
+      "inbox_local_p_version": "v15",
       "k_delta": 4,
-      "layer": "平台矩阵",
+      "layer": "明面Web",
       "line": 9,
-      "wave": 1
+      "wave": 3
     },
     {
       "blindspot_class": "K",
-      "domain": "认知科学",
+      "domain": "网络安全",
       "goal_lock_sha256": "2b3b7989a698cc1b9a6c84b54de8fcb9788e896d417b0e0d16ee368a1a42de59",
-      "inbox_local_p_version": "v13",
-      "k_delta": 1,
-      "layer": "明面Web",
+      "inbox_local_p_version": "v15",
+      "k_delta": 3,
+      "layer": "社区评论",
       "line": 10,
-      "wave": 2
+      "wave": 4
     }
   ],
   "logical_units": 100000000,
