@@ -2,7 +2,7 @@
  "role": "WB-TRIAD-A",
  "status": "alive",
  "source": "cloud",
- "at": "2027-01-02T03:45:49.663973+00:00",
+ "at": "2027-01-02T03:51:30.503067+00:00",
  "guards": [
   "WB-REMOTE-HEALER",
   "WB-TRIAD-B",
@@ -33,7 +33,7 @@
     "wb-triad-b.yml"
    ],
    "ages_sec": [
-    343
+    290
    ],
    "stale": false,
    "inactive": [],
@@ -49,7 +49,7 @@
     "wb-triad-c.yml"
    ],
    "ages_sec": [
-    305
+    168
    ],
    "stale": false,
    "inactive": [],
@@ -60,24 +60,17 @@
   }
  ],
  "actions": [
-  "rclone_converge",
   "v3_relief",
-  "rebuild_catalog",
-  "dns_upstream_fix"
+  "concurrency_gate",
+  "spin_telemetry",
+  "dns_warm"
  ],
- "sig": "f93499f334422314",
+ "sig": "fbb2275b3df570f7",
  "catalog_total": 337,
  "catalog_coverage_pct": 100.0,
  "recipe_coverage_pct": 100.0,
  "recipe_count": 24,
  "repair_recipes": [
-  {
-   "action": "rclone_converge",
-   "recipe": "R04-rclone-multi",
-   "name": "rclone mount 多实例冲突",
-   "verify": "<=1 rclone mount process and Z visible",
-   "escalate": "z_probe"
-  },
   {
    "action": "v3_relief",
    "recipe": "R22-speed-memory",
@@ -86,21 +79,30 @@
    "escalate": "guards_keepalive"
   },
   {
-   "action": "rebuild_catalog",
-   "recipe": "R20-memory-disk",
-   "name": "C盘/D盘太满 / 磁盘空间不足 / 扩容",
-   "verify": "Z writable and outputs on Z",
-   "escalate": "z_probe"
+   "action": "concurrency_gate",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
   },
   {
-   "action": "dns_upstream_fix",
-   "recipe": "R01-dns-upstream",
-   "name": "alidns-doh 证书失效 / DNS 解析超时 / config.fetch 32s",
-   "verify": "dnscrypt upstream excludes alidns-doh and wb hosts resolve",
-   "escalate": "dns_warm"
+   "action": "spin_telemetry",
+   "recipe": "",
+   "name": "",
+   "verify": "",
+   "escalate": "noop"
+  },
+  {
+   "action": "dns_warm",
+   "recipe": "R02-dns-warm",
+   "name": "新会话消息发不出去 / DNS 冷缓存",
+   "verify": "wb.tencentbuddy.com and www.workbuddy.cn resolve",
+   "escalate": "dns_upstream_fix"
   }
  ],
- "retry_failed_actions": [],
+ "retry_failed_actions": [
+  "v3_relief"
+ ],
  "catalog_dispositions": {
   "auto_match": 60,
   "whitelist_ready": 277,
