@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "downloads",
- "ts": "2027-01-02T12:01:25+00:00",
+ "ts": "2027-01-02T12:48:58+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
   "https://oai.aihorde.net/v1/models"
  ],
  "candidates": 12,
  "probed": 12,
- "verified": 1,
+ "verified": 0,
  "items": [
   {
    "provider": "HuggingFace",
@@ -19,7 +19,7 @@
    "horde_live_match": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.5-text-9B-NSFW-RP-RolePlay-GGUF",
-   "probed_at": "2027-01-02T12:01:05+00:00",
+   "probed_at": "2027-01-02T12:48:46+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -31,19 +31,7 @@
    "horde_live_match": "koboldcpp/Qwen3-0.6B",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "don0ox1/Qwen3-8B-Roleplay-CN-v7",
-   "probed_at": "2027-01-02T12:01:05+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
-  },
-  {
-   "provider": "HuggingFace",
-   "model": "Qwen/Qwen3.8-Flash-Next",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
-   "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
-   "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
-   "hf_weight": "mradermacher/Qwen3.8-27B-Heretic-JP-Roleplay-NSFW-DanbooruTags-GGUF",
-   "probed_at": "2027-01-02T12:01:05+00:00",
+   "probed_at": "2027-01-02T12:48:46+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -55,7 +43,7 @@
    "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-i1-GGUF",
-   "probed_at": "2027-01-02T12:01:05+00:00",
+   "probed_at": "2027-01-02T12:48:46+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -67,10 +55,10 @@
    "horde_live_match": "koboldcpp/Qwen4-35B-A3B",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-GGUF",
-   "probed_at": "2027-01-02T12:01:06+00:00",
-   "status": 200,
-   "verified": true,
-   "sample": "OK"
+   "probed_at": "2027-01-02T12:48:47+00:00",
+   "status": 0,
+   "verified": false,
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -79,10 +67,10 @@
    "horde_live_match": "koboldcpp/Qwen3-0.6B",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "Chun121/Qwen3-4B-RPG-Roleplay-V2",
-   "probed_at": "2027-01-02T12:01:13+00:00",
+   "probed_at": "2027-01-02T12:48:47+00:00",
    "status": 0,
    "verified": false,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "provider": "HuggingFace",
@@ -91,7 +79,7 @@
    "horde_live_match": "Qwen/Qwen3.8-Flash-Next",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.8-27B-Heretic-JP-Roleplay-NSFW-GGUF",
-   "probed_at": "2027-01-02T12:01:15+00:00",
+   "probed_at": "2027-01-02T12:48:48+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -103,7 +91,7 @@
    "horde_live_match": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
    "hf_weight": "mradermacher/Qwen3.5-text-9B-NSFW-RP-RolePlay-i1-GGUF",
-   "probed_at": "2027-01-02T12:01:15+00:00",
+   "probed_at": "2027-01-02T12:48:48+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -141,6 +129,16 @@
   {
    "provider": "HuggingFace",
    "model": "bartowski/writing-roleplay-20k-context-nemo-12b-v1.0-GGUF",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "horde_live_match": "",
+   "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
+   "verified": false,
+   "status": 0,
+   "reason": "no_live_horde_match"
+  },
+  {
+   "provider": "HuggingFace",
+   "model": "BuildmindAI/Roleplay-Empire-v5-Qwen3-14B",
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "horde_live_match": "",
    "source": "https://huggingface.co/api/models?search=roleplay&sort=downloads&direction=-1&limit=20",
