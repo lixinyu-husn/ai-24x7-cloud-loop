@@ -1,13 +1,11 @@
 {
- "sig": "4c849dab1e71334d",
- "cloud_ts": "2027-01-02T10:08:18.113722+00:00",
- "at": "2027-01-02T10:09:19.506401+00:00",
- "owner": "WB-TRIAD-A",
+ "sig": "spin_telemetry,concurrency_gate|spin=0|dns=False|z=False|age=4",
+ "cloud_ts": "2027-01-02T10:09:10Z",
+ "at": "2027-01-02T10:09:47.122345+00:00",
+ "owner": "",
  "actions": [
-  "concurrency_gate",
   "spin_telemetry",
-  "z_probe",
-  "v3_relief"
+  "concurrency_gate"
  ],
  "results": {
   "spin_telemetry": {
@@ -22,9 +20,9 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 143670.6,
-   "monitor_z_age_sec": 260115.4,
-   "breaker_age_sec": 1.5,
+   "monitor_hot_age_sec": 143709.5,
+   "monitor_z_age_sec": 260154.3,
+   "breaker_age_sec": 2.3,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
@@ -47,17 +45,6 @@
    "changes": [],
    "changed_count": 0,
    "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
-  },
-  "z_probe": {
-   "ok": true,
-   "bytes": 46,
-   "path": "Z:\\Outputs\\.triad\\z-probe.txt"
-  },
-  "v3_relief": {
-   "ok": true,
-   "mode": "diagnostic_only",
-   "never_restart_wb": true,
-   "wb_related_process_count": "13"
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
