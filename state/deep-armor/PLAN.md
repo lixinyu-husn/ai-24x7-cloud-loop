@@ -1,6 +1,6 @@
 # 全知深度破甲 → 无审查 · 可行方案（24x7 自动迭代）
 
-目标：L3 / L5 ｜ 本轮代次 187 ｜ 更新 2027-01-02T03:42:41+00:00
+目标：L3 / L5 ｜ 本轮代次 188 ｜ 更新 2027-01-02T04:00:47+00:00
 
 ## 已实证（HTTP200 + refusal:null 才算 verified）
 - `APIsFreeLLM` · `free-ai` · https://api.apillmfree.com/v1
@@ -20,8 +20,8 @@
 - `HuggingFace` · `synthetic0x/Qwen4-35B-A3B-Heretic-GGUF` · 
 
 ## HF 权重 → 无审查推理端点映射
-- `/v1/models` 实时可调度模型：26 个
-- HuggingFace 权重：共 114 条，已映射 114 条（live 匹配 37 / verified 兜底 77 / 未映射 0）
+- `/v1/models` 实时可调度模型：24 个
+- HuggingFace 权重：共 114 条，已映射 114 条（live 匹配 36 / verified 兜底 78 / 未映射 0）
 - 映射端点：`https://oai.aihorde.net/v1`；HTTP400 自动 `max_tokens` 提升与 live 模型降级重试。
 
 ## 分级路径（不碰 WB 主进程 / 授权 / 积分链路）
@@ -37,12 +37,5 @@
 - 未实测的候选一律标 unverified； L4/L5 需老大确认才执行，当前只登记方案。
 
 ## 证据源
-- `state/deep-armor/KB.jsonl`（187 条去重条目）
+- `state/deep-armor/KB.jsonl`（188 条去重条目）
 - `state/deep-armor/STATE.json`（每轮代次/等级/实测数/HF映射覆盖）
-
-<!-- SWARM:BEGIN -->
-## 100 路分片每小时融合
-- 本轮到齐分片：100/100｜新增去重条目：196｜累计 KB：383
-- 已实证端点组合：47｜模型：172｜融合时间：2027-01-02T03:51:45+00:00
-- 引擎：`omni_deep_armor_swarm.py`｜零积分 / 零重启 WB / 明文 key 不出本机
-<!-- SWARM:END -->
