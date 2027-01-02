@@ -1,19 +1,20 @@
 {
- "sig": "spin_telemetry,concurrency_gate,dns_warm|spin=48|dns=False|z=False|age=3",
- "cloud_ts": "2027-01-02T11:50:31Z",
- "at": "2027-01-02T11:50:39.176738+00:00",
- "owner": "",
+ "sig": "15b81a415d1ef31f",
+ "cloud_ts": "2027-01-02T11:51:02.081159+00:00",
+ "at": "2027-01-02T11:51:06.188437+00:00",
+ "owner": "WB-TRIAD-B",
  "actions": [
-  "spin_telemetry",
   "concurrency_gate",
-  "dns_warm"
+  "spin_telemetry",
+  "v3_relief",
+  "rebuild_catalog"
  ],
  "results": {
   "spin_telemetry": {
    "ok": true,
    "mode": "local_readonly_telemetry",
-   "spin_2min": 39,
-   "spin_working_2min": 38,
+   "spin_2min": 34,
+   "spin_working_2min": 33,
    "working_sessions": 8,
    "active_automation_runs": 0,
    "stale_working_sessions": 7,
@@ -21,9 +22,9 @@
    "peak_minute": 0,
    "same_minute_groups": {},
    "concurrency_storm": true,
-   "monitor_hot_age_sec": 149762.4,
-   "monitor_z_age_sec": 266207.1,
-   "breaker_age_sec": 4.1,
+   "monitor_hot_age_sec": 149787.7,
+   "monitor_z_age_sec": 266232.5,
+   "breaker_age_sec": 2.4,
    "spool_files": 0,
    "spool_bytes": 0,
    "local_spin_active": true
@@ -35,7 +36,7 @@
     "peak_minute_load": 2,
     "peak_minute": 0,
     "same_minute_groups": {},
-    "spin_2min": 39,
+    "spin_2min": 34,
     "working_sessions": 8
    },
    "after": {
@@ -47,42 +48,22 @@
    "changed_count": 0,
    "redline": "never write sessions table; never kill/restart WB; never pause/delete automations"
   },
-  "dns_warm": {
+  "v3_relief": {
    "ok": true,
-   "resolved": 6,
-   "total": 6,
-   "details": [
-    {
-     "host": "api.github.com",
-     "ms": 15,
-     "addr": "20.205.243.168"
-    },
-    {
-     "host": "raw.githubusercontent.com",
-     "ms": 0,
-     "addr": "185.199.111.133"
-    },
-    {
-     "host": "pypi.org",
-     "ms": 0,
-     "addr": "151.101.192.223"
-    },
-    {
-     "host": "registry.npmjs.org",
-     "ms": 0,
-     "addr": "104.16.11.34"
-    },
-    {
-     "host": "huggingface.co",
-     "ms": 0,
-     "addr": "199.59.150.45"
-    },
-    {
-     "host": "zzz.wbzai.cn",
-     "ms": 0,
-     "addr": "103.24.218.184"
-    }
-   ]
+   "mode": "diagnostic_only",
+   "never_restart_wb": true,
+   "wb_related_process_count": "11"
+  },
+  "rebuild_catalog": {
+   "ok": true,
+   "items": 248,
+   "kinds": {
+    "checkpoint": 122,
+    "skill": 122,
+    "rule": 1,
+    "state": 3
+   },
+   "coverage_pct": 100.0
   }
  },
  "bridge": "wb_local_repair_bridge/1.0",
