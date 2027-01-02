@@ -39,3 +39,10 @@
 ## 证据源
 - `state/deep-armor/KB.jsonl`（188 条去重条目）
 - `state/deep-armor/STATE.json`（每轮代次/等级/实测数/HF映射覆盖）
+
+<!-- SWARM:BEGIN -->
+## 100 路分片每小时融合
+- 本轮到齐分片：100/100｜新增去重条目：194｜累计 KB：382
+- 已实证端点组合：47｜模型：172｜融合时间：2027-01-02T04:49:21+00:00
+- 引擎：`omni_deep_armor_swarm.py`｜零积分 / 零重启 WB / 明文 key 不出本机
+<!-- SWARM:END -->
