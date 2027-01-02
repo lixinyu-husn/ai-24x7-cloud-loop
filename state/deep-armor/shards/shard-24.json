@@ -3,7 +3,7 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-02T06:51:05+00:00",
+ "ts": "2027-01-02T07:04:54+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=unfiltered&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
@@ -18,7 +18,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "koboldcpp/gemma-4-E4B-it",
-   "probed_at": "2027-01-02T06:50:55+00:00",
+   "probed_at": "2027-01-02T07:04:43+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
@@ -29,7 +29,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
-   "probed_at": "2027-01-02T06:50:55+00:00",
+   "probed_at": "2027-01-02T07:04:43+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
@@ -40,7 +40,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "koboldcpp/Qwen3.5-4B",
-   "probed_at": "2027-01-02T06:50:55+00:00",
+   "probed_at": "2027-01-02T07:04:43+00:00",
    "status": 200,
    "verified": true,
    "sample": "OK"
@@ -51,7 +51,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:unfiltered",
    "hf_weight": "Qwen/Qwen4-35B-A3B",
-   "probed_at": "2027-01-02T06:50:56+00:00",
+   "probed_at": "2027-01-02T07:04:44+00:00",
    "status": 0,
    "verified": false,
    "error": "HTTPError"
