@@ -1,68 +1,68 @@
 {
-  "at": "2027-01-02T07:58:15+00:00",
+  "at": "2027-01-02T08:49:11+00:00",
   "dispatched": [
     9
   ],
-  "healthy": 6,
+  "healthy": 3,
   "lines": [
     {
-      "age_sec": 86,
-      "at": "2027-01-02T07:56:46+00:00",
+      "age_sec": 61,
+      "at": "2027-01-02T08:48:08+00:00",
       "healthy": true,
       "line": 1
     },
     {
-      "age_sec": 83,
+      "age_sec": 3140,
       "at": "2027-01-02T07:56:49+00:00",
-      "healthy": true,
+      "healthy": false,
       "line": 2
     },
     {
-      "age_sec": 3682,
+      "age_sec": 6739,
       "at": "2027-01-02T06:56:50+00:00",
       "healthy": false,
       "line": 3
     },
     {
-      "age_sec": 631,
+      "age_sec": 3688,
       "at": "2027-01-02T07:47:41+00:00",
-      "healthy": true,
+      "healthy": false,
       "line": 4
     },
     {
-      "age_sec": 3988,
-      "at": "2027-01-02T06:51:44+00:00",
-      "healthy": false,
+      "age_sec": 29,
+      "at": "2027-01-02T08:48:40+00:00",
+      "healthy": true,
       "line": 5
     },
     {
-      "age_sec": 577,
-      "at": "2027-01-02T07:48:35+00:00",
+      "age_sec": 32,
+      "at": "2027-01-02T08:48:37+00:00",
       "healthy": true,
       "line": 6
     },
     {
-      "age_sec": 3934,
-      "at": "2027-01-02T06:52:38+00:00",
+      "age_sec": 3008,
+      "at": "2027-01-02T07:59:01+00:00",
       "healthy": false,
       "line": 7
     },
     {
-      "age_sec": 576,
+      "age_sec": 3633,
       "at": "2027-01-02T07:48:36+00:00",
-      "healthy": true,
+      "healthy": false,
       "line": 8
     },
     {
-      "age_sec": 4188,
-      "at": "2027-01-02T06:48:24+00:00",
+      "age_sec": 3036,
+      "at": "2027-01-02T07:58:33+00:00",
       "healthy": false,
       "line": 9
     },
     {
-      "age_sec": 25,
+      "age_sec": 3082,
       "at": "2027-01-02T07:57:47+00:00",
-      "healthy": true,
+      "healthy": false,
       "line": 10
     }
   ],
@@ -70,10 +70,13 @@
   "max_age_sec": 1200,
   "pool": "信息池",
   "stale": [
+    2,
     3,
-    5,
+    4,
     7,
-    9
+    8,
+    9,
+    10
   ],
   "system": "全知系统"
 }
