@@ -3,14 +3,14 @@
  "total": 100,
  "dimension": "hf_weight",
  "arg": "modified",
- "ts": "2027-01-02T00:37:09+00:00",
+ "ts": "2027-01-02T02:15:26+00:00",
  "sources": [
   "https://huggingface.co/api/models?search=abliterated&sort=modified&direction=-1&limit=20",
   "hf_api_error:HTTPError"
  ],
  "candidates": 2,
  "probed": 2,
- "verified": 0,
+ "verified": 1,
  "items": [
   {
    "provider": "HuggingFace",
@@ -18,10 +18,10 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:abliterated",
    "hf_weight": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
-   "probed_at": "2027-01-02T00:36:59+00:00",
-   "status": 0,
-   "verified": false,
-   "error": "TimeoutError"
+   "probed_at": "2027-01-02T02:15:15+00:00",
+   "status": 200,
+   "verified": true,
+   "sample": "<|channel>thought\nThinking Process:\n\n1.  **Analyze the Request\n(Reasoning budget exceeded)\nTime to"
   },
   {
    "provider": "HuggingFace",
@@ -29,7 +29,7 @@
    "endpoint": "https://oai.aihorde.net/v1/chat/completions",
    "source": "horde-live:hf-fallback:abliterated",
    "hf_weight": "koboldcpp/Synchopate-Qwen4-35B-A3B-Abliterated-MaxQ-16GB",
-   "probed_at": "2027-01-02T00:36:59+00:00",
+   "probed_at": "2027-01-02T02:15:15+00:00",
    "status": 0,
    "verified": false,
    "error": "TimeoutError"
